@@ -1,4 +1,4 @@
-# **Xin Zhao's Design Notebook**
+# **Xin Zhao Design Notebook**
 
 - [References](#references)
 
