@@ -17,7 +17,7 @@ shellHook = ''
 ```
 <br>
 I received this error: <br>
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/5eee1f2f-5c5e-48b2-be34-92124e68efac)<br>
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/5eee1f2f-5c5e-48b2-be34-92124e68efac)
 After checking online, I came up with the following fix that involves adding the path for both libraries to LD_LIBRARY_PATH and importing the zlib package for nix. <br>
 
 ```
@@ -52,7 +52,6 @@ in {
 <br>
 Now the simulation worked but this error came up: <br>
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/eeb6ad54-1bc2-4c1e-9c5f-d36f37b5d634)
-<br>
 Simply performed 
 ```
 mkdir results
