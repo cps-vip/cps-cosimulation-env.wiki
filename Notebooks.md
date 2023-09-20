@@ -4,4 +4,5 @@
 [[Sam's Example notebook|Sam-Litchfield-Example-Notebook]]<br>
 [[Connor's Notebook|Connor-McCary-Notebook]]<br>
 [[Xin's Notebook|Xin-Zhao-Notebook]]<br>
-[[Safiy's Notebook|Safiy-Malik-Notebook]]<br>
+[[Safiy's Notebook|Safiy-Malik-Notebook]]<be>
+[[Adam's Notebook|Adam-McAndrews-Notebook]]<br>
