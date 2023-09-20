@@ -9,7 +9,8 @@ Proceeded by following the instructions to install nix and set up the environmen
 Ran into libstdc++.so.6 error when running the gridlab example. <br>
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/49ab4c13-41f1-49af-ad2c-6e04709f77e3)
 After applying a temporary fix by using <br>
-```shellHook = ''
+```
+shellHook = ''
     # fixes libstdc++ issues and libgl.so issues
     LD_LIBRARY_PATH=${stdenv.cc.cc.lib}/lib/
   ''
