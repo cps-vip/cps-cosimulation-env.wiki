@@ -6,3 +6,50 @@ Running it gave this output: <br>
 I do not understand what it means yet.<br>
 ## Realized I had to follow the cps-cosimulation instructions<br>
 Proceeded by following the instructions to install nix and set up the environment on my Windows Subsystem for Linux Ubuntu<br>
+Ran into libstdc++.so.6 error when running the gridlab example. <br>
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/49ab4c13-41f1-49af-ad2c-6e04709f77e3)
+After applying a temporary fix by using <br>
+```shellHook = ''
+    # fixes libstdc++ issues and libgl.so issues
+    LD_LIBRARY_PATH=${stdenv.cc.cc.lib}/lib/
+  ''```<br>
+I received this error <br>
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/5eee1f2f-5c5e-48b2-be34-92124e68efac)<br>
+After checking online, I came up with the following fix that involves adding the path for both libraries to LD_LIBRARY_PATH and importing the zlib package for nix.<br>
+```
+in {
+        devShells.default = pkgs.mkShell {
+
+          shellHook = ''
+            source $(realpath ./.)/nix-shell-setup.bash
+          '';
+
+          buildInputs = with pkgs; [
+            # C/C++ build utils
+            gnumake
+            (cmake.override {
+              uiToolkits = [ "ncurses" ];
+            })
+            extra-cmake-modules
+
+            boost
+            czmq
+            ncurses
+            zlib
+            poetry
+            python310
+          ];
+
+          LD_LIBRARY_PATH = "${pkgs.stdenv.cc.cc.lib}/lib:${pkgs.zlib.outPath}/lib";
+
+        };
+      }
+```<br>
+Now the simulation worked but this error came up: <br>
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/eeb6ad54-1bc2-4c1e-9c5f-d36f37b5d634)
+<br>
+Simply performed ```mkdir results``` to fix it. <br>
+Now the example functions correctly: <br>
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/e3b8435f-afd5-4933-b94d-b9d64016492f)
+
+
