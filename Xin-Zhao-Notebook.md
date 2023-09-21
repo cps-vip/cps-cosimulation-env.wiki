@@ -2,6 +2,7 @@
 
 - [Schedule](#schedule)
 - [IEC 61850](#iec-61850)
+    - [IEC 61850 Communication Protocols](#iec-61850-communication-protocols)
 - [References](#references)
 
 ---
@@ -25,6 +26,14 @@ IEC 61850 defines a hierarchy consisting of **three** distinct levels:
 - **Station Level**: The Station Level comprises SCADA (Supervisory Control and Data Acquisition) and HMI (Human-Machine Interface) systems. These systems are essential for substation control and monitoring. To interact with IEDs located at the Bay Level, the Station Level utilizes a **station bus**, ensuring seamless communication and coordination across the entire substation.
 
 ![iec61850_1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/08a925c8-17d0-4c22-be50-fcf2e7ce8d6f)
+
+---
+
+### **IEC 61850 Communication Protocols**
+While Internet protocol structures offer secure data transmission, they may not always meet the speed requirements of real-time systems. To address this issue, IEC 61850 standardizes various protocols tailored for different applications:
+- **MMS (Manufacturing Messaging Specification)**: MMS is widely employed for facilitating communication between Intelligent Electronic Devices (IEDs) and SCADA systems. It serves as the backbone for exchanging application-specific, configuration, and monitoring data.
+- **GOOSE (Generic Object-Oriented Substation Events)**: GOOSE plays a vital role in transmitting status-related messages between IEDs. This protocol is frequently utilized for teleprotection applications, ensuring rapid tripping of protective devices when necessary.
+- **SMV (Sampled Measured Values)**: SMV is designed for the swift and dependable communication of measurement, protection, and control values within power systems. It primarily handles data originating from Current Transformers (CT) and Voltage Transformers (VT), enhancing situational awareness and control.
 
 ---
 
