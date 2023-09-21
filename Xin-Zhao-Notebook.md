@@ -1,6 +1,30 @@
 # **Xin Zhao Design Notebook**
 
+- [Schedule](#schedule)
+- [IEC 61850](#iec-61850)
 - [References](#references)
+
+---
+
+## **Schedule**
+
+9/4 - 9/10
+
+9/11 - 9/17
+
+Conducted preliminary research on substation hierarchy and IEC 61850.
+
+9/18 - 9/24
+
+---
+
+## **IEC 61850**
+IEC 61850 defines a hierarchy consisting of **three** distinct levels:
+- **Process Level**: At this level, various devices such as switchgears, including circuit breakers, switches, current transformers, and voltage transformers, are located. The Process Level forms the foundation of the IEC 61850 hierarchy.
+- **Bay Level**: The Bay Level is home to Intelligent Electronic Devices (IEDs). IEC 61850 introduces the concept of a **process bus** at this level, facilitating communication between IEDs and intelligent instruments and switchgears. This enables efficient data exchange within the substation.
+- **Station Level**: The Station Level comprises SCADA (Supervisory Control and Data Acquisition) and HMI (Human-Machine Interface) systems. These systems are essential for substation control and monitoring. To interact with IEDs located at the Bay Level, the Station Level utilizes a **station bus**, ensuring seamless communication and coordination across the entire substation.
+
+![iec61850_1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/08a925c8-17d0-4c22-be50-fcf2e7ce8d6f)
 
 ---
 
