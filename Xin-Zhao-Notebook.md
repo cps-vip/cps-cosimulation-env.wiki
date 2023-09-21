@@ -29,3 +29,4 @@ IEC 61850 defines a hierarchy consisting of **three** distinct levels:
 ---
 
 ## **References**
+- [IEC 61850 Communication Networks and Systems In Substations: An Overview for Users](https://www.gegridsolutions.com/multilin/journals/issues/spring09/iec61850.pdf)
