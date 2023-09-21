@@ -3,7 +3,8 @@
 ### 9/17-9/23
 - [x] Create GitHub notebook
 
-- [] Test effects of commit a081cb0 on WSL2
+- [ ] Test effects of commit a081cb0 on WSL2
+
 ### September 24-30
 ## October
 ### 10/1-10/7
