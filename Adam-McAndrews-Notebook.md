@@ -3,9 +3,21 @@
 ### 9/17-9/23
 - [x] Create GitHub notebook
 
-- [ ] Test effects of commit a081cb0 on WSL2
+Researched [GitHub's basic formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) and used it to set up this notebook.
 
-### September 24-30
+Downloaded and set up [WSL2 (Windows Subsystem for Linux)](https://learn.microsoft.com/en-us/windows/wsl/install)
+
+Worked on getting the simple_gridlabd_example to work on my computer by using './run_example.sh'. Initial error was that had no file or directory found to write to.
+```
+/results/broker.log
+/results/DistributionSim.log
+/results/TransmissionSim.log
+```
+The solution was to create the 'results' folder manually. Then, the log files were created by the script.
+
+Now encountering the following error, `libstdc++.so.6: cannot open shared object file: No such file or directory`.
+
+### 9/24-9/30
 ## October
 ### 10/1-10/7
 ### 10/8-10/14
