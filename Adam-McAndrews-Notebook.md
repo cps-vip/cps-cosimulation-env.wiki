@@ -24,7 +24,9 @@ I decided to run `./run_example.sh` again this week to solve the error. I was su
 
 I reinstalled python and started getting errors that certain modules weren't found. I installed them one by one until I realized that I hadn't done `nix develop` before running the simulation.
 
-After running `nix develop`, I was back to my original error from last week. [Screenshot of libstdc++ file/directory not found](https://imgur.com/PQSqalq)
+After running `nix develop`, I was back to my original error from last week. 
+
+![Screenshot of libstdc++ file/directory not found](https://imgur.com/PQSqalq)
 
 ## October
 ### 10/1-10/7
