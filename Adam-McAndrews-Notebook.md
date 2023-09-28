@@ -18,6 +18,14 @@ The solution was to create the 'results' folder manually. Then, the log files we
 Now encountering the following error, `libstdc++.so.6: cannot open shared object file: No such file or directory`.
 
 ### 9/24-9/30
+I decided to run `./run_example.sh` again this week to solve the error. I was surprised to find that I was getting a new error. 
+
+![Screenshot of python:not found error](https://imgur.com/el6O5Ol)
+
+I reinstalled python and started getting errors that certain modules weren't found. I installed them one by one until I realized that I hadn't done `nix develop` before running the simulation.
+
+After running `nix develop`, I was back to my original error from last week. [Screenshot of libstdc++ file/directory not found](https://imgur.com/PQSqalq)
+
 ## October
 ### 10/1-10/7
 ### 10/8-10/14
