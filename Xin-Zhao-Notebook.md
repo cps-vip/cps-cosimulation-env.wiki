@@ -10,6 +10,7 @@
 ## **Schedule**
 
 9/4 - 9/10
+- Following the provided instructions, I have completed the initial setup of the environment on my Ubuntu guest system.
 
 9/11 - 9/17
 - Conducted preliminary research on substation hierarchy and IEC 61850.
