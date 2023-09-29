@@ -15,7 +15,7 @@
 - Conducted preliminary research on substation hierarchy and IEC 61850.
 
 9/18 - 9/24
-- Compiled the Research Documentation, which consists of some research questions related to `Co-simulation`, `Substation`, `IEC 61850`, `Project Architecture`, `Directory Hierarchy`, and `Design Proposals` (https://shorturl.at/alQRY).
+- Compiled the Research Documentation (https://shorturl.at/alQRY), which consists of some research questions related to `Co-simulation`, `Substation`, `IEC 61850`, `Project Architecture`, `Directory Hierarchy`, and `Design Proposals`.
 
 9/25 - 10/1
 
