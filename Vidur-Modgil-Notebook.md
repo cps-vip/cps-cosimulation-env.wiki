@@ -1,0 +1,14 @@
+# Fall 2023
+## September 
+### 9/10-9/16
+Started debugging the issues with the example code on m2 mac. Got as far as replacing the function ```isfinite()``` with finite(). Even after the changes, gridlabd was segfaulting despite launching a window when using ```./run_example.sh``` script. Reported issue to VIP supervisors.
+
+### 9/17-9/23
+Began researching powerflow equations. Basically kirchoff analogue for AC circuits. Instead of being ODEs in a single variable system, they are PDEs in a multivariate system. Because of this, to solve powerflow equations, estimation methods are employed, with the most common being Range-Kutta. Gridlabd uses something similar to simulate powerflow. Using purely estimation without taking into account other factors can be flawed, due to changes in the system. I did some research on alternatives to traditional methods, and found that Graphical Neural Networks (GNNs) can be used to approximate PDEs while maintaining the dynamics of the system. GNNs are also able to take into account actual data, which would account for failures in the grid, etc. More information can be found [here](https://arxiv.org/pdf/2002.00097.pdf) and [here](https://arxiv.org/pdf/2205.11912.pdf).
+
+Also discovered the mac m2 issue is on HELICS/gridlabd's end (probably), and to fix it would mean going through the source code. For now, will continue researching without being able to run simulations.
+
+### 9/24-9/29
+Began work on the midterm presentation, including compiling research, etc. Will compile the research I did last week into a slide-based format.
+
+Also decided on a common structure for the device simulations. Will probably work out the exact ADT next week through draw.io in a subteam meeting, and begin the implementation after deciding exactly what interfaces/abstract classes will be needed.
