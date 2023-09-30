@@ -1,7 +1,7 @@
 # Fall 2023
 ## September 
 ### 9/10-9/16
-Started debugging the issues with the example code on m2 mac. Got as far as replacing the function ```isfinite()``` with finite(). Even after the changes, gridlabd was segfaulting despite launching a window when using ```./run_example.sh``` script. Reported issue to VIP supervisors.
+Continued debugging the issues with the example code on m2 mac. Got as far as replacing the function ```isfinite()``` with ```finite()```. Source code was updated through a PR made during general VIP meeting. Still have segfault issue. 
 
 ### 9/17-9/23
 Began researching powerflow equations. Basically kirchoff analogue for AC circuits. Instead of being ODEs in a single variable system, they are PDEs in a multivariate system. Because of this, to solve powerflow equations, estimation methods are employed, with the most common being Range-Kutta. Gridlabd uses something similar to simulate powerflow. Using purely estimation without taking into account other factors can be flawed, due to changes in the system. I did some research on alternatives to traditional methods, and found that Graphical Neural Networks (GNNs) can be used to approximate PDEs while maintaining the dynamics of the system. GNNs are also able to take into account actual data, which would account for failures in the grid, etc. More information can be found [here](https://arxiv.org/pdf/2002.00097.pdf) and [here](https://arxiv.org/pdf/2205.11912.pdf).
