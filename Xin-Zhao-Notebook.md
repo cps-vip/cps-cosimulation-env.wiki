@@ -19,6 +19,54 @@
 - Compiled the Research Documentation (https://shorturl.at/alQRY), which consists of some research questions related to `Co-simulation`, `Substation`, `IEC 61850`, `Project Architecture`, `Directory Hierarchy`, and `Design Proposals`.
 
 9/25 - 10/1
+- Drafted the [project directory structure](https://github.com/cps-vip/cps-cosimulation-env/blob/main/device_modeling/documentation/directory_structure.txt) for a three-level substation, without considering the Object-Oriented Programming (OOP) paradigm.
+- Concluded the general process to implement co-simulation in HELICS:
+1. Define Federates:
+    - Identify substation devices (e.g., Protection Relays, Bay Controllers).
+    - Create Python programs for each with JSON configurations.
+2. Configure Communication:
+    - Determine data exchange needs (values) between devices.
+    - Specify publications (pubs) and subscriptions (subs) in federate JSONs.
+3. Create HELICS Runner JSON:
+    - Develop a runner file (e.g., ```helics-config.json```) to specify:
+        - HELICS broker setup.
+        - Federate launch commands.
+4. Launch the Co-Simulation:
+    - Run the co-simulation using the HELICS runner.
+5. Monitor and Analyze:
+    - Observe device interactions and collect data.
+    - Analyze results for research insights.
+6. Refine as Needed:
+    - Adjust models or co-simulation setup based on findings.
+
+Drafted typical networked devices in a substation in Python:
+```py
+class NetworkedDevice:
+    def __init__(self, device_name, device_type, communication_protocol):
+        self.device_name = device_name
+        self.device_type = device_type
+        self.communication_protocol = communication_protocol
+        self.status = "Inactive"  # Default status
+
+    def activate(self):
+        self.status = "Active"
+
+    def deactivate(self):
+        self.status = "Inactive"
+
+    def get_status(self):
+        return self.status
+
+    def get_device_name(self):
+        return self.device_name
+
+    def get_device_type(self):
+        return self.device_type
+
+    def get_communication_protocol(self):
+        return self.communication_protocol
+```
+
 
 ---
 
