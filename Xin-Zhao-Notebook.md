@@ -21,23 +21,23 @@
 9/25 - 10/1
 - Drafted the [project directory structure](https://github.com/cps-vip/cps-cosimulation-env/blob/main/device_modeling/documentation/directory_structure.txt) for a three-level substation, without considering the Object-Oriented Programming (OOP) paradigm.
 - Concluded the general process to implement co-simulation in HELICS:
-1. Define Federates:
-    - Identify substation devices (e.g., Protection Relays, Bay Controllers).
-    - Create Python programs for each with JSON configurations.
-2. Configure Communication:
-    - Determine data exchange needs (values) between devices.
-    - Specify publications (pubs) and subscriptions (subs) in federate JSONs.
-3. Create HELICS Runner JSON:
-    - Develop a runner file (e.g., ```helics-config.json```) to specify:
-        - HELICS broker setup.
-        - Federate launch commands.
-4. Launch the Co-Simulation:
-    - Run the co-simulation using the HELICS runner.
-5. Monitor and Analyze:
-    - Observe device interactions and collect data.
-    - Analyze results for research insights.
-6. Refine as Needed:
-    - Adjust models or co-simulation setup based on findings.
+    1. Define Federates:
+        - Identify substation devices (e.g., Protection Relays, Bay Controllers).
+        - Create Python programs for each with JSON configurations.
+    2. Configure Communication:
+        - Determine data exchange needs (values) between devices.
+        - Specify publications (pubs) and subscriptions (subs) in federate JSONs.
+    3. Create HELICS Runner JSON:
+        - Develop a runner file (e.g., ```helics-config.json```) to specify:
+            - HELICS broker setup.
+            - Federate launch commands.
+    4. Launch the Co-Simulation:
+        - Run the co-simulation using the HELICS runner.
+    5. Monitor and Analyze:
+        - Observe device interactions and collect data.
+        - Analyze results for research insights.
+    6. Refine as Needed:
+        - Adjust models or co-simulation setup based on findings.
 
 - Drafted typical networked devices in a substation in Python:
 ```py
