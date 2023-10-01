@@ -39,7 +39,7 @@
 6. Refine as Needed:
     - Adjust models or co-simulation setup based on findings.
 
-Drafted typical networked devices in a substation in Python:
+- Drafted typical networked devices in a substation in Python:
 ```py
 class NetworkedDevice:
     def __init__(self, device_name, device_type, communication_protocol):
