@@ -60,4 +60,6 @@ to fix it. <br>
 Now the example functions correctly: <br>
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/e3b8435f-afd5-4933-b94d-b9d64016492f)
 
-
+# Entry 1 - 9/20/2023<br>
+## Research on simulations for our ROS robot
+Had a session where we mapped out important questions for our research and attempted to visualize how our simulation would co-exist with HELICS and gridlab-d. Decided to simulate a ROS Turtlebot using Gazebo to understand our robot's simulation environment using this [tutorial] (https://ubuntu.com/blog/simulate-the-turtlebot3)
