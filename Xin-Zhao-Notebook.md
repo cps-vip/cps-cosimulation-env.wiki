@@ -67,6 +67,83 @@ class NetworkedDevice:
         return self.communication_protocol
 ```
 
+10/2 - 10/8
+- Revised the code to implement a three-level substation hierarchy in Python using OOP:
+
+```py
+class Device:
+    def __init__(self, name, communication_protocol):
+        self.name = name
+        self.communication_protocol = communication_protocol
+        self.status = "Inactive"  # Default status
+
+    def activate(self):
+        self.status = "Active"
+
+    def deactivate(self):
+        self.status = "Inactive"
+
+    def get_status(self):
+        return self.status
+
+    def get_device_name(self):
+        return self.name
+
+    def get_communication_protocol(self):
+        return self.communication_protocol
+
+# Process Level Device:
+class ProcessLevelDevice(Device):
+    def __init__(self, name, communication_protocol):
+        super().__init__(name, communication_protocol)
+
+class Sensor(ProcessLevelDevice):
+    def __init__(self, name, communication_protocol, parameter_measured):
+        super().__init__(name, communication_protocol)
+        self.parameter_measured = parameter_measured
+
+    def measure(self):
+        # Implement code to measure the parameter and return the value
+        pass
+
+# Bay Level Device:
+class BayLevelDevice(Device):
+    def __init__(self, name, communication_protocol):
+        super().__init__(name, communication_protocol)
+
+class Relay(BayLevelDevice):
+    def __init__(self, name, communication_protocol, protection_function):
+        super().__init__(name, communication_protocol)
+        self.protection_function = protection_function
+
+    def perform_protection(self):
+        # Implement code to perform the protection function
+        pass
+
+class BayController(BayLevelDevice):
+    def __init__(self, name, communication_protocol, bay_number):
+        super().__init__(name, communication_protocol)
+        self.bay_number = bay_number
+
+    def control_equipment(self, equipment):
+        # Implement code to control equipment in the bay
+        pass
+
+# Station Level Device:
+class StationLevelDevice(Device):
+    def __init__(self, name, communication_protocol):
+        super().__init__(name, communication_protocol)
+
+class StationGateway(StationLevelDevice):
+    def collect_data(self, devices):
+        # Implement code to collect data from multiple devices
+        pass
+
+class HumanMachineInterface(StationLevelDevice):
+    def display_data(self, data):
+        # Implement code to display data on the interface
+        pass
+```
 
 ---
 
