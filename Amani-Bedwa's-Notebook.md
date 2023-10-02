@@ -39,4 +39,6 @@ Surge Arrester: Protects transformer and other components of substation from hig
 
 # Week 6: 9/24-9/30
 
+Successfully finished setting up the nix develop environments along with building HELICS and Gridlab-D
+
 # Week 7: 10/1-10/7
