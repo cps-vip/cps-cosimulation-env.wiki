@@ -35,6 +35,13 @@ Surge Arrester: Protects transformer and other components of substation from hig
 
 # Week 4: 9/10-9/16
 
+9/11- Group Meeting Notes
+Go through HELICS tutorials
+Continue research on substation & network protocols
+Share research: videos/docs when you find it useful/appropriate
+Will primarily use Python over C++
+
+
 # Week 5: 9/17 -9/23
 
 # Week 6: 9/24-9/30
