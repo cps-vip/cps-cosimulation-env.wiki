@@ -9,6 +9,6 @@ We were introduced to Github and the instructions for setting up our devices to 
 
 # Week 5: 9/17 -9/23
 
-#Week 6: 9/24-9/30
+# Week 6: 9/24-9/30
 
-#Week 7: 10/1-10/7
+# Week 7: 10/1-10/7
