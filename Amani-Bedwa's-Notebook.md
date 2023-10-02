@@ -8,8 +8,11 @@ We were introduced to Github and the instructions for setting up our devices to 
 ### Substations: Basic Principles
 
 Voltage Transformer/Current Transformer: measures voltage and currents in substation. Also passes info to relay to determine if fault condition is present.
+
 Fault Condition: Irregular patterns that indicate substation should stop
-Merging Units: Converts voltage measurement into digital form that gets passed onto IEC 61850 and protection system/
+
+Merging Units: Converts voltage measurement into digital form that gets passed onto IEC 61850 and protection system
+
 IEC 61850: communication protocol for handling digital info inside a substation
 
 
