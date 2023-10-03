@@ -6,5 +6,27 @@
 - Worked on the report for the above topics.
 - Watched videos about how helics work.
 
-**9/18 - 9/24**\
+**9/18 - 9/24**
+- There is a new way to update the project.
+```
+git pull
+make
+make install
+```
+- And before running anything use:
+```
+nix develop
+```
+- However there is still an issue when running gridlab-d example on my silicon mac
+```
+(cps-cosim-env) eduroam-128-61-97-111:simple_gridlabd_example philippossophias$ ./run_example.sh
+HELICS Version: 3.4.0 (2023-01-19)
+Relay: Federate Relay has been registered
+Relay: Registered Subscription ---> IEEE_123_feeder_0/currentA
+Relay: Registered Subscription ---> IEEE 123_feeder_ 0/currentB
+Relay: Registered Subscription ---> IEEE 123_feeder_0/currentC
+Relay: Registered Subscription
+---> IEEE_123_feeder_0/totalLoad
+```
+
 **9/25 - 10/01**
