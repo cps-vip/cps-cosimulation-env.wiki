@@ -30,3 +30,9 @@ Relay: Registered Subscription
 ```
 
 **9/25 - 10/01**
+- Made some more research on the protocols and found some usefull links.
+- Modbus
+   - Master Slave relation protocol
+   - Use pip install pymodbus
+   - https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/the-modbus-protocol-in-depth.htm
+   - https://pymodbus.readthedocs.io/en/latest/
