@@ -36,3 +36,7 @@ Relay: Registered Subscription
    - Use pip install pymodbus
    - https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/the-modbus-protocol-in-depth.htm
    - https://pymodbus.readthedocs.io/en/latest/
+- DNP3
+   - Mostly in station industries.
+   - https://pypi.org/project/dnp3-python/
+   - https://volttron.readthedocs.io/en/releases-5.x/specifications/dnp3_agent.html
