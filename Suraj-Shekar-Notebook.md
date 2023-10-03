@@ -10,7 +10,7 @@
 4. Installed nix
 
 ## 09/21/2023
-1. We divided our group into two subgroups: Sensing and Coding
+1. We divided our group into two subgroups: Sensing and Integrating ROS with HELICS
 2. Did research over the weekend about sensing materials on the robots and what could help make the robot better.
 
 
@@ -21,7 +21,13 @@
 
 1. I tried to run the shell for the example which was shown in the class but kept getting the error below
 <img width="1335" alt="Screenshot 2023-10-03 at 5 08 14 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/042cfd98-d133-42bd-b0c8-063ae6575f84">
+2. Created the conference template on overleaf for the midterm paper
+https://www.overleaf.com/7763997931rbvkzgfmhsng
+3. Create the IPR Presentation on Google Slides
+https://docs.google.com/presentation/d/1RdfrMkKp7M0g7XYb9GShKNSdWlxCu090HM3dekeRYrk/edit?usp=sharing
+
 
 
 ## 09/29/2023 
 1. The ROS/HELICS subteam members on friday to discuss a roadmap for the remainder of the semester and discuss on the difficulty of the brachiating robot. In this meeting we decided to change our focus from the brachiating robot to the UGV robot. We also came up with a couple of questions to ask the instructors regarding the development of the robot and how it would interact with HELICS. 
+2. We also decided to simulate a ROS Turtlebot with the help of Gazebo, but it is not compatible with MAC so we are trying to download an emulator to help with the mac users in our group
