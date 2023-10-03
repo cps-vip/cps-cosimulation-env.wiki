@@ -42,3 +42,5 @@ Relay: Registered Subscription
    - https://volttron.readthedocs.io/en/releases-5.x/specifications/dnp3_agent.html
 
 **10/02 - 10/09**
+- Worked on midterm presentation.
+- In the meeting we split
