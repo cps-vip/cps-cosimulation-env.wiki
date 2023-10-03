@@ -25,6 +25,8 @@
 https://www.overleaf.com/7763997931rbvkzgfmhsng
 3. Create the IPR Presentation on Google Slides
 https://docs.google.com/presentation/d/1RdfrMkKp7M0g7XYb9GShKNSdWlxCu090HM3dekeRYrk/edit?usp=sharing
+4. Created a shared research doc to document, collaborate and share thoughts within the group
+https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit?usp=sharing
 
 
 
