@@ -1,3 +1,5 @@
+# Entry 1 - 9/20/2023<br>
+
 Understanding the GridLAB-D model:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/d3bd1189-858d-4053-a5dd-45d583eb5740)
 1. GridLab-D has its own clock. Each of its simulation steps is time-synchronized. Flow, Residential, etc...
