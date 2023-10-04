@@ -52,7 +52,7 @@ Benefits of using NIX as a package manager:
 
 Understanding the flake.nix file before running "nix develop" on my system. 
 
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/e5f52098-ee84-4245-bbba-adb5f313fc39)
+<img width="600" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/e5f52098-ee84-4245-bbba-adb5f313fc39">
 
 1. This is a nix flake config file.
 2. The package description is the package used, which is: "HELICS". 
