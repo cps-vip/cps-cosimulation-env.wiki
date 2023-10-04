@@ -46,3 +46,6 @@ Relay: Registered Subscription
 - In the meeting we split the slides in parts so everyone can work on their own time.
 - I need to find time to watch this video about gridlab: https://www.youtube.com/watch?v=mjSraESOtE0
 - Had a second meeting on Tuesday for discussing some more research that we did.
+- On the slides I talked about:
+   - OPP Inheritance
+   - Protocols
