@@ -41,9 +41,9 @@ While using the cps-cosimulation-env README file, I found it important to unders
 Benefits of using NIX as a package manager:
 1. In a normal package manager, the files are in the package, which is installed on the local system. Whenever the package manager is updated, the old files or packages are overwritten by the upgraded files or packages. This is what makes nix different. In nix, the packages are not installed on the local machine. Instead, there are files that contain memory address locations to the actual files on the laptop, called a symlink file. So, whenever NIX is upgraded, the new memory locations of the packages are changed on the symlink file. This way, the old packages don't get corrupted if there is a problem with the upgrade. 
 
-<img width="342" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/58532c3e-daee-4e0c-8249-4119699440e6">
+<img width="500" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/58532c3e-daee-4e0c-8249-4119699440e6">
 
-<img width="326" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/b78dc932-0525-425b-8190-ddf4ae8e3a9c">
+<img width="500" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/b78dc932-0525-425b-8190-ddf4ae8e3a9c">
 
 1. The configuration file ends with ".nix", and it is present in the NixOS. It is written in a functional languages. What packages are installed, what Desktop, Applications, and Services are running, etc...
 2. This config file is used to set up your system and dictates how you want to use it, and the several changes that you make afterwards. 
@@ -52,7 +52,7 @@ Benefits of using NIX as a package manager:
 
 Understanding the flake.nix file before running "nix develop" on my system. 
 
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/e5f52098-ee84-4245-bbba-adb5f313fc39 =400x300)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/e5f52098-ee84-4245-bbba-adb5f313fc39)
 
 1. This is a nix flake config file.
 2. The package description is the package used, which is: "HELICS". 
