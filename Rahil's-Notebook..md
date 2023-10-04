@@ -35,6 +35,38 @@ YouTube. (2017). YouTube. Retrieved October 4, 2023, from https://www.youtube.co
 # Entry 2 - 9/28/2023<br>
 
 While using the cps-cosimulation-env README file, I found it important to understand the workings of the NIX package manager, since we use it. Hence, here is the research that I did:
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/4af91b51-3c30-4740-8d6f-c407871da006)
+
+Benefits of using NIX as a package manager:
+1. In a normal package manager, the files are in the package, which is installed on the local system. Whenever the package manager is updated, the old files or packages are overwritten by the upgraded files or packages. This is what makes nix different. In nix, the packages are not installed on the local machine. Instead, there are files that contain memory address locations to the actual files on the laptop, called a symlink file. So, whenever NIX is upgraded, the new memory locations of the packages are changed on the symlink file. This way, the old packages don't get corrupted if there is a problem in the upgrade. 
+
+<img width="342" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/58532c3e-daee-4e0c-8249-4119699440e6">
+
+
+<img width="326" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/b78dc932-0525-425b-8190-ddf4ae8e3a9c">
+
+1. The configuration file ends with ".nix", and it is present in the NixOS. It is written in a functional languages. What packages are installed, what Desktop, Applications, and Services are running, etc...
+2. This config file is used to set up your system and dictates how you want to use it, and the several changes that you make afterwards. 
+3. With the help of this file, you can set up your system just as you want it. 
+4. If 2 machines have the same configuration file, this means that there are identical packages on the machines. 
+
+Understanding the flake.nix file before running "nix develop" on my system. 
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/e5f52098-ee84-4245-bbba-adb5f313fc39)
+
+1. This is a nix flake config file.
+2. The package description is the package used, which is: "HELICS". 
+3. The "inputs" are the external dependencies that the file relies on. Which, in this case, are the 2 urls: "nixpkgs.url" and "flake-utils.url". These point to the Nixpkgs repository on the Git, and the Flake-utils repository respectively. 
+4. The "outputs" are "self", "nixpkgs", and "flake-utils". 
+5. There are a bunch of target systems as well: "aarch64-linux", "aarch64-darwin", "x86_64-darwin", and "x86_64-linux". these are macos versions that can be used. 
+6. That package that is being imported by the system is: "vip-cosim". 
+
+All in all, this Nix flake configuration is designed to build the HELICS package for multiple target systems using NIX package manager. The inputs section specifies external dependencies, and the outputs section defines how to build HELICS for different systems, setting up the development environment and necessary dependencies for each. 
+
+This research helps me comprehend what exactly I am installing on my local machine. 
+
+
  
 
 
