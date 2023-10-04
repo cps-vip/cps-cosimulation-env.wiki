@@ -59,7 +59,8 @@ cd "$REPO_ROOT"
 
 ```
 
-
+When I execute the modified ```run_example.sh``` script once again, I am able to successfully execute the example:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/38b41666-f333-47cb-8512-aaa2ca910a93)
 
 9/18 - 9/24
 - Compiled the Research Documentation (https://shorturl.at/alQRY), which consists of some research questions related to `Co-simulation`, `Substation`, `IEC 61850`, `Project Architecture`, `Directory Hierarchy`, and `Design Proposals`.
