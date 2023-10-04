@@ -49,7 +49,54 @@ Benefits of using NIX as a package manager:
 
 Understanding the flake.nix file before running "nix develop" on my system. 
 
-<img width="600" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/e5f52098-ee84-4245-bbba-adb5f313fc39">
+```
+description = "HELICS";
+
+inputs = {
+  nixpkgs.url = "github:nixos/nixpkgs";
+  flake-utils.url = "github:numtide/flake-utils";
+};
+
+outputs = { self, nixpkgs, flake-utils }:
+  flake-utils.lib.eachSystem [
+     "aarch64-linux"
+     "aarch64-darwin"
+     "x86_64-darwin"
+     "x86_64-linux" ]
+  (system:
+   let
+     pkgs = import nixpkgs {
+       inherit system;
+     };
+
+     packageName = "vip-cosim";
+
+  in {
+    devShells.default = pkgs.mkShell {
+       LD_LIBRARY_PATH = "${pkgs.stdenv.cc.cc.lib}/lib:${pkgs.zlib.outPath}/lib";
+       shellHook = ''
+         source $(realpath ./.)/nix-shell-setup.bash
+       '';
+       buildInputs = with pkgs; [
+         # C/C++ build utils
+         gnumake
+         (cmake.override {
+           uiToolkits = [ "ncurses" ];
+         })
+         extra-cmake-modules
+         
+         boost
+         czmq
+         ncurses
+
+         poetry
+         python310
+        ];
+       };
+      }
+    );
+}
+```
 
 1. This is a nix flake config file.
 2. The package description is the package used, which is: "HELICS". 
