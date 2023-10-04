@@ -30,6 +30,16 @@ Findings:
 
 
 ### Week of 9/11
+My research for this week included reviewing OSHA's glossary of substation components:<br><br>
+[[https://www.osha.gov/etools/electric-power/illustrated-glossary/sub-station]]<br>
+Findings: 
+- Responsibilities of a substation are to switch generators, equipment, and circuits/lines in and out of a system 
+- change AC levels or DC to AC and vice versa 
+- Step-Up Transmission Substation: increase voltage for transmission to distant locations; transmission  
+- Step-Down Transmission Substation: located at switching points in the electrical grid; source for subtransmission or distribution lines 
+- Distribution Substation: located near end-users; change transmission or subtransmission voltage to lower levels for use by end-users
+
+My understanding is that we are modeling a transmission substation, but for future semesters, it could be expanded to distribution substations as well.
 ### Week of 9/18
 ### Week of 9/25
 
