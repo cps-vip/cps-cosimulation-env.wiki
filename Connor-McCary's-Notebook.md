@@ -1,7 +1,16 @@
 # Fall 2023
 ## August
 ### Week of 8/21
+- First week of the semester: introduced to team and discussed team overview and outlook for the semester. 
+- From the subteam, descriptions I researched some of the technologies we would be using, such as ROS, HELICS, GRIDLAB-D, GitHub. 
+- I chose to pursue Device-Modeling subteam.
+
 ### Week of 8/28
+- Second team meeting of the semester: We split into our respective subteams and agreed upon a subteam meeting time of 7:00 PM on Mondays. 
+- We agreed that our initial goal is to research the problem domain, which basically means to learn as much as possible about substations.
+[[https://www.nationalgrid.com/stories/energy-explained/what-is-a-substation]]
+
+ 
 
 # September
 ### Week of 9/4
