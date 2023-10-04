@@ -1,4 +1,4 @@
-# Entry 1 - 9/20/2023<br>
+# Entry 1 - 9/21/2023<br>
 
 Today, I mainly spent in understanding the GridLAB-D model<br>
 
@@ -32,7 +32,10 @@ Understanding the GridLAB-D model:
 Citation: 
 YouTube. (2017). YouTube. Retrieved October 4, 2023, from https://www.youtube.com/watch?v=_B0q_Fj0A_E
 
-#Entry 2:<br>
+# Entry 2 - 9/28/2023<br>
+
+While using the cps-cosimulation-env README file, I found it important to understand the workings of the NIX package manager, since we use it. Hence, here is the research that I did:
+ 
 
 
 
