@@ -1,3 +1,4 @@
 Understanding the GridLAB-D model:
-(https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/2cf54a76-6631-4c6f-b1c4-e23909c36601)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/d3bd1189-858d-4053-a5dd-45d583eb5740)
+
 
