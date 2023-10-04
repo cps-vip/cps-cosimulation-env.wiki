@@ -2,9 +2,11 @@
 
 Understanding the GridLAB-D model:
 
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/d3bd1189-858d-4053-a5dd-45d583eb5740)
+
 1. GridLab-D has its own clock. Each of its simulation steps is time-synchronized. Flow, Residential, etc...
 2. There are 3 main things in GridLabD - Clock, modules, and objects. 
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/d3bd1189-858d-4053-a5dd-45d583eb5740)
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/2fce0b9d-aebc-4214-a4c7-47f5ba7cf827)
 
