@@ -9,6 +9,12 @@
 
 ## **Schedule**
 
+8/24 - 8/27 
+- Based on the initial presentation from the first week, I conducted preliminary research on various topics, including substation components, ROS development, and the Cyber-Physical System.
+
+8/28 - 9/3
+- Watched some HELICS tutorial videos from: https://www.youtube.com/@tdc-helics9643
+
 9/4 - 9/10
 - Following the provided instructions, I have completed the initial setup of the environment on my Ubuntu guest system.
 
@@ -145,6 +151,18 @@ class HumanMachineInterface(StationLevelDevice):
         pass
 ```
 
+Conduct some research on how to apply formal verification to the ```Sensor``` class:
+1. **Specification**: Define expected behavior, properties, and safety criteria.
+2. **Formal Model**: Create a mathematically precise model.
+3. **Verification Tools**: Use formal tools to check if the model meets specifications.
+4. **Testing**: Perform comprehensive testing for various scenarios.
+5. **Security**: Ensure secure communication and address vulnerabilities.
+6. **Concurrency**: Verify proper handling of concurrency.
+7. **Safety**: Comply with safety standards if necessary.
+8. **Documentation**: Maintain clear records of specifications and results.
+9. **Tools**: TLA+, Z3, SPIN
+
+
 ---
 
 ## **IEC 61850**
@@ -167,3 +185,7 @@ While Internet protocol structures offer secure data transmission, they may not 
 
 ## **References**
 - [IEC 61850 Communication Networks and Systems In Substations: An Overview for Users](https://www.gegridsolutions.com/multilin/journals/issues/spring09/iec61850.pdf)
+- [CS 6263: Intro to Cyber-Physical Systems Security Course Videos](https://omscs.gatech.edu/cs-6263-intro-cyber-physical-systems-security-course-videos)
+
+- [CS 7639: Cyber-Physical Design and Analysis Course Videos](https://omscs.gatech.edu/cs-7639-cyber-physical-design-and-analysis-course-videos)
+- [Reverse Engineering 3201: Symbolic Analysis](https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+RE3201_symexec+2021_V1/about)
