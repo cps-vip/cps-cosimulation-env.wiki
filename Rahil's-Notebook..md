@@ -38,8 +38,6 @@ While using the cps-cosimulation-env README file, I found it important to unders
 Benefits of using NIX as a package manager:
 1. In a normal package manager, the files are in the package, which is installed on the local system. Whenever the package manager is updated, the old files or packages are overwritten by the upgraded files or packages. This is what makes nix different. In nix, the packages are not installed on the local machine. Instead, there are files that contain memory address locations to the actual files on the laptop, called a symlink file. So, whenever NIX is upgraded, the new memory locations of the packages are changed on the symlink file. This way, the old packages don't get corrupted if there is a problem with the upgrade. 
 
-YouTube. (2020). YouTube. Retrieved October 4, 2023, from https://www.youtube.com/watch?v=oPymb2-IXbg. 
-
 <img width="500" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/58532c3e-daee-4e0c-8249-4119699440e6">
 
 <img width="500" alt="image" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/b78dc932-0525-425b-8190-ddf4ae8e3a9c">
@@ -48,6 +46,8 @@ YouTube. (2020). YouTube. Retrieved October 4, 2023, from https://www.youtube.co
 2. This config file is used to set up your system and dictates how you want to use it, and the several changes that you make afterwards. 
 3. With the help of this file, you can set up your system just as you want it. 
 4. If 2 machines have the same configuration file, this means that there are identical packages on the machines. 
+
+Citation: YouTube. (2020). YouTube. Retrieved October 4, 2023, from https://www.youtube.com/watch?v=oPymb2-IXbg. 
 
 Understanding the flake.nix file before running "nix develop" on my system. 
 
