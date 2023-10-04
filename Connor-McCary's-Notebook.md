@@ -9,8 +9,15 @@
 - Second team meeting of the semester: We split into our respective subteams and agreed upon a subteam meeting time of 7:00 PM on Mondays. 
 - We agreed that our initial goal is to research the problem domain, which basically means to learn as much as possible about substations.<br>
 I reviewed this high-level overview of substation operations and technologies.<br>
-[[https://www.nationalgrid.com/stories/energy-explained/what-is-a-substation]]
-
+[[https://www.nationalgrid.com/stories/energy-explained/what-is-a-substation]]<br>
+Findings:
+- substations play key part in effectively transmitting electricity 
+- main role is to convert electricity into different voltages 
+- contain specialist equipment that step up or step down voltage via transformers 
+- two common types of substations: transmission substations and distribution substations 
+- transmission substations are found outside of power generating stations; converts levels received into suitable amounts for transmission 
+- distribution substations: lower voltages to useable levels for homes and businesses 
+- Also contains specialist equipment that prevents local network failures or power cuts; caused by overload of current in the network, mechanical failure, or adverse weather 
  
 
 # September
