@@ -1,4 +1,4 @@
-#Fall 2023
+# Fall 2023
 ## August
 ### Week of 8/21
 ### Week of 8/28
