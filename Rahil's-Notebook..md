@@ -111,9 +111,15 @@ All in all, this Nix flake configuration is designed to build the HELICS package
 
 This research helps me comprehend what exactly I am installing on my local machine. 
 
+I got the following message after running the "nix develop" command: 
 
- 
+<img width="526" alt="Screenshot 2023-10-03 at 2 20 18 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/7aee133c-d94d-415c-b86d-ed416dce509a">
 
+<img width="468" alt="Screenshot 2023-10-03 at 2 55 55 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/ddb445f5-6881-45a1-8702-5ea78c2edf84">
+
+This was the nix garbage collector that was inbuilt:
+
+<img width="558" alt="Screenshot 2023-10-03 at 2 20 31 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/0f544b34-5a0d-4f59-aa11-c3c911b4a778">
 
 
 
