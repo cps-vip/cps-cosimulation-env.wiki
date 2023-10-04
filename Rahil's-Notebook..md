@@ -9,7 +9,6 @@ Understanding the GridLAB-D model:
 2. There are 3 main things in GridLabD - Clock, modules, and objects. 
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/d3bd1189-858d-4053-a5dd-45d583eb5740)
-
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/2fce0b9d-aebc-4214-a4c7-47f5ba7cf827)
 
 1. Each line in GridLab-D has different objects. This has information like: If they are underground, or overground. It takes care of the physics as well. 
