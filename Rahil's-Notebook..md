@@ -1,5 +1,6 @@
 # Entry 1 - 9/20/2023<br>
-# Today, I mainly spent in understanding the GridLAB-D model. 
+
+Today, I mainly spent in understanding the GridLAB-D model<br>
 
 Understanding the GridLAB-D model:
 
