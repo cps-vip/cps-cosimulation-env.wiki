@@ -20,6 +20,46 @@
 
 9/11 - 9/17
 - Conducted preliminary research on substation hierarchy and IEC 61850.
+- When I first ran the provided ```run_example.sh``` script, an error message appeared, indicating "No such file or directory." In response to this initial error, I proceeded to modify the ```run_example.sh``` shell script:
+
+```sh
+#!/bin/bash
+
+# Set the root directory of your repository
+REPO_ROOT="/home/xzhao/Desktop/cps/cps-cosimulation-env"
+
+mkdir -p "$REPO_ROOT/results"
+TIMESTAMP=$(date +%s)
+
+BROKER_LOG="$REPO_ROOT/results/broker_$TIMESTAMP.log"
+TRANSMISSION_LOG="$REPO_ROOT/results/TransmissionSim_$TIMESTAMP.log"
+DISTRIBUTION_LOG="$REPO_ROOT/results/DistributionSim_$TIMESTAMP.log"
+
+touch "$BROKER_LOG"
+touch "$TRANSMISSION_LOG"
+touch "$DISTRIBUTION_LOG"
+
+# Start the HELICS broker in the background
+"$REPO_ROOT/install/bin/helics_broker" -t="zmq" --federates=3 --name=mainbroker > "$BROKER_LOG" 2>&1 &
+
+# Start Transmission simulation
+cd "$REPO_ROOT/simple_gridlabd_example/Transmission"
+python3 Transmission_simulator.py > "$TRANSMISSION_LOG" 2>&1 &
+cd "$REPO_ROOT"
+
+# Start Distribution simulation with gridlabd
+cd "$REPO_ROOT/simple_gridlabd_example/Distribution"
+gridlabd IEEE_123_feeder_0.glm > "$DISTRIBUTION_LOG" 2>&1 &
+cd "$REPO_ROOT"
+
+# Start Relay simulation
+cd "$REPO_ROOT/simple_gridlabd_example/Relay"
+exec python3 Relay_simulator.py
+cd "$REPO_ROOT"
+
+```
+
+
 
 9/18 - 9/24
 - Compiled the Research Documentation (https://shorturl.at/alQRY), which consists of some research questions related to `Co-simulation`, `Substation`, `IEC 61850`, `Project Architecture`, `Directory Hierarchy`, and `Design Proposals`.
