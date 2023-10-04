@@ -22,6 +22,13 @@ Findings:
 
 # September
 ### Week of 9/4
+- In our subteam meeting, we divided the tasks for our Kickoff Presentation. This week I spent time putting together the project roadmap which detailed our iterative goals/milestones throughout the semester. Briefly we broke down the next few steps as 
+1. research 
+2. modular development
+3. aggregation
+4. simulation
+
+
 ### Week of 9/11
 ### Week of 9/18
 ### Week of 9/25
