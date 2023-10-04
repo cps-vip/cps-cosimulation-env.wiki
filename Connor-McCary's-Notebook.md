@@ -41,8 +41,11 @@ Findings:
 
 My understanding is that we are modeling a transmission substation, but for future semesters, it could be expanded to distribution substations as well.
 ### Week of 9/18
-Note for future reference: \n
-`testtesttest`
+Note for future reference:<br>
+Proper way to update repository
+`git pull<br?
+make<br>
+make install<br>`
 ### Week of 9/25
 
 # October
