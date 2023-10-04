@@ -58,3 +58,6 @@ which gave me a better mental model and the ability to identify different compon
 
 # October
 ### Week of 10/2
+In our subteam meeting, we reviewed the rubric for the IPR1 presentation. We compiled a outline document and a slide deck for our presentation. My individual task within the assignment was to put together a slide on how we will be using Gridlab-D to support the co-simulation of the grid. <br> 
+Findings: <br>
+
