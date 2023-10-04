@@ -34,7 +34,7 @@ Relay: Registered Subscription
 - Modbus
    - Master Slave relation protocol
    - Use pip install pymodbus
-   - https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/the-modbus-protocol-in-depth.htm
+   - https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/the-modbus-protocol-in-depth.html
    - https://pymodbus.readthedocs.io/en/latest/
 - DNP3
    - Mostly in station industries.
