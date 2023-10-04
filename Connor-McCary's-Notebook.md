@@ -60,4 +60,13 @@ which gave me a better mental model and the ability to identify different compon
 ### Week of 10/2
 In our subteam meeting, we reviewed the rubric for the IPR1 presentation. We compiled a outline document and a slide deck for our presentation. My individual task within the assignment was to put together a slide on how we will be using Gridlab-D to support the co-simulation of the grid. <br> 
 Findings: <br>
+- Analysis and Visualization:
+* Gridlab-D allows us to visualize our simulated processes and sensor data.
+* This allows us to verify the behavior/performance of our model in real time.
+- Modular Representation:
+* In GLD, we can create detailed distribution system components
+* We can model transformers, circuit breakers, switches, and protection devices
+- Data Exchange:
+* We will exchange data from GLD with simultaneously running Python scripts, such as voltage and current measurements, control signals, and other relevant information
+* The Python scripts will use this information to update the states of the internal components of the substation and the behavior of the system.
 
