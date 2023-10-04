@@ -9,5 +9,5 @@
 ### Week of 9/18
 ### Week of 9/25
 
-#October
+# October
 ### Week of 10/2
