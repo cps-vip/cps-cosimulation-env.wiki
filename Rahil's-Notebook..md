@@ -36,7 +36,6 @@ YouTube. (2017). YouTube. Retrieved October 4, 2023, from https://www.youtube.co
 
 While using the cps-cosimulation-env README file, I found it important to understand the workings of the NIX package manager, since we use it. Hence, here is the research that I did:
 
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/4af91b51-3c30-4740-8d6f-c407871da006)
 Benefits of using NIX as a package manager:
 1. In a normal package manager, the files are in the package, which is installed on the local system. Whenever the package manager is updated, the old files or packages are overwritten by the upgraded files or packages. This is what makes nix different. In nix, the packages are not installed on the local machine. Instead, there are files that contain memory address locations to the actual files on the laptop, called a symlink file. So, whenever NIX is upgraded, the new memory locations of the packages are changed on the symlink file. This way, the old packages don't get corrupted if there is a problem with the upgrade. 
 
