@@ -32,7 +32,7 @@ Understanding the GridLAB-D model:
 Citation: 
 YouTube. (2017). YouTube. Retrieved October 4, 2023, from https://www.youtube.com/watch?v=_B0q_Fj0A_E
 
-#Entry 2:
+#Entry 2:<br>
 
 
 
