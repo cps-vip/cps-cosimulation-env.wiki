@@ -23,10 +23,10 @@ Findings:
 # September
 ### Week of 9/4
 - In our subteam meeting, we divided the tasks for our Kickoff Presentation. This week I spent time putting together the project roadmap which detailed our iterative goals/milestones throughout the semester. Briefly we broke down the next few steps as 
-1. research 
-2. modular development
-3. aggregation
-4. simulation
+1. research: current stage we are in; build up conceptual model of substation
+2. modular development: independently prototype basic structures and functionality of substations via code
+3. aggregation: combine these components into larger arrangements 
+4. simulation: simulate the co-operation of these components
 
 
 ### Week of 9/11
