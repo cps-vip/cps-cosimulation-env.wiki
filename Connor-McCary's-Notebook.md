@@ -8,7 +8,7 @@
 ### Week of 8/28
 - Second team meeting of the semester: We split into our respective subteams and agreed upon a subteam meeting time of 7:00 PM on Mondays. 
 - We agreed that our initial goal is to research the problem domain, which basically means to learn as much as possible about substations.<br>
-I reviewed this high-level overview of substation operations and technologies.<br>
+I reviewed this high-level overview of substation operations and technologies.<br><br>
 [[https://www.nationalgrid.com/stories/energy-explained/what-is-a-substation]]<br>
 Findings:
 - substations play key part in effectively transmitting electricity 
