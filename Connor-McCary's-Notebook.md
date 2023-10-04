@@ -53,7 +53,7 @@ Additionally, remember to run `nix develop`
 ### Week of 9/25
 I successfully ran the Gridlab-D simulation with `./run_example.sh`. For reference, I am using an Intel x86 Mac, while my teammates on different OS had difficulties running the example. In class, we discussed the upcoming IPR1 presentation and the midterm paper. <br><br>
 For research this week, I watched 
-[Identify Equipment in a Substation](https://www.youtube.com/watch?v=t-FE-8Sj6cI)]
+[Identify Equipment in a Substation](https://www.youtube.com/watch?v=t-FE-8Sj6cI)
 
 # October
 ### Week of 10/2
