@@ -14,6 +14,9 @@ Was running into an issue setting up Helics on MAC and running co-simulation fro
 
 Went to office hours and edited the command I entered on my terminal to successfully run nix-develop and run example gridlab-D sim
 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/fbe51737-7532-4f5d-9ee6-107f75874d84)
+
+
 ## 9/24-9/30
 Met with ROS subteam members on Friday to outline the plan for our IPR 1 presentation. Changed our focus from designing a brachiating robot to a line inspection robot. Researched the different components of the substation for the robot, and decided to further expand on the current transformers. Split our team into different subteams (Sensing and ROS/HELICS integration) and set research and goals that needed to be accomplished by each.
 
