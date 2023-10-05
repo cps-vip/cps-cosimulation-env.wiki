@@ -17,7 +17,7 @@
  
 ## Week of 8/28
 
-### GitHub Formatting
+******GitHub Formatting******
 
 I began by researching GitHub's basic formatting syntax and applied it to create this notebook for tracking my project's progress and troubleshooting.
 
