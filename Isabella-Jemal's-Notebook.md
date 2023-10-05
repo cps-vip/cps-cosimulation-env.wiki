@@ -21,18 +21,17 @@ Subteam Meeting Notes:
 Link to research/notes doc: https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit?usp=sharing
 
 To do List:
-IRP Project Meeting- (9/29)
+           IRP Project Meeting (9/29)
 
-Substation Equipment, a specific device and interface (MPI)
-
-Rundown of GridLab-D
-Where is each component each physical object?
-We will need to create a version of each object physically in robot sim?
-How do we send our changes to other sims (substation)?
-Positioning and dimensions of each object in the sim
-How to simulate damage 
-We need to parallel the gridlab-d substation in our robot sim
-Roadmap: Focus on ONE piece of equipment
+* Substation Equipment, a specific device and interface (MPI)
+* Rundown of GridLab-D
+* Where is each component each physical object?
+* We will need to create a version of each object physically in robot sim?
+* How do we send our changes to other sims (substation)?
+* Positioning and dimensions of each object in the sim
+* How to simulate damage 
+* We need to parallel the gridlab-d substation in our robot sim
+* Roadmap: Focus on ONE piece of equipment
 
 
 QUESTIONS FOR EACH SUBTEAM
