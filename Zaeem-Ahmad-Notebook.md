@@ -55,7 +55,7 @@ I focused on co-simulation using HELICS:
 
 **HELICS Documentation Review:** A substantial portion of my week was dedicated to reviewing HELICS documentation and user guides. This allowed me to grasp the software's features, installation process, and its potential role in our project.
 
-**Environment Setup:** I worked on setting up the HELICS environment on my development machine. This involved installing the necessary dependencies and configuring HELICS for our specific needs, even though we haven't started coding yet.
+**Environment Setup:** I worked on setting up the HELICS environment on my development machine. This involved installing the necessary dependencies and configuring HELICS for our specific needs.
 
 ## Week of 9/25
 
