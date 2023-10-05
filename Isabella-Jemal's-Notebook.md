@@ -21,7 +21,7 @@ Subteam Meeting Notes:
 Link to research/notes doc: https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit?usp=sharing
 
 To do List:
-           IRP Project Meeting (9/29)
+           IPR Project Meeting (9/29)
 
 * Substation Equipment, a specific device and interface (MPI)
 * Rundown of GridLab-D
