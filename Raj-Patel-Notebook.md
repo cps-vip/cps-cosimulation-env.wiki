@@ -29,7 +29,8 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 ## 10/02/2023
 1) Started a C++ course on w3schools.com, still brushing up on Python skills as well. Link for C++ tutorials on w3schools: https://www.w3schools.com/cpp/
 2) Caught up with missed team discussion that was held on 09/29/2023 by reading through google document created for team meeting notes. 
-3) Preparation for upcoming IPR presentation that is on 10/04/2023. Working on "Progress to Date" slide for ROS/HELICS team. 
+3) Preparation for upcoming IPR presentation that is on 10/04/2023. Working on "Progress to Date" slide for ROS/HELICS team. The ROS/HELICS team has a clearer approach in how to proceed with the integration of ROS and HELICS, so that is what I included in the "Progress to Date" slide, detailing decisions made, questions to think about in the future and what research is required to answer these questions. 
+
 4) The team has settled on the idea of a line-inspection robot. While looking into them, I discovered that line-inspection robots have become increasingly prominent in industries such as power distribution, where they are employed to inspect and maintain equipment on power lines and other linear structures. These robots are specifically designed for traversing linear paths efficiently, and their compatibility with the infrastructure in substation environments makes them a practical choice as compared to brachiating robots. 
 
 
