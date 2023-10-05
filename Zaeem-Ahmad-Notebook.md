@@ -1,0 +1,63 @@
+# Fall 2023
+
+# August
+
+## Week of 8/21
+
+**CPS Definition**
+**Cyber-Physical System (CPS):** A CPS is defined as a physical system, often referred to as "the plant," which is controlled by a single or a set of networked computers. CPS involves the following key elements:
+
+**Physical System State Observation:** CPS systems monitor the state of the physical system through various sensors. These sensors provide real-time data on variables such as temperature, pressure, voltage, and more.
+
+**Physical System State Modification**: CPS systems can modify the state of the physical system using actuators. These actuators can control various aspects of the system, such as opening or closing valves, adjusting equipment settings, etc.
+
+**Control System:** The control system in CPS comprises computers, sensors, and actuators. It orchestrates the interaction between the digital control layer and the physical system, making decisions and executing actions based on sensor inputs.
+
+**Team Organization:** Divided into Subteams of Two for Device Modeling, ROS-Helics Integration, and Physics Modeling.
+ 
+## Week of 8/28
+
+### GitHub Formatting
+
+I began by researching GitHub's basic formatting syntax and applied it to create this notebook for tracking my project's progress and troubleshooting.
+
+# September
+## Week of 9/4
+
+* During our subteam meeting this week, we commenced our preparations for the upcoming Kickoff presentation. To ensure a well-structured and informative presentation, we allocated specific slides to each team member.
+
+* I focused on creating the solution slide for our Kickoff presentation. This is a crucial step in effectively communicating our project's goals and value proposition to our audience, setting the stage for a successful presentation.
+  1. Leveraging IEC 61850
+  2. Ensuring Correctness and Security
+  3. Creating Simulation Scenarios
+  4. Analyzing Device Responses
+  5. Enhancing Substation Communication and Security
+  6. Combining Approaches for Robust Models
+  7. Utilizing MITRE ATT&CK® Matrix for ICS
+  8. ISO/IEC 27001 Compliance
+
+## Week of 9/11
+
+**Research on Substation Functions Modeling**
+
+This week, I delved into researching the modeling of substation functions, a critical aspect of our project. Here are the key findings and progress made during the first week of research:
+
+**Understanding Substation Functions:** I explored the functions and components commonly found in electrical substations, aligning our approach with industry standards like IEC 61850. Conducted a literature review to identify modeling techniques and best practices, revealing research challenges in the field.
+
+**Data Collection:** I began collecting data on substation equipment and specifications to support accurate device modeling.
+
+
+## Week of 9/18
+
+I focused on co-simulation using HELICS:
+
+**Introduction to HELICS:** I began by acquiring a foundational understanding of HELICS, particularly its capabilities in facilitating co-simulation for cyber-physical systems (CPS).
+
+**HELICS Documentation Review:** A substantial portion of my week was dedicated to reviewing HELICS documentation and user guides. This allowed me to grasp the software's features, installation process, and its potential role in our project.
+
+**Environment Setup:** I worked on setting up the HELICS environment on my development machine. This involved installing the necessary dependencies and configuring HELICS for our specific needs, even though we haven't started coding yet.
+
+## Week of 9/25
+
+In our meeting this week, we began working on our IPR 1 Presentation for the Device Modeling Team. We divided the presentation slides among the team members, and my specific responsibilities included creating the Project Roadmap and Team Responsibilities slide.
+
