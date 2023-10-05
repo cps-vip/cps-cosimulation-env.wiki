@@ -1,5 +1,6 @@
 # 8/25 - 8/29
 Researched ROS/Helics and read/examined the GridLab-D files in the git in class and on my own. Watched videos about gridLab-D and HELICS, read files in the git. Link to articles/vids:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/f2a0df27-30f3-4f6b-a649-065601d835b5)
 
 # 9/3-9/9
 Worked on Kickoff Presentation leading to Thursday. Decided to present the idea of a brachiating robot that can perform inspection and maintenance tasks. 
