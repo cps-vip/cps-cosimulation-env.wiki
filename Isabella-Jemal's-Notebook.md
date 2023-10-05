@@ -7,7 +7,8 @@ Worked on Kickoff Presentation leading to Thursday. Decided to present the idea 
 
 # 9/17 - 9/23
 Was running into an issue setting up Helics on MAC and running co-simulation from git. Could not run nix-develop using the instructions from the ReadMe. 
-INSERT SCREENSHOT OF ERROR 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/caf019ba-3a5b-437d-a5c6-dffc44601348)
+
 Went to office hours and edited the command I entered on my terminal to successfully run nix-develop and run example gridlab-D sim
 
 ## 9/24-9/30
