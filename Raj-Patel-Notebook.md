@@ -1,6 +1,6 @@
-[[Week 1|09/21/2023]]
+[[Week 1|09/18/2023]]
 
-## 09/21/2023
+## 09/18/2023
 1) Finally set up my notebook, couldn't edit the page at first but I realized I was logged in to a different Github account. Adding dates as headers to organize entries by week. This website helped: https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
  
 2) When trying to setup nix on my system, I run into an issue: 
@@ -8,4 +8,28 @@
 ![Nix develop issue](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/b306231b-2488-4e7e-bf3e-70ba0e500c18)
 
 Not sure what the problem is, currently reading through https://github.com/NixOS/nix/issues/3435 for a solution. I suspect that the issue may be about > having performed a [recommended] multi-user install rather than a single-user install.  
+
+3) Edited /etc/nix/nix.conf using Vim and changed the line "experimental-features = nix-command develop flakes" to "experimental-features = nix-command flakes" as per instructor's guidance. Operation not permitted error still persists. 
+
+4) Started working on refreshing Python skills. Watching YouTube videos on some of the basics. There isn't a specific YouTube Channel I am watching, just any related videos that show up in the search. 
+
+[[Week 2|09/25/2023]]
+## 09/25/2023
+1) Performed a clean single-user-install of Nix. Getting a new error now: 
+![Single user install error](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/05e6f0d9-c5e4-4d29-bfb1-45ce786a9381)
+
+2) Was able to fix above error by copy-pasting command from Nix installation website instead of typing it out. However, running into a new error. 
+![bash not found error](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/a8694543-f8a9-444c-8909-0f40678a056d)
+
+3) Conducted research on HELICS framework to understand it better with questions in mind like: "What information do we get from HELICS" and "What information we send to HELICS". 
+
+4) As per instructor feedback, brachiating robots are very complex and would require a lot of resources. Switched attention to other types of inspection robots, and reading articles on UAVs and UGVs to see if we can find a more suitable robot. A good source: https://ieeexplore.ieee.org/document/7956250.
+
+[[Week 3|10/02/2023]]
+## 10/02/2023
+1) Started a C++ course on w3schools.com, still brushing up on Python skills as well. Link for C++ tutorials on w3schools: https://www.w3schools.com/cpp/
+2) Caught up with missed team discussion that was held on 09/29/2023 by reading through google document created for team meeting notes. 
+3) Preparation for upcoming IPR presentation that is on 10/04/2023. Working on "Progress to Date" slide for ROS/HELICS team. 
+
+
 
