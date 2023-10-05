@@ -9,12 +9,12 @@ Worked on Kickoff Presentation leading to Thursday. Decided to present the idea 
 Researched about FINISH 
 
 # 9/17 - 9/23
-Was running into an issue setting up Helics on MAC and running co-simulation from git. Could not run nix-develop using the instructions from the ReadMe. 
+Was running into an issue setting up Helics on MAC and running GridLab-D example co-simulation from git. Could not run nix-develop using the instructions from the ReadMe. 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/caf019ba-3a5b-437d-a5c6-dffc44601348)
 
-Went to office hours and edited the command I entered on my terminal to successfully run nix-develop and run example gridlab-D sim
+Went to office hours and edited the command I entered on my terminal to successfully run nix-develop and grid lab-D sim
 
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/fbe51737-7532-4f5d-9ee6-107f75874d84)
+<img width="1058" alt="Screenshot 2023-10-05 at 4 01 30 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/2b59fa16-357d-4a12-adfb-9569f79c7cf1">
 
 
 ## 9/24-9/30
