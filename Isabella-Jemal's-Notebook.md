@@ -4,7 +4,9 @@ Researched ROS/Helics and read/examined the GridLab-D files in the git in class 
 
 # 9/3-9/9
 Worked on Kickoff Presentation leading to Thursday. Decided to present the idea of a brachiating robot that can perform inspection and maintenance tasks. 
+
 # 9/10 - 9/16
+Researched about FINISH 
 
 # 9/17 - 9/23
 Was running into an issue setting up Helics on MAC and running co-simulation from git. Could not run nix-develop using the instructions from the ReadMe. 
@@ -16,9 +18,24 @@ Went to office hours and edited the command I entered on my terminal to successf
 Met with ROS subteam members on Friday to outline the plan for our IPR 1 presentation. Changed our focus from designing a brachiating robot to a line inspection robot. Researched the different components of the substation for the robot, and decided to further expand on the current transformers. Split our team into different subteams (Sensing and ROS/HELICS integration) and set research and goals that needed to be accomplished by each.
 
 Subteam Meeting Notes:
-Link to research/notes doc: 
+Link to research/notes doc: https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit?usp=sharing
+
 To do List:
-QUESIONS FOR EACH SUBTEAM
+IRP Project Meeting- (9/29)
+
+Substation Equipment, a specific device and interface (MPI)
+
+Rundown of GridLab-D
+Where is each component each physical object?
+We will need to create a version of each object physically in robot sim?
+How do we send our changes to other sims (substation)?
+Positioning and dimensions of each object in the sim
+How to simulate damage 
+We need to parallel the gridlab-d substation in our robot sim
+Roadmap: Focus on ONE piece of equipment
+
+
+QUESTIONS FOR EACH SUBTEAM
 
 ## 10/1 - 10/5
 Narrowed down our timeline/roadmap for the presentation and successfully ran a TurtleBot simulation. INSERT VID HERE 
