@@ -60,10 +60,6 @@ to fix it. <br/>
 Now the example functions correctly:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/e3b8435f-afd5-4933-b94d-b9d64016492f)
 
-# Entry 2 - 9/23/2023<br/>
-## Understanding Grid-lab D and HELICS
-
-
 # Entry 3 - 9/30/2023<br/>
 ## Research on simulations for our ROS robot
 Had a session where we mapped out important questions for our research and attempted to visualize how our simulation would co-exist with HELICS and gridlab-d. We created a map drawing links between each simulation within the co-simulation and how they would react.
