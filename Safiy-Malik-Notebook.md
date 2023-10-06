@@ -88,6 +88,6 @@ Now I need to consider how to provide an instance of Ubuntu with ROS to my teamm
 ## Deciding an MVP
 As we had decided upon a line robot, we created an MVP based on it. The final MVP would be a simulated line robot with the functionality to work with one piece of substation equipment - a current transformer.
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/87daf371-67c1-48f3-a24b-e89972788c2f)  
-We also found real examples of CT failures and their impacts in the Mexico grid system, which we used to create a convincing argument for our IPR presentation. Here is the [IEEE paper] (https://ieeexplore.ieee.org/document/4570321)  
+We also found real examples of CT failures and their impacts in the Mexico grid system, which we used to create a convincing argument for our IPR presentation. Here is the [IEEE paper](https://ieeexplore.ieee.org/document/4570321)  
 We realized that it would be a higher priority to implement inspection and repair functionalities rather than movement mechanisms first so we're going with a Turtlebot that will interact with the relevant equipment placed on the ground (e.g. an overhead line placed on the ground), mimicking our actual line robot.  
 
