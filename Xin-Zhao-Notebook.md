@@ -203,6 +203,7 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 8. **Documentation**: Maintain clear records of specifications and results.
 9. **Tools**: TLA+, Z3, SPIN
 
+- On Thursday, our group presented the [IPR 1 Presentation](https://shorturl.at/bnuA1). We aim, from the perspective of the Pacific Northwest National Laboratory, to address critical challenges at the intersection of smart grids and national security. How can we integrate cyber-physical security into the smart grid to enhance resilience while ensuring efficient collaboration among various components and safeguarding against defects in the smart grid ecosystem? Therefore, the upcoming phase of my development and research will be more focused on MITRE ATT&CK ICS and formal verification.
 
 ---
 
