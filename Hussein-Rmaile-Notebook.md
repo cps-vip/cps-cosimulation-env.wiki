@@ -85,25 +85,23 @@ We chose a brachiating robot as our solution.
 
 # 10/4
 
-* Worked on IPR1 presentations
-  * Current Transformer Failures Slide
-    * Significant increase in 230 kV and 400 kV Substation Current Transformer (CT) failures affecting Mexico grids
-      * GRIDS ARE CRITICAL INFRASTRUCTURE defined by the government
-      * Disruption of essential services, causing economic losses and public safety risks
-    * Failures linked to environmental conditions: CTs are susceptible to corrosion, contamination, and insulation degradation due to environmental stress and partial discharges
-    * Violent failures involve explosions and fires, causing extensive equipment damage
-    * Solution: Line Inspection Robots monitor environmental factors (humidity, pollution, partial discharge), inspect seals, and collect data for maintenance to enhance CT resilience
-  * Roadmap Changes Slide
-    * Why did we change our Roadmap?
-      * Specialised teams
-        * We needed a more focused as well as efficient approach In the old organization, we just had 2 teams: Research and Coding 
-        * We have a sensing subteam and a ROS/HELICS subteam
-          * Each subteam has research and coding subtasks
-      * Clarification of new roles
-        * In these roles, we can define subtasks and objectives of each team, and how it ties together in the team as a whole
-      * Final goal clarity
-        * We will get a better perspective on what our final goal is, since we are researching while sharing our research with one another
-
+Worked on IPR1 presentations
+* Current Transformer Failures Slide
+  * Significant increase in 230 kV and 400 kV Substation Current Transformer (CT) failures affecting Mexico grids
+    * GRIDS ARE CRITICAL INFRASTRUCTURE defined by the government
+    * Disruption of essential services, causing economic losses and public safety risks
+  * Failures linked to environmental conditions: CTs are susceptible to corrosion, contamination, and insulation degradation due to environmental stress and partial discharges
+  * Violent failures involve explosions and fires, causing extensive equipment damage
+  * Solution: Line Inspection Robots monitor environmental factors (humidity, pollution, partial discharge), inspect seals, and collect data for maintenance to enhance CT resilience
+* Roadmap Changes Slide
+  * Specialized teams
+    * We needed a more focused as well as efficient approach In the old organization, we just had 2 teams: Research and Coding 
+    * We have a sensing subteam and a ROS/HELICS subteam
+      * Each subteam has research and coding subtasks
+  * Clarification of new roles
+    * In these roles, we can define subtasks and objectives of each team, and how it ties together in the team as a whole
+  * Final goal clarity
+    * We will get a better perspective on what our final goal is, since we are researching while sharing our research with one another
 
 # 10/5
 
