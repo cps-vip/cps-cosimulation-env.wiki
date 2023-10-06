@@ -78,3 +78,40 @@ Types of Faults:
 Successfully finished setting up the nix develop environments along with building HELICS and Gridlab-D
 
 # Week 7: 10/1-10/7
+
+Samuel Litchfield recommended this paper to answer the research questions:
+
+https://www.google.com/url?q=https://electrical-engineering-portal.com/res/Schematic-Representation-Of-Power-System-Relaying.pdf&sa=D&source=docs&ust=1696523449981589&usg=AOvVaw3cAXGRRC9Ef_n-Spx5Zyhd
+
+1. What are the primary substation functions that need to be modeled for co simulation?
+2.How can substation device models be designed to accurately replicate the behavior of real world substation equipment?
+3. What are the key parameters and variables that need to be considered when modeling substation functions?
+
+Q2: In the paper that Samuel Litchfield commented on, we can model our co-simulation of substations after the schematics of actual substation/ power relay systems. This allows us to have a foundation for ourselves to improve on but also makes sure we know the connections between substation components and the connections with the communication systems. The paper also shows examples of drawings of various complexities. To start off the co-simulation we can start by implementing the simple 1 line diagram of the schematic then move on to incorporating the more complex diagrams into the co-simulation as we make the program more robust. 
+
+Q3: 
+
+Load- to determine the amount of voltage running through a substation at a given time.
+
+Busbars/Load for Busbars- the structures that conduct and transfer energy to different parts of the substation. 
+
+Feeder Lines- The lines that carry voltage from the busbars to different components of the substation. 
+
+Control/Communication Lines- for monitoring the status of the substation and equipment. Carry signals throughout the substation.
+
+Fiber Optic Lines- Carry data between control systems in the substations. **This may be related IEC 61850.
+
+Voltage Levels
+
+Current Levels
+
+Transformer() - main function in a substation to step up and step down the voltage.
+
+Circuit Breaker()- interrupt current flow when protective relays detect a fault. 
+
+** Can model the above with OOP with the correct parameters.**
+
+-A way to measure faults is also important as there are many different type of faults. 
+
+
+
