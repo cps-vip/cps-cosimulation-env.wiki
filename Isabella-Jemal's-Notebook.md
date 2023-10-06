@@ -1,11 +1,10 @@
-# 8/25 - 8/29
-Researched ROS/Helics and read/examined the GridLab-D files in the git in class and on my own. Researched GridLab-D, HELICS, and the elements of a substation. Examined commit files in the git. 
-Resources: [Physical attacks on power grid rose by 71% last year, compared to 2021](https://www.cbsnews.com/news/physical-attacks-on-power-grid-rose-by-71-last-year-compared-to-2021/)
-
+# 8/24 - 8/31
+Researched ROS/Helics and read/examined the GridLab-D files in the git in class and on my own. Researched utility power grids, HELICS/ROS, and the elements of a substation to brainstorm ideas for the semester project. Examined commit files in the git to familiarize myself with the structure of gridlab-D.
+Resources: https://www.cbsnews.com/news/physical-attacks-on-power-grid-rose-by-71-last-year-compared-to-2021/
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/f2a0df27-30f3-4f6b-a649-065601d835b5)
 
-# 9/3-9/9
+# 9/-9/9
 Worked on Kickoff Presentation leading to Thursday. Decided to present the idea of a brachiating robot that can perform inspection and maintenance tasks. 
 
 Link to Kickoff Pres: https://docs.google.com/presentation/d/15490h0M_5-xv-1Q4tV9VQxXZRbNctMNfSbw7KUxmiaY/edit?usp=sharing
