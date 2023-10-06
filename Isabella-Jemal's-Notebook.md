@@ -74,3 +74,4 @@ Mapped out a tentative timeline for the rest of the semester with deliverables f
 Project RoadMap: 
 <img width="656" alt="Screenshot 2023-10-06 at 12 22 32 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/c2d46b4e-c527-4d6c-a775-c10b8d5a4a7e">
 
+Presented IPR 1 for the ROS/HELICS Team to the class: https://docs.google.com/presentation/d/1RdfrMkKp7M0g7XYb9GShKNSdWlxCu090HM3dekeRYrk/edit?usp=sharing
