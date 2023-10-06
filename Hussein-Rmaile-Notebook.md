@@ -1,1 +1,53 @@
-My notebook
+# 8/24
+
+* The first semester of a new project!
+* Our goal is to build a CPS cosimulation of a powergrid in ROS/HELICS w/ gridlab-d.
+* Filled out my subteam preference survey and my gitHub username survey for a future github invitation.
+
+# 8/31
+
+* Subteams were finalized in class. I am on the ROS/HELICS subteam, along with Rahil Vasa, Safiy Malik, Isabella Jemal, Suraj Shekar, and Raj Patel.
+* Decided when our subteam meetings would be. Every Friday at 3:00pm we will meet to discuss project plans.
+
+# 8/32
+
+* Created a plan for starting research. We are going to research the basics of power grid maintenance as well as currently implemented maintenance solutions and solutions that have been considered but failed for whatever reason. Through the research of these ideas, we will see which one appears to have the most potential to make maintenance more cost efficient and effective, and present why we want to simulate that solution.
+
+# 9/5
+
+Met in library to choose a type of robot to propose as a solution. There were a few options:
+
+* UAV:
+  * Pros:
+    * high vantage point
+    * highly mobile
+    * fast
+  * Cons:
+    * uses much more fuel
+    * unnecessary level of mobility in many situations
+    * can only do surveillance from high, not maintenance
+* Line Inspection Robot:
+  * Pros:
+    * uses much less fuel
+    * simpler parts/less complex mechanisms
+  * Cons:
+    * can't do much maintenance, mostly just inspection
+* Brachiating Robot:
+  * Pros:
+    * Can do inspection and maintenance
+    * Has close to ideal amount of mobility for the task
+    * 2-in-1 robot
+  * Cons:
+    * Complex parts/machinery more likely to fail and harder to calibrate
+    * Expensive
+
+We chose a brachiating robot as our solution.
+
+# 9/7
+
+* Kickoff presentations
+
+# 9/14
+# 9/21
+# 9/28
+# 10/5
