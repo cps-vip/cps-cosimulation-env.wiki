@@ -62,7 +62,7 @@ Now the example functions correctly:
 
 # Entry 2 - 9/32/2023
 ## Research on how to integrate ROS and HELICS
-HELICS contains a variety of [ways](https://docs.helics.org/en/latest/user-guide/advanced_topics/CoreTypes.html) to allow simulations to communicate with each other. One of them is [MPI](https://www.techtarget.com/searchenterprisedesktop/definition/message-passing-interface-MPI) which is typically used to pass messages between nodes in a parallel computing system but in this case could pass messages between federates. ROS also contains an mpi package, however, there is almost no documentation. A ROS user posted this:  
+HELICS contains a variety of [ways](https://docs.helics.org/en/latest/user-guide/advanced_topics/CoreTypes.html) to allow simulations to communicate with each other. One of them is [MPI](https://www.techtarget.com/searchenterprisedesktop/definition/message-passing-interface-MPI) which is typically used to pass messages between nodes in a parallel computing system but in this case could pass messages between federates. ROS also contains an (mpi)[http://wiki.ros.org/mpi] package, however, there is almost no documentation. A ROS user posted this:  
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/09e7d3fa-f35f-4e62-b9c2-77d15930d2ec)  
 It seems like I will have to analyze the ROS / Gazebo program source code and see where I can use the HELICS API for message passing.
 
