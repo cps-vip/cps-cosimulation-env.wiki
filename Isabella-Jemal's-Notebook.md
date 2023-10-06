@@ -67,9 +67,9 @@ Narrowed down our timeline/roadmap for the presentation and successfully ran a T
 
 TurtleBot sim: https://drive.google.com/file/d/1Jw-3UQCub5xBX9W4nsl_s0jxCm7aVVn4/view?usp=sharing 
 
-Studied examples of gridLab-D simulations (environment and climates code files in git) to further understand the physical components of our robot's substation and their relations to each other in the simulation). LINK TO GITHUB BRANCH
+Studied examples of gridLab-D simulations (environment and climates code files in git) to further understand the physical components of our robot's substation and their relations to each other in the simulation).
 
-Mapped out a tentative timeline(project roadmap) for the rest of the semester with deliverables for each week to successfully run a simulation of a line inspection robot interacting with its physical environment. 
+Mapped out a tentative timeline(project roadmap) for the rest of the semester with deliverables for each week to successfully run a simulation of a line inspection robot interacting with its physical environment by the end of the semester.
  
 <img width="656" alt="Screenshot 2023-10-06 at 12 22 32 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/c2d46b4e-c527-4d6c-a775-c10b8d5a4a7e">
 
