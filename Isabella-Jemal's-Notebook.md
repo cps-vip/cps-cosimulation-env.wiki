@@ -1,9 +1,13 @@
 # 8/25 - 8/29
-Researched ROS/Helics and read/examined the GridLab-D files in the git in class and on my own. Researched about gridLab-D, HELICS and the elements of a substation. Examined commit files in the git. Link to articles/vids:
+Researched ROS/Helics and read/examined the GridLab-D files in the git in class and on my own. Researched GridLab-D, HELICS, and the elements of a substation. Examined commit files in the git. Link to articles/vids:
+
+
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/f2a0df27-30f3-4f6b-a649-065601d835b5)
 
 # 9/3-9/9
 Worked on Kickoff Presentation leading to Thursday. Decided to present the idea of a brachiating robot that can perform inspection and maintenance tasks. 
+
+Link to Kickoff Pres: https://docs.google.com/presentation/d/15490h0M_5-xv-1Q4tV9VQxXZRbNctMNfSbw7KUxmiaY/edit?usp=sharing
 
 # 9/10 - 9/16
 Researched about FINISH 
@@ -23,24 +27,28 @@ Met with ROS subteam members on Friday to outline the plan for our IPR 1 present
 Subteam Meeting Notes:
 Link to research/notes doc: https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit?usp=sharing
 
-To do List:
+To-do List:
            IPR Project Meeting (9/29)
 
 * Substation Equipment, a specific device and interface (MPI)
 * Rundown of GridLab-D
-* Where is each component each physical object?
-* We will need to create a version of each object physically in robot sim?
-* How do we send our changes to other sims (substation)?
+* Where is each component of each physical object?
+* We will need to create a version of each object physically in robot sim.
+* How do we send our changes to other sims (substations)?
 * Positioning and dimensions of each object in the sim
 * How to simulate damage 
-* We need to parallel the gridlab-d substation in our robot sim
+* We need to parallel the grid lab-d substation in our robot sim
 * Roadmap: Focus on ONE piece of equipment
 
 
 QUESTIONS FOR EACH SUBTEAM
 
 ## 10/1 - 10/5
-Narrowed down our timeline/roadmap for the presentation and successfully ran a TurtleBot simulation. INSERT VID HERE 
-Studied examples of GridLab-D simulations (environment and climates code files in git) to further understand the physical components of our robot's substation and their relations to each other in the simulation). LINK TO GITHUB BRANCH
-PICTURE OF ROADMAP
+Narrowed down our timeline/roadmap for the presentation and successfully ran a TurtleBot simulation.
+TurtleBot sim: https://drive.google.com/file/d/1Jw-3UQCub5xBX9W4nsl_s0jxCm7aVVn4/view?usp=sharing 
+
+Studied examples of gridLab-D simulations (environment and climates code files in git) to further understand the physical components of our robot's substation and their relations to each other in the simulation). LINK TO GITHUB BRANCH
+
+Mapped out a tentative timeline for the rest of the semester with deliverables for each week to successfully run a simulation of a line inspection robot interacting with its physical environment. 
+Project RoadMap: 
 
