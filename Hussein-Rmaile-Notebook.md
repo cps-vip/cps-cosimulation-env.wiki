@@ -83,6 +83,18 @@ We chose a brachiating robot as our solution.
     * Cons:
       * can't do much maintenance, mostly just inspection
 
+# 10/4
+
+* Worked on IPR1 presentations
+  * Current Transformer Failures Slide
+    * Significant increase in 230 kV and 400 kV Substation Current Transformer (CT) failures affecting Mexico grids
+      * GRIDS ARE CRITICAL INFRASTRUCTURE defined by the government
+      * Disruption of essential services, causing economic losses and public safety risks
+    * Failures linked to environmental conditions: CTs are susceptible to corrosion, contamination, and insulation degradation due to environmental stress and partial discharges
+    * Violent failures involve explosions and fires, causing extensive equipment damage
+    * Solution: Line Inspection Robots monitor environmental factors (humidity, pollution, partial discharge), inspect seals, and collect data for maintenance to enhance CT resilience
+  * Roadmap Changes Slide
+
 # 10/5
 
 * IPR1 presentation
