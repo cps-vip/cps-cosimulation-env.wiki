@@ -62,4 +62,18 @@ Now the example functions correctly: <br>
 
 # Entry 2 - 9/30/2023<br>
 ## Research on simulations for our ROS robot
-Had a session where we mapped out important questions for our research and attempted to visualize how our simulation would co-exist with HELICS and gridlab-d. Decided to simulate a ROS Turtlebot using Gazebo to understand our robot's simulation environment using this [tutorial] (https://ubuntu.com/blog/simulate-the-turtlebot3)
+Had a session where we mapped out important questions for our research and attempted to visualize how our simulation would co-exist with HELICS and gridlab-d. Decided to simulate a ROS Turtlebot using Gazebo to understand our robot's simulation environment using this [tutorial](https://ubuntu.com/blog/simulate-the-turtlebot3)<br>
+# Entry 3 - 10/4/2023<br>
+## Creating a working ROS simulation
+I initially installed ROS and Gazebo directly within my WSL Ubuntu environment but due to a forced exit of Gazebo, the installation broke and the turtlebot was no longer being loaded into the simulation. So I decided to run in an LXD container instead. <br>
+The first step was installing the container on my WSL Ubuntu environment. I used the commands:<br>
+```
+sudo apt install lxd-installer
+sudo snap install lxd
+```
+<br>
+The next step was setup. I created ROS profile for LXD from this [link](https://ubuntu.com/blog/installing-ros-in-lxd). Then I followed the rest of the instructions from this [link](https://ubuntu.com/blog/simulate-the-turtlebot3). However, I was unable to download the ROS package from the repositories as the container could not connect to the internet.<br>
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/cc98e8db-5c67-4f54-9ebb-56f9738c245c)<br>
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/9b0108e4-a7f1-46a4-b5b2-848a932f230a)<br>
+So I decided to stick with installing everything directly to my WSL Ubuntu instance. This [link](https://ubuntu.com/blog/simulate-the-turtlebot3) works, however do not use LXD. Also, ros-foxy does not seem to be available anymore, so replace 'foxy' with 'humble' in all commands. The turtlebot now runs successfully.<br>
+
