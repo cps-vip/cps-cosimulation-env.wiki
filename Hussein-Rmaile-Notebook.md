@@ -62,22 +62,26 @@ We chose a brachiating robot as our solution.
       * Strong oral and verbal communication skills as a team when identifying problems and proposing solutions, and good communication when tracking progress and setting deadlines.
 
 
-# 9/14
+# 9/15
 
-* 
+* Decided on research subteams. We split up into a sensing subteam and a ROS/HELICS subteam. I am on the sensing subteam along woth Rahil, Raj, and Suraj.
+
+* My specific area of interest is the cost efficiency of different types of sensors. I will be finding out how energy intensive each sensor is, as well as how effective it is at improving the robot's required maintenance identification. After finding out these statistics, I will give different sensors an energy efficiency rating, so that the amount of value they add to the robot's inspection ability relative to the amount of energy consumption they have is considered, for more efficient energy usage in the robot.
 
 # 9/21
 
-* 
+* Ran HELICS demo in class.
+* Was demoed how to run it, use it, what to type into terminal, common issues, etc.
 
 # 9/29
-
-* Line Inspection Robot:
-  * Pros:
-    * uses much less fuel
-    * simpler parts/less complex mechanisms
-  * Cons:
-    * can't do much maintenance, mostly just inspection
+* Changed direction of project
+  * realized brachiating robot was a cool concept, but maybe not the most feasible solution
+  * Line Inspection Robot:
+    * Pros:
+      * uses much less fuel
+      * simpler parts/less complex mechanisms
+    * Cons:
+      * can't do much maintenance, mostly just inspection
 
 # 10/5
 
