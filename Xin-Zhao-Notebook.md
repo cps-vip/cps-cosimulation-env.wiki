@@ -9,16 +9,16 @@
 
 ## **Schedule**
 
-8/24 - 8/27 
+**8/24 - 8/27**
 - Based on the initial presentation from the first week, I conducted preliminary research on various topics, including substation components, ROS development, and the Cyber-Physical System.
 
-8/28 - 9/3
+**8/28 - 9/3**
 - Watched some HELICS tutorial videos from: https://www.youtube.com/@tdc-helics9643
 
-9/4 - 9/10
+**9/4 - 9/10**
 - Following the provided instructions, I have completed the initial setup of the environment on my Ubuntu guest system.
 
-9/11 - 9/17
+**9/11 - 9/17**
 - Conducted preliminary research on substation hierarchy and IEC 61850.
 - When I first ran the provided ```run_example.sh``` script, an error message appeared, indicating "No such file or directory." In response to this initial error, I proceeded to modify the ```run_example.sh``` shell script:
 
@@ -62,10 +62,10 @@ cd "$REPO_ROOT"
 When I execute the modified ```run_example.sh``` script once again, I am able to successfully execute the example:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/38b41666-f333-47cb-8512-aaa2ca910a93)
 
-9/18 - 9/24
+**9/18 - 9/24**
 - Compiled the Research Documentation (https://shorturl.at/alQRY), which consists of some research questions related to `Co-simulation`, `Substation`, `IEC 61850`, `Project Architecture`, `Directory Hierarchy`, and `Design Proposals`.
 
-9/25 - 10/1
+**9/25 - 10/1**
 - Drafted the [project directory structure](https://github.com/cps-vip/cps-cosimulation-env/blob/main/device_modeling/documentation/directory_structure.txt) for a three-level substation, without considering the Object-Oriented Programming (OOP) paradigm.
 - Concluded the general process to implement co-simulation in HELICS:
     1. Define Federates:
@@ -114,7 +114,7 @@ class NetworkedDevice:
         return self.communication_protocol
 ```
 
-10/2 - 10/8
+**10/2 - 10/8**
 - Revised the code to implement a three-level substation hierarchy in Python using OOP:
 
 ```py
