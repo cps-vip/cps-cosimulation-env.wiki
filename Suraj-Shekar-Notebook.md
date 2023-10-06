@@ -32,4 +32,16 @@ https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/
 
 ## 09/29/2023 
 1. The ROS/HELICS subteam members on friday to discuss a roadmap for the remainder of the semester and discuss on the difficulty of the brachiating robot. In this meeting we decided to change our focus from the brachiating robot to the UGV robot. We also came up with a couple of questions to ask the instructors regarding the development of the robot and how it would interact with HELICS. 
-2. We also decided to simulate a ROS Turtlebot with the help of Gazebo, but it is not compatible with MAC so we are trying to download an emulator to help with the mac users in our group
+https://ieeexplore.ieee.org/document/7956250
+2. We also decided to simulate a ROS Turtlebot with the help of Gazebo, but it is not compatible with MAC so we are trying to download an emulator to help with the mac users in our group.
+3. Did research on sensing tools that are available to robots and how they interact with the Line Robot. All of this research is linked in the google docs pasted above. 
+
+[[Week 3|10/01/2023]]
+
+## 10/04/23
+1. Worked on the IPR with the group to make sure that the presentation fit all of the requirements in the rubric.
+2. Did independent research on my subgroup's subtask to develop a better knowledge on how we can use these sensors with the robot to make it more efficient. 
+3. I watched ~2hours of this video on the basics on c++
+https://www.youtube.com/watch?v=vLnPwxZdW4Y
+
+
