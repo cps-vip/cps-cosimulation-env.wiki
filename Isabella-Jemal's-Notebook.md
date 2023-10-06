@@ -41,7 +41,7 @@ Went to office hours and edited the command I entered on my terminal to successf
 <img width="1058" alt="Screenshot 2023-10-05 at 4 01 30 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/2b59fa16-357d-4a12-adfb-9569f79c7cf1">
 
 
-## Week 5 (9/24-9/30)
+## Week 6 (9/24-9/30)
 Met with ROS subteam members on Friday to outline the plan for our IPR 1 presentation. Changed our focus from designing a brachiating robot to a line inspection robot. Researched the different components of the substation for the robot, and decided to further expand on the current transformers. Split our team into different subteams (Sensing and ROS/HELICS integration) and set research and goals that needed to be accomplished by each.
 
 Link to research/notes doc: https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit?usp=sharing
@@ -62,7 +62,7 @@ To-do List:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/a272a998-c960-4276-a051-99ddebcdf9a4)
 
 
-## Week 6 (10/1 - 10/5)
+## Week 7 (10/1 - 10/5)
 Narrowed down our timeline/roadmap for the presentation and successfully ran a TurtleBot simulation.
 
 TurtleBot sim: https://drive.google.com/file/d/1Jw-3UQCub5xBX9W4nsl_s0jxCm7aVVn4/view?usp=sharing 
