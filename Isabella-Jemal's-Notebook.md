@@ -59,8 +59,8 @@ To-do List:
 * We need to parallel the grid lab-d substation in our robot sim
 * Roadmap: Focus on ONE piece of equipment
 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/a272a998-c960-4276-a051-99ddebcdf9a4)
 
-QUESTIONS FOR EACH SUBTEAM
 
 ## Week 6 (10/1 - 10/5)
 Narrowed down our timeline/roadmap for the presentation and successfully ran a TurtleBot simulation.
