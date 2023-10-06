@@ -48,6 +48,31 @@ Will primarily use Python over C++
 
 # Week 5: 9/17 -9/23
 
+### Fault Current Selection
+
+Source: I
+ found an article that talks about faults that substations experience. At some point we could simulate these in the co simulation:
+https://electrical-engineering-portal.com/download-center/books-and-guides/power-substations/fault-current-cb#:~:text=Faults%20usually%20occur%20in%20a,two%20phases%20may%20be%20involved.
+
+What is a fault? Any abnormal electrical current in a substation.
+
+Faults can cause different max fault currents. I think simulating faults in the co-simulation would be a good way for testing the system to failures that could occur in on actual substation. 
+
+Common fault causes are short circuits to earth, between live conductors, or broken conductors. 
+
+Types of Faults:
+1. Phase to Earth
+2. Phase to Phase
+4. Phase to Phase to Earth
+5. Three Phase
+6. Three Phase to Earth
+
+"Phase"- refers to 3 lines that are usually on transmission lines. 
+
+
+
+
+
 # Week 6: 9/24-9/30
 
 Successfully finished setting up the nix develop environments along with building HELICS and Gridlab-D
