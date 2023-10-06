@@ -26,12 +26,15 @@ Met in library to choose a type of robot to propose as a solution. There were a 
     * uses much more fuel
     * unnecessary level of mobility in many situations
     * can only do surveillance from high, not maintenance
-* Line Inspection Robot:
+
+* UGV:
   * Pros:
-    * uses much less fuel
-    * simpler parts/less complex mechanisms
+    * highly mobile
+    * can do some maintenance itself in addition to sensing when maintenance is necessary
+    * lower fuel usage than some other options
   * Cons:
-    * can't do much maintenance, mostly just inspection
+    * cannot do all types of maintenance itself
+
 * Brachiating Robot:
   * Pros:
     * Can do inspection and maintenance
@@ -43,11 +46,31 @@ Met in library to choose a type of robot to propose as a solution. There were a 
 
 We chose a brachiating robot as our solution.
 
+# 9/6
+
+* 
+
 # 9/7
 
 * Kickoff presentations
 
 # 9/14
+
+* 
+
 # 9/21
+
+* 
+
 # 9/28
+
+* Line Inspection Robot:
+  * Pros:
+    * uses much less fuel
+    * simpler parts/less complex mechanisms
+  * Cons:
+    * can't do much maintenance, mostly just inspection
+
 # 10/5
+
+* IPR1 presentation
