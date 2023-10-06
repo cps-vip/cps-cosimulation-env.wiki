@@ -94,6 +94,16 @@ We chose a brachiating robot as our solution.
     * Violent failures involve explosions and fires, causing extensive equipment damage
     * Solution: Line Inspection Robots monitor environmental factors (humidity, pollution, partial discharge), inspect seals, and collect data for maintenance to enhance CT resilience
   * Roadmap Changes Slide
+    * Why did we change our Roadmap?
+      * Specialised teams
+        * We needed a more focused as well as efficient approach In the old organization, we just had 2 teams: Research and Coding 
+        * We have a sensing subteam and a ROS/HELICS subteam
+          * Each subteam has research and coding subtasks
+      * Clarification of new roles
+        * In these roles, we can define subtasks and objectives of each team, and how it ties together in the team as a whole
+      * Final goal clarity
+        * We will get a better perspective on what our final goal is, since we are researching while sharing our research with one another
+
 
 # 10/5
 
