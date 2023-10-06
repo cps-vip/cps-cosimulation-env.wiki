@@ -46,13 +46,21 @@ Met in library to choose a type of robot to propose as a solution. There were a 
 
 We chose a brachiating robot as our solution.
 
-# 9/6
-
-* 
-
 # 9/7
 
 * Kickoff presentations
+
+  * I identified required skills for our project, such as:
+    * Modeling and Simulation:
+      * Understanding of power systems, including transmission lines and power grid operations.
+      * Proficiency in C++ for coding tasks related to HELICS software, as well as an openness to improving current skills levels as the project progresses.
+      * Familiarity with version control systems such as GitHub for collaborative coding and documentation.
+    * Cost Analysis:
+      * Analytical skills to calculate and research labor costs for implementing robots in specific areas of the power grid, to ensure any proposed solutions can be feasibly implemented
+    * Collaboration:
+      * Effective documentation of research findings and proposed solutions, as well as implemented solutions.
+      * Strong oral and verbal communication skills as a team when identifying problems and proposing solutions, and good communication when tracking progress and setting deadlines.
+
 
 # 9/14
 
@@ -62,7 +70,7 @@ We chose a brachiating robot as our solution.
 
 * 
 
-# 9/28
+# 9/29
 
 * Line Inspection Robot:
   * Pros:
