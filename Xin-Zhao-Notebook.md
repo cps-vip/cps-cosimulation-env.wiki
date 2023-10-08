@@ -206,7 +206,7 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 - On Thursday, our group presented the [IPR 1 Presentation](https://shorturl.at/bnuA1). We aim, from the perspective of the Pacific Northwest National Laboratory, to address critical challenges at the intersection of smart grids and national security. How can we integrate cyber-physical security into the smart grid to enhance resilience while ensuring efficient collaboration among various components and safeguarding against defects in the smart grid ecosystem? Therefore, the upcoming phase of my development and research will be more focused on MITRE ATT&CK ICS and formal verification.
 - Reconstructed the Gantt chart using the Jira platform, incorporating a detailed schedule organized by teams.
 - Formulated several potential scenarios based on our ongoing research, and I'll be discussing their feasibility with Samuel for confirmation:
-    - **Device**: ```Circuit Breaker```, ```Transformer```, ```Bay Controller```, ```Protection Relay```
+    - **Devices**: ```Circuit Breaker```, ```Transformer```, ```Bay Controller```, ```Protection Relay```
     - **Scenarios**:
         - **Fault Detection and Clearing**:
             - Simulate a fault in the power system, such as a short circuit or overcurrent event.
