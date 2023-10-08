@@ -220,6 +220,8 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
         - **Voltage Regulation**:
             - Introduce variations in the voltage levels within the grid.
             - The bay controller monitors the voltage levels at the substation and adjusts the transformer tap settings to maintain voltage within acceptable limits.
+- Structured the [research paper](https://www.overleaf.com/read/mfdzbvdmbbxz) in Overleaf and assigned tasks.
+
 ---
 
 ## **IEC 61850**
