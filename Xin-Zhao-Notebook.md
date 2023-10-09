@@ -1,6 +1,9 @@
 # **Xin Zhao Design Notebook**
 
 - [Schedule](#schedule)
+- [Power System](#power-system)
+- [Smart Grid](#smart-grid)
+- [Substation](#substation)
 - [IEC 61850](#iec-61850)
     - [IEC 61850 Communication Protocols](#iec-61850-communication-protocols)
 - [References](#references)
@@ -221,6 +224,31 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
             - Introduce variations in the voltage levels within the grid.
             - The bay controller monitors the voltage levels at the substation and adjusts the transformer tap settings to maintain voltage within acceptable limits.
 - Structured the [research paper](https://www.overleaf.com/read/mfdzbvdmbbxz) in Overleaf and assigned tasks.
+
+---
+
+## **Power System**
+A **power system**, also known as an **electrical grid**, is a complex network that delivers electrical energy from various sources to end-users efficiently and reliably. It consists of several key components and functions, including generators, substations, transmission lines, distribution lines, service transformers, and loads:
+- **Generators** play a crucial role in generating electrical energy from various sources, including fossil fuels, nuclear reactions, hydroelectric dams, wind turbines, and solar panels. These devices utilize **the principles of electromagnetic induction** to convert mechanical energy into electrical energy. This process involves rotating a coil of wire within a magnetic field to produce an electrical current.
+- **Substations** serve as essential components of the electrical grid, acting as intermediary points that facilitate voltage level transformations, circuit switching, and the interconnection of different grid segments. Within substations, various critical components are housed, including transformers, circuit breakers, and switches. These components are responsible for modifying voltage levels, redirecting electricity, and ensuring the safe and efficient flow of power within the grid.
+- **Transmission lines** are responsible for transporting high-voltage electricity over long distances, connecting power generation sources to substations located closer to population centers. To minimize energy losses during transmission, these lines operate at high voltages, which reduce current and resistive losses. They are typically constructed using durable materials capable of supporting the weight of the conductors across lengthy spans.
+- **Distribution lines** play a vital role in delivering electricity from substations to homes, businesses, and other end users. Operating at lower voltage levels compared to transmission lines, distribution lines employ transformers to further decrease voltage, ensuring safe electricity distribution in residential and commercial areas.
+- **Service transformers** are strategically placed on utility poles or within pad-mounted enclosures near homes and businesses. These transformers serve the purpose of further reducing voltage from distribution lines to levels suitable for individual consumers. Service transformers consist of a primary winding connected to the distribution line and a secondary winding that provides the appropriate voltage required for powering buildings and appliances.
+- The term ```load``` refers to the electrical appliances, equipment, and devices that consume electricity in homes, businesses, and industrial settings. **Loads** are responsible for converting electrical energy into various forms of work, such as lighting, heating, cooling, mechanical motion, or electronic functions, to meet the diverse needs of consumers.
+
+![power_system](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/6e451fd5-396b-42f6-b025-82860fd34e30)
+
+---
+
+## **Smart Grid**
+A **smart grid** is a modern electrical grid system that incorporates digital technology, communication, and automation to enhance the efficiency, reliability, and sustainability of electricity generation, distribution, and usage. It includes elements such as smart meters, distribution boards, renewable energy sources, and real-time data monitoring to optimize grid operations, minimize energy waste, and improve overall grid performance. Smart grids enable more effective management of electricity supply and demand, facilitate the integration of renewable energy sources, and bolster reliability through self-healing mechanisms.
+
+---
+
+## **Substation**
+A **substation** plays a crucial role in the electrical generation, transmission, and distribution system. It serves various vital functions, such as voltage transformation from high to low (or vice versa), among others. As electric power travels from the generating station to the end consumer, it often passes through multiple substations, each operating at different voltage levels.
+
+These substations may incorporate transformers to facilitate voltage conversion between the high transmission voltages used for long-distance power transport and the lower distribution voltages suitable for homes and businesses. Additionally, substations may also serve as points of connection between two distinct transmission voltage systems. They are an integral and widely prevalent part of our electrical infrastructure.
 
 ---
 
