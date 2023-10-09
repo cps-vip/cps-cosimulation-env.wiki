@@ -122,5 +122,25 @@ This was the nix garbage collector that was inbuilt:
 <img width="558" alt="Screenshot 2023-10-03 at 2 20 31 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/0f544b34-5a0d-4f59-aa11-c3c911b4a778">
 
 
+#Entry 3 - 10/09/2023
+
+I attended office hours today to help debug the following problem I was facing:
+
+1. Trying to run "./run_example.sh" in the directory, the code was stopping at the following point:
+
+<img width="627" alt="Screenshot 2023-10-09 at 5 23 18 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/61666245-1350-487d-bf5c-fdeb9ed2b5d2">
+
+2. After suspending the process with "control + Z", and checking the foreground with "fg", I realized that I was getting a segmentation fault due to the file, "IEEE_123_feeder_0.glm". As you can see below:
+
+<img width="1332" alt="Screenshot 2023-10-09 at 5 26 44 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/ab99c457-15e3-45b0-a25c-f8dec29c752a">
+
+3. I attempted to rebuild gridlab-d and rerun these commands. All objects built and installed by gridlab-d were going to the correct place. However, we realized that the reason I was facing this issue was because of an error in running gridlab-d on M1 & M2 Macbooks. 
+
+4. I have submitted an issue on GitHub regarding this problem:
+
+<img width="694" alt="Screenshot 2023-10-09 at 5 28 18 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/db0d26f4-dd22-4d3e-bf97-e04c103e2b61">
+
+
+
 
 
