@@ -122,7 +122,7 @@ This was the nix garbage collector that was inbuilt:
 <img width="558" alt="Screenshot 2023-10-03 at 2 20 31 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/0f544b34-5a0d-4f59-aa11-c3c911b4a778">
 
 
-#Entry 3 - 10/09/2023
+# Entry 3 - 10/09/2023
 
 I attended office hours today to help debug the following problem I was facing:
 
