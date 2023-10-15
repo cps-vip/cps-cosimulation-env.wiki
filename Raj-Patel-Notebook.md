@@ -33,7 +33,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) The team has settled on the idea of a line-inspection robot. While looking into them, I discovered that line-inspection robots have become increasingly prominent in industries such as power distribution, where they are employed to inspect and maintain equipment on power lines and other linear structures. These robots are specifically designed for traversing linear paths efficiently, and their compatibility with the infrastructure in substation environments makes them a practical choice as compared to brachiating robots. 
 
-[[Week 3|10/15/2023]]
+[[Week 4|10/15/2023]]
 ## 10/15/2023
 
 1) Conducted research on GridLAB-D and HELICS integration, read about federates and federate configuration for the midterm paper. 
