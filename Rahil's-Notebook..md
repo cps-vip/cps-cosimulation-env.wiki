@@ -135,11 +135,16 @@ I attended office hours today to help debug the following problem I was facing:
 
 <img width="1332" alt="Screenshot 2023-10-09 at 5 26 44 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/ab99c457-15e3-45b0-a25c-f8dec29c752a">
 
-3. I attempted to rebuild gridlab-d and rerun these commands. All objects built and installed by gridlab-d were going to the correct place. However, we realized that the reason I was facing this issue was because of an error in running gridlab-d on M1 & M2 Macbooks. 
+3. I attempted to rebuild gridlab-d and rerun these commands. All objects built and installed by gridlab-d were going to the correct place. However, we realized that I was facing this issue because of an error in running gridlab-d on M1 & M2 Macbooks. 
 
 4. I have submitted an issue on GitHub regarding this problem:
 
 <img width="694" alt="Screenshot 2023-10-09 at 5 28 18 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/99051473/db0d26f4-dd22-4d3e-bf97-e04c103e2b61">
+
+# Entry 4 - 10/12/2023
+We structured the paper and assigned different roles to different members of our team. 
+We tried to use lldb in order resolve the bug faced on 10/09/2023. 
+
 
 
 
