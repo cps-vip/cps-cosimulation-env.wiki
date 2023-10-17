@@ -38,4 +38,4 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 1) Conducted research on GridLAB-D and HELICS integration, read about federates and federate configuration for the midterm paper. 
 2) Still working on the C++ course I started last week. Nearly done brushing up my Python coding. 
-3) Looked into an IEEE article that talks about line inspection robots and a focus on its obstacle-detection. Our sub-team has changed the semester focus from a brachiating robot to a line inspection robot. Article link: https://ieeexplore.ieee.org/document/4058919
+3) Looked into an IEEE article that talks about line inspection robots and a focus on its obstacle-detection. Our sub-team has changed the semester focus from a brachiating robot to a line inspection robot. Article link: [IEEE Article ](https://ieeexplore.ieee.org/document/4058919)
