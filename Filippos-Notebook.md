@@ -49,3 +49,18 @@ Relay: Registered Subscription
 - On the slides I talked about:
    - OPP Inheritance
    - Protocols
+
+**10/12 - 10/19**
+- Worked on the Team research paper.
+- Made some more research on DNP3 and MODBUS
+- Modbus
+   - Modbus might be suitable for communication between devices within a substation, especially if the devices are legacy or primarily support Modbus.
+   - If you have straightforward requirements, like merely reading measurements or setting parameters without the need for event logging, Modbus can suffice.
+   - If your electric sector SCADA system interfaces with some industrial devices (e.g., power meters, simple controllers), Modbus might be the native or simpler protocol choice.
+   - If the system has many older devices that primarily support Modbus or if there's a need to keep costs down, Modbus might be chosen. However, consider the limitations, especially around security.
+-DNP3
+   - DNP3 is often the preferred protocol for communication between central systems and substations or RTUs in the electric sector. Its ability to handle event-based data collection with time stamps allows for more efficient and detailed monitoring, which is crucial for electric utilities.
+   - Many modern IEDs in substations, such as protective relays and recloser controllers, natively support DNP3, which can provide detailed event and fault records.
+   - For communications over larger distances or between different sections of the grid, DNP3's features like time synchronization and secure authentication can be vital.
+   - If you have critical assets where command authentication is necessary to ensure that control commands are genuine, DNP3 with Secure Authentication should be used.
+- Prioritize DNP3 for most electric utility SCADA applications, especially for communication to and from remote sites and for any operations requiring time-stamped event data, security, or advanced features.
