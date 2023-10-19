@@ -1,11 +1,31 @@
 # **Xin Zhao Design Notebook**
 
 - [Schedule](#schedule)
+
+---
+
+- [Co-simulation](#co-simulation)
+    - [Synchronization in Co-simulation](#synchronization-in-co-simulation)
+    - [Data Transfer in Co-simulation](#data-transfer-in-co-simulation)
+- [HELICS](#helics)
+    - [HELICS Terminology](#helics-terminology)
+- [GridLAB-D](#gridlab-d)
+
+---
+
 - [Power System](#power-system)
 - [Smart Grid](#smart-grid)
 - [Substation](#substation)
+    - [Substation Types](#substation-types)
+    - [Circuit Breaker](#circuit-breaker)
+- [Modbus](#modbus)
+- [DNP3 (Distributed Network Protocol)](#dnp3-distributed-network-protocol)
 - [IEC 61850](#iec-61850)
+    - [Substation System Layers](#substation-system-layers)
     - [IEC 61850 Communication Protocols](#iec-61850-communication-protocols)
+
+---
+
 - [References](#references)
 
 ---
@@ -227,6 +247,56 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 
 ---
 
+---
+
+## **Co-simulation**
+**Co-simulation** is an analysis technique that allows simulators from different domains to interact with each other, typically by exchanging values through the course of the simulation that define other simulators' boundary conditions. It breaks down the boundaries between individual simulators, allowing them to work together and calculate more realistic and dynamic results. Co-simulation is a method to model complex systems involving multiple interacting components or systems by coupling existing simulators. This approach can involve simulators representing various aspects of a system, such as atmospheric conditions, vegetation growth, ocean behavior, wildlife, and more. By enabling these simulators to communicate and share data, co-simulation creates a more comprehensive and accurate representation of the system's behavior. Key components of co-simulation include:
+- **Synchronization**: Co-simulation requires maintaining synchronization among all simulator instances. This is essential when working in a heterogeneous simulation environment where simulators may have different concepts of time and varying computation times. Synchronization ensures that all simulators progress at a consistent pace, preventing some simulators from running too far ahead of others.
+- **Data Transfer**: Co-simulation involves the exchange of data between simulators. Simulators must be able to send and receive data efficiently and accurately. This data exchange is crucial for simulators to influence each other's behavior and produce meaningful results.
+- **Integration**: To enable co-simulation, simulators often need to be modified to support the framework (e.g., using a co-simulation middleware like HELICS). These modifications allow the framework to advance the simulator's time and provide new data values for specific variables.
+
+When designing a co-simulation, the individuals responsible for integration must consider factors like the nature of the code base being integrated, the programming languages used, the simulator's concept of time, and the nature of the data exchanged between simulators. Co-simulation can be a powerful tool for modeling complex systems of systems, leveraging the strengths of existing simulators and improving the accuracy and realism of simulations.
+
+---
+
+### **Synchronization in Co-simulation**
+In the context of co-simulation, it is important to understand the simulator's concept of time to effectively coordinate and synchronize processes:
+- **Time Step**: Understanding the time step of each simulator is essential to ensure that the simulators are operating in a coordinated manner. Simulators may advance time in discrete intervals, and knowing the duration of these time steps helps in synchronization.
+- **User-Definable Time**: Allowing users to define or modify time parameters, such as start time, end time, and time intervals, can be important for tailoring the co-simulation to specific requirements or scenarios.
+- **Time Concept**: Knowing whether the simulator follows a continuous time concept or is event-based helps in understanding how actions and events are coordinated within the co-simulation environment.
+
+---
+
+### **Data Transfer in Co-simulation**
+Effective data transfer in co-simulation involves understanding the following key aspects:
+- **Inputs and Outputs**: Identifying the primary inputs and outputs of each simulator is critical for ensuring that the necessary data is available for simulation and analysis. This information helps in setting up data flows and interactions between simulators.
+- **Boundary Conditions**: Understanding the boundary conditions and assumptions made by each simulator about the external environment is essential for accurate and meaningful co-simulation results.
+- **Interdependencies**: Recognizing the interdependencies between simulators is key to establishing the order and timing of data exchanges. Simulators often rely on data from other simulators to make decisions or calculations.
+- **Data Exchanges**: Knowing what types of data will be exchanged between simulators, as well as adhering to specific data formats, protocols, or standards, is crucial for seamless communication and data sharing in a co-simulation environment.
+
+---
+
+## **HELICS**
+The **Hierarchical Engine for Large-scale Infrastructure Co-Simulation (HELICS)** is a robust open-source framework designed for the co-simulation of cyber-physical-energy systems, particularly with a notable emphasis on integration with the electric power grid.
+
+---
+
+### **HELICS Terminology**
+- **Simulator**: A simulator refers to the executable that performs specific analyses, typically generating a time series of values. It exists as software in a non-executing state outside of co-simulation. For example, you might hear phrases like, "This simulator does not accurately model xyz for this analysis" or "This simulator has been optimized for parallel execution on multi-core computers." When we discuss a specific instance of a simulator running a particular model, we are essentially referring to a real-time or virtual representation of the system or process under analysis, which generates data or results based on the defined mathematical, physical, or computational models and algorithms.
+- **Federate**: Federates are the active instances of simulators assigned specific models and/or responsible for providing and receiving specific values from other federates. For instance, in a co-simulation involving ten distribution circuit models, all run by the GridLAB-D simulator, each of these becomes a unique federate contributing distinct values to others. A group of federates collaborating in a co-simulation is called a **federation**.
+- **Model**: A model is akin to an agent in the co-simulation. It encompasses the calculations within a simulator for a particular aspect of the simulation. Depending on the co-simulation requirements, a federate can be configured to host one or multiple models. For example, in an electric vehicle co-simulation, you might create a simulator to model the electric vehicle battery's physics and then configure the ```Battery Federate``` to host multiple battery models and manage signal transfers to other federates.
+- **Signals**: Signals represent the information exchanged between federates during the co-simulation's execution. At its core, co-simulation relies on message-passing through these signals. HELICS classifies these messages into two categories: **value signals** and **message signals**. The former is used when connecting federates that share physical attributes (e.g., batteries supplying power to electric car wheel motors), while the latter is employed for connecting federates with informational interactions (e.g., battery charge controller and charge relay). The co-simulation offers various techniques and implementations for defining the nature of data exchange (such as data type) and data distribution throughout the federation.
+- **Interface**: The interface is the structure that allows a federate to communicate with other federates. It comprises **Endpoints**, **Publications**, and **Inputs**.
+- **Core**: The core is the software embedded within a simulator that enables it to participate in a HELICS federation. In most cases, each federate corresponds to a single core, effectively making the two terms synonymous (**core ⇌ federate**). The most common configurations include (1) one core, one federate, one model; (2) one core, one federate, multiple models. Occasionally, a single executable may represent multiple federates, with all of them utilizing a single core (one core, multiple federates, multiple models). Cores are designed around specific message buses, and HELICS supports various bus types. The selection of the message bus is part of the configuration process necessary for forming the federation.
+- **Broker**: The broker is a specialized executable bundled with HELICS. It plays a crucial role in co-simulation by (1) maintaining synchronization within the federation and (2) facilitating message exchange. Each core (federate) must connect to a broker to be part of the federation. Brokers receive messages from connected federates and route them to their intended destinations. HELICS also supports a hierarchy of brokers, allowing federates associated with different brokers to communicate with each other, thus preserving the integrity of the federation. The highest-level broker in this hierarchy is called the **root broker**, which serves as the final message router.
+
+---
+
+## **GridLAB-D**
+**GridLAB-D** is an innovative power system simulation tool, offering valuable insights to individuals involved in the design and operation of electric power transmission and distribution systems. Additionally, it serves as a valuable resource for utilities seeking to harness the benefits of cutting-edge smart grid technology.
+
+---
+
 ## **Power System**
 A **power system**, also known as an **electrical grid**, is a complex network that delivers electrical energy from various sources to end-users efficiently and reliably. It consists of several key components and functions, including generators, substations, transmission lines, distribution lines, service transformers, and loads:
 - **Generators** play a crucial role in generating electrical energy from various sources, including fossil fuels, nuclear reactions, hydroelectric dams, wind turbines, and solar panels. These devices utilize **the principles of electromagnetic induction** to convert mechanical energy into electrical energy. This process involves rotating a coil of wire within a magnetic field to produce an electrical current.
@@ -236,7 +306,7 @@ A **power system**, also known as an **electrical grid**, is a complex network t
 - **Service transformers** are strategically placed on utility poles or within pad-mounted enclosures near homes and businesses. These transformers serve the purpose of further reducing voltage from distribution lines to levels suitable for individual consumers. Service transformers consist of a primary winding connected to the distribution line and a secondary winding that provides the appropriate voltage required for powering buildings and appliances.
 - The term ```load``` refers to the electrical appliances, equipment, and devices that consume electricity in homes, businesses, and industrial settings. **Loads** are responsible for converting electrical energy into various forms of work, such as lighting, heating, cooling, mechanical motion, or electronic functions, to meet the diverse needs of consumers.
 
-![power_system](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/6e451fd5-396b-42f6-b025-82860fd34e30)
+![power_system](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/dec03450-8d80-46de-a3b4-8b86a79bf5c9)
 
 ---
 
@@ -246,9 +316,66 @@ A **smart grid** is a modern electrical grid system that incorporates digital te
 ---
 
 ## **Substation**
-A **substation** plays a crucial role in the electrical generation, transmission, and distribution system. It serves various vital functions, such as voltage transformation from high to low (or vice versa), among others. As electric power travels from the generating station to the end consumer, it often passes through multiple substations, each operating at different voltage levels.
+A **substation** plays a crucial role in the electrical generation, transmission, and distribution system. **It performs essential functions, including voltage conversion from high to low (or vice versa) and the conversion of alternating current to direct current or direct current to alternating current.** As electric power travels from the generating station to the end consumer, it often passes through multiple substations, each operating at different voltage levels.
 
 These substations may incorporate transformers to facilitate voltage conversion between the high transmission voltages used for long-distance power transport and the lower distribution voltages suitable for homes and businesses. Additionally, substations may also serve as points of connection between two distinct transmission voltage systems. They are an integral and widely prevalent part of our electrical infrastructure.
+
+![substation1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/b0fc2bdf-1459-45f7-a026-534f2db370e8)
+
+As shown in the figure above, the components of a substation are as follows:
+- ```A. Primary Power Lines' Side```
+- ```B. Secondary Power Lines' Side```
+- ```1. Primary Power Lines```
+- ```2. Ground Wire```
+- ```3. Overhead Lines```
+- ```4. Transformer for Measurement of Electric Voltage```
+- ```5. Disconnect Switch```
+- ```6. Circuit Breaker```
+- ```7. Current Transformer```
+- ```8. Lightning Arrester```
+- ```9. Main Transformer```
+- ```10. Control Building```
+- ```11. Security Fence```
+- ```12. Secondary Power Lines```
+
+---
+
+### **Substation Types**
+- **Step-up Transmission Substation**: These substations are positioned near power generation facilities and play a crucial role in the electrical grid. They receive electrical power generated at nearby facilities and employ large power transformers to elevate the voltage significantly. This elevated voltage is essential for efficient long-distance transmission to supply power to distant locations.
+- **Step-down Transmission Substation**: Positioned strategically throughout the electrical grid, these substations serve as vital junction points. They connect various segments of the grid and act as sources for subtransmission lines. Their primary function is to lower the high voltage received from step-up substations to a level suitable for further distribution within the grid.
+- **Distribution Substation**: Situated in proximity to end-users, distribution substations serve a critical role in delivering electricity to homes and businesses. They are equipped with distribution substation transformers that reduce the voltage from subtransmission levels to levels suitable for consumption by end-users. These substations are responsible for the final stage of electricity distribution before it reaches individual customers.
+- **Underground Distribution Substation**: Similar in function to standard distribution substations, underground distribution substations are also located near end-users. These substations are specifically designed to be situated underground or in urban areas with limited space. They perform the crucial task of reducing subtransmission voltage to levels suitable for end-users, ensuring a reliable and safe power supply.
+
+---
+
+### **Circuit Breaker**
+A **circuit breaker** is a crucial component in electrical systems. **Its primary purpose is to protect electrical circuits from damage caused by overcurrent conditions, such as short circuits or overloads.** In short, a circuit breaker serves the following key functions:
+- It opens the circuit to interrupt the flow of current when an abnormal or dangerous condition is detected.
+- It prevents overheating and potential fires by disconnecting power when necessary.
+- It can be manually controlled to open or close the circuit for maintenance or safety reasons.
+- In smart grids, it may have communication capabilities for remote monitoring and control.
+
+---
+
+## **Modbus**
+**Modbus** is a widely adopted communication protocol, particularly renowned in the realm of industrial automation. It plays a pivotal role in substation communication, facilitating tasks like remote monitoring and control. Modbus exhibits versatility by supporting an array of networking technologies, including both serial communication and TCP/IP enhancements.
+
+Though it excels in serial data communication, Modbus is not finely-tuned for high-speed Ethernet communication. However, there is a specialized variant called **Modbus Plus** that has been refined to meet the demands of remote communication in industrial environments.
+
+To make Modbus suitable for Internet communication, a solution exists in the form of **Modbus/TCP**. This technology encapsulates Modbus frames within TCP frames, enabling seamless communication over the Internet.
+
+One key limitation of the Modbus protocol is its lack of support for time-stamped events and polled reports by exception. This can be a hindrance when real-time data tracking and conditional reporting are crucial elements of the communication system.
+
+---
+
+## **DNP3 (Distributed Network Protocol)**
+**DNP3**, or the **Distributed Network Protocol**, stands as a protocol stack crucial for communication within automation systems, with a notable emphasis on the power industry and SCADA systems. Its primary application lies in facilitating the interconnection of Intelligent Electronic Devices (IEDs) within substations.
+
+Compared to Modbus, DNP3 is not as widely adopted in industries beyond the power and automation sectors. This protocol adopts a frame structure akin to IEC 60870-5, albeit with some notable distinctions, including the incorporation of CRC checking.
+
+Operatively, DNP3 typically functions at the data link layer (Layer 2) in the OSI model. This strategic placement enables it to offer an array of essential features, including multiplexing, error checking, link control, and data fragmentation.
+
+A key advantage of DNP3 is its efficiency in transporting data within substation communication networks. Its robust capabilities and compatibility with substation-specific applications make it a valuable choice for these critical systems, where reliable and efficient data exchange is of paramount importance.
 
 ---
 
@@ -258,7 +385,29 @@ IEC 61850 defines a hierarchy consisting of **three** distinct levels:
 - **Bay Level**: The Bay Level is home to Intelligent Electronic Devices (IEDs). IEC 61850 introduces the concept of a **process bus** at this level, facilitating communication between IEDs and intelligent instruments and switchgears. This enables efficient data exchange within the substation.
 - **Station Level**: The Station Level comprises SCADA (Supervisory Control and Data Acquisition) and HMI (Human-Machine Interface) systems. These systems are essential for substation control and monitoring. To interact with IEDs located at the Bay Level, the Station Level utilizes a **station bus**, ensuring seamless communication and coordination across the entire substation.
 
-![iec61850_1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/08a925c8-17d0-4c22-be50-fcf2e7ce8d6f)
+![iec61850_1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/75ca0002-2d28-4b35-aac6-cb6f801aa216)
+
+---
+
+### **Substation System Layers**
+- **Layer 1: Process Level**
+    - **Relay House:** At the heart of the substation's Layer 1 is the relay house, also known as the protection and control room. This critical component houses Intelligent Electronic Devices (IEDs) responsible for monitoring and protecting substation equipment. Key components within the relay house include:
+        - **Protection Relays**: These devices are tasked with monitoring electrical parameters and executing protection functions. Examples include overcurrent protection relays and differential protection relays.
+        - **Sensors**: Positioned strategically within the relay house, sensors such as Current Transformers (CTs) and Voltage Transformers (VTs) measure critical electrical parameters like current and voltage. They provide essential data to IEDs for analysis:
+            - **Current Transformers (CTs)**: Measure current flow in circuits.
+            - **Voltage Transformers (VTs)**: Measure voltage levels.
+        - **Communication Interfaces**: IEDs within the relay house are equipped with communication interfaces, typically Modbus or DNP3, to relay status and measurement data.
+    - **Transformers**: Transformers are a fundamental component of the Process Level, responsible for adjusting voltage levels as required.
+- **Layer 2: Bay Level**
+    - **Bay Controllers**: Bay controllers are pivotal in supervising and controlling equipment within specific bays of the substation. They maintain communication with IEDs in the Process Level using protocols such as Modbus or DNP3 for seamless data exchange. Additionally, Bay controllers support IEC 61850 communication for advanced applications. A Bay controller can take the form of a single device or a combination of devices tailored to monitor and control a particular bay. Depending on the bay's complexity and the substation's needs, a Bay controller might encompass a **Bay Control Unit (BCU)** or a **Bay Protection and Control Unit (BPCU)**.
+    - **Switchgear**: Switchgear includes circuit breakers, disconnect switches, and associated control mechanisms. Bay controllers effectively oversee the operation of switchgear, ensuring that equipment is isolated or connected as required based on signals from IEDs.
+        - **Circuit Breakers**: These devices are used to open and close electrical circuits. Some circuit breakers may incorporate dedicated controllers.
+- **Layer 3: Station Level**
+    - **Station Gateway**: Serving as the central hub for communication within the substation, the station gateway collects data from multiple bay controllers and IEDs using Modbus or DNP3. It can also support IEC 61850 for station-level control and monitoring.
+    - **Human-Machine Interface (HMI)**: The HMI provides operators with a graphical interface for real-time monitoring and control of the entire substation. It communicates with the station gateway, offering access to crucial data, alarms, and control options.
+- **Network Communication**:
+    - Modbus and DNP3 protocols primarily facilitate communication between devices in the process level and bay level, ensuring smooth data exchange.
+    - IEC 61850, on the other hand, is employed for advanced substation automation and control, primarily at the station level and between bay controllers and the station gateway. This standard enhances interoperability and advanced functionalities in the substation.
 
 ---
 
@@ -271,6 +420,9 @@ While Internet protocol structures offer secure data transmission, they may not 
 ---
 
 ## **References**
+- [Hierarchical Engine for Large-scale Infrastructure Co-Simulation (HELICS)](https://helics.org/)
+- [GridLAB-D](https://www.gridlabd.org/)
+- [Substations](https://www.osha.gov/etools/electric-power/illustrated-glossary/sub-station)
 - [IEC 61850 Communication Networks and Systems In Substations: An Overview for Users](https://www.gegridsolutions.com/multilin/journals/issues/spring09/iec61850.pdf)
 - [CS 6263: Intro to Cyber-Physical Systems Security Course Videos](https://omscs.gatech.edu/cs-6263-intro-cyber-physical-systems-security-course-videos)
 
