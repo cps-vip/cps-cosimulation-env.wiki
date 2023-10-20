@@ -39,3 +39,12 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 1) Conducted research on GridLAB-D and HELICS integration, read about federates and federate configuration for the midterm paper. 
 2) Still working on the C++ course I started last week. Nearly done brushing up my Python coding. 
 3) Looked into an IEEE article that talks about line inspection robots and a focus on its obstacle-detection. Our sub-team has changed the semester focus from a brachiating robot to a line inspection robot. Article link: [IEEE Article ](https://ieeexplore.ieee.org/document/4058919)
+
+[[Week 5|10/20/2023]]
+## 10/20/2023
+
+1) Worked on the midterm paper yesterday that was typeset in LaTeX using the [IEEE conference template ](https://www.overleaf.com/latex/templates/ieee-conference-template/grfzhhncsfqn). My sections were about giving a rundown of ROS and discussing renewable sources of energy and how they can be implemented on the line inspection robot. 
+
+2) 
+
+
