@@ -254,6 +254,7 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 - Structured the [research paper](https://www.overleaf.com/read/mfdzbvdmbbxz) in Overleaf and assigned tasks.
 
 **10/9 - 10/15**
+- Researched and archived academic papers for our project in my [personal repository](https://shorturl.at/iyILU)
 
 **10/16 - 10/22**
 - Completed the initial *circuit breaker* draft and designed unit tests, with a 90% success rate. Currently addressing an issue with `test_default_state`, to be resolved later.
