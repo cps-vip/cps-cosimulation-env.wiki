@@ -264,7 +264,9 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 - Created a detailed *Project Task Breakdown* for the remainder of the semester:
 
 **Project Task Breakdown**
+
 **Scenario: Voltage Regulation**
+
 **Objective**: Introduce variations in voltage levels within the grid to assess the grid's performance.
 - **Task 1**: Voltage Monitoring and Control
     - Develop a bay controller to monitor voltage levels at the substation.
