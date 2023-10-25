@@ -45,6 +45,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 1) Worked on the midterm paper yesterday that was typeset in LaTeX using the [IEEE conference template ](https://www.overleaf.com/latex/templates/ieee-conference-template/grfzhhncsfqn). My sections were about giving a rundown of ROS and discussing renewable sources of energy and how they can be implemented on the line inspection robot. 
 
-2) 
+2) Had a look at the ROS documentation. YouTube tutorials like these [ROS Tutorials for Beginners ](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&ab_channel=ShawnC) are also helpful. 
+3) Finished my Python review. Still working on C++ coding.
 
 
