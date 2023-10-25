@@ -253,7 +253,71 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
             - The bay controller monitors the voltage levels at the substation and adjusts the transformer tap settings to maintain voltage within acceptable limits.
 - Structured the [research paper](https://www.overleaf.com/read/mfdzbvdmbbxz) in Overleaf and assigned tasks.
 
----
+**10/9 - 10/15**
+
+**10/16 - 10/22**
+- Completed the initial *circuit breaker* draft and designed unit tests, with a 90% success rate. Currently addressing an issue with `test_default_state`, to be resolved later.
+- Completed the [midterm research paper](https://shorturl.at/ivY67)
+
+**10/23 - 10/29**
+- Created a detailed *Project Task Breakdown* for the remainder of the semester:
+
+**Project Task Breakdown**
+**Scenario: Voltage Regulation**
+**Objective**: Introduce variations in voltage levels within the grid to assess the grid's performance.
+- **Task 1**: Voltage Monitoring and Control
+    - Develop a bay controller to monitor voltage levels at the substation.
+    - Implement a control mechanism to adjust transformer tap settings to maintain voltage within acceptable limits.
+- **Task 2**: Fault Injection
+    - Utilize fault injection to assess the system's response to simulated faults.
+
+**Co-simulation Subteam**
+- **Task 1**: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+- **Task 2**: Core Code and API Documentation
+    - Analyze the simple_gridlabd_example and Electric Vehicle example from HELICS to identify core code components and APIs.
+    - Document findings in the Research Documentation.
+- **Task 3**: Co-simulation Scenario Design
+    - Define the specific scenarios for voltage variations within the grid.
+    - Determine the timing and parameters for voltage level changes.
+    - Write the framework code for the specific scenario.
+- **Task 4**: Real-time Data Monitoring
+    - Implement a real-time monitoring system to track voltage levels during co-simulation.
+    - Enable visualization and data recording for analysis within the co-simulation environment.
+- **Task 5**: Fault Tolerance and Recovery
+    - Implement mechanisms for fault tolerance and recovery to ensure simulation integrity.
+
+**Device Modeling Subteam**
+
+Device modeling must adhere to a fail-hard contract-based approach, ensuring that errors are immediately reported when encountered, rather than attempting to gracefully handle them. This aligns with the Design by Contract (DbC) principles, simplifying debugging and enforcing the integrity of contract conditions.
+- **Task 1**: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+- **Task 2**: Circuit Breaker 
+    - Develop a model for the circuit breaker that can open and close to protect the grid from faults.
+    - Ensure the model responds to signals from protection relays.
+- **Task 3**: Transformer
+    - Create a model for the transformer that accurately reflects its behavior in response to changing tap settings.
+    - Implement the ability to adjust tap settings based on commands from the bay controller.
+- **Task 4**: Bay Controller
+        - Integrate the bay controller with the models for circuit breakers and transformers.
+- **Task 5**: Protection Relay
+    - Develop a model for protection relays to detect and respond to faults within the grid.
+- **Task 6**: Voltage Monitoring and Reporting
+    - Implement voltage monitoring functionality for devices like transformers and circuit breakers.
+    - Create a reporting mechanism to transmit voltage data to the bay controller.
+- **Task 7**: Integration Testing
+    - Collaborate with the Co-simulation Subteam to validate device models within the co-simulation environment.
+    - Verify that the models respond appropriately to voltage variations.
+
+**Network Protocol Integration Subteam**
+- **Task 1**: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+- **Task 2**: Communication Protocol Design
+    - Research specific scenarios and define communication protocols for data exchange between devices, the bay controller, and protection relays.
+    - Select suitable communication standards and design message formats.
+- **Task 3**: Protocol Implementation
+    - Develop code to implement the chosen communication protocols.
+    - Ensure that devices can transmit and receive data using these protocols.
+- **Task 4**: Simulation Data Exchange
+    - Enable data exchange between GridLAB-D and HELICS through the established communication protocols.
+    - Test and verify the reliability of data transmission.
 
 ---
 
