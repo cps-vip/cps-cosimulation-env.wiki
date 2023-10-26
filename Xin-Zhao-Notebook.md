@@ -322,6 +322,26 @@ Device modeling must adhere to a fail-hard contract-based approach, ensuring tha
     - Enable data exchange between GridLAB-D and HELICS through the established communication protocols.
     - Test and verify the reliability of data transmission.
 
+Start by connecting to the GT VPN. Then, use the server domain `ece-linlabsrv01.ece.gatech.edu` and run `ssh -XC <gatech-username>@ece-linlabsrv01.ece.gatech.edu -p 22` to access the server. Unfortunately, it appears I lack the necessary permissions to install the required utilities.
+
+```
+[xzhao455@ece-linlabsrv01 /]$ ls
+bin  boot  dev  etc  home  lib  lib64  media  mnt  nethome  opt  proc  root  run  sbin  srv  sys  tmp  tools  usr  var
+[xzhao455@ece-linlabsrv01 /]$ sudo visudo
+[sudo] password for xzhao455: 
+xzhao455 is not in the sudoers file.  This incident will be reported.
+[xzhao455@ece-linlabsrv01 /]$ su -
+Password: 
+su: Authentication failure
+[xzhao455@ece-linlabsrv01 /]$ lsb_release -a
+LSB Version:    :core-4.1-amd64:core-4.1-noarch:cxx-4.1-amd64:cxx-4.1-noarch:desktop-4.1-amd64:desktop-4.1-noarch:languages-4.1-amd64:languages-4.1-noarch:printing-4.1-amd64:printing-4.1-noarch
+Distributor ID:    RedHatEnterprise
+Description:    Red Hat Enterprise Linux release 8.8 (Ootpa)
+Release:    8.8
+Codename:    Ootpa
+[xzhao455@ece-linlabsrv01 /]$ 
+```
+
 ---
 
 ## **Co-simulation**
