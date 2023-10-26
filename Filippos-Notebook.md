@@ -64,6 +64,7 @@ Relay: Registered Subscription
    - For communications over larger distances or between different sections of the grid, DNP3's features like time synchronization and secure authentication can be vital.
    - If you have critical assets where command authentication is necessary to ensure that control commands are genuine, DNP3 with Secure Authentication should be used.
 - Prioritize DNP3 for most electric utility SCADA applications, especially for communication to and from remote sites and for any operations requiring time-stamped event data, security, or advanced features.
+
 **10/19 - 10/27**
 - Tried on ECE linux computers
 - Needs sudo account
