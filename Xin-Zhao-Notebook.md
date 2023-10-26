@@ -257,7 +257,7 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 - Researched and archived academic papers for our project in my [personal repository](https://shorturl.at/iyILU)
 
 **10/16 - 10/22**
-- Completed the initial ```circuit_breakers``` draft and designed unit tests, with a success rate of 6 out of 7. Currently addressing an issue with `test_default_state`, to be resolved later.
+- Completed the initial ```CircuitBreaker``` draft and designed unit tests, with a success rate of 6 out of 7. Currently addressing an issue with `test_default_state`, to be resolved later.
 - Completed the [midterm research paper](https://shorturl.at/ivY67)
 
 **10/23 - 10/29**
@@ -343,7 +343,7 @@ Codename:    Ootpa
 ```
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/cb4a0656-27d8-4a42-bbf8-ca537dd3eaf7)
-The ```circuit_breakers``` unit tests passed.
+The ```CircuitBreaker``` unit tests passed.
 
 ---
 
