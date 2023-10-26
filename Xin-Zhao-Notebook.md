@@ -257,7 +257,7 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 - Researched and archived academic papers for our project in my [personal repository](https://shorturl.at/iyILU)
 
 **10/16 - 10/22**
-- Completed the initial *circuit breaker* draft and designed unit tests, with a 90% success rate. Currently addressing an issue with `test_default_state`, to be resolved later.
+- Completed the initial ```circuit_breakers``` draft and designed unit tests, with a success rate of 6 out of 7. Currently addressing an issue with `test_default_state`, to be resolved later.
 - Completed the [midterm research paper](https://shorturl.at/ivY67)
 
 **10/23 - 10/29**
@@ -275,7 +275,7 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
     - Utilize fault injection to assess the system's response to simulated faults.
 
 **Co-simulation Subteam**
-- **Task 1**: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+- **Task 1**: Set up the co-simulation environment and run the ```simple_gridlabd_example``` (Completed)
 - **Task 2**: Core Code and API Documentation
     - Analyze the simple_gridlabd_example and Electric Vehicle example from HELICS to identify core code components and APIs.
     - Document findings in the Research Documentation.
@@ -292,7 +292,7 @@ Conduct some research on how to apply formal verification to the ```Sensor``` cl
 **Device Modeling Subteam**
 
 Device modeling must adhere to a fail-hard contract-based approach, ensuring that errors are immediately reported when encountered, rather than attempting to gracefully handle them. This aligns with the Design by Contract (DbC) principles, simplifying debugging and enforcing the integrity of contract conditions.
-- **Task 1**: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+- **Task 1**: Set up the co-simulation environment and run the ```simple_gridlabd_example``` (Completed)
 - **Task 2**: Circuit Breaker 
     - Develop a model for the circuit breaker that can open and close to protect the grid from faults.
     - Ensure the model responds to signals from protection relays.
@@ -311,7 +311,7 @@ Device modeling must adhere to a fail-hard contract-based approach, ensuring tha
     - Verify that the models respond appropriately to voltage variations.
 
 **Network Protocol Integration Subteam**
-- **Task 1**: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+- **Task 1**: Set up the co-simulation environment and run the ```simple_gridlabd_example``` (Completed)
 - **Task 2**: Communication Protocol Design
     - Research specific scenarios and define communication protocols for data exchange between devices, the bay controller, and protection relays.
     - Select suitable communication standards and design message formats.
@@ -341,6 +341,9 @@ Release:    8.8
 Codename:    Ootpa
 [xzhao455@ece-linlabsrv01 /]$ 
 ```
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/cb4a0656-27d8-4a42-bbf8-ca537dd3eaf7)
+The ```circuit_breakers``` unit tests passed.
 
 ---
 
