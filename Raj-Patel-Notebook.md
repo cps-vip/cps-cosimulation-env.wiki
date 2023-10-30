@@ -48,8 +48,8 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 2) Had a look at the ROS documentation. YouTube tutorials like these [ROS Tutorials for Beginners ](https://www.youtube.com/watch?v=ehtUb55Rmmg&list=PLk51HrKSBQ8-jTgD0qgRp1vmQeVSJ5SQC&ab_channel=ShawnC) are also helpful. 
 3) Finished my Python review. Still working on C++ coding.
 
-[[Week 6|10/29/2023]]
-## 10/29/2023
+[[Week 6|10/27/2023]]
+## 10/27/2023
 
 1) I tried to log in to the ECE linux machines since our team is trying to find a different way to run the GridLAB-d example through a virtual machine, however, I get the following error when I try to perform an installation of Nix. It seems that I cannot use sudo and OIT would need to be contacted to help with this issue. 
 
