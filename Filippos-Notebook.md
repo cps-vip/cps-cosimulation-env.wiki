@@ -73,3 +73,14 @@ Relay: Registered Subscription
    - https://pypi.org/project/minimalmodbus/
 - To convert the RTU to TCP, to read it from wireshark I will try use (I tried and i cant find a way to install it on macos):
    - https://github.com/3cky/mbusd
+
+**10/28 - 11/03**
+- I used for macOS something called socat, to connect to serial ports
+   - Used "brew install socat" to install it
+```
+socat -d -d pty,raw,echo=0 pty,raw,echo=0
+2023/11/01 14:23:24 socat[12345] N PTY is /dev/ttys001
+2023/11/01 14:23:24 socat[12345] N PTY is /dev/ttys002
+2023/11/01 14:23:24 socat[12345] N starting data transfer loop with FDs [5,5] and [7,7]
+```
+- ttys001 for slave and ttys002 for master
