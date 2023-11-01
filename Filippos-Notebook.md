@@ -71,5 +71,5 @@ Relay: Registered Subscription
 - Tried on a virtual machine inside macOs silicon, but the VM crashed on "nix develop"
 - Simple and good for RTU implementation:
    - https://pypi.org/project/minimalmodbus/
-- To convert the RTU to TCP, to read it from wireshark I will try use:
+- To convert the RTU to TCP, to read it from wireshark I will try use (I tried and i cant find a way to install it on macos):
    - https://github.com/3cky/mbusd
