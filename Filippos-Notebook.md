@@ -69,3 +69,5 @@ Relay: Registered Subscription
 - Tried on ECE linux computers
 - Needs sudo account
 - Tried on a virtual machine inside macOs silicon, but the VM crashed on "nix develop"
+- Simple and good for RTU implementation:
+   - https://pypi.org/project/minimalmodbus/
