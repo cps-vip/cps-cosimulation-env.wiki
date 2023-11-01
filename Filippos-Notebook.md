@@ -68,3 +68,4 @@ Relay: Registered Subscription
 **10/20 - 10/27**
 - Tried on ECE linux computers
 - Needs sudo account
+- Tried on a virtual machine inside macOs silicon, but the VM crashed on "nix develop"
