@@ -84,3 +84,4 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 2023/11/01 14:23:24 socat[12345] N starting data transfer loop with FDs [5,5] and [7,7]
 ```
 - ttys001 for slave and ttys002 for master
+- Then run slave and then master
