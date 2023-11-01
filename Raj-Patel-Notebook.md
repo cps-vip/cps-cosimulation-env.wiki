@@ -1,6 +1,6 @@
-[[Week 1|09/18/2023]]
+[[Week 1|09/22/2023]]
 
-## 09/18/2023
+## 09//2023
 1) Finally set up my notebook, couldn't edit the page at first but I realized I was logged in to a different Github account. Adding dates as headers to organize entries by week. This website helped: https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
  
 2) When trying to setup nix on my system, I run into an issue: 
@@ -13,7 +13,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) Started working on refreshing Python skills. Watching YouTube videos on some of the basics. There isn't a specific YouTube Channel I am watching, just any related videos that show up in the search. 
 
-[[Week 2|09/25/2023]]
+[[Week 2|09/29/2023]]
 ## 09/25/2023
 1) Performed a clean single-user-install of Nix. Getting a new error now: 
 ![Single user install error](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/05e6f0d9-c5e4-4d29-bfb1-45ce786a9381)
@@ -25,7 +25,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) As per instructor feedback, brachiating robots are very complex and would require a lot of resources. Switched attention to other types of inspection robots, and reading articles on UAVs and UGVs to see if we can find a more suitable robot. A good source: https://ieeexplore.ieee.org/document/7956250.
 
-[[Week 3|10/02/2023]]
+[[Week 3|10/06/2023]]
 ## 10/02/2023
 1) Started a C++ course on w3schools.com, still brushing up on Python skills as well. Link for C++ tutorials on w3schools: https://www.w3schools.com/cpp/
 2) Caught up with missed team discussion that was held on 09/29/2023 by reading through google document created for team meeting notes. 
@@ -33,8 +33,8 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) The team has settled on the idea of a line-inspection robot. While looking into them, I discovered that line-inspection robots have become increasingly prominent in industries such as power distribution, where they are employed to inspect and maintain equipment on power lines and other linear structures. These robots are specifically designed for traversing linear paths efficiently, and their compatibility with the infrastructure in substation environments makes them a practical choice as compared to brachiating robots. 
 
-[[Week 4|10/15/2023]]
-## 10/15/2023
+[[Week 4|10/13/2023]]
+## 10/13/2023
 
 1) Conducted research on GridLAB-D and HELICS integration, read about federates and federate configuration for the midterm paper. 
 2) Still working on the C++ course I started last week. Nearly done brushing up my Python coding. 
@@ -60,5 +60,15 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 3) IPR1 and Paper grades were released to our team leader who then informed us about them. I looked through the feedback to see what I can work on to help the team for IPR2 which is coming up in 2 weeks. 
 
 4) The team is now focusing on research on key areas such as ROS/HELICS, GridLAB-D, and installing a VM. The team has been further subdivided so that members of the team are parallelizing the research progress, with different sub-teams "specializing" in different key areas. 
+
+[[Week 7|11/03/2023]]
+## 11/03/2023
+
+1) I carried out my research on GridLAB-D to better prepare myself for the upcoming subteam meeting where each team member will discuss their research about installing the VM, ROS, HELICS and GridLAB-D. In doing so, I learned about nodes, lines and recorders. 
+
+2) Met up with my subteam on 10/31/2023 to discuss my findings on GridLAB-D, as well as research done by other members of the team on ROS and HELICS. I talked about what GridLAB-D is, how it is useful for our purpose and how it is integrated with HELICS. In the meeting, we also discussed the structure of a .glm file including modules, classes and objects. 
+
+
+
 
 
