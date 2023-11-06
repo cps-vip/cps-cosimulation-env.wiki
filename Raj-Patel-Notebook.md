@@ -68,7 +68,12 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 2) Met up with my subteam on 10/31/2023 to discuss my findings on GridLAB-D, as well as research done by other members of the team on ROS and HELICS. I talked about what GridLAB-D is, how it is useful for our purpose and how it is integrated with HELICS. In the meeting, we also discussed the structure of a .glm file including modules, classes and objects. 
 
+3) This week, we had in-person paper reviews where each subteam reviews the midterm research paper written by the other subteam. One of the instructors, Will Stuckey, showed us how he went through with the process of reviewing research papers. A few things mentioned by him that stood out to me were: Looking for familiar diagrams for those within the field or its related disciplines, clarity and for the introduction and conclusion to match for either a subsection or the entire paper itself. 
 
+4) TO DO:  
+
+- [ ] look at code progress on robot created by team members working on ROS.  
+- [ ] Find a way to log into VM (Google Cloud). 
 
 
 
