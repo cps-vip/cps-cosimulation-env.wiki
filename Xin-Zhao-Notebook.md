@@ -345,6 +345,44 @@ Codename:    Ootpa
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/cb4a0656-27d8-4a42-bbf8-ca537dd3eaf7)
 The ```CircuitBreaker``` unit tests passed.
 
+**10/30 - 11/5**
+- Addressed ```Bay Controller``` issues, passed basic unit tests, enabled voltage adjustment with margin voltage, and added value visualization:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/5b9637bd-a2d4-496e-ba14-99d807a9a78c)
+- Also, made ```Transformer``` modifications for consistent variable names and data type annotations.
+
+**11/6 - 11/12**
+
+Made the voltage regulation scenario more specific and refined:
+- **Scenario Description**: During the nighttime, the electrical power system may face challenges related to voltage fluctuations, especially during peak periods or unexpected load variations. This simulation scenario aims to assess the voltage regulation performance of a substation to ensure that the voltage remains within acceptable limits.
+- **Communication Protocols**:
+    - **Modbus** is used for communication between the bay controller and the main transformer to adjust tap settings and monitor voltage.
+    - **DNP3** is used for communication between devices to transmit fault information for coordinated response, ensuring system reliability and response speed enhancement.
+- **Scenario Time**: Nighttime, typically between 22:00 and 04:00.
+- **Execution Steps**:
+1. **Initial State**: The substation is in normal operational mode, and the power network is at the standard voltage level.
+    - `Time: 22:00`
+    - Equipment:
+        - ```Main Transformer```
+        - ```Bay Controller```
+        - ```Circuit Breaker```
+        - ```Simulated Loads```
+2. **Sudden Load Increase**: Due to an unexpected event, the load suddenly increases, causing a voltage drop.
+    - `Time: 22:30`
+3. **Voltage Monitoring and Control**: The bay controller communicates with the main transformer using the Modbus protocol to monitor voltage levels. If the voltage falls below the set lower limit, the following steps are executed:
+    - Adjust the main transformer tap settings using Modbus commands to raise the voltage level.
+    - The bay controller records transformer settings and voltage data.
+    - `Time: 22:35`
+4. **Substation Response**: The main transformer responds to the setting changes, and the voltage gradually returns to the normal level.
+    - `Time: 23:00`
+5. **Simulated Fault Injection**: Simulated fault signals, such as short circuits or open circuits, are injected into the system using the DNP3 protocol to evaluate the system's response to faults.
+    - `Time: 00:00`
+6. **Fault Response**: Bay controllers and the main transformer communicate with other devices via the DNP3 protocol to transmit fault information. The power system begins to respond to faults, such as disconnecting affected lines or adjusting switch states.
+    - `Time: 01:00`
+7. **Fault Recovery**: The system successfully addresses the faults, and the voltage returns to the normal level.
+    - `Time: 02:30`
+8. **End State**: The simulation concludes, and the voltage returns to the standard level. Substation equipment continues to monitor and control voltage.
+    - `Time: 04:00`
+
 ---
 
 ## **Co-simulation**
