@@ -75,5 +75,10 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 - [ ] look at code progress on robot created by team members working on ROS.  
 - [ ] Find a way to log into VM (Google Cloud). 
 
+[[Week 8|11/10/2023]]
+## 11/10/2023
 
+1) I installed ROS Noetic Ninjemys for Ubuntu 20.04. Read through the tutorials section at [ROS Tutorials ](http://wiki.ros.org/ROS/Tutorials) which have been really helpful in setup and getting started. One thing that was frustrating is every time I start the terminal, I have to set up the environment using the line: "source /opt/ros/noetic/setup.bash" 
+
+2) I was finally able to run the Gridlab-D example. I had to perform a fresh installation, and this time I made sure that it was a single user installation using the flag "--no--daemon". Refer to week 1 entries in my notebook to get more information on the issues I was facing. 
 
