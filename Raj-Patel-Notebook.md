@@ -73,7 +73,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 4) TO DO:  
 
 - [ ] look at code progress on robot created by team members working on ROS.  
-- [ ] Find a way to log into VM (Google Cloud). 
+- [x] Find a way to log into VM (Google Cloud). 
 
 [[Week 8|11/10/2023]]
 ## 11/10/2023
