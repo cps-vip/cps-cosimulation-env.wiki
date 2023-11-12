@@ -82,3 +82,6 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 2) I was finally able to run the Gridlab-D example. I had to perform a fresh installation, and this time I made sure that it was a single user installation using the flag "--no--daemon". Refer to week 1 entries in my notebook to get more information on the issues I was facing. 
 
+3) First attempt at writing a python script that acts as a subscriber federate in the HELICS framework. Obviously didn't work out but it has definitely helped my understanding of the publisher-subscriber mechanism. I will take a look at YouTube links and documentation linked in earlier notebook entries to see how well I can improve to make it work. 
+
+- [ ] upload HELICS error screenshot 
