@@ -1,6 +1,6 @@
 [[Week 1|09/22/2023]]
 
-## 09//2023
+## 09/22/2023
 1) Finally set up my notebook, couldn't edit the page at first but I realized I was logged in to a different Github account. Adding dates as headers to organize entries by week. This website helped: https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
  
 2) When trying to setup nix on my system, I run into an issue: 
@@ -14,7 +14,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 4) Started working on refreshing Python skills. Watching YouTube videos on some of the basics. There isn't a specific YouTube Channel I am watching, just any related videos that show up in the search. 
 
 [[Week 2|09/29/2023]]
-## 09/25/2023
+## 09/29/2023
 1) Performed a clean single-user-install of Nix. Getting a new error now: 
 ![Single user install error](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/05e6f0d9-c5e4-4d29-bfb1-45ce786a9381)
 
