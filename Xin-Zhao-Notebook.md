@@ -27,10 +27,14 @@
 
 ---
 
+- [Formal Methods](#formal-methods)
 - [Specification](#specification)
 - [Verification](#verification)
+    - [Design by Contract (DbC)](#design-by-contract-dbc)
+        - [Failing Hard](#failing-hard)
     - [Model Checking](#model-checking)
     - [Theorem Proving](#theorem-proving)
+    - [Formal Methods for System Assurance](#formal-methods-for-system-assurance)
 - [Formal Methods Tools](#formal-methods-tools)
 
 ---
@@ -568,6 +572,25 @@ While Internet protocol structures offer secure data transmission, they may not 
 
 ---
 
+## **Formal Methods**
+
+**Why Do We Need It?**
+
+**Correctness is extremely important.** Notable incidents like the Therac-25 Radiation Overdosing in 1985-87, the 1994 Intel FDIV (floating point division unit) issue, and the Ariane 5 Crash in 1996 emphasize the criticality of this aspect.
+- **Goal**: Does the system exhibit the desired behavior? The primary objective is to ensure that the system adheres to the following criteria:
+    1. **Undesirable events never occur.**
+    2. **Desired outcomes are eventually achieved.**
+- **Analysis Techniques**:
+    - **Mathematical Verification**: This involves constructing a mathematical model of the system and rigorously proving that it demonstrates the desired characteristics. While this method is highly accurate, it lacks scalability and is prone to errors.
+    - **Peer Review**: This static technique relies on manual code inspection without software execution. However, it may struggle to identify subtle errors, especially those related to concurrency and algorithm defects, and it can be costly.
+    - **Testing**: Testing analyzes the system's behavior under specific test cases to infer important properties. It is user-friendly and effective in catching flaws but may fall short in detecting rare or obscure issues and can be time-consuming.
+        ```
+        Program testing can be a very effective way to show the presence of bugs, but it is hopelessly inadequate for showing their absence. --- Edsger W. Dijkstra
+        ```
+    - **Formal Verification**: This bridges the gap between mathematical verification and testing. It offers a level of precision equivalent to a mathematical proof but is not as straightforward to implement as testing.
+
+---
+
 ## **Specification**
 **Specification** is the process of precisely describing a system and its desired properties using a language with mathematically defined syntax and semantics. These properties can include functional behavior, timing behavior, performance characteristics, and internal structure. Formal specification is most successful for behavioral properties and is achieved through various methods that focus on sequential or concurrent systems. The main benefits of specification are gaining a deeper understanding of the system, uncovering design flaws, and providing a communication tool between stakeholders. Additionally, the formal specification itself can be analyzed and used to derive properties of the system.
 
@@ -578,9 +601,23 @@ While Internet protocol structures offer secure data transmission, they may not 
 
 ---
 
+### **Design by Contract (DbC)**
+**Design by Contract (DbC)** is a software design approach that uses formal contracts to specify expected behavior. These contracts include **preconditions**, **postconditions**, and **invariants**. DbC ensures clients meet preconditions, and if not, the server reports errors. It encourages **failing hard** for easier debugging. Contracts are documented and enhance code reuse. In practice, contract checks are often disabled in production for performance. DbC complements software testing by providing internal self-tests for early error detection.
+
+![design_by_contract1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/003da864-0050-47ed-a488-1fc678d6d7d7)
+
+---
+
+#### **Failing Hard**
+**Failing hard** is a concept in software development that means a program or component should immediately and clearly report an error or failure when it encounters a problem or a condition that violates its expectations (such as contract preconditions). Instead of trying to continue or gracefully handle an error, it crashes, throws an exception, or asserts the error, making the issue unmistakably visible. This approach is favored in Design by Contract (DbC) to simplify debugging and ensure that contract conditions are not violated.
+
+---
+
 ### **Model Checking**
 **Model checking** involves building a **finite model** of a system and checking if a desired property holds in that model. It performs an exhaustive state space search, ensuring termination due to the finite nature of the model. This method is widely used in hardware and protocol verification and is increasingly applied to software systems.
 
+- **Method**: Systematic verification of $P$ in all states.
+- **Tools**: Model checkers (e.g., ```Spin```, ```NuSMV```, ```Uppaal```, etc.).
 - **Pros**:
     - **Automation**: It is highly automated and rapid, often delivering results within minutes.
     - **Counterexamples**: It generates counterexamples when properties are violated, facilitating debugging and identifying design flaws.
@@ -590,11 +627,46 @@ While Internet protocol structures offer secure data transmission, they may not 
     - **State Explosion**: Dealing with extensive state spaces can be challenging, limiting its utility for complex systems.
     - **Resource-Intensive**: Despite optimizations such as binary decision diagrams and abstraction techniques, it can still demand significant computational resources for very large systems.
 
+![model_checking1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/39922824-2de2-4755-8b72-e509f24b4d25)
+
+In the context of model checking, it is essential to address three fundamental questions:
+- **Modeling**: How should we represent the system?
+- **Specification**: What is the required behavior of the system or program?
+- **Verification**: Why does the system exhibit a particular behavior or, conversely, why does it not?
+
+![model_checking2](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/9322e9ae-a2b5-4cc0-9bb5-60c04d324323)
+
+![model_checking3](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/ce461b91-cffc-44e1-a0fb-13413c0272df)
+
+![model_checking4](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/3ec8fb98-6da3-45fe-a4e8-2660d8b6aff2)
+
+![model_checking5](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/43241297-9357-4326-a992-e3256d518cf0)
+
+![model_checking6](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/515e1525-64d5-4966-8bb7-07dde2829e17)
+
+![model_checking7](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/414f183e-e302-4588-b3f7-49f581473e43)
+
+![model_checking8](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/263b6240-3816-42d5-807b-1b713f914357)
+
+![model_checking9](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/4e12ddcf-8622-4478-b3bd-35e6191d7ed6)
+
+![model_checking10](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/3366dedf-29a8-4be1-a955-8e9bcff19c52)
+
+![model_checking11](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/6be4aeb6-5426-4e81-b7ab-873cf6e7348a)
+
+![model_checking12](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/28dc795e-9786-4e6c-848b-908e9d2cfccf)
+
+![model_checking13](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/a1982247-d14d-43d8-bf66-12627cd0ea6f)
+
+![model_checking14](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/b0c31864-ec88-4fff-8c94-601c99f784bd)
+
 ---
 
 ### **Theorem Proving**
 **Theorem proving** treats both the system and its desired properties as mathematical formulas expressed in some formal logic. It relies on formal systems with axioms and inference rules to construct a proof that the properties hold. Theorem proving can handle **infinite state spaces** and requires interaction in interactive systems but provides insights into system correctness.
 
+- **Method**: Provide a formal proof that $P$ holds.
+- **Tools**: Theorem prover/proof assistant or proof checker (e.g., ```Coq```, ```Isabelle/HOL```, ```ACL2```, etc.).
 - **Pros**:
     - **Expressiveness**: Theorem proving can address intricate and expressive properties since it is grounded in formal logic and mathematical reasoning.
     - **General Applicability**: It is suitable for a broad spectrum of systems, encompassing both software and hardware.
@@ -604,6 +676,26 @@ While Internet protocol structures offer secure data transmission, they may not 
     - **Complexity**: Theorem proving can be a laborious and time-consuming process, especially for intricate systems and properties.
     - **Manual Involvement**: It often necessitates expert knowledge and manual guidance for the development of formal proofs, making it labor-intensive.
     - **Limited Automation**: Unlike model checking, theorem proving is not entirely automated and may not yield results as swiftly.
+
+![theorem_proving1](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/62b38354-42d6-4fa9-b3f9-e1b37626efd8)
+
+![theorem_proving2](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/8b521e84-5987-4730-a856-75c188ce66de)
+
+![theorem_proving3](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/21c4853a-8ca5-4d5b-a209-bc73b9790d2e)
+
+![theorem_proving4](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/6e868dc4-e5f3-4eca-9e55-f81314002b50)
+
+![theorem_proving5](https://github.com/cps-vip/cps-cosimulation-env/assets/30533752/1048fc70-fc3f-410c-a76c-49dbf855f1e2)
+
+---
+
+### **Formal Methods for System Assurance**
+Formal verification and validation techniques play a pivotal role in ensuring the correctness and reliability of both software and hardware systems. These techniques can be categorized in terms of their formality and hierarchy:
+- **Contract-Based Formal Methods** specify system behavior using contracts, which define preconditions and postconditions. These methods provide clear interfaces and expectations, though they are relatively less formal. They are typically used during the design and coding phases to ensure compliance with the established contracts.
+- **Model Checking** involves creating a mathematical model and exhaustively checking it against specified properties. This approach is especially suitable for systems with finite state spaces and is more formal than contract-based methods. It automates property verification, but it may encounter challenges related to state-space explosion.
+- **Theorem Proving** is the most formal technique, employing formal logic and mathematics for rigorous verification. This approach is particularly well-suited for complex and critical systems. It involves manual or interactive proofs, ensuring high precision but potentially being labor-intensive.
+
+Contract-based methods are typically employed during the design and coding phases to establish specifications. Model checking is applied to systems with manageable state spaces, primarily focusing on specific property checks. Theorem proving is reserved for critical systems or complex cases that demand the highest level of assurance. It is worth noting that these techniques are not mutually exclusive and can be used in combination, depending on the specific requirements and constraints of a given project.
 
 ---
 
@@ -618,7 +710,7 @@ While Internet protocol structures offer secure data transmission, they may not 
     - **Coq**: An interactive proof assistant that allows the development of formal mathematical proofs and certified software.
     - **Isabelle/HOL**: A generic proof assistant with a higher-order logic for formal proof development.
 - **Model Checkers**:
-    - **SPIN**: A model checker used for verifying correctness properties of concurrent and distributed systems.
+    - **Spin**: A model checker used for verifying correctness properties of concurrent and distributed systems.
     - **NuSMV**: A model checker for the verification of finite state systems.
 - **Static Analysis Tools**:
     - **PVS (Prototype Verification System)**: A theorem prover and specification language for formal verification.
