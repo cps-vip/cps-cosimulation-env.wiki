@@ -9,6 +9,7 @@
     - [Data Transfer in Co-simulation](#data-transfer-in-co-simulation)
 - [HELICS](#helics)
     - [HELICS Terminology](#helics-terminology)
+    - [Core Types](#core-types)
 - [GridLAB-D](#gridlab-d)
 
 ---
@@ -425,6 +426,18 @@ The **Hierarchical Engine for Large-scale Infrastructure Co-Simulation (HELICS)*
 - **Interface**: The interface is the structure that allows a federate to communicate with other federates. It comprises **Endpoints**, **Publications**, and **Inputs**.
 - **Core**: The core is the software embedded within a simulator that enables it to participate in a HELICS federation. In most cases, each federate corresponds to a single core, effectively making the two terms synonymous (**core ⇌ federate**). The most common configurations include (1) one core, one federate, one model; (2) one core, one federate, multiple models. Occasionally, a single executable may represent multiple federates, with all of them utilizing a single core (one core, multiple federates, multiple models). Cores are designed around specific message buses, and HELICS supports various bus types. The selection of the message bus is part of the configuration process necessary for forming the federation.
 - **Broker**: The broker is a specialized executable bundled with HELICS. It plays a crucial role in co-simulation by (1) maintaining synchronization within the federation and (2) facilitating message exchange. Each core (federate) must connect to a broker to be part of the federation. Brokers receive messages from connected federates and route them to their intended destinations. HELICS also supports a hierarchy of brokers, allowing federates associated with different brokers to communicate with each other, thus preserving the integrity of the federation. The highest-level broker in this hierarchy is called the **root broker**, which serves as the final message router.
+
+---
+
+### **Core Types**
+HELICS leverages a number of underlying communication technologies to achieve the coordination between the co-simulation components. Some of these technologies are designed to be general in nature (such as ZeroMQ) and others are designed for particular situations (such as MPI in HPC contexts).
+
+There are several different core/broker types available in HELICS, each providing advantages in particular circumstances depending on the architecture of the federation and the underlying computation and network environment on which it is executing. Generally speaking, the performance of the various cores is as follows (from best to worst):
+- **MPI**
+- **IPC**
+- **UDP**
+- **TCP**
+- **ZMQ**: The ZMQ is the default core type and provides effective and robust communication for federations spread across multiple compute nodes. It uses the ZMQ mechanisms. Internally, it makes use of the REQ/REP mechanics for priority communications (such as queries) and PUSH/PULL for non-priority communication messages.
 
 ---
 
