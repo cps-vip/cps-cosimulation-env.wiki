@@ -746,3 +746,4 @@ Contract-based methods are typically employed during the design and coding phase
 - [CS 7639: Cyber-Physical Design and Analysis Course Videos](https://omscs.gatech.edu/cs-7639-cyber-physical-design-and-analysis-course-videos)
 - [Reverse Engineering 3201: Symbolic Analysis](https://p.ost2.fyi/courses/course-v1:OpenSecurityTraining2+RE3201_symexec+2021_V1/about)
 - [Formal Methods: State of the Art and Future Directions](http://www.cs.cmu.edu/~wing/publications/ClarkeWing96.pdf)
+- [Learning TLA+](https://lamport.azurewebsites.net/tla/learning.html)
