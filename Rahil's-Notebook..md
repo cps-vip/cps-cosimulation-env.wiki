@@ -263,10 +263,20 @@ Description of the diagram above:
 
 _**Issue - I am still facing the exact same issue I was facing during Entry 3: GridLab-D is unable to run on M1 & M2 Macbooks. Whenever I try to run the simple_gridlabd_example on my macbook, I receive a segmentation fault. We have attempted to find the reason of this segmentation fault by using lldb to debug the original source code of GridLab-D. However, this has not worked.**_
 
+# Entry 7 - 10/26/2023
+Today is another Group Meeting with the Instructors. We have gone over the issue spoken about in Entry 6, however, even after checking stack overflow for other people who have faced this same issue, we have not been able to come up with a solution. 
 
+Hence, something that we have thought about is to use a common cloud server on Google Cloud to be able to run ROS, and GridLab-D together as a group. Hence, we created a GCP instance to do this. We git cloned the necessary repositories from the Class GitHub on the GCP instance, as well as installed ROS2 on the same. 
 
+# Entry 8 - 10/26/2023
+Towards the end of our group meeting in Entry 7, Will told us about a computer at his lab we can "ssh" to run ROS2 as well as GridLab-D. Today, in our subgroup meeting, we discussed the prospects of getting this account as well as what we can run on ROS2 once we get this access.
 
+We discussed the prospect about redividing our group to get more background research done. We divided our group into the following sub groups:
+1. Team for ROS' integration with HELICS. 
+2. Team for Gridlab-D's communication with HELICS. 
 
+We believed that if we specialise in these specific tasks, we can achieve more progress in the direction of getting a virtual bot running on the server. 
 
+Moreover, we discussed the prospect of requesting the instructors for a repository for our group on the class discord. 
 
 
