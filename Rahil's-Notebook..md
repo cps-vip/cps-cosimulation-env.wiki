@@ -261,6 +261,10 @@ Description of the diagram above:
 • The structure of recorder objects can be altered to make them explicit or implicit children of meters.
 • Parameters and units in the model can be changed without affecting the simulation results.
 
+**Issue - I am still facing the exact same issue I was facing during Entry 3: GridLab-D is unable to run on M1 & M2 Macbooks. Whenever I try to run the simple_gridlabd_example on my macbook, I receive a segmentation fault. We have attempted to find the reason of this segmentation fault by using lldb to debug the original source code of GridLab-D. However, this has not worked. **
+
+
+
 
 
 
