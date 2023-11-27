@@ -145,6 +145,34 @@ I attended office hours today to help debug the following problem I was facing:
 We structured the paper and assigned different roles to different members of our team. 
 We tried to use lldb in order resolve the bug faced on 10/09/2023. 
 
+# Entry 6 - 10/19/2023
+Today essentially went into delegating parts of the paper to the team members. After delegation, we came up with the following sections:
+
+1. Executive Summary - Isabella
+
+2. Introduction - Rahil
+
+3. Background Research:
+- Case Studies - Hussein
+- HELICS rundown - Raj
+- Working of the line inspection robot - Suraj
+
+4. Research Sections - 
+- ROS & HELICS simulation integration with Gazebo - Safiy
+- Sensing Team -
+   - Sensors on the robot and interaction - Suraj
+   - Pros of using renewable energy on the robot - Raj
+   - Testing the model on lines with different voltages and simulating damage on the       
+     robot - Rahil
+- Future Solutions to challenges in our MVP and physical environment - Hussein
+
+5. Conclusion - 
+- Roadmap - Rahil
+
+6. References - 
+- Everyone includes 2 citations down here. Make sure that one citation is an academic article. 
+
+
 
 
 
