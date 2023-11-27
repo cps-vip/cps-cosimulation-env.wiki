@@ -145,7 +145,7 @@ I attended office hours today to help debug the following problem I was facing:
 We structured the paper and assigned different roles to different members of our team. 
 We tried to use lldb in order resolve the bug faced on 10/09/2023. 
 
-# Entry 6 - 10/19/2023
+# Entry 5 - 10/19/2023
 Today essentially went into delegating parts of the paper to the team members. After delegation, we came up with the following sections:
 
 1. Executive Summary - Isabella
