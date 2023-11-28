@@ -85,3 +85,6 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 ```
 - ttys001 for slave and ttys002 for master
 - Then run slave and then master
+
+**11/04 - 11/11**
+- I used pyModbus to make a connection with TCP
