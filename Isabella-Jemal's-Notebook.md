@@ -75,3 +75,8 @@ Mapped out a tentative timeline(project roadmap) for the rest of the semester wi
 
 Presented IPR 1 for the ROS/HELICS Team to the class: https://docs.google.com/presentation/d/1RdfrMkKp7M0g7XYb9GShKNSdWlxCu090HM3dekeRYrk/edit?usp=sharing
 
+## Week 8 (10/8 - 10/12)
+Worked on compiling all the information needed for the paper due the following week. Established what research we already had and delegated specific subsections of the paper to different members of the team. It was my first time using Latex writing a paper in IEEE format so I learned how to use Latex code to format the bibliography. 
+<img width="1440" alt="Screenshot 2023-12-02 at 5 19 13 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/c112108c-12e0-409e-8f08-b0e81884213f">
+
+
