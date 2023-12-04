@@ -90,6 +90,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 [[Week 9|11/17/2023]]
 ## 11/17/2023
+**team switch to ROS2, and why
 
 [[Week 10|11/24/2023]]
 ## 11/24/2023
