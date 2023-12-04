@@ -72,7 +72,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) TO DO:  
 
-- [ ] look at code progress on robot created by team members working on ROS.  
+- [X] look at code progress on robot created by team members working on ROS.  
 - [X] Find a way to log into VM (Google Cloud). 
 
 [[Week 8|11/10/2023]]
@@ -84,4 +84,26 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 3) First attempt at writing a python script that acts as a subscriber federate in the HELICS framework. Obviously didn't work out but it has definitely helped my understanding of the publisher-subscriber mechanism. I will take a look at YouTube links and documentation linked in earlier notebook entries to see how well I can improve to make it work. 
 
-- [ ] upload HELICS error screenshot 
+- [X] upload HELICS error screenshot
+![helics error](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/42a86672-5bf1-4cad-8a82-388beaebbca3)
+
+
+[[Week 9|11/17/2023]]
+## 11/17/2023
+
+[[Week 10|11/24/2023]]
+## 11/24/2023
+**Thanksgiving break week 
+
+[[Week 11|12/01/2023]]
+## 12/01/2023
+
+1) The team got together on Tuesday to discuss how we should best work on the final presentation. Slides were assigned to everyone from the subteam. My slide was to work on "The Big Idea - MVP". MVP means Minimum Viable Product which by definition, and in our case, is a version of our robot with very basic features to enable us to test interactions with substation equipment in a simulated environment. The function of our robot is very simple; it moves in a straight line and we may consider adding a robotic arm for interaction. Furthermore, I was also supposed to talk about the integration of ROS and HELICS (which as you can see from previous weeks' notebook entries) and how we tried to achieve it, why it was necessary. I am still to work on these slides and will update the notebook as I make progress. 
+
+2) ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/29fe7f7c-5a3f-4a67-acd4-66a04e8b3be9)
+
+
+
+
+[[Week 12|12/08/2023]]
+## 12/08/2023
