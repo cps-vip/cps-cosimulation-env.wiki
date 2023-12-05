@@ -388,6 +388,57 @@ Made the voltage regulation scenario more specific and refined:
 8. **End State**: The simulation concludes, and the voltage returns to the standard level. Substation equipment continues to monitor and control voltage.
     - `Time: 04:00`
 
+**11/13 - 11/19**
+- Explored the **Design by Contract** tutorial, attempting to incorporate [PyContracts](https://pypi.org/project/PyContracts/) and [icontract](https://pypi.org/project/icontract/) into the built circuit breaker.
+
+**11/20 - 11/26**
+- Watched several videos on TLA+ and drafted a simple code example for an on/off switch:
+
+```tla
+-------------- MODULE DeviceModel --------------
+
+EXTENDS Integers, Sequences, TLC
+
+CONSTANTS MaxValue
+
+VARIABLE state
+
+Init ==
+    /\ state \in {0, 1}  \* Assuming a binary state: 0 for off, 1 for on
+
+On ==
+    /\ state = 0
+    /\ state' = 1
+
+Off ==
+    /\ state = 1
+    /\ state' = 0
+
+Toggle ==
+    \/ On
+    \/ Off
+
+Next ==
+    \/ Toggle
+
+Spec == Init /\ [][Next]_<<state>>
+
+=============================================
+
+```
+
+    - **state**: Represents the state of the device (e.g., on or off).
+    - **Init**: Describes the initial state of the system. In this case, the device can be initially in either the on or off state.
+    - **On, Off, and Toggle**: Operations that can be performed on the device. ```On``` transitions the device from off to on, ```Off``` transitions it from on to off, and ```Toggle``` represents either turning it on or off based on its current state.
+    - **Next**: Describes the possible next states of the system, specifying the allowed transitions.
+    - **Spec**: The overall specification, stating that the system should satisfy the initial conditions and should always be in a next state according to the specified transitions.
+
+**11/27 - 12/3**
+- Completed the finalization of our code repository and prepared for our [final presentation](https://shorturl.at/bjstA).
+
+**12/4 - 12/8**
+- Structured the [research paper](https://www.overleaf.com/read/fpzkkgjcjdcp#b3fd1c) in Overleaf and assigned tasks.
+
 ---
 
 ## **Co-simulation**
