@@ -427,11 +427,11 @@ Spec == Init /\ [][Next]_<<state>>
 
 ```
 
-    - **state**: Represents the state of the device (e.g., on or off).
-    - **Init**: Describes the initial state of the system. In this case, the device can be initially in either the on or off state.
-    - **On, Off, and Toggle**: Operations that can be performed on the device. ```On``` transitions the device from off to on, ```Off``` transitions it from on to off, and ```Toggle``` represents either turning it on or off based on its current state.
-    - **Next**: Describes the possible next states of the system, specifying the allowed transitions.
-    - **Spec**: The overall specification, stating that the system should satisfy the initial conditions and should always be in a next state according to the specified transitions.
+- **state**: Represents the state of the device (e.g., on or off).
+- **Init**: Describes the initial state of the system. In this case, the device can be initially in either the on or off state.
+- **On, Off, and Toggle**: Operations that can be performed on the device. ```On``` transitions the device from off to on, ```Off``` transitions it from on to off, and ```Toggle``` represents either turning it on or off based on its current state.
+- **Next**: Describes the possible next states of the system, specifying the allowed transitions.
+- **Spec**: The overall specification, stating that the system should satisfy the initial conditions and should always be in a next state according to the specified transitions.
 
 **11/27 - 12/3**
 - Completed the finalization of our code repository and prepared for our [final presentation](https://shorturl.at/bjstA).
