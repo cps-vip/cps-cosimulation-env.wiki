@@ -108,3 +108,8 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 [[Week 12|12/08/2023]]
 ## 12/08/2023
+
+**last week of school 
+final paper 
+final notebooks 
+final code 
