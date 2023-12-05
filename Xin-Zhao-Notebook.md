@@ -392,7 +392,7 @@ Made the voltage regulation scenario more specific and refined:
 - Explored the **Design by Contract** tutorial, attempting to incorporate [PyContracts](https://pypi.org/project/PyContracts/) and [icontract](https://pypi.org/project/icontract/) into the built circuit breaker.
 
 **11/20 - 11/26**
-- Watched several videos on TLA+ and drafted a simple code example for an on/off switch:
+- Watched several videos on [TLA+](https://lamport.azurewebsites.net/tla/learning.html) and drafted a simple code example for an on/off switch:
 
 ```tla
 -------------- MODULE DeviceModel --------------
