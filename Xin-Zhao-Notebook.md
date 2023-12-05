@@ -4,6 +4,7 @@
 
 ---
 
+**Co-simulation**
 - [Co-simulation](#co-simulation)
     - [Synchronization in Co-simulation](#synchronization-in-co-simulation)
     - [Data Transfer in Co-simulation](#data-transfer-in-co-simulation)
@@ -14,6 +15,7 @@
 
 ---
 
+**Substation**
 - [Power System](#power-system)
 - [Smart Grid](#smart-grid)
 - [Substation](#substation)
@@ -27,6 +29,7 @@
 
 ---
 
+**Formal Verification**
 - [Formal Methods](#formal-methods)
 - [Specification](#specification)
 - [Verification](#verification)
