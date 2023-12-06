@@ -12,3 +12,10 @@ Also discovered the mac m2 issue is on HELICS/gridlabd's end (probably), and to 
 Began work on the midterm presentation, including compiling research, etc. Will compile the research I did last week into a slide-based format.
 
 Also decided on a common structure for the device simulations. Will probably work out the exact ADT next week through draw.io in a subteam meeting, and begin the implementation after deciding exactly what interfaces/abstract classes will be needed.
+
+### 10/02-10/09
+
+We worked on the midterm presentation, and split up what we needed to do according to what people worked on.
+I started looking in to how I could implement some of my research (ie pytorch libraries, etc), and looked at documentation on that
+
+### 10/10-10/17
