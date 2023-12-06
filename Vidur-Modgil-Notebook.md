@@ -19,3 +19,21 @@ We worked on the midterm presentation, and split up what we needed to do accordi
 I started looking in to how I could implement some of my research (ie pytorch libraries, etc), and looked at documentation on that
 
 ### 10/10-10/17
+* We started working on the midterm paper, because it was past finals week
+* I worked on the powerflow section
+* I continued doing my own research on how I could utilize Graph Convolution Networks to simulate the voltage differences
+* I needed to hold off on this research for a little bit because of more pressing matters on the team end
+
+### 10/23-11/1
+* Xin spit us up into subteams in the group, which meant I would focus more on the entire group's goals as opposed to my separate part.
+* I got assigned to Co-simulation and voltage regulation. Because the alternative methods for powerflow was going to slowly, I decided to look further into gridlab-d with the rest of my team
+
+### 11/8-11/15
+* Our group started planning out what we needed to do for the simulation
+* Agreed to meet over thanksgiving break to work on our tasks
+* This was also a big exam week, so I didn't do much besides that
+
+### Thanksgiving break meeting
+* Amani and I met over Thanksgiving break. We took a look over the gridlab-d files, and worked on writing config files for the devices.
+* We also went over what python files we needed to edit (the integrations and stuff)
+
