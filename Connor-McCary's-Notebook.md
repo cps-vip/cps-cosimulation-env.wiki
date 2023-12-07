@@ -73,3 +73,64 @@ Data Exchange:
 * We will exchange data from GLD with simultaneously running Python scripts, such as voltage and current measurements, control signals, and other relevant information
 * The Python scripts will use this information to update the states of the internal components of the substation and the behavior of the system.
 
+### Week of 10/9
+Following the completion of IPR1, this week's meeting primarily centered around charting the future course for our project. Considering the valuable feedback received during the IPR1 presentation, our discussions delved into refining the project direction, addressing technical challenges, and strategizing our approach for the upcoming midterm paper draft, especially with the extended deadline to October 19th, post the Fall break. <br><br>
+
+Given the extended deadline to October 19th due to Fall break, our team focused on refining and drafting the midterm paper. We allocated specific sections to individual team members for detailed write-ups, emphasizing clarity and coherence in presenting our project's progress and future milestones.  <br><br>
+
+My responsibilities for the paper include:
+* Provide an introduction to your research topic, its significance, and the objectives of your study. Mention the research questions or hypotheses you aim to address.
+* Description of OOP-Powered Simulation Model Repository 
+
+### Week of 10/16
+This week I worked on the final touches for our midterm paper before the looming deadline. I dedicated considerable time refining my assigned section, aiming for accuracy and depth in its content. I read the following articles for reference.
+
+Spiceworks Article on OOP: <br>
+[[https://www.spiceworks.com/tech/devops/articles/object-oriented-programming/#:~:text=Object%2Doriented%20programming%20(OOP)%20is%20defined%20as%20a%20programming,the%20usual%20logic%2Dbased%20system.]]
+Kyle Shevlin's Article on Simulation Pattern: <br>
+[[https://kyleshevlin.com/simulation-pattern]]
+
+### Week of 10/23
+This week, our focus within the Device Modeling Subteam was to outline the project roadmap leading up to IPR2. Our aim is to adhere strictly to a fail-hard, contract-based approach for device modeling. This approach prioritizes immediate error reporting when encountered, aligning with the principles of Design by Contract (DbC). This strategy simplifies debugging processes and upholds the integrity of contract conditions. <br><br>
+
+Project Outline:<br><br>
+
+Task 1: Co-Simulation Environment Setup (Completed)<br>
+Successfully set up the co-simulation environment and executed the simple_gridlabd_example, marking a completed task.<br><br>
+
+Task 2: Circuit Breaker<br>
+Objective: Develop a model for the circuit breaker capable of opening and closing to safeguard the grid against faults.
+Ensure the model effectively responds to signals from protection relays.<br><br>
+
+Task 3: Transformer<br>
+Objective: Create a model that accurately mirrors the behavior of a transformer in response to changing tap settings.
+Implementation of the ability to adjust tap settings based on commands from the bay controller.<br><br>
+
+Task 4: Bay Controller<br>
+Objective: Integrate the bay controller with models for circuit breakers and transformers.<br><br>
+
+Task 5: Protection Relay<br>
+Objective: Develop a model for protection relays to detect and respond to faults within the grid.<br><br>
+
+Task 6: Voltage Monitoring and Reporting<br>
+Objective: Implement voltage monitoring functionality for devices such as transformers and circuit breakers.
+Creation of a reporting mechanism to transmit voltage data to the bay controller.<br><br>
+Task 7: Integration Testing<br>
+Objective: Collaborate with the Co-simulation Subteam to validate device models within the co-simulation environment.
+Verification that the models respond appropriately to voltage variations.
+
+### Week of 10/30
+This week, I accomplished Task 3 within the Device Modeling Subteam, which involved crafting a model for the transformer. The primary focus was on accurately reflecting its behavior in response to changing tap settings. Additionally, I worked on laying the groundwork for future functionality, aiming to enable adjustments to tap settings based on commands originating from the bay controller.<br><br>
+
+# November
+### Week of 11/6
+
+### Week of 11/13
+
+### Week of 11/20
+
+### Week of 11/27
+
+# December
+### Week of 12/4
+
