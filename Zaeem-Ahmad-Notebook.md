@@ -61,3 +61,65 @@ I focused on co-simulation using HELICS:
 
 In our meeting this week, we began working on our IPR 1 Presentation for the Device Modeling Team. We divided the presentation slides among the team members, and my specific responsibilities included creating the Project Roadmap and Team Responsibilities slide.
 
+## Week of 10/2
+
+Successfully finished setting up the nix develop environments along with building HELICS and Gridlab-D
+ 
+## Week of 10/9
+
+Started working on the paper draft 
+
+I worked on 3.2 Integration of HELICS and GridLAB-D, 5.2 (Require input from the Co-simulation subteam regarding ideas and approaches for the framework and integration). 
+
+****Integration of HELICS and GridLAB-D****
+**HELICS Features:**
+* Support for large-scale co-simulation.
+* Synchronizes different time scales.
+* Components: Broker, Core, Federates, Executables.
+
+**GridLAB-D Features:**
+* Detailed representation of power distribution networks.
+* Focuses on distributed energy resources like renewables, storage systems, demand response devices.
+
+**Benefits**:
+* Accurate analysis and control of substation operations.
+* Comprehensive understanding of grid infrastructure interactions.
+* Enhances planning, operation, and management of modern power systems.
+
+
+## Week of 10/16
+
+Finished working on the paper
+
+****HELICS and GridLAB-D Co-Simulation: Challenges and Collaboration****
+
+**Key Focus Areas:**
+* Time scale synchronization.
+* Efficient data exchange.
+* Smooth interaction between HELICS and GridLAB-D.
+
+**Technical Aspects:**
+* Managing communication interfaces.
+* Synchronization mechanisms.
+* Enhancements for robust, scalable, and versatile substation modeling.
+
+**GridLAB-D and OOP:**
+* Precise smart grid modeling.
+* Integration into HELICS as federates using MODBUS protocols.
+
+**Challenges:**
+* Synchronizing federates.
+* Accurate modeling of substation parameters.
+* Defining subscriptions and publications within the co-simulation environment.
+
+## 11/1 - 11/30
+
+Agreed to meet before thanksgiving break to satrt planning out what we needed to do for the simulation. 
+Missed the meeting because i had to leave early for the thanksgiving break but got updates through discords 
+
+started working on some of the process level python files like the relay_house, UI for powerflow, and the helics-config file.
+
+## 12/1 - 12/15
+
+Focused on preparing the final presentation and completing the final research paper for the project.
+
