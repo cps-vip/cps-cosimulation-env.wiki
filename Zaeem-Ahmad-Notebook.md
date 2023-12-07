@@ -117,7 +117,7 @@ Finished working on the paper
 Agreed to meet before thanksgiving break to satrt planning out what we needed to do for the simulation. 
 Missed the meeting because i had to leave early for the thanksgiving break but got updates through discords 
 
-started working on some of the process level python files like the relay_house, UI for powerflow, and the helics-config file.
+We started working on some of the process level python files like the relay_house, UI for powerflow, and the helics-config file.
 
 ## 12/1 - 12/15
 
