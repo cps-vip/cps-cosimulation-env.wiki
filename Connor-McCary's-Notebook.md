@@ -87,6 +87,7 @@ This week I worked on the final touches for our midterm paper before the looming
 
 Spiceworks Article on OOP: <br>
 [[https://www.spiceworks.com/tech/devops/articles/object-oriented-programming/#:~:text=Object%2Doriented%20programming%20(OOP)%20is%20defined%20as%20a%20programming,the%20usual%20logic%2Dbased%20system.]]
+
 Kyle Shevlin's Article on Simulation Pattern: <br>
 [[https://kyleshevlin.com/simulation-pattern]]
 
