@@ -44,4 +44,64 @@ https://ieeexplore.ieee.org/document/7956250
 3. I watched ~2hours of this video on the basics on c++
 https://www.youtube.com/watch?v=vLnPwxZdW4Y
 
+[[Week 4|10/08/2023]]
 
+## 10/12/2023
+1. Worked on trying to find a common VM for the group to use and run ROS. We did not find a solution to this.
+2. Started our research paper
+https://www.overleaf.com/7763997931rbvkzgfmhsng
+
+## 10/14/2023
+1. Worked in class with our groups on our paper. We divided the group into their sections and what they would do in this research paper.
+https://cdn.discordapp.com/attachments/1143368942639923312/1163958839268348004/Screenshot_2023-10-17_at_5.56.48_PM.png?ex=658211a4&is=656f9ca4&hm=269b7b215a28bffc2ea130763c75863b3ae91f0e07683d127f364890470ee32c&
+
+[[Week 4|10/15/2023]]
+
+## 10/17/2023
+1. Met with the group to go over what each of us had in our research.
+2. Discussed our research with the group and organized the paper a little more
+https://docs.google.com/document/d/1_DBxcm6JhbefdVB7IRJYpBOHHIM0yq7N5bVzO3MCvfw/edit]
+
+## 10/19/2023
+1. I was having problems with quoting in overleaf, but got it fixed by talking to instructors
+<img width="540" alt="Screenshot 2023-12-08 at 5 19 26 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/7f101aef-e71b-4af2-af9e-9751013f7d68">
+. 
+2. Stayed in class and went over bugs in gridlab-d code and tried to run simplegridlab-d example, but still did not work. 
+3. Went through trouble trying to start google cloud while trying to set up a common VM, but did not have enough credits to keep it running.
+
+[[Week 4|10/22/2023]]
+
+## 10/24/2023
+1. Tried troubleshooting the VNCviewer, but did not work so we ran the SSH shell to use the VM. We were not able to see the GUI due to the issues with VNC.
+
+## 10/26/2023
+1. Did extensive research into ROS2 and how we can use it in our project.
+https://docs.google.com/document/d/106pOJ1IFnxWNJI_liCkaqqxCKaMXEOXBlofaf0nZfaA/edit
+
+[[Week 5|10/29/2023]]
+
+## 10/31/2023
+1. I used this day to do some ROS tutorials on youtube to get some hands-on research. 
+https://www.youtube.com/watch?v=Gg25GfA456o
+
+## 11/02/2023
+1. Divided our group again to do more research into different software packages.
+HELICS - Safiy
+GridLab-D - Rahil, and Raj.
+ROS - Suraj and Isabella
+Installing VnC on the server - Hussein
+
+[[Week 6|11/5/2023]]
+
+## 11/7/2023
+1. We reviewed the rubric for our presentation and tried to gather some new information for next presentation
+Presentation - "12/15 (Target Audience Calibration 3/5, Concept Clarity 4/5, Project Roadmap 5/5)
+ 
+The presentation is much improved from the kickoff. Good Job!
+ 
+The presentations biggest weakness was the intro/opening. The presentation became to technically focused too quickly, and skipped over important background like the overall objectives and how the revised plan meets those objectives. That being said, the students were clearly excited about their new concept so we were happy to see that. The concept clarity was much improved, as was the technical feasibility. The concept clarity should improve with additional class time background research. The team should now focus on micro technical demos to validate the approach and revising the intro before next presentation.
+The team should seek to make more specific the tangible goals and milestones, with particular emphasis on integration of those tasks. This is particularly true for the ROS/HELICS interface team. A Gantt chart may help with this and/or consider further revising the listed objectives to find and state dependnecies in tasks."
+
+## 11/9/2023
+1. Went through documentation on ROS2 and Humble linked below. Decided to follow with Humble and not Rolling. 
+https://github.com/ROBOTIS-GIT/turtlebot3/releases/tag/2.1.5
