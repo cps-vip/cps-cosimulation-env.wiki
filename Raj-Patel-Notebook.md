@@ -1,4 +1,7 @@
 [[Week 1|09/22/2023]]
+# AUGUST 
+##### The main team was split into 2 subteams: ROS-HELICS and Device Modelling. 
+# SEPTEMBER
 
 ## 09/22/2023
 1) Finally set up my notebook, couldn't edit the page at first but I realized I was logged in to a different Github account. Adding dates as headers to organize entries by week. This website helped: https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages
@@ -25,6 +28,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) As per instructor feedback, brachiating robots are very complex and would require a lot of resources. Switched attention to other types of inspection robots, and reading articles on UAVs and UGVs to see if we can find a more suitable robot. A good source: https://ieeexplore.ieee.org/document/7956250.
 
+# OCTOBER
 [[Week 3|10/06/2023]]
 ## 10/02/2023
 1) Started a C++ course on w3schools.com, still brushing up on Python skills as well. Link for C++ tutorials on w3schools: https://www.w3schools.com/cpp/
@@ -61,6 +65,7 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) The team is now focusing on research on key areas such as ROS/HELICS, GridLAB-D, and installing a VM. The team has been further subdivided so that members of the team are parallelizing the research progress, with different sub-teams "specializing" in different key areas. 
 
+# NOVEMBER
 [[Week 7|11/03/2023]]
 ## 11/03/2023
 
@@ -114,6 +119,7 @@ I also found out that some standard and important ROS1 packages have not yet bee
 ## 11/24/2023
 **Thanksgiving break week 
 
+# DECEMBER
 [[Week 11|12/01/2023]]
 ## 12/01/2023
 
