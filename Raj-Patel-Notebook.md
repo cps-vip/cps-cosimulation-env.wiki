@@ -148,6 +148,6 @@ The diagram above shows how we aim to implement the integration of all the diffe
 ## 12/08/2023
 
 **last week of school 
-final paper 
-final notebooks 
-final code 
+final paper
+final notebooks
+final code
