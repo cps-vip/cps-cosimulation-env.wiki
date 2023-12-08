@@ -159,13 +159,14 @@ Also, I spent time making slides for our final presentation. One slide, "Device 
 ### Week of 12/4
 I focused on my contributions to the final research paper this week, specifically working on two sections:
 
-**Introduction **
+Introduction<br>
 I edited the introduction section for our research paper. This part aims to provide an overview of our research topic, emphasizing its significance and outlining the study's objectives. In this section, I've highlighted the research questions or hypotheses we aim to address throughout the paper.
 
-**Section 5.2: Enhanced Device-Communication Integration **
+Section 5.2: Enhanced Device-Communication Integration<br>
 This section delves into the enhanced integration of device communication protocols using PyModbus, DNP-3, and IEC 61850. It emphasizes how these protocols contribute to improved communication and coordination among devices within our system.
 
 References:
+
 [[https://pymodbus.readthedocs.io/en/latest/source/readme.html]]<br>
 [[https://www.dnp.org/About/Overview-of-DNP3-Protocol]]<br>
 [[https://www.tandfonline.com/doi/abs/10.1080/02564602.2018.1476191]]
