@@ -87,4 +87,11 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 - Then run slave and then master
 
 **11/04 - 11/11**
-- I used pyModbus to make a connection with TCP
+- I made aa copy of the simple_gridlabd_example and I named it gridlab_testing_enviroment and I started working there.
+- I used pyModbus to make a connection with TCP.
+- I used port 502 and I made a simple master and slave and started send some data.
+
+**11/12 - 11/25**
+- I made a python file called receiver outside of the helics simulation
+- Inside transmission_simulator.py Ι added some lines that will send the voltage on the receiver when running the simulation.
+- To work firstly I had to run 
