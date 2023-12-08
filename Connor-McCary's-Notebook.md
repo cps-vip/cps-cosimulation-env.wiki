@@ -122,6 +122,8 @@ Verification that the models respond appropriately to voltage variations.
 ### Week of 10/30
 This week, I accomplished Task 3 within the Device Modeling Subteam, which involved crafting a model for the transformer. The primary focus was on accurately reflecting its behavior in response to changing tap settings. Additionally, I worked on laying the groundwork for future functionality, aiming to enable adjustments to tap settings based on commands originating from the bay controller.<br><br>
 
+Link to commit: [[https://github.com/cps-vip/cps-cosimulation-env/commit/0eeca77f5839f7f71315d1cc7a5138969dcf643c]]
+
 # November
 ### Week of 11/6
 
