@@ -1,6 +1,6 @@
 [[Week 1|09/22/2023]]
 # AUGUST 
-##### The main team was split into 2 subteams: ROS-HELICS and Device Modelling. 
+The main team was split into 2 subteams: ROS-HELICS and Device Modelling. 
 # SEPTEMBER
 
 ## 09/22/2023
