@@ -145,7 +145,15 @@ Considering employing Test Driven Development for the modular components. Tests 
 Week of Thanksgiving.
 
 ### Week of 11/27
+This week, I created a demo for the transformer model. It shows how adjusting the tap position affects the secondary voltage using the turn ratio. This demo helps illustrate how the transformer works and how changing taps impacts voltage regulation.
 
+Link to commit: [[https://github.com/cps-vip/cps-cosimulation-env/commit/deb0fdbd1b14d3832c0df18445ae324f67a736a2]]
+
+Also, I spent time making slides for our final presentation. One slide, "Device Modeling Milestones: IPR1 to Present," shows all the devices we've built so far. Another slide, "Key Takeaways & Future Plans - Device Modeling," summarizes what we've learned and outlines our future plans. 
+<img width="1005" alt="Screenshot 2023-12-07 at 8 36 29 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/92651687/ddfcbdd0-be90-4a94-a30c-eafd306d441d">
+<img width="1001" alt="Screenshot 2023-12-07 at 8 36 42 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/92651687/4a680c14-8d27-4c2d-ae81-9f21a28d6926">
+<img width="999" alt="Screenshot 2023-12-07 at 8 36 56 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/92651687/61778847-c3da-4f20-b11d-53232ba03633">
+<img width="1000" alt="Screenshot 2023-12-07 at 8 37 05 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/92651687/4626e211-d927-457f-b437-623350cd01c9">
 
 # December
 ### Week of 12/4
