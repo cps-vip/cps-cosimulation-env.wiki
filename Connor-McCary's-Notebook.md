@@ -134,10 +134,18 @@ One of the key topics we discussed in detail during the meeting was the formulat
 Researched Incoporating _Design By Contract_: [[https://python.plainenglish.io/design-by-contract-in-python-44db6e899db2]]
 
 ### Week of 11/13
+This week, following the implementation of the transformer model, my focus shifted towards researching on unit testing methodologies and creating simple demos.
+
+Reference: [[https://www.dataquest.io/blog/unit-tests-python/]]
+
+Considering employing Test Driven Development for the modular components. Tests closely resemble required behaviors of components.
+[[https://www.browserstack.com/guide/what-is-test-driven-development#:~:text=Test%2Ddriven%20development%20(TDD)%20is%20a%20software%20development%20practice,and%20then%20refactoring%20the%20code.]]
 
 ### Week of 11/20
+Week of Thanksgiving.
 
 ### Week of 11/27
+
 
 # December
 ### Week of 12/4
