@@ -126,6 +126,9 @@ Link to commit: [[https://github.com/cps-vip/cps-cosimulation-env/commit/0eeca77
 
 # November
 ### Week of 11/6
+This week, I continued my work within the Device Modeling Subteam, focusing on modeling substation components. In our team meeting, we created of a research document to compile findings and results for the final draft of our research paper.
+
+One of the key topics we discussed in detail during the meeting was the formulation of a modeling scenario. The scenario description focuses on evaluating the performance of a substation concerning voltage regulation, particularly during nighttime when the electrical power system encounters challenges due to voltage fluctuations. The simulation aims to assess the substation's capability to maintain voltage within acceptable limits, especially during peak periods or unexpected load variations.
 
 ### Week of 11/13
 
