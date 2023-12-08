@@ -98,4 +98,4 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 - However I only managed to send small data, in order to send floating numbers I sould consider using encoding.
 - I also enabled wireshark for package analysis. 
 -found tcp handshake and modbus protocol.
-- I pushed my project under the branch ph/modbus
+- I pushed my project under the branch **ph/modbus**
