@@ -75,18 +75,35 @@ Mapped out a tentative timeline(project roadmap) for the rest of the semester wi
 
 Presented IPR 1 for the ROS/HELICS Team to the class: https://docs.google.com/presentation/d/1RdfrMkKp7M0g7XYb9GShKNSdWlxCu090HM3dekeRYrk/edit?usp=sharing
 
-## Week 8 (10/8 - 10/12)
+## Week 8 (10/6 - 10/12)
 Worked on compiling all the information needed for the paper due the following week. Established what research we already had and delegated specific subsections of the paper to different members of the team. It was my first time using Latex writing a paper in IEEE format so I learned how to use Latex code to format the bibliography. 
+
 <img width="1440" alt="Screenshot 2023-12-02 at 5 19 13 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/c112108c-12e0-409e-8f08-b0e81884213f">
 
-## Week 9 (10/15- 10/19)
+## Week 9 (10/13- 10/19)
 Delegated subsections of the paper to different teams to efficiently complete the paper and streamline the information.
+
 <img width="361" alt="Screenshot 2023-12-08 at 4 43 38 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/7103ff8d-71fe-4a17-81cd-9b2d6c2e80a8">
 
-## Week 10 (10/22 - 10/26)
+## Week 10 (10/20 - 10/26)
 Tried to ssh key into the VnC Server for VM support for our sim. The ssh key was not working and discussed alternatives to try during next meeting such as sudo chmod into the server instead. 
+
 <img width="876" alt="Screenshot 2023-12-08 at 5 26 53 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/d2c2603d-e37b-4281-9566-839e44390ef1">
 
+## Week 11 (10/27 - 11/2)
+Tried to install VNC server on Google Cloud using credits. Also attempted to run a turtlebot 3 sum using ROS 2. Was running into issues using Google Cloud as we had a limited amount of credits, and there were too many people on the server at once, so it was very slow. 
+
+Researching how to run VNC on Google Cloud:
+https://stackoverflow.com/questions/31104226/installing-vncserver-on-google-cloud-computing-vm-ubuntu
+
+Turtlebot3 sim:
+https://github.com/ROBOTIS-GIT/turtlebot3
+
+## Week 12 (11/3 - 11/10) 
+We decided to reorganize our subteam into different research teams to be more effective in our research. Individual group members were assigned different topics to research information on and present to the other team memeber next group meeting.
+
+<img width="736" alt="Screenshot 2023-12-08 at 5 45 27 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/427e7025-9637-4f0b-966b-8a54c0073464">
 
 
-## Week 11 (10/29 - 11/2)
+ROS Research Notes: 
+https://docs.google.com/document/d/106pOJ1IFnxWNJI_liCkaqqxCKaMXEOXBlofaf0nZfaA/edit
