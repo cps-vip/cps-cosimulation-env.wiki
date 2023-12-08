@@ -72,8 +72,8 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 4) TO DO:  
 
-- [X] look at code progress on robot created by team members working on ROS.  
-- [X] Find a way to log into VM (Google Cloud). 
+- [X] look at code progress on robot created by team members working on ROS. :tada:
+- [X] Find a way to log into VM (Google Cloud). :tada:
 
 [[Week 8|11/10/2023]]
 ## 11/10/2023
@@ -90,7 +90,25 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 
 [[Week 9|11/17/2023]]
 ## 11/17/2023
-**team switch to ROS2, and why
+>[!IMPORTANT]
+> At the time of this notebook entry, the team made use of ROS2 Humble.
+
+After discussing with members of the subteam and instructors, the team has decided to go ahead and make the switch from ROS1 to ROS2. I initially worked on the integration of ROS and HELICS using the ROS Noetic distribution which is the latest version of ROS. It helped that ROS Noetic was specifically built and tested for compatibility with Ubuntu 20.04 LTS which is what I was using to make progress on the integration of ROS and HELICs. The reasons for making this switch are as follows: 
+* Although ROS1 still gets maintenance updates and bug fixes, it has reached its end-of-life. It would be wise to make the switch to ROS2 early on before we make any major code changes/implementations which mitigates the risk of having to transfer code written for ROS1 to ROS2. 
+* ROS1 had more tutorials online which helped with writing code and figuring out how things worked as compared to ROS2, however, we think that ROS2 has a lot more features and new ways of doing things that will definitely get some kind of community tutorials/guides. 
+*ROS1 Lacks inherent real-time capabilities, posing challenges in applications that demand precise timing and responsiveness while ROS2 incorporates Real-Time Publish-Subscribe (RTPS) protocol, allowing for deterministic communication and improved support for real-time systems. 
+*ROS1 is primarily designed for Linux environments, limiting deployment flexibility, while ROS2 offers broader platform support, extending to platforms such as Windows and macOS. We had several issues this semester with members of the team owning a MacBook not being able to run ROS on their system and would have to resort to the use of VMs.
+* ROS2 implements enhanced security measures compared to ROS1 where data integrity and confidentiality were cause for concern. 
+
+> [!WARNING]
+> You must be running 22.04.3 LTS to be able to install ROS2 and have it run successfully on your system. ROS2 did not work for me when I tried installing it on 20.04.6 LTS 
+
+>[!NOTE]
+> The reasons for the switch from ROS1 to ROS2 are based on instructor feedback and personal research. 
+
+I also found out that some standard and important ROS1 packages have not yet been ported to ROS2 which may or may not cause problems in the near future depending on the complexity of the code we develop. If it does cause any issues, we can make use of the **ROS 1 Bridge** which is a ROS 2 package that provides nodes to bridge topics between ROS 1 and ROS 2. Perhaps I can make use of this to make my example work on ROS 2. 
+
+ 
 
 [[Week 10|11/24/2023]]
 ## 11/24/2023
@@ -102,6 +120,20 @@ Not sure what the problem is, currently reading through https://github.com/NixOS
 1) The team got together on Tuesday to discuss how we should best work on the final presentation. Slides were assigned to everyone from the subteam. My slide was to work on "The Big Idea - MVP". MVP means Minimum Viable Product which by definition, and in our case, is a version of our robot with very basic features to enable us to test interactions with substation equipment in a simulated environment. The function of our robot is very simple; it moves in a straight line and we may consider adding a robotic arm for interaction. Furthermore, I was also supposed to talk about the integration of ROS and HELICS (which as you can see from previous weeks' notebook entries) and how we tried to achieve it, why it was necessary. I am still to work on these slides and will update the notebook as I make progress. 
 
 2) ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/29fe7f7c-5a3f-4a67-acd4-66a04e8b3be9)
+The diagram above shows how we aim to implement the integration of all the different components. Somewhere in there, we will bring Gazebo in too, however, we think that it may be best if we make the use of Gazebo just to test how our robot developed with ROS would function in the real world i.e just simulating behavior. We will explore HELICS co-simulation capabilities to synchronize and coordinate the execution of ROS 2 and GridLAB-D components once we integrate ROS2 and HELICS as Gridlab-D is already able to communicate with HELICS. Gridlab-D is integrated with HELICS as a federate. Then we can pass messages from ROS 2 to HELICS to GridLAB-D (more simply put, I think that it's a message from ROS2 to GridLAB-D but the communication is just being handled by HELICS). 
+
+>[!IMPORTANT]
+> The entry below summarizes most of the research and understanding of the subteam so far. It is crucial to go into writing code and developing robot systems having done proper research. The team has put in a good amount of time to conduct research on the various components but some information may be inaccurate so please conduct your own research to nullify any discrepancies...however, what I have should help form a solid understanding of how these different components integrate and work together.
+
+### Why is the integration of HELICS, GridLAB-D and ROS 2 necessary? 
+* **GridLAB-D**: GridLAB-D is primarily used to simulate power distribution systems, including the behavior of electrical loads, transformers, voltage regulators, capacitors, and other distribution components. This would allow us to analyze the performance and interactions of these elements in a simulated environment.
+* **HELICS**: enables real-time co-simulation, allowing you to model the dynamic behavior of the electrical grid using GridLAB-D.
+* **HELICS and GridLAB-D**: This realistic simulation environment helps you test and validate robotic systems, such as a line inspection robot, under conditions that closely mimic those of an actual electrical substation. 
+* **ROS 2**: It is a powerful middleware for robotics that facilitates communication and control between different components of a robotic system. Integrating ROS 2 with HELICS allows you to connect your robotic systems to the simulated grid, enabling communication and control in a co-simulation environment.
+* **ROS 2 and HELICS**: By combining ROS 2 and HELICS, you can develop and test coordinated control strategies for the line inspection robot based on real-time information from the simulated electrical grid. This is essential for ensuring that the robot can adapt to dynamic grid conditions during its inspection tasks.
+
+
+![ros-bridge](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/42f00359-1614-4e44-a9f1-44bbd85fd32a)
 
 
 
