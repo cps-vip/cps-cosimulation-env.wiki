@@ -94,4 +94,8 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 **11/12 - 11/25**
 - I made a python file called receiver outside of the helics simulation
 - Inside transmission_simulator.py Ι added some lines that will send the voltage on the receiver when running the simulation.
-- To work firstly I had to run 
+- To work firstly I had to run reader.py and then the gridlabd simulation.
+- However I only managed to send small data, in order to send floating numbers I sould consider using encoding.
+- I also enabled wireshark for package analysis. 
+-found tcp handshake and modbus protocol.
+
