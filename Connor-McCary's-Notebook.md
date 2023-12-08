@@ -130,6 +130,8 @@ This week, I continued my work within the Device Modeling Subteam, focusing on m
 
 One of the key topics we discussed in detail during the meeting was the formulation of a modeling scenario. The scenario description focuses on evaluating the performance of a substation concerning voltage regulation, particularly during nighttime when the electrical power system encounters challenges due to voltage fluctuations. The simulation aims to assess the substation's capability to maintain voltage within acceptable limits, especially during peak periods or unexpected load variations.
 
+Researched Incoporating _Design By Contract_: [[https://python.plainenglish.io/design-by-contract-in-python-44db6e899db2]]
+
 ### Week of 11/13
 
 ### Week of 11/20
