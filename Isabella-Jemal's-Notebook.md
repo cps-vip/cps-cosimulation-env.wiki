@@ -79,4 +79,14 @@ Presented IPR 1 for the ROS/HELICS Team to the class: https://docs.google.com/pr
 Worked on compiling all the information needed for the paper due the following week. Established what research we already had and delegated specific subsections of the paper to different members of the team. It was my first time using Latex writing a paper in IEEE format so I learned how to use Latex code to format the bibliography. 
 <img width="1440" alt="Screenshot 2023-12-02 at 5 19 13 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/c112108c-12e0-409e-8f08-b0e81884213f">
 
+## Week 9 (10/15- 10/19)
+Delegated subsections of the paper to different teams to efficiently complete the paper and streamline the information.
+<img width="361" alt="Screenshot 2023-12-08 at 4 43 38 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/7103ff8d-71fe-4a17-81cd-9b2d6c2e80a8">
 
+## Week 10 (10/22 - 10/26)
+Tried to ssh key into the VnC Server for VM support for our sim. The ssh key was not working and discussed alternatives to try during next meeting such as sudo chmod into the server instead. 
+<img width="876" alt="Screenshot 2023-12-08 at 5 26 53 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/d2c2603d-e37b-4281-9566-839e44390ef1">
+
+
+
+## Week 11 (10/29 - 11/2)
