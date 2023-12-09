@@ -107,3 +107,21 @@ We decided to reorganize our subteam into different research teams to be more ef
 
 ROS Research Notes: 
 https://docs.google.com/document/d/106pOJ1IFnxWNJI_liCkaqqxCKaMXEOXBlofaf0nZfaA/edit
+
+## Week 13 (11/11 - 11/18)
+Researched ROS documentation and simple tutorials we could complete to gain some experience with ROS and running a turtlebot sim. Installed ROS and Humble on the server. 
+
+TurtleBot3 2.1.5 (for ROS2 Humble): 
+https://github.com/ROBOTIS-GIT/turtlebot3/releases/tag/2.1.5
+
+The ROS Development Studio by The Construct:
+https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/
+
+## Week 14 (11/19 - 11/23) 
+
+## Week 15 (11/27 - 12/3)
+Worked on our team's final presentation, and looked at notes and the score from the last presentation (IPR 2) to see what improvements needed to be made for our final presentation. Delegated slides to different team members.
+<img width="876" alt="Screenshot 2023-12-08 at 5 26 53 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/77e4cdf6-a099-49ff-abe2-17d54324b037">
+
+
+
