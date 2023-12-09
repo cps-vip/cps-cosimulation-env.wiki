@@ -113,3 +113,4 @@ Worked on IPR1 presentations
 * IPR1 presentation
   * Feedback: Our proposed solution and plan is much more thorough than the one we had in the kickoff presentation. While ambitious, it is a well made plan, and might take longer to execute, but will deliver a satisfactory MVP which the customers liked. Target audience calibration was also good, they really enjoyed hearing the Mexican power grid failures real world example and recommended we go more into detail about real world examples like that.
 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/c2cfa332-1512-46f9-8259-14c8e8bb6943)
