@@ -223,4 +223,65 @@ Next semester, I can also look into adding a tutorial for installing the dnp3-py
 
 The last week! I'll try to not sound too excited about that ;)
 
+This week we finished up our final term paper. As I'm writing this now, I realize that it was just meant to be a revision to our previous paper. Instead, I completely rewrote my section, and I think a lot of my peers did too. Oh well!
+
+I've pasted my major contributions to the paper below.
+
+>**E. Communication and Data Transmission**
+
+>To ensure the reliability and security of the smart grid,
+safeguarding each substation from unauthorized influences
+is paramount. The communication platform employed within
+a substation can be a potential vulnerability, particularly in
+the context of cyberattacks [10]. While numerous networking
+protocols are in use globally, a protocol must be meticulously
+designed with security and reliability at its core to be deemed
+suitable for deployment within a substation.
+
+>Let us delve into the key factors that constitute an ideal
+network protocol:
+>* Security: The protocol must effectively protect against
+and detect malicious requests from unauthorized users.
+>* Reliability: It should mitigate packet loss and validate
+data integrity to identify and rectify corrupted packets.
+>* Efficiency: The protocol needs to be lightweight enough
+to run on devices with limited computing power. More-
+over, it must facilitate prompt responses to critical events
+within the substation.
+
+>In our research, we aim to model a substation using two
+network protocols, namely Modbus and DNP3. Consequently,
+it is imperative to assess each protocol against the aforementioned criteria.
+
+>Modbus is a straightforward and efficient protocol implemented in a master-slave relationship. Variants of Modbus
+leverage different transport-level protocols like RTU and TCP.
+Underlying protocols, such as TCP, incorporate an acknowledgment system to enhance the reliability of Modbus transmissions. Notably, Modbus lacks robust authentication methods,
+making it suitable for scenarios where swift communication
+is crucial. Its simplicity allows implementation in devices
+with limited computing resources. However, the absence of
+authentication and other security measures renders it less
+secure [11].
+
+>On the other hand, DNP3 is a more intricate protocol
+offering additional features compared to Modbus. For instance,
+DNP3 supports time-stamping communications, facilitating
+more accurate log analysis for unexpected system behavior.
+Unlike Modbus, DNP3 allows the ”slave” device to send
+unsolicited responses, enabling the creation of alerts for unforeseen hazards detected in the substation. Secure DNP3
+incorporates basic authentication and encryption, though it
+remains susceptible to attacks [11]. However, the additional
+functionality comes at a cost, as the associated overhead may
+render DNP3 less suitable for time-critical situations [10].
+
+>Upon comparing Modbus and DNP3, it becomes evident
+that each protocol has its niche within our simulated substation. When slight delays are acceptable, the advantages
+of DNP3, including enhanced security features, become particularly relevant. Conversely, in scenarios where speed and
+simplicity are paramount, and the substation is isolated from
+potential external threats, Modbus may prove advantageous for
+facilitating efficient communication among substation devices.
+
+I'll link the (almost!) finished version of the paper below. Some people were still revising or completing their sections so it isn't quite the final product yet.
+
+[Draft of Final Term Paper](https://drive.google.com/file/d/1q-lPvGZq5X9sa0ZP0nh3IsehcZQJQw6g/view?usp=drive_link)
+
 ![That's all folks gif](https://media2.giphy.com/media/l4pTjOu0NsrLApt0Q/giphy.gif?cid=ecf05e47m1pajatgmcruqqlhtccstr3mvxs85u1bvdy8kvle&ep=v1_gifs_search&rid=giphy.gif&ct=g)
