@@ -113,7 +113,23 @@ Circuit Breaker()- interrupt current flow when protective relays detect a fault.
 
 -A way to measure faults is also important as there are many different type of faults. 
 
-#Week 8: 10/8-10/14
+# Week 8: 10/8-10/14
+This week I wrote out the instructions for how to run the simple gridlab-d example in git for windows. 
+To get to CPS co-simulation environment:
+1. run "cd" press tab 2x to get everything in the current directory.
+2. run "cd cps-" press tab to complete path
+3. run "nix develop" this puts us in the environment
+4. run "run nix develop" this shows the environment
+5. run "git pull" in the environment to get the latest updates from the repository
+6. run "nix develop" to update the newest packages we got from git pull
+7. inside the CPS co-sim environment run "ls" to see what all lives in the directory
+8. run "cd simple.gridlab_example"
+9. run "ls"
+10. run "./run._example.sh" this gives the command to run the example
+11. Use control +C to stop the simulation
+12. run "ls" identify kill_all.sh
+13. run "./kill_all.sh"
+If the previous step doesn't work try to run "sudo ./kill_all.sh"
 #Week 9: 10/15-10/21
 #Week 10: 10/22-10/28
 #Week 11: 10/29-11/4
