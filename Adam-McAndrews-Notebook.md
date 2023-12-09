@@ -178,7 +178,7 @@ Aside from the explicitly written feedback, you can notice that we only got 3.5/
 
 I have linked our IPR1 presentation and Midterm Research Paper in earlier sections, but I will do so again for convenience.
 
-[Device Modeling IPR1](https://drive.google.com/file/d/1TC_1iFI0Tq4o62hWmiiYxMtDOtegxS5L/view?usp=sharing)
+[Device Modeling IPR1](https://docs.google.com/presentation/d/1e1tBoQxUiJ3XnLSdj_UW73NkxiUSd7yXoQXFcyRyM9g/edit?usp=drive_link)
 [Midterm Research Paper](https://drive.google.com/file/d/1TC_1iFI0Tq4o62hWmiiYxMtDOtegxS5L/view?usp=sharing)
 
 ### 11/12-11/18
