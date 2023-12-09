@@ -157,3 +157,24 @@ The second diagram I included also helps the reader understand how Gazebo and Gr
 ![architecture](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/186fe99d-6807-48a7-a9ec-31768b79cc89)
 
 3) I also uploaded my files to Github. Although they don't work as intended, it helped me develop a good understanding of how ROS and HELICS would communicate using the pub-sub communication mechanism. In the code I wrote, the ROS2 node is able to register as a federate in HELICS and it is able to send messages to HELICS but HELICS cannot receive this messages. I will have to continue reading through the documentation for ROS, HELICS and go through the simple-gridlabd-example provided and try emulating code from there to see if I can understand better. Below, I provide clarifications and notes on running my example, which can be found on GitHub at [this link](https://github.com/cps-vip/cps-cosimulation-env/tree/RajPatel/ROS-HELICS%20Integration%20Example)
+
+![broker 1](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/ed0418f0-e68f-4973-a199-d368017eb0f1)
+![broker 2](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/3d6e66a1-9857-4f08-92ec-d35d2884137e)
+
+>[!WARNING]
+> If you see these errors, then it means you have to run the broker first, which can be done with the command below. It must be run on a separate terminal.
+
+![run broker](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/ed0daace-c61d-491c-b0b4-52926ac62cf4)
+
+Run the scripts on two different terminals, and what you will see is shown below:
+
+![ros-helics works kinda](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/2d49d02e-09fd-40c6-96ca-95448cf53dfd)
+
+The problem at first was that the HELICS federate that subscribes is not able to go into execution mode. The problem might have to do with time synchronization, or it could be with decoding the received data. I will try to figure out how to send values instead of a string. Furthermore, I should try to create a json file to create the federate from the config file. Please refer to the code to understand my approach. It is still a work in progress but I believe the team and I will get this integration established very soon. 
+
+
+
+
+
+
+
