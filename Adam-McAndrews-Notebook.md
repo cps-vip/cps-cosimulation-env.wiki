@@ -220,3 +220,7 @@ Next semester, I can also look into adding a tutorial for installing the dnp3-py
 
 ## December
 ### 12/3-12/6
+
+The last week! I'll try to not sound too excited about that ;)
+
+![That's all folks gif](https://media2.giphy.com/media/l4pTjOu0NsrLApt0Q/giphy.gif?cid=ecf05e47m1pajatgmcruqqlhtccstr3mvxs85u1bvdy8kvle&ep=v1_gifs_search&rid=giphy.gif&ct=g)
