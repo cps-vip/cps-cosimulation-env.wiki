@@ -230,6 +230,41 @@ These subscriptions indicate that the federate will receive data related to elec
 
 
 # week 13: 11/12-11/18
+
 # Week 14: 11/19-11/25
+-The Co-simulation team met over Thanksgiving break to discuss creating .glm files and to work on the Gridlab-D implementation into the project.
+-We worked together to gain a better understanding of the .json files from the HELICS example and how we can implement them into our co-simulation.
 # Week 15: 11/26-12/2
+
+This week I started on the helics-config.json file. Using what I researched from the HELICS examples, I used the file to register all the current devices as federates in HELICS. We also had our final presentation.
+
+Example:
+########################################################  PROCESS_LEVEL_FEDERATES #######################################################
+    {
+      "directory": "device_modeling/src/process_level",
+      "exec": "python -u process_device.py",
+      "host": "localhost",
+      "name": "ProcessDevice"
+    },
+    
+    {
+      "directory": "device_modeling/src/process_level",
+      "exec": "python -u circuit_breakers.py",
+      "host": "localhost",
+      "name": "CircuitBreaker"
+    },
+    
+    {
+      "directory": "device_modeling/src/process_level",
+      "exec": "python -u protection_relays.py",
+      "host": "localhost",
+      "name": "ProtectionRelay"
+    },
+    {
+      "directory": "device_modeling/src/process_level",
+      "exec": "python -u relay_house.py",
+      "host": "localhost",
+      "name": "RelayHouse"
+    },
+
 
