@@ -105,3 +105,29 @@ The team should seek to make more specific the tangible goals and milestones, wi
 ## 11/9/2023
 1. Went through documentation on ROS2 and Humble linked below. Decided to follow with Humble and not Rolling. 
 https://github.com/ROBOTIS-GIT/turtlebot3/releases/tag/2.1.5
+
+[[Week 7|11/12/2023]]
+
+## 11/14/2023
+1. Met with the group today to start a mock draft of our new presentation
+2. Started an online crash course with ROS2
+<img width="1465" alt="Screenshot 2023-12-07 at 10 17 41 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/8502887c-393d-460e-8ea3-c764954e26ed">
+
+## 11/16/2023
+1. Went through bugs in code with instructors and tried to come up with a alternative solution to the VNCviewer error.
+2. Started our presentation
+https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2Erq3luHvZWur0h_-rJcflmg/edit?usp=sharing
+
+[[Week 8|11/26/2023]]
+
+## 11/28/2023
+1. The team met today to work on the presentation and work on the outlines. We divided the work up even more and tried to get a more solid baseline for the presentation
+
+## 11/30/2023
+1. We presented our Presentation at class.
+
+[[Week 9|12/04/2023]]
+
+## 12/04/2023
+1. We started our Final research paper
+https://www.overleaf.com/7763997931rbvkzgfmhsng
