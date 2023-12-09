@@ -167,6 +167,20 @@ I realized that I should copy the feedback we got on both IPR1 and the midterm p
 
 >I have very little to say about your technical direction, since it seems exactly in line with what we hoped for. If you accomplish everything you set >out to do here, I would be very pleasantly surprised, but I look forward to seeing your results develop!
 
+Aside from the explicitly written feedback, you can notice that we only got 3.5/5 points for audience calibration. We should have placed more emphasis on the context scenario. Particularly that we were looking to showcase the results of the "funding" we had received and our desire to continue to receive funding.
+
+**Midterm Research Paper Feedback - 90%**
+>Overall, this paper is an excellent start to documenting your research activities. It presents a reasonably thorough survey of relevant literature, and >how you plan to apply existing methods or technologies to your research problems. These comments are general for the overall submission, and specific >recommendations and comments are provided inline for the submitted pdf.
+
+>I generally only had two small issues with the current state of the paper. There are a few places where local structure was slightly abrupt, and more >polish could have been applied. Lastly, there were two places where slightly more information would be appropriate for a full conference submission, and >I provided references to shore those up.
+
+>All in all, this paper is a great draft of your final research report, and I look forward to seeing the final documentation of what you accomplish.
+
+I have linked our IPR1 presentation and Midterm Research Paper in earlier sections, but I will do so again for convenience.
+
+[Device Modeling IPR1](https://drive.google.com/file/d/1TC_1iFI0Tq4o62hWmiiYxMtDOtegxS5L/view?usp=sharing)
+[Midterm Research Paper](https://drive.google.com/file/d/1TC_1iFI0Tq4o62hWmiiYxMtDOtegxS5L/view?usp=sharing)
+
 ### 11/12-11/18
 ### 11/19-11/25
 
