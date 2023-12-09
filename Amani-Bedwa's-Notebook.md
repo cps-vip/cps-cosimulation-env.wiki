@@ -187,6 +187,48 @@ This week I started dissecting the relay.simulator.py file from the gridlab-D ex
     - After the co-simulation loop is completed, the script requests the termination time and logs the destruction of the federate. 
 
 # Week 12: 11/5-11/11
+This week I started dissecting the relay-config.json file to get a better understanding of how federates function and the necessary components for implementing HELICS and Gridlab-D.
+
+1. **`coreInit`**:
+   - This parameter specifies initialization options for the core, which is responsible for managing communication between federates. In this case, it indicates that there is a single federate.
+
+2. **`coreName`**:
+   - The name of the core is set to "Relay Federate."
+
+3. **`coreType`**:
+   - The communication protocol used by the core is "zmq" (ZeroMQ).
+
+4. **`name`**:
+   - The name of the federate is "Relay."
+
+5. **`offset`**:
+   - The offset parameter is set to 0, which means the federate's time will be synchronized with the global simulation time.
+
+6. **`period`**:
+   - The federate operates with a period of 60 seconds, meaning it performs its actions at regular intervals of 60 seconds.
+
+7. **`timeDelta`**:
+   - This parameter sets the time delta to 1. It specifies the smallest time step that the federate can take.
+
+8. **`logfile`**:
+   - The federate's log messages are written to a file named "output.log."
+
+9. **`log_level`**:
+   - The log level is set to "warning," which means log messages with severity levels equal to or higher than "warning" will be recorded.
+
+10. **`uninterruptible`**:
+    - This parameter is set to "true," indicating that the federate should not be interrupted during its execution.
+
+11. **`subscriptions`**:
+    - This section defines the data that the federate subscribes to. It includes the following four subscriptions:
+      - "CurrentA" subscribes to the "IEEE_123_feeder_0/currentA" key
+      - "CurrentB" subscribes to the "IEEE_123_feeder_0/currentB" key
+      - "CurrentC" subscribes to the "IEEE_123_feeder_0/currentC" key
+      - "TotalLoad" subscribes to the "IEEE_123_feeder_0/totalLoad" key
+
+These subscriptions indicate that the federate will receive data related to electrical currents (A, B, C).
+
+
 # week 13: 11/12-11/18
 # Week 14: 11/19-11/25
 # Week 15: 11/26-12/2
