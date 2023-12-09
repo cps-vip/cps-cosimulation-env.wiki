@@ -135,6 +135,7 @@ This week the team met to discuss who would be responsible for sections concerni
 # Week 10: 10/22-10/28
 This week I was assigned to the Co-Simulation subteam to pursue the following tasks:
 Co-simulation Subteam
+
 Task 1: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
 
 Task 2: Core Code and API Documentation
