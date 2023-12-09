@@ -150,8 +150,10 @@ The diagram above shows how we aim to implement the integration of all the diffe
 
 [[Week 12|12/08/2023]]
 ## 12/08/2023
+1) This was the last week of school. We had several deliverables including code, the final paper and making sure out notebooks were updated. 
+2) For the final paper, I was supposed to write about what the team's progress has been so far with the ROS-HELICS Integration, explain why this integration is necessary with the help of block diagrams. I was also supposed to expand on how GridLAB-D, ROS and HELICS all fit together in the co-simulation environment. The block diagram I designed was about how HELICS works and how some of the pieces fit within it: 
+![final (2)](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/8f4bcea9-4695-45fe-b8fc-c91f6a91d0cc)
+The second diagram I included also helps the reader understand how Gazebo and GridLAB-D fit as simulators in the HELICS framework. 
+![architecture](https://github.com/cps-vip/cps-cosimulation-env/assets/63601287/186fe99d-6807-48a7-a9ec-31768b79cc89)
 
-**last week of school 
-final paper
-final notebooks
-final code
+3) I also uploaded my files to Github. Although they don't work as intended, it helped me develop a good understanding of how ROS and HELICS would communicate using the pub-sub communication mechanism. In the code I wrote, the ROS2 node is able to register as a federate in HELICS and it is able to send messages to HELICS but HELICS cannot receive this messages. I will have to continue reading through the documentation for ROS, HELICS and go through the simple-gridlabd-example provided and try emulating code from there to see if I can understand better. Below, I provide clarifications and notes on running my example, which can be found on GitHub at [this link](https://github.com/cps-vip/cps-cosimulation-env/tree/RajPatel/ROS-HELICS%20Integration%20Example)
