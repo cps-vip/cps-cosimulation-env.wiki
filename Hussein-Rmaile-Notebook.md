@@ -200,6 +200,12 @@ Final presentation: https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2
 
 # 12/5
 
-Split up final
+Split up final term paper sections:
 ![Screenshot 2023-12-08 235937](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/995f18fe-2340-452d-9620-8a72a6ec44aa)
- term paper sections
+
+My section:
+![Gantt Chart](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/9b4ad8bb-3273-4c96-9580-0f23a373b570)
+
+[Hussein_Final_Term_Paper_Section.docx](https://github.com/cps-vip/cps-cosimulation-env/files/13622736/Hussein_Final_Term_Paper_Section.docx)
+
+
