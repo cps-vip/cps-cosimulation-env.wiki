@@ -153,6 +153,20 @@ We realized that creating protocols was both too ambitious for our timeframe and
 
 ## November
 ### 11/5-11/11
+
+I realized that I should copy the feedback we got on both IPR1 and the midterm paper so that future students can learn from some of the mistakes we made.
+
+**IPR 1 Presentation Feedback**
+**12.5/15 (Target Audience Calibration 3.5/5, Concept Clarity 4/5, Roadmap 5/5)**
+
+>The team presented a very solid improvement over the kickoff, and the technical direction was clear. Walking away from the presentation, we had a clear >sense of the concrete tasking you hoped to accomplish over the remainder of the semester, and the presentation of the progress to date clearly indicated >you have begun to put your plan into action.
+
+>The primary critiques we have deal with the structure of IPRs within research timelines. First, you do a good job laying out the problem in your >introduction, but then it is not immediately clear how each of your sub-tasks contribute to solving this problem. The Gantt chart provided provides some >linkage, but a transition slide showing how each subtask composes and contributes to the overall goal would be useful for audience members not >immediately familiar with your project.
+
+>Additionally, while your Gantt chart is a great step in illustrating the dependencies between each subtask, it is not clear what the “% Complete” metric >you provide is derived from. Practically, these metrics are either time-based (a task has a defined start and end date, and the % complete is how much >time has elapsed), or a task is decomposed into very granular sub-tasks and milestones (% complete is then based on how many of those tasks are >completed). Finally, the 1-15 columns you include don’t seem to be based on your schedule. All told, this is a great inclusion with the limited project >direction background available to you, but incorporating this feedback will greatly enhance the next version.
+
+>I have very little to say about your technical direction, since it seems exactly in line with what we hoped for. If you accomplish everything you set >out to do here, I would be very pleasantly surprised, but I look forward to seeing your results develop!
+
 ### 11/12-11/18
 ### 11/19-11/25
 
