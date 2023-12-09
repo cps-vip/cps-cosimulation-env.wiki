@@ -159,3 +159,15 @@ Research topic: Being able to successfully model a line inspection robot, taking
 
 6. References
    - Everyone include 2 citations down here. Make sure that one citation is an academic article.
+
+# 10/24
+
+Set up a VnC server to try as an option for mac users who can't currently run the simulations because M1 chip incompatability. SSH key wasn't working for everybody though, so we discussed possible alternatives and did some research into trouble shooting.
+
+![Screenshot 2023-12-08 224759](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/eddaa80e-a123-4671-8a1b-22b67aabeb4b)
+
+# 10/31
+
+One alternative we found was installing the VnC server on google cloud, using Safiy's free credits. It worked, but it was very slow when trying to run turtlebot3 sims in ROS 2, and it wasn't a good long term solution anyhow since we had a limited number of credits.
+
+* Turtlebot3 simulations: https://github.com/ROBOTIS-GIT/turtlebot3
