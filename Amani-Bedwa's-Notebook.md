@@ -230,6 +230,7 @@ These subscriptions indicate that the federate will receive data related to elec
 
 
 # week 13: 11/12-11/18
+In the group meeting this week, the co-simulation team decided to prioritize becoming familiar with the Gridlab-D components of the co-simulation. The members of the co-simulation team agreed to meet over the Thanksgiving break to work on this process together. As a team, we worked on the relay_house.py file in hopes of running a basic co-simulation.
 
 # Week 14: 11/19-11/25
 -The Co-simulation team met over Thanksgiving break to discuss creating .glm files and to work on the Gridlab-D implementation into the project.
