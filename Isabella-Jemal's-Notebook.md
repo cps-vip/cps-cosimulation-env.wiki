@@ -118,7 +118,7 @@ The ROS Development Studio by The Construct:
 https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/
 
 ## Week 14 (11/19 - 11/23) 
-Met up to disc
+Met up to discuss the final presentation and decided on what topics to research more on during the break.
 
 ## Week 15 (11/27 - 12/3)
 Worked on our team's final presentation, and looked at notes and the score from the last presentation (IPR 2) to see what improvements needed to be made for our final presentation. Delegated slides to different team members.
