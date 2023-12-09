@@ -125,6 +125,7 @@ export function VoltageLabel({initVoltage, voltageMap, setVoltageMap, id, nodes,
     )
 }
 ```
+![](https://github.com/cps-vip/cps-cosimulation-env/blob/main/powerflow-ml/gnn-frontend/powerflowfrontendImage.png)
 
 ### Final Entry for Semester 1
 * I uploaded everything I needed to for git (the semester's work)
