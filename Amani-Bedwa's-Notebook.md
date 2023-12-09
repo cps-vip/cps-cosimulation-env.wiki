@@ -130,7 +130,8 @@ To get to CPS co-simulation environment:
 12. run "ls" identify kill_all.sh
 13. run "./kill_all.sh"
 If the previous step doesn't work try to run "sudo ./kill_all.sh"
-#Week 9: 10/15-10/21
+# Week 9: 10/15-10/21
+This week the team met to discuss who would be responsible for sections concerning the mid-semester paper. I was assigned the section concerning the implementation of HELICS and Gridlab-D and the initial approach for the co-simulation involving framework and integration.
 #Week 10: 10/22-10/28
 #Week 11: 10/29-11/4
 #Week 12: 11/5-11/11
