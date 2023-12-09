@@ -102,32 +102,54 @@ Publications are an interface that allows the federate to broadcast data without
 ## Understanding Grid-lab D
 Took time to learn about Grid-lab D, which helped develop an idea of how it would play into our ROS-HELICS-GRIDLAB co-simulation. Grid-lab D relies on a .glm file to define all the objects in its simulation and their properties. These include transformers, overhead lines and meters. It can also accurately simulate consumers of electricity such as pool pumps, water heaters, office lighting and street lights. Weather can also be simulated This all combined allows for an accurate simulation.  
 Overhead line:  
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/35682e2d-a79e-4bfa-950a-66372130914a)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/35682e2d-a79e-4bfa-950a-66372130914a)  
 Transformer:  
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/95dcfec1-c091-4b18-a755-cbe567fd4592)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/95dcfec1-c091-4b18-a755-cbe567fd4592)  
 Meter:  
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/5b11dd0a-8d23-49de-8dd2-8f57c6852b60)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/5b11dd0a-8d23-49de-8dd2-8f57c6852b60)  
 Weather:  
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/7dd4145b-1991-4e78-b6bb-8acfb4c90d66)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/7dd4145b-1991-4e78-b6bb-8acfb4c90d66)  
 Office lights:  
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/4c47469d-4e96-4e15-847f-f935f6f55a8d)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/4c47469d-4e96-4e15-847f-f935f6f55a8d)  
 Gridlab D contains a definition for the HELICS integration too and uses a json file to define the federates.  
 Helics definition in GLM:        
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/dff70d86-0ee4-48bf-90e0-b12294c5c6cf)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/dff70d86-0ee4-48bf-90e0-b12294c5c6cf)  
 HELICS JSON:      
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/d281f187-8587-4870-ba69-409199fb9597)  
 # Entry 8 - 10/22/2023<br>
 ## ROS Breakdown
+We discovered a tutorial that allowed us to create a basic MVP on ROS and provided a breakdown of the components and files used to make the robot. Here is the tutorial: <https://bunchofcoders.github.io/basic_bocbot/>  
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/0e59a68e-8681-480e-b4f3-dabd21354959)  
+We also discovered a course of ROS basics that had a built in IDE to develop and run robot simulations on the browser. Link here: <https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/>  
 # Entry 9 - 10/25/2023<br>
 ## A basic MVP
+Using the ROS breakdown tutorial, we constructed what would be our MVP, with some minor changes such as the robot name and some other definitions. We managed to operate it with a teleop keyboard plugin for ROS.  
+![mvp1](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/f14b739e-1f45-4712-bcd8-8ac26d5cec55)
+![mvp2](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/62743f3b-70c1-4ad9-830a-9a6d005e27ed)
+![teleop](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/1ecd2f50-743a-4d1f-8aa7-ddbd7b27d804)  
+
 # Entry 10 - 11/3/2023<br>
 ## Setting up a GCP VM
+To allow Mac users to run Gridlab-D without issues and allow for support for ROS, we decided to use a cloud VM based on Google Cloud Compute Engine to run Ubuntu instead of VMware Fusion as it was paid on Mac and we could not obtain a license. We used Ubuntu 22.04 LTS and installed ROS Humble and the simple gridlab d example on it. Access was given through SSH to the entire team via SSH keys.  
 # Entry 11 - 11/10/2023<br>
 ## Setting up VNC
+For Gazebo to work we used VNC to connect to the GUI of the cloud VM. We followed this tutorial: <https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-22-04>. One drawback with this implementation was that there was a single session for VNC, i.e. everyone would see and control the same thing.  
 # Entry 12 - 11/15/2023<br>
 ## Errors on VM and alternatives found
+After the team installed ROS (Rolling and Humble) and the simple gridlab d example on the VM, we were no longer able to SSH into the VM. We assumed the keys had expired but even the in-browser SSH was not working. Here was the error:  
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/9e6e6cf3-8cea-44fb-a260-f1fbf6ceb8f3)  
+Even after creating new keys, it did not work. Some sources hinted at a full hard disk causing the issue. Upon inspection of the disk usage, this was confirmed. So we then reset the VM entirely, reinstalling Ubuntu.  
+This was a temporary fix, however, so we reached out to the instructor to set us up with a more powerful VM. We got SSH access, however VNC was not installed. We were suggested to use X-forwarding to run Gazebo. However, it crashed before starting. Using Indirect GLX seems to be a possible solution, although we have not tried it yet.  
 # Entry 13 - 11/23/2023<br>
 ## Robot Arm
-# Entry 14 - 11/28/2023<br>
-## ROS version issues
+I decided to research robot arms for the MVP when I found two examples: <https://github.com/dvalenciar/robotic_arm_environment> and <https://github.com/UniversalRobots/Universal_Robots_ROS2_Gazebo_Simulation>. For the former, the arm would be controllable and look like this:  
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/5758f5a9-449c-4bcd-ba9f-ef6b66b8d850)
+However, they do not have support for Humble, with one supporting Foxy and the other supporting Galactic and Rolling. Porting these to Humble or switching versions for everything seems to be most viable.
+# Entry 14 - 11/27/2023<br>
+I found a potential version of a ROS arm that could be used, however it is a rudimentary implementation and we would have to add a claw or gripper to hold and modify objects. The tutorial is here <https://gazebosim.org/docs/harmonic/ros2_interop>  
+It will look like this (image from site):  
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/e127d731-8764-4dab-960c-a0d8de3c10fb)
+We are yet to implement it.
+
+
 
