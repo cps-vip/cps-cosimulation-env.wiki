@@ -113,5 +113,12 @@ Circuit Breaker()- interrupt current flow when protective relays detect a fault.
 
 -A way to measure faults is also important as there are many different type of faults. 
 
-
+#Week 8: 10/8-10/14
+#Week 9: 10/15-10/21
+#Week 10: 10/22-10/28
+#Week 11: 10/29-11/4
+#Week 12: 11/5-11/11
+#week 13: 11/12-11/18
+#Week 14: 11/19-11/25
+#Week 15: 11/26-12/2
 
