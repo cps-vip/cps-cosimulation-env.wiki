@@ -128,7 +128,7 @@ Worked on IPR1 presentations
 
 # 10/17
 
-  * Delegated different sections of the midterm paper to different teammates depending on what work they mostly did
+  * Delegated different sections of the midterm paper to different teammates depending on what work they mostly did (shown below):
 
 Research topic: Being able to successfully model a line inspection robot, taking all factors (physical environment, structure, functionality) into consideration.
 
