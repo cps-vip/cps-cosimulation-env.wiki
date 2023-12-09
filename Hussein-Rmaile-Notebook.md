@@ -195,3 +195,5 @@ Thanksgiving Break
 Discussed final presentation, and delegated sections
 ![Screenshot 2023-12-08 235612](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/28758df6-85fb-4635-9c37-5433e5ecc027)
 ![Screenshot 2023-12-08 235634](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/06fe391f-4ee4-484b-a82a-11208c63ea63)
+
+Final presentation: https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2Erq3luHvZWur0h_-rJcflmg/edit?usp=sharing
