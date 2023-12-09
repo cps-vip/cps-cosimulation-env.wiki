@@ -99,11 +99,19 @@ I am working on understanding HELICS through the simple gridlab-d example. I am 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/04758d64-c41e-4034-a4cd-14d0868c397d)  
 Publications are an interface that allows the federate to broadcast data without specifying a recipient. Subscriptions allow the federate to receive data from a specific source. In the distribution federate the publications are Total Load, CurrentA, CurrentB and CurrentC. The subscription is the Transmission voltage. Tranmission and Relay also rely on value federates. [The HELICS documentation on value federates](https://docs.helics.org/en/latest/user-guide/fundamental_topics/value_federates.html) is a great resource to understand the cps-cosimulation example.  
 # Entry 7 - 10/17/2023<br>
+## Understanding Grid-lab D
 # Entry 8 - 10/22/2023<br>
+## ROS Breakdown
 # Entry 9 - 10/25/2023<br>
+## A basic MVP
 # Entry 10 - 11/3/2023<br>
+## Setting up a GCP VM
 # Entry 11 - 11/10/2023<br>
+## Setting up VNC
 # Entry 12 - 11/15/2023<br>
+## Errors on VM and alternatives found
 # Entry 13 - 11/23/2023<br>
+## Robot Arm
 # Entry 14 - 11/28/2023<br>
+## ROS version issues
 
