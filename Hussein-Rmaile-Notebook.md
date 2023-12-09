@@ -197,3 +197,9 @@ Discussed final presentation, and delegated sections
 ![Screenshot 2023-12-08 235634](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/06fe391f-4ee4-484b-a82a-11208c63ea63)
 
 Final presentation: https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2Erq3luHvZWur0h_-rJcflmg/edit?usp=sharing
+
+# 12/5
+
+Split up final
+![Screenshot 2023-12-08 235937](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/995f18fe-2340-452d-9620-8a72a6ec44aa)
+ term paper sections
