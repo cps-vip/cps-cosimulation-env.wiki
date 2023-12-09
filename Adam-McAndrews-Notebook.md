@@ -44,23 +44,101 @@ One of the most important outcomes of this presentation was breaking down the ro
 
 Our work for next week will primarily focus on the [midterm paper](https://github.com/cps-vip/cps-cosimulation-env/files/12827417/Paper.Guide.pdf). We will use our IPR1 presentation and our research documentation to write a research paper. Unfortunately, we haven't been able to perform much research of our own within the simulation because we are working out bugs. Therefore the paper will mainly be our research and some suggestions for future work.
 
-
 ### 10/8-10/14
+
+We divided the responsibilities for the midterm draft as follows.
+
+* Executive Summary: --- Xin
+* Introduction: --- Connor & Amani
+* Previous Work:
+* * 3.1 Co-Simulation for Substation Modeling ---  Xin
+* * 3.2 Integration of HELICS and GridLAB-D ---  Amani & Zaeem
+* * 3.3 Model Validation ---  Xin
+* * 3.4 Data Exchange and Communication ---  Adam & Filippos
+* * 3.5 Solving Power Flow Equations ---  Vidur
+* Research Sections:
+* * 4.1 Substation Device Co-Simulation for Voltage Regulation  ---  Xin
+* * 4.2 Formal Verification  ---  Xin
+* * 4.3 Integration of Network Protocol ---  Adam & Filippos
+* * 4.4 Power Flow Equations and Alternative Solving Methods ---  Vidur
+* Conclusion:
+* * 5.1 OOP-Powered Simulation Model Repository ---  Connor
+* * 5.2 (Require input from the Co-simulation subteam regarding ideas and approaches for the framework and integration) ---  Amani & Zaeem
+* References
+
+With this delegation, the structure of the paper should flow easily. In accordance with the roles we discussed last week, Filippos and I will be researching and developing the network protocol and communication aspects of our substation simulation.
+
+In other news, the paper deadline got pushed back 1 week so we have more time to organize our research before submitting.
+
 ### 10/15-10/21
+
+This weeks major progress came from writing and submitting the midterm paper draft.
+
+[Co-Simulation, Device Modeling, and Formal Verification: Fortifying Smart Grids for National  Security](https://drive.google.com/file/d/1TC_1iFI0Tq4o62hWmiiYxMtDOtegxS5L/view?usp=sharing)
+
+I've linked the entire paper above, but in case the google drive hosting fails, I will paste my major contributions below.
+
+Effective communication and data transmission within a
+substation is crucial to establishing a reliable and efficient
+smart grid. The growing complexity and scale of technology
+within substations have led to Intelligent Electronic Devices
+(IEDs) with an extensive array of data points to transmit. To
+address this need, a new industry standard for intra-substation
+communication, IEC 61850, has been introduced. However, it
+is important to note that the implementation of the IEC 61850
+protocol is not currently within the scope of our simulation.
+Instead, we will explore alternative network protocols, such as
+MODBUS and DNP3 [11].
+
+MODBUS, which was developed in 1979, operates on a
+master-slave relationship between a central control unit (the
+master) and individual devices (the slaves). In this setup, the
+control unit initiates various network operations and awaits
+responses from the targeted devices. MODBUS is generally
+known for its simplicity and ease of implementation, making it a popular choice.
+However, it lacks some of the advanced features offered by protocols like DNP3.
+It’s worth noting that MODBUS typically requires more bandwidth since
+it transmits messages as collections of 8-bit characters. Despite
+this, its versatility has made it applicable in various industries.
+
+On the other hand, DNP3, which was published in 1993,
+also follows a master-slave relationship. However, DNP3 is
+tailored for power substations [12], offering more specialized
+functionality within the network protocol. For example, DNP3
+provides support for more robust data types compared to
+MODBUS and includes the ability to timestamp events, a
+feature absent in MODBUS. Furthermore, DNP3 messages are
+encoded into bit strings, allowing for the transmission of more
+information while utilizing less bandwidth than MODBUS.
+
+In summary, the choice between MODBUS and DNP3
+depends on the specific requirements of the application. MODBUS is suitable when simplicity is a priority, while DNP3
+excels in efficiency and offers a broader range of functionalities, making it a better choice for applications within power substations.
+
+For further reading into the communication you can reference the following sources I used.
+
+[Source 1](https://www.researchgate.net/publication/261466832_Communication_protocols_in_substation_automation_and_IEC_61850_based_proposal)
+
+[Source 2](https://www.gegridsolutions.com/multilin/journals/issues/spring09/iec61850.pdf)
+
 ### 10/22-10/28
 ### 10/29-11/4
+
 Happy Halloween!
 
 ![Ghost gif](https://media4.giphy.com/media/xT0xew8iMxOxyjBl6M/giphy.gif?cid=ecf05e47tzzharwb3znfa99cc9bi473j8zsjetbi0p50f3sr&ep=v1_gifs_search&rid=giphy.gif&ct=g)
+
 ## November
 ### 11/5-11/11
 ### 11/12-11/18
 ### 11/19-11/25
+
 Happy Thanksgiving
 
 ![Turkey gif](https://media2.giphy.com/media/u7x4Qc39eZ4bbus3TR/giphy.gif?cid=ecf05e475vl99ir44msqeug0gosattlgrzankf7ay4bv8z4e&ep=v1_gifs_search&rid=giphy.gif&ct=g)
 
 On a serious note, no further progress was made on account of Thanksgiving break.
+
 ### 11/26-12/2
 ## December
 ### 12/3-12/6
