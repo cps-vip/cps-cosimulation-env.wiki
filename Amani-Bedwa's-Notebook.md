@@ -132,7 +132,22 @@ To get to CPS co-simulation environment:
 If the previous step doesn't work try to run "sudo ./kill_all.sh"
 # Week 9: 10/15-10/21
 This week the team met to discuss who would be responsible for sections concerning the mid-semester paper. I was assigned the section concerning the implementation of HELICS and Gridlab-D and the initial approach for the co-simulation involving framework and integration.
-#Week 10: 10/22-10/28
+# Week 10: 10/22-10/28
+This week I was assigned to the Co-Simulation subteam to pursue the following tasks:
+Co-simulation Subteam
+Task 1: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+Task 2: Core Code and API Documentation
+Analyze the simple_gridlabd_example and Electric Vehicle example from HELICS to identify core code components and APIs.
+Document findings in the Research Documentation.
+Task 3: Co-simulation Scenario Design
+Define the specific scenarios for voltage variations within the grid.
+Determine the timing and parameters for voltage level changes.
+Write the framework code for the specific scenario.
+Task 4: Real-time Data Monitoring
+Implement a real-time monitoring system to track voltage levels during co-simulation.
+Enable visualization and data recording for analysis within the co-simulation environment.
+Task 5: Fault Tolerance and Recovery
+Implement mechanisms for fault tolerance and recovery to ensure simulation integrity.
 #Week 11: 10/29-11/4
 #Week 12: 11/5-11/11
 #week 13: 11/12-11/18
