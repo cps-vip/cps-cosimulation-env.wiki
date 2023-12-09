@@ -53,6 +53,8 @@ Our work for next week will primarily focus on the [midterm paper](https://githu
 ### 11/5-11/11
 ### 11/12-11/18
 ### 11/19-11/25
+Happy Thanksgiving
+![Turkey gif](https://giphy.com/gifs/thanksgiving-turkey-day-thanks-giving-u7x4Qc39eZ4bbus3TR)
 ### 11/26-12/2
 ## December
 ### 12/3-12/6
