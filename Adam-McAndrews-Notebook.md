@@ -49,6 +49,9 @@ Our work for next week will primarily focus on the [midterm paper](https://githu
 ### 10/15-10/21
 ### 10/22-10/28
 ### 10/29-11/4
+Happy Halloween!
+
+![Ghost gif](https://media4.giphy.com/media/xT0xew8iMxOxyjBl6M/giphy.gif?cid=ecf05e47tzzharwb3znfa99cc9bi473j8zsjetbi0p50f3sr&ep=v1_gifs_search&rid=giphy.gif&ct=g)
 ## November
 ### 11/5-11/11
 ### 11/12-11/18
@@ -57,7 +60,7 @@ Happy Thanksgiving
 
 ![Turkey gif](https://media2.giphy.com/media/u7x4Qc39eZ4bbus3TR/giphy.gif?cid=ecf05e475vl99ir44msqeug0gosattlgrzankf7ay4bv8z4e&ep=v1_gifs_search&rid=giphy.gif&ct=g)
 
-On a serious not, no further progress was made on account of Thanksgiving break.
+On a serious note, no further progress was made on account of Thanksgiving break.
 ### 11/26-12/2
 ## December
 ### 12/3-12/6
