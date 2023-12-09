@@ -180,4 +180,14 @@ We reassigned research to different members to be more efficient, being able to 
 
 * Running VNC on Google Cloud: https://stackoverflow.com/questions/31104226/installing-vncserver-on-google-cloud-computing-vm-ubuntu
 
-* 
+# 11/14
+
+Did more research as a group into simple ROS tutorials, as well as reading through code examples and documentation for ROS to gain more experienece.
+* TurtleBot3 (ROS2 Humble): https://github.com/ROBOTIS-GIT/turtlebot3/releases/tag/2.1.5
+* ROS Development Studio: https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/
+
+# 11/21
+
+Discussed final presentation, and delegated sections
+![Screenshot 2023-12-08 235612](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/28758df6-85fb-4635-9c37-5433e5ecc027)
+![Screenshot 2023-12-08 235634](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/06fe391f-4ee4-484b-a82a-11208c63ea63)
