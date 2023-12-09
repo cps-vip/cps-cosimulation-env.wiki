@@ -179,9 +179,23 @@ Aside from the explicitly written feedback, you can notice that we only got 3.5/
 I have linked our IPR1 presentation and Midterm Research Paper in earlier sections, but I will do so again for convenience.
 
 [Device Modeling IPR1](https://docs.google.com/presentation/d/1e1tBoQxUiJ3XnLSdj_UW73NkxiUSd7yXoQXFcyRyM9g/edit?usp=drive_link)
+
 [Midterm Research Paper](https://drive.google.com/file/d/1TC_1iFI0Tq4o62hWmiiYxMtDOtegxS5L/view?usp=sharing)
 
 ### 11/12-11/18
+
+Filippos created a simple demo for the Modbus python package. It consisted of a slave and master script. By running them in separate terminals and setting them to the same port, they are able to transmit data.
+
+**Modbus Master File**
+
+![Modbus Master File](https://i.imgur.com/UBtK18r.png)
+
+**Modbus Slave File**
+
+![Modbus Slave File](https://i.imgur.com/lHz9j8o.png)
+
+I have been attempting to do something similar to this with the DNP3 package but I am having difficulties understanding the documentation.
+
 ### 11/19-11/25
 
 Happy Thanksgiving
@@ -191,10 +205,18 @@ Happy Thanksgiving
 On a serious note, no further progress was made on account of Thanksgiving break.
 
 ### 11/26-12/2
+
+I was able to run a basic demo of the DNP3 python package. I'll show the terminal output below.
+
+![dnp3demo terminal output](https://i.imgur.com/8Hv9gC4.png)
+
+The code for the demo can be found in the repo under Adam/McAndrews/dnp3 branch. I will link it below for convenience.
+
+[DNP3 Demo Code](https://github.com/cps-vip/cps-cosimulation-env/blob/AdamMcAndrews/dnp3/device_modeling/dnp3-demo.py)
+
+I hope that this demo can be used to implement communication between our devices in the Spring 2024 semester. It will need some adaptation to fit it to our devices, but nothing dramatic.
+
+Next semester, I can also look into adding a tutorial for installing the dnp3-python package so that future students can catch up quickly. Additionally, it may eventually be added to the initial installations all students do for our VIP.
+
 ## December
 ### 12/3-12/6
-***
-
-***
-
-***
