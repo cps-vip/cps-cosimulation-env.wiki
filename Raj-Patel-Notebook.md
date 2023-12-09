@@ -1,6 +1,7 @@
 [[Week 1|09/22/2023]]
 # AUGUST 
-The main team was split into 2 subteams: ROS-HELICS and Device Modelling. 
+The main team was split into 2 subteams: ROS-HELICS and Device Modelling. Notebook rubrics still to be released and no significant progress on research/coding by subteam. I will keep the notebook updated with progress. 
+
 # SEPTEMBER
 
 ## 09/22/2023
