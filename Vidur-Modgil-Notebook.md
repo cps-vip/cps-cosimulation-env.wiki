@@ -23,7 +23,7 @@ I started looking in to how I could implement some of my research (ie pytorch li
 * I worked on the powerflow section
 * I continued doing my own research on how I could utilize Graph Convolution Networks to simulate the voltage differences
 * I needed to hold off on this research for a little bit because of more pressing matters on the team end
-* Current GNN code
+**Current GNN code**
 ```python
 import torch
 import torch.nn.functional as F
@@ -84,6 +84,47 @@ if (__name__ == "__main__"):
 * Amani and I met over Thanksgiving break. We took a look over the gridlab-d files, and worked on writing config files for the devices.
 * We also went over what python files we needed to edit (the integrations and stuff)
 * I also started working on a frontend for the powerflow simulation stuff I had coded up
+**Frontend Element For storing volatges**
+```javascript
+import { useEffect, useState } from "react"
+
+export function VoltageLabel({initVoltage, voltageMap, setVoltageMap, id, nodes, setNodes}) {
+    const [voltage, setVoltage] = useState(initVoltage);
+    const [btnState, setBtnState] = useState(true);
+    useEffect(() => {
+            voltageMap[id] = voltage;
+            setVoltageMap(voltageMap);
+            console.log(voltageMap);
+    }, [voltage])
+
+    const handleBtnClick = () => {
+        if (btnState) {
+            const val = document.getElementById(`inpt${id}`).value;
+            setVoltage(val)
+        }
+        setBtnState(!btnState)
+    }
+
+    const handleDelete = () => {
+        const newNodes = nodes.filter((node) => node.id !== id);
+        console.log(nodes)
+        delete voltageMap[id];
+        setVoltageMap(voltageMap);
+        setNodes(newNodes)
+    }
+
+    return (
+        <div style={{fontWeight: "550"}}>
+            <span style={{marginRight: "-20%"}}>Bus Node</span>
+            <button style={{backgroundColor: "#e63946", float: "right"}} onClick={handleDelete}>-</button>
+            <p></p>
+            {btnState ? <input type="text" id={`inpt${id}`} style={{width: "10%", height: "5%", textAlign: "center"}} defaultValue={voltage}></input> : <span>{voltage} </span>}V
+            <p></p>
+            <button onClick={handleBtnClick}>{btnState ? <div>Done</div> : <div>Edit</div>}</button>
+        </div>
+    )
+}
+```
 
 ### Final Entry for Semester 1
 * I uploaded everything I needed to for git (the semester's work)
