@@ -36,4 +36,12 @@ I started looking in to how I could implement some of my research (ie pytorch li
 ### Thanksgiving break meeting
 * Amani and I met over Thanksgiving break. We took a look over the gridlab-d files, and worked on writing config files for the devices.
 * We also went over what python files we needed to edit (the integrations and stuff)
+* I also started working on a frontend for the powerflow simulation stuff I had coded up
+
+### Final Entry for Semester 1
+* I uploaded everything I needed to for git (the semester's work)
+* Throughout the course of this VIP, I got some exposure to pytorch for the ML side of this project (I had previously only used tensorflow)
+* This was because pytorch has built-in support for GNNs
+* The code took me a little longer to make than usual because I needed to learn how to use the libraries
+* I already had some experience in React, so it was pretty easy to make the frontend
 
