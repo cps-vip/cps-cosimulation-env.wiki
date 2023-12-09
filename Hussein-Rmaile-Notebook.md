@@ -188,6 +188,10 @@ Did more research as a group into simple ROS tutorials, as well as reading throu
 
 # 11/21
 
+Thanksgiving Break
+
+# 11/28
+
 Discussed final presentation, and delegated sections
 ![Screenshot 2023-12-08 235612](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/28758df6-85fb-4635-9c37-5433e5ecc027)
 ![Screenshot 2023-12-08 235634](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/06fe391f-4ee4-484b-a82a-11208c63ea63)
