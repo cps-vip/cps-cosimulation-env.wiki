@@ -171,7 +171,7 @@ One alternative we found was installing the VnC server on google cloud, using Sa
 # 11/7
 
 We reassigned research to different members to be more efficient, being able to cover more breadth and having team members describe their research to the others during the next team meeting.
-![Screenshot 2023-12-08 224759](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/cb06a919-1e83-4a00-885e-92505e89faec)
+![Screenshot 2023-12-08 230306](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/286d545f-93be-4751-852a-3d520c4c00e5)
 
 * I did research on VMs
     * Virtually access a more powerful machine
