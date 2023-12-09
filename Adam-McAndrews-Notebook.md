@@ -78,42 +78,42 @@ This weeks major progress came from writing and submitting the midterm paper dra
 
 I've linked the entire paper above, but in case the google drive hosting fails, I will paste my major contributions below.
 
-Effective communication and data transmission within a
-substation is crucial to establishing a reliable and efficient
-smart grid. The growing complexity and scale of technology
-within substations have led to Intelligent Electronic Devices
-(IEDs) with an extensive array of data points to transmit. To
-address this need, a new industry standard for intra-substation
-communication, IEC 61850, has been introduced. However, it
-is important to note that the implementation of the IEC 61850
-protocol is not currently within the scope of our simulation.
-Instead, we will explore alternative network protocols, such as
-MODBUS and DNP3 [11].
+_Effective communication and data transmission within a_
+_substation is crucial to establishing a reliable and efficient_
+_smart grid. The growing complexity and scale of technology_
+_within substations have led to Intelligent Electronic Devices_
+_(IEDs) with an extensive array of data points to transmit. To_
+_address this need, a new industry standard for intra-substation_
+_communication, IEC 61850, has been introduced. However, it_
+_is important to note that the implementation of the IEC 61850_
+_protocol is not currently within the scope of our simulation._
+_Instead, we will explore alternative network protocols, such as_
+_MODBUS and DNP3 [11]._
 
-MODBUS, which was developed in 1979, operates on a
-master-slave relationship between a central control unit (the
-master) and individual devices (the slaves). In this setup, the
-control unit initiates various network operations and awaits
-responses from the targeted devices. MODBUS is generally
-known for its simplicity and ease of implementation, making it a popular choice.
-However, it lacks some of the advanced features offered by protocols like DNP3.
-It’s worth noting that MODBUS typically requires more bandwidth since
-it transmits messages as collections of 8-bit characters. Despite
-this, its versatility has made it applicable in various industries.
+_MODBUS, which was developed in 1979, operates on a_
+_master-slave relationship between a central control unit (the_
+_master) and individual devices (the slaves). In this setup, the_
+_control unit initiates various network operations and awaits_
+_responses from the targeted devices. MODBUS is generally_
+_known for its simplicity and ease of implementation, making it a popular choice._
+_However, it lacks some of the advanced features offered by protocols like DNP3._
+_It’s worth noting that MODBUS typically requires more bandwidth since_
+_it transmits messages as collections of 8-bit characters. Despite_
+_this, its versatility has made it applicable in various industries._
 
-On the other hand, DNP3, which was published in 1993,
-also follows a master-slave relationship. However, DNP3 is
-tailored for power substations [12], offering more specialized
-functionality within the network protocol. For example, DNP3
-provides support for more robust data types compared to
-MODBUS and includes the ability to timestamp events, a
-feature absent in MODBUS. Furthermore, DNP3 messages are
-encoded into bit strings, allowing for the transmission of more
-information while utilizing less bandwidth than MODBUS.
+_On the other hand, DNP3, which was published in 1993,_
+_also follows a master-slave relationship. However, DNP3 is_
+_tailored for power substations [12], offering more specialized_
+_functionality within the network protocol. For example, DNP3_
+_provides support for more robust data types compared to_
+_MODBUS and includes the ability to timestamp events, a_
+_feature absent in MODBUS. Furthermore, DNP3 messages are_
+_encoded into bit strings, allowing for the transmission of more_
+_information while utilizing less bandwidth than MODBUS._
 
-In summary, the choice between MODBUS and DNP3
-depends on the specific requirements of the application. MODBUS is suitable when simplicity is a priority, while DNP3
-excels in efficiency and offers a broader range of functionalities, making it a better choice for applications within power substations.
+_In summary, the choice between MODBUS and DNP3_
+_depends on the specific requirements of the application. MODBUS is suitable when simplicity is a priority, while DNP3_
+_excels in efficiency and offers a broader range of functionalities, making it a better choice for applications within power substations._
 
 For further reading into the communication you can reference the following sources I used.
 
@@ -122,11 +122,34 @@ For further reading into the communication you can reference the following sourc
 [Source 2](https://www.gegridsolutions.com/multilin/journals/issues/spring09/iec61850.pdf)
 
 ### 10/22-10/28
+
+This week we set up some goals for this semester. Even, if we don't manage to complete it all, these will give us direction into the Spring 2024 semester.
+
+Network Protocol Integration Subteam
+- [x] Task 1: Set up the co-simulation environment and run the simple_gridlabd_example (Completed)
+- [ ] Task 2: Communication Protocol Design
+Research specific scenarios and define communication protocols for data exchange between devices, the bay controller, and protection relays.
+Select suitable communication standards and design message formats.
+- [ ] Task 3: Protocol Implementation
+Develop code to implement the chosen communication protocols.
+Ensure that devices can transmit and receive data using these protocols.
+- [ ] Task 4: Simulation Data Exchange
+Enable data exchange between GridLAB-D and HELICS through the established communication protocols.
+Test and verify the reliability of data transmission.
+
+In the coming weeks we will focus on Task 2 and create protocols for communicating between devices within our simulated substation.
+
 ### 10/29-11/4
 
 Happy Halloween!
 
 ![Ghost gif](https://media4.giphy.com/media/xT0xew8iMxOxyjBl6M/giphy.gif?cid=ecf05e47tzzharwb3znfa99cc9bi473j8zsjetbi0p50f3sr&ep=v1_gifs_search&rid=giphy.gif&ct=g)
+
+We realized that creating protocols was both too ambitious for our timeframe and completely unnecessary. We ended up finding python packages that have already implemented MODBUS and DNP3. We will be learning how to use these packages, PyModbus and dnp3-python, to implement interdevice communication.
+
+[PyModbus documentation](https://github.com/pymodbus-dev/pymodbus)
+
+[dnp3-python documentation](https://github.com/VOLTTRON/dnp3-python)
 
 ## November
 ### 11/5-11/11
