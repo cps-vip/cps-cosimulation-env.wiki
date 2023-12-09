@@ -279,4 +279,16 @@ We believed that if we specialise in these specific tasks, we can achieve more p
 
 Moreover, we discussed the prospect of requesting the instructors for a repository for our group on the class discord. 
 
+# Entry 9 - 10/31/2023
+We have successfully gotten the repository for our sub team. We are still attempting get gridlab-d to run as well as access the same VM on the cloud. 
+
+We spoke about the different sensors we can have on the Bot today. 
+
+# Entry 10 - 11/07/2023
+Today, we discovered a website that lets you understand the basics of ROS with an online User Interactive interface. We told everyone from the team today to go through this website, and learn the workings of ROS before the next meeting. 
+
+# Entry 11 - 11/14/2023
+We were informed that the issue of GridLab-D not running on a Macbook as been solved today. So we focused on running GridLab-D and exploring different .glm fiiles today. 
+
+
 
