@@ -154,6 +154,38 @@ Enable visualization and data recording for analysis within the co-simulation en
 Task 5: Fault Tolerance and Recovery
 Implement mechanisms for fault tolerance and recovery to ensure simulation integrity.
 # Week 11: 10/29-11/4
+This week I started dissecting the relay.simulator.py file from the gridlab-D example in order to get a better understanding of the process for creating federates inside of HELICS. 
+
+1. **Imports**:
+   - The script starts by importing several Python libraries and modules.
+
+2. **Logger Configuration**:
+   - The script configures a logger to capture log messages. It sets the logger's level to `DEBUG` and specifies that log messages should be streamed to the console.
+
+3. **`create_broker` Function**:
+   -intended for creating a HELICS broker. A broker is a central component in HELICS that manages communication between federates (simulators).
+
+4. **`destroy_federate` Function**:
+   - This function is responsible for disconnecting and freeing a HELICS federate. It is called at the end of the script to clean up resources.
+
+5. **Main Script Execution**:
+   - The main part of the script starts with the conditional check: `if __name__ == "__main__":`, ensuring that the following code only runs when the script is executed, not when it's imported as a module.
+
+6. **HELICS Federate Initialization**:
+   - The script creates a HELICS federate using a JSON configuration file named "Relay_config.json." It registers interfaces and retrieves the federate's name. It also logs the HELICS version and confirms the registration of the federate.
+
+7. **Publication and Subscription**:
+   - The script registers publications and subscriptions for the federate. Publications are used to send data from this federate, while subscriptions are used to receive data from other federates or sources. The script logs the registered publications and subscriptions.
+
+8. **Execution Mode**:
+   - The script enters the initialization and execution modes of the HELICS federate. The initialization mode sets up the federate, and the execution mode allows it to actively participate in the co-simulation.
+
+9. **Co-simulation Loop**:
+   - Inside a loop, the script iterates over time intervals to perform the co-simulation.
+
+10. **Termination and Cleanup**:
+    - After the co-simulation loop is completed, the script requests the termination time and logs the destruction of the federate. 
+
 # Week 12: 11/5-11/11
 # week 13: 11/12-11/18
 # Week 14: 11/19-11/25
