@@ -118,10 +118,14 @@ The ROS Development Studio by The Construct:
 https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/
 
 ## Week 14 (11/19 - 11/23) 
+Met up to disc
 
 ## Week 15 (11/27 - 12/3)
 Worked on our team's final presentation, and looked at notes and the score from the last presentation (IPR 2) to see what improvements needed to be made for our final presentation. Delegated slides to different team members.
+
 <img width="876" alt="Screenshot 2023-12-08 at 5 26 53 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/77e4cdf6-a099-49ff-abe2-17d54324b037">
+
+Final presentation: https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2Erq3luHvZWur0h_-rJcflmg/edit?usp=sharing
 
 
 
