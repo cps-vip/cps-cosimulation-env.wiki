@@ -107,10 +107,6 @@ Worked on IPR1 presentations
 # 10/3
 
 * Studied Gridlab-D examples and also presented our research on ROS/HELICS as well as gridlab-D to each other.
-  * I did research on VMs
-    * Virtually access a more powerful machine
-    * Your device essentially becomes a GUI, other machine you are accessing does computing and processing
-    * Depending on the VM you choose/set up, many quirks and things specific to each one
 
 * Got turtlebot simulation running
   *  https://drive.google.com/file/d/1Jw-3UQCub5xBX9W4nsl_s0jxCm7aVVn4/view?usp=sharing
@@ -171,3 +167,17 @@ Set up a VnC server to try as an option for mac users who can't currently run th
 One alternative we found was installing the VnC server on google cloud, using Safiy's free credits. It worked, but it was very slow when trying to run turtlebot3 sims in ROS 2, and it wasn't a good long term solution anyhow since we had a limited number of credits.
 
 * Turtlebot3 simulations: https://github.com/ROBOTIS-GIT/turtlebot3
+
+# 11/7
+
+We reassigned research to different members to be more efficient, being able to cover more breadth and having team members describe their research to the others during the next team meeting.
+![Screenshot 2023-12-08 224759](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/cb06a919-1e83-4a00-885e-92505e89faec)
+
+* I did research on VMs
+    * Virtually access a more powerful machine
+    * Your device essentially becomes a GUI, other machine you are accessing does computing and processing
+    * Depending on the VM you choose/set up, many quirks and things specific to each one
+
+* Running VNC on Google Cloud: https://stackoverflow.com/questions/31104226/installing-vncserver-on-google-cloud-computing-vm-ubuntu
+
+* 
