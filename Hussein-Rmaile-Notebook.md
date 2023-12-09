@@ -74,6 +74,7 @@ We chose a brachiating robot as our solution.
 * Was demoed how to run it, use it, what to type into terminal, common issues, etc.
 
 # 9/29
+
 * Changed direction of project
   * realized brachiating robot was a cool concept, but maybe not the most feasible solution
   * Line Inspection Robot:
@@ -106,11 +107,55 @@ Worked on IPR1 presentations
 # 10/3
 
 * Studied Gridlab-D examples and also presented our research on ROS/HELICS as well as gridlab-D to each other.
+  * I did research on VMs
+    * Virtually access a more powerful machine
+    * Your device essentially becomes a GUI, other machine you are accessing does computing and processing
+    * Depending on the VM you choose/set up, many quirks and things specific to each one
+
 * Got turtlebot simulation running
   *  https://drive.google.com/file/d/1Jw-3UQCub5xBX9W4nsl_s0jxCm7aVVn4/view?usp=sharing
+
 # 10/5
 
 * IPR1 presentation
   * Feedback: Our proposed solution and plan is much more thorough than the one we had in the kickoff presentation. While ambitious, it is a well made plan, and might take longer to execute, but will deliver a satisfactory MVP which the customers liked. Target audience calibration was also good, they really enjoyed hearing the Mexican power grid failures real world example and recommended we go more into detail about real world examples like that.
 
+# 10/10 - 10/12
+
+  * Compiled all of our research and findings for the midterm paper.
+    * I've used latex for CS 3510 and 4510, but never learned how to do citations, Rahil gave us a guide
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/c2cfa332-1512-46f9-8259-14c8e8bb6943)
+
+# 10/17
+
+  * Delegated different sections of the midterm paper to different teammates depending on what work they mostly did
+
+Research topic: Being able to successfully model a line inspection robot, taking all factors (physical environment, structure, functionality) into consideration.
+
+1. Executive Summary:
+   - Giving a brief summary of the main findings and contributions of your research. -- Isabella
+
+2. Introduction:
+   - Introduction to your research topic, its significance, and the objectives of your study. Mention the research questions or hypotheses you aim to address. -- Rahil
+
+3. Previous Work:
+   - Background research relevant to your topic:
+      o Case studies (Talk about Mexican case study, and 1 more) -- Hussein
+      o HELICS rundown -- Safiya
+      o GridLab-D rundown -- Isabella
+      o ROS rundown -- Raj
+      o Line inspection robot (Talk about the working, the reason we chose this particular robot, constraints faced by it, and its MVP -- Refer to slide 2 of IPR 1 presentation) -- Safiy
+
+4. Research Sections:
+   o ROS & HELICS simulation integration with Gazebo -- Safiya
+   o Sensing Team:
+      - Sensors on the robot & interaction (Lidar, IRs interaction with current transformer -- Refer to Slide 9 of IPR presentation) -- Suraj
+      - Pros of using renewable energy on the robot, and how it can be implemented (solar, electromagnetic, etc...) -- Raj
+      - Testing the model on lines with different voltages, and simulating damage on the robot -- Rahil
+   o Future solutions to challenges in our MVP (refer back to slide 6 in IPR), and physical environment -- Hussein
+
+5. Conclusion:
+   - Roadmap (including Gantt chart) -- Rahil
+
+6. References
+   - Everyone include 2 citations down here. Make sure that one citation is an academic article.
