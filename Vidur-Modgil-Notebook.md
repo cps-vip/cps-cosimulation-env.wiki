@@ -134,3 +134,8 @@ export function VoltageLabel({initVoltage, voltageMap, setVoltageMap, id, nodes,
 * The code took me a little longer to make than usual because I needed to learn how to use the libraries
 * I already had some experience in React, so it was pretty easy to make the frontend
 
+# Winter 2024
+## January
+### 1/14-1/20
+We had our first non-introductory meeting of this semester. Because there were an influx of new students to the VIP, some of the other roll over VIP students and I went over what we did last semester in the device modeling subteam. We also decided on a meeting time for outside of VIP subteam meetings (Sunday @ 1PM) and started our initial presentation.
+
