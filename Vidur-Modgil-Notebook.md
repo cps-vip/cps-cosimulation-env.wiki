@@ -138,4 +138,6 @@ export function VoltageLabel({initVoltage, voltageMap, setVoltageMap, id, nodes,
 ## January
 ### 1/14-1/20
 We had our first non-introductory meeting of this semester. Because there were an influx of new students to the VIP, some of the other roll over VIP students and I went over what we did last semester in the device modeling subteam. We also decided on a meeting time for outside of VIP subteam meetings (Sunday @ 1PM) and started our initial presentation.
+### 1/21-1/27
+We split into subteams, and then started planning out the material for our initial presentation. This involved task division within our subteam (deciding who was doing cosimulation v networking), goal-settting for each task for the semester, and a timeline for each. Because about 50% of our subteam is new, we allocated 20 days of training time for them. Most of the tasks this semester are refining what we learned last semester by brining them into the actual context of the simulation. A lot of last semester was spent wrangling with HELICS not working on  various platforms, but with this ironed out, we should be able to hit the ground running this winter.
 
