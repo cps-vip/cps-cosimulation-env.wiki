@@ -1,5 +1,4 @@
 **1/28/24 -- Supplementary Team Meeting**  
-
 Tasks
 * Look at GitHub
 * Clone repositories of cps-cosimulation-env
