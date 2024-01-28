@@ -1,5 +1,5 @@
-**1/28/24 -- Supplementary Team Meeting**> 
-Tasks
+**1/28/24 -- Supplementary Team Meeting**
+\n Tasks
 * Look at GitHub
 
 
