@@ -1,6 +1,6 @@
 **1/28/24 -- Supplementary Team Meeting**  
 
-Tasks
+*Tasks*
 * Look at GitHub
 * Clone repositories of cps-cosimulation-env
 * Get simulation example working
@@ -9,5 +9,5 @@ Tasks
 
 **1/25/24**  
 
-What I did
+*What I did*
 * Created notebook
