@@ -8,7 +8,7 @@
 ## 1/18/24
 * Discussed Kickoff Presentation requirements and future presentation dates.
 * Split into sub team groups and reviewed where the team left off last semester and what this semester's goals are.
-* Used LettuceMeet to pick a secondary meeting time: Sunday around 1pm. This is to plan the Kickoff Presentation.
+* Picked a secondary meeting time: Sunday around 1pm. This is to plan the Kickoff Presentation.
 * Learned about what goes into making a simulation from scratch. Continuous processes are modeled discretely on computers. Time stepping and picking the appropriate time for different simulations.
 * Discussed how HELICS runs 3 simulators: Grid Lab D, ROS2 and Gazebo, and PyPower.
 
@@ -19,6 +19,12 @@
 
 # Week 3
 ## 1/25/24
-* Practice Kickoff Presentation with team before VIP meeting.
+* Practiced Kickoff Presentation with team before VIP meeting.
 * Presented Kickoff Presentation and received feedback such as equally splitting up the subteams.
 [Spring 2024 Kickoff Presentation: Device Modeling](https://strath-my.sharepoint.com/:p:/g/personal/filippos_sofias_2020_uni_strath_ac_uk/EROtWCIky09Pkank23lJOPkB6raqocX5rZ4zPJ-DEm8WiA?e=NmffjY)
+
+## 1/28/24
+Online Meeting Notes:
+Goals before Thursday: Run HELICS simulation, Clone repository, read the READ ME for the GitHub page and follow instructions.
+Directory: cps-cosimulation-env > gridlabd testing environment > Transmission_simulator.py
+Run simple_gridlab_example, run_example_sh, Relay, Transmission Distribution folders, understand how they work by looking at code
