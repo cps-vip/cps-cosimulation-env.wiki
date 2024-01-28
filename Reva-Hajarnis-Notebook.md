@@ -25,6 +25,6 @@
 
 ## 1/28/24
 Online Meeting Notes:
-Goals before Thursday: Run HELICS simulation, Clone repository, read the READ ME for the GitHub page and follow instructions. \\
-Directory: cps-cosimulation-env > gridlabd testing environment > Transmission_simulator.py \\
-Run simple_gridlab_example, run_example_sh, Relay, Transmission Distribution folders, understand how they work by looking at code
+* Goals before Thursday: Run HELICS simulation, Clone repository, read the READ ME for the GitHub page and follow instructions.
+* Directory: cps-cosimulation-env > gridlabd testing environment > Transmission_simulator.py
+* Run simple_gridlab_example, run_example_sh, Relay, Transmission Distribution folders, understand how they work by looking at code
