@@ -10,4 +10,4 @@
 [[Filippos Notebook|Filippos-Notebook]]<br>
 
 ## Spring 2024
-[[Adam's Notebook|Adam-McAndrews-Notebook-Spring-24]]<br>
+[[Adam's Notebook|Adam-McAndrews-Notebook]]<br>
