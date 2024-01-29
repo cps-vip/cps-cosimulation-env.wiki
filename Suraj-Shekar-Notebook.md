@@ -131,3 +131,30 @@ https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2Erq3luHvZWur0h_-rJcf
 ## 12/04/2023
 1. We started our Final research paper
 https://www.overleaf.com/7763997931rbvkzgfmhsng
+
+
+
+[[Week 1|1/21/2024]]
+
+## 1/22/2024
+<img width="1062" alt="Screenshot 2024-01-29 at 5 41 56 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/c70b7c38-56e7-4c35-bd7b-0d0eb32f6340">
+1. I tried to run ubuntu on my laptop but could not figure out how to actually run it. 
+
+## 1/23/2024
+1. Our group met up to talk about the kick off presentation - https://docs.google.com/presentation/d/1wfKMIMarJHZlLdrHP2mIvXGuAuns_ht-SCO553caG4s/edit?usp=sharing
+2. The return members of our group put on a crash course for the new members to try and get them caught up. 
+3. As a group, we are each planning to do the ROS2 course online. While we are doing this over the next three weeks we will decide our subtasks for this project. 
+
+## 1/24/2024
+1. Worked on the presentation individually and got it finalized
+2. I also got the talker and listener to work on ubuntu. I figured out to use terminator on the GUI to run the scripts
+<img width="1510" alt="Screenshot 2024-01-29 at 5 51 07 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/cdecd894-b7ab-456e-9973-ab7dbc6be562">
+<img width="1509" alt="Screenshot 2024-01-29 at 5 52 53 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/ecaba003-238a-4b79-a740-739dafc68061">
+
+## 1/25/2024
+1. Presented virtually through discord.
+
+
+
+
+
