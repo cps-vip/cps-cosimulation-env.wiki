@@ -2,13 +2,13 @@
 ## 1/11/24 - Class Meeting
 * Discussed basic power grid and cyber-physical system concepts
 * Reviewed project structure and teams (ROS/HELICS and Device Modeling)
-* Completed Welcome Survey to indicate preference for team assignment
+* Completed Welcome Survey to indicate preference for team assignment (I chose ROS/HELICS)
 * Joined CPS Discord
 
 # Week 2 
 ## 1/18/24 - Class Meeting
-* Reviewed Kickoff Presentation requirements and assignment dates
-* Broke off into subteams and reviewed last semester's goals, progress, and major challenges
+* Reviewed Kickoff Presentation requirements and assignment dates (1/25/24)
+* Broke off into subteams and reviewed last semester's goals, progress, and major challenges --> main focus will be integrating ROS2 with HELICS, which I can use my HELICS background to help with
 * Set a student-only weekly subteam meeting slot (Tuesdays at 3:30 pm in Klaus 1446) to discuss individual progress, exchange ideas, etc.
 * Discussed the challenges of discrete time simulations with varying requirements (ie. ROS2 would run at the millisecond level vs. GridLab-D would run at the microsecond level)
 * Reviewed components of HELICS co-simulation: PyPower, GAZEBO, ROS2, GridLab-D
@@ -18,12 +18,17 @@
 * Reviewed previous background research, presentation slides, midterm paper, and other notes to construct Kickoff Presentation
 * Delegated presentation components based on status in the team (new vs. returning)
 * Discussed semester timeline for tasking 
-* Polled each person's knowledge of OOP, C++, HELICS, GridLab-D, etc. to begin dividing up tasking
-* Agreed to start the 22-hour ROS2 crash course with the goal of finishing it within 3 weeks
+* Polled each person's knowledge of OOP, C++, HELICS, GridLab-D, etc. to begin dividing up tasking --> most people don't know C++, so there will be a slight learning curve
+* Agreed to start the 22-hour ROS2 crash course with the goal of finishing it within 3 weeks before moving onto integration with HELICS
 
 ## 1/24/24 - Individual
-* Researched line inspection robots and previous power line/robot work to curate the "Background Research" slide of the Kickoff Presentation
+* Researched line inspection robots and previous power line/robot work to curate the "Background Research" slide of the Kickoff Presentation --> found 2022 article about motion precision capabilities using inertial measurement unit
+* Rehearsed presentation part out loud 3 times
 
 ## 1/25/24 - Class Meeting
-* Presented Kickoff Presentation
-* Received feedback about defining the significance of our work and the problem we're trying to solve at the beginning of the presentation (was just sprinkled in)
+* Presented Kickoff Presentation (roughly 20 min.)
+* Received feedback about better defining the significance of our work and the problem we're trying to solve at the beginning of the presentation (was just sprinkled in everyone's individual slides)
+
+# Week 4
+## 1/29/24 - Individual
+* Began ROS2 course --> received introduction to nodes, packages, client libraries, etc.
