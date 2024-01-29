@@ -28,7 +28,7 @@
 
 ## 1/24/24 - Individual
 * Researched line inspection robots and previous power line/robot work to curate the "Background Research" slide of the Kickoff Presentation --> found 2022 article about motion precision capabilities using inertial measurement unit
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/03c903f6-9980-412b-8504-830d3d87d7ef)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/a19f45a0-c24e-4230-b417-c0c89e5df562)
 * Rehearsed presentation part out loud 3 times
 
 ## 1/25/24 - Class Meeting
