@@ -13,6 +13,11 @@
 * Discussed the challenges of discrete time simulations with varying requirements (ie. ROS2 would run at the millisecond level vs. GridLab-D would run at the microsecond level)
 * Reviewed components of HELICS co-simulation: PyPower, GAZEBO, ROS2, GridLab-D
 
+## 1/19/24 - Individual
+* Tested ability to work with ROS2 on my M1 Mac by installing/running the humble model: [https://github.com/Tiryoh/docker-ros2-desktop-vnc](https://github.com/Tiryoh/docker-ros2-desktop-vnc). I used `docker run -p 6080:80 --security-opt seccomp=unconfined --shm-size=512m tiryoh/ros2-desktop-vnc:humble` and the documentation on [https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html) to successfully run the talker/listener example
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/3f7eb0a9-cc90-428c-8d2a-a317da931426)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/752ed3d6-ded5-42f6-8047-8f7249e371d9)
+
 # Week 3 
 ## 1/23/24 - Subteam Meeting
 * Reviewed previous background research, presentation slides, midterm paper, and other notes to construct Kickoff Presentation
@@ -23,6 +28,7 @@
 
 ## 1/24/24 - Individual
 * Researched line inspection robots and previous power line/robot work to curate the "Background Research" slide of the Kickoff Presentation --> found 2022 article about motion precision capabilities using inertial measurement unit
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/03c903f6-9980-412b-8504-830d3d87d7ef)
 * Rehearsed presentation part out loud 3 times
 
 ## 1/25/24 - Class Meeting
