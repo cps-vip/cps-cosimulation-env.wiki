@@ -31,5 +31,7 @@ On Thursday, I presented the slide talking about our solution and the team discu
 
 # Week 3 (1/28 - 2/3)
 
-Setup tutorial, start, take screenshots
+The team met Tuesday to discuss our plans for becoming trained in ROS2. We learned that our original planned online course is behind a paywall, so we looked and talked about alternative plans. We came up with several crash course videos to follow, as well as official ROS documentation in Humble to follow. I will be working on the ROS documentation first, then follow crash courses next week.
+
+
 
