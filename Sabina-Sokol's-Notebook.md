@@ -38,11 +38,13 @@
 # Week 4
 ## 1/29/24 - Individual
 * Began reading ROS2 documentation online about nodes, packages, client libraries, etc.
+> * [https://ubuntu.com/tutorials/getting-started-with-ros-2#1-overview](https://ubuntu.com/tutorials/getting-started-with-ros-2#1-overview)
+> * [https://www.udemy.com/course/ros2-for-beginners/?couponCode=JAN_24](https://www.udemy.com/course/ros2-for-beginners/?couponCode=JAN_24)
 
 ## 1/30/24 - Subteam Meeting
 * Roadblock with original ROS2 course (40 euro paywall) --> looked for alternative sources of information
 > * [https://www.youtube.com/watch?v=Gg25GfA456o](https://www.youtube.com/watch?v=Gg25GfA456o)
 > * [https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ](https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ)
 > * [https://foxglove.dev/blog/the-building-blocks-of-ros2](https://foxglove.dev/blog/the-building-blocks-of-ros2)
-* Decided on using the official humble tutorial ([https://docs.ros.org/en/humble/Tutorials.html])(https://docs.ros.org/en/humble/Tutorials.html)
+* Decided on using the official humble tutorial (https://docs.ros.org/en/humble/Tutorials.html)
 * Goal is to have simple publisher/subscriber model by following the beginner client libraries section over the next two weeks
