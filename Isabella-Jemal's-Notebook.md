@@ -1,3 +1,7 @@
+## Fall Semester (Fall 2023)
+
+
+
 # Week 2 (8/24 - 8/31) 
 Researched utility power grids, HELICS/ROS, and the elements of a substation to brainstorm ideas for the semester project. Examined files in the git e.g. the gridlab-D example to familiarize myself with the structure of gridlab-D and the elements of a robot and substation components in the simulation environment.
 
