@@ -1,6 +1,31 @@
 Welcome to my Virtual Notebook for VIP: Cyber Physical Systems!
 
 # Week 1
-- Discussed basic Cyber Physical Systems concepts and introduced the overall methodology and structure behind the teams.
-- Addressed any rising concerns and questions about the work needed to be completed. 
-- Finished Welcome Quiz and attempted to join GitHub Organization.
+## January 11, 2024
+- Engaged in an in-depth discussion on the foundational principles of Cyber Physical Systems and introduced the overall methodology and structure behind the teams.
+- Explored the vast and intricate dynamics within the two sub-teams: ROS/HELICS and Device Modeling.
+- Successfully completed the Welcome Survey, thereby gaining access to the Cyber Physical Systems Discord server, and attempted to access the GitHub Organization/Repository.
+- Addressed rising concerns and questions about future work.
+
+# Week 2
+## January 18, 2024
+- Deliberated upon the stipulated requirements for the Kickoff Presentation and identified the dates alongside our roles.
+- Established meeting times to Sundays around 1 PM to coordinate efforts for planning the Kickoff Presentation and future tasks.
+- Researched the vast technologies utilized by each sub-team, specifically focusing on HELICS, Grid Lab D, PyPower, delineating their individual purposes, and compiled them into a single document.
+- Effectively coordinated and delivered deliverables by Tuesday night to provide adequate time in preparation for live presentation.
+
+# Week 3
+## January 21, 2024
+- Facilitated remove meeting with the Device Modeling sub-team.
+- Assigned deliverables to each individual member.
+
+# Week 4
+## January 25, 2024
+- Rehearsed Kickoff Presentation with the Device Modeling team prior to the virtual meeting.
+- Delivered Kickoff Presentation while securing valuable feedback.
+
+# Week 5
+## February 1, 2024
+- Outlined objectives to be fulfilled before the physical meeting, including cloning the repository on local device and executing the HELICS simulation (README document was assigned to read for brief background information).
+- Assigned tasks to perform before the physical meeting including executing the run_example_sh and simple_gridlab_example files.
+
