@@ -11,4 +11,4 @@
 
 ## Spring 2024
 [[Adam's Notebook|Adam-McAndrews-Notebook]]<br>
-[[[Aparupa's Notebook|Aparupa-Brahma-Notebook]]<br>](https://github.com/cps-vip/cps-cosimulation-env/wiki/Aparupa-Brahma's-Notebook)
+[[[Aparupa's Notebook|Aparupa-Brahma's-Notebook]]<br>]
