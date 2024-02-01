@@ -17,7 +17,6 @@
 * Get simulation example working
 * Go into Distribution, Transmission, Relay and understand .py files
 
-
 **1/25/24**  
 
 *What I Completed*
@@ -25,8 +24,15 @@
 * Practiced my part of introductory presentation
 * Delivered my part of introductory presentation
 
-**1/11/24**  
+**1/18/24 -- Class Meeting**  
+
+*What I Completed*
+* Listened to kickoff presentations
+* Decided what subteam I'd like to be on
+* Shared availability for supplementary team meetings
+
+**1/11/24 -- Class Meeting**  
 
 *What I Completed*
 * Listened to overview of VIP project
-* Decided what subteam I'd like to be on
+* Joined VIP Discord
