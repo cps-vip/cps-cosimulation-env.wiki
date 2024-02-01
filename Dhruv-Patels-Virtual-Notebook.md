@@ -21,6 +21,17 @@ Welcome to my Virtual Notebook for VIP: Cyber Physical Systems!
 - Effectively coordinated and delivered deliverables by Tuesday night to provide adequate time in preparation for live presentation.
 <img width="953" alt="Screenshot 2024-01-31 at 10 07 56 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/59bb9ad5-9582-494d-9363-650f160f9f39">
 <img width="749" alt="Screenshot 2024-01-31 at 10 08 08 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/32eb54bc-17a4-49a8-9c2e-b18daf80d3a0">
+- Individually provided links to topics researched: 
+Tutorials
+HELICS: https://docs.helics.org/
+Python: https://docs.python.org/3/tutorial/index.html
+ROS: http://wiki.ros.org/ROS/Tutorials
+
+Introductory Information:
+MODBUS: https://www.csimn.com/CSI_pages/Modbus101.html
+DNP3: https://www.dpstele.com/dnp3/index.php
+Pypower: https://pypower.readthedocs.io/en/latest/
+Git & GitHub: https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
 
 # Week 4
 ## January 25, 2024
