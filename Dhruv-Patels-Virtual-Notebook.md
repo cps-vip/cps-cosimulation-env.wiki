@@ -11,13 +11,16 @@ Welcome to my Virtual Notebook for VIP: Cyber Physical Systems!
 ## January 18, 2024
 - Deliberated upon the stipulated requirements for the Kickoff Presentation and identified the dates alongside our roles.
 - Established meeting times to Sundays around 1 PM to coordinate efforts for planning the Kickoff Presentation and future tasks.
-- Researched the vast technologies utilized by each sub-team, specifically focusing on HELICS, Grid Lab D, PyPower, delineating their individual purposes, and compiled them into a single document.
-- Effectively coordinated and delivered deliverables by Tuesday night to provide adequate time in preparation for live presentation.
+
 
 # Week 3
 ## January 21, 2024
 - Facilitated remove meeting with the Device Modeling sub-team.
 - Assigned deliverables to each individual member.
+- Researched the vast technologies utilized by each sub-team, specifically focusing on HELICS, Grid Lab D, PyPower, delineating their individual purposes, and compiled them into a single document.
+- Effectively coordinated and delivered deliverables by Tuesday night to provide adequate time in preparation for live presentation.
+<img width="953" alt="Screenshot 2024-01-31 at 10 07 56 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/59bb9ad5-9582-494d-9363-650f160f9f39">
+<img width="749" alt="Screenshot 2024-01-31 at 10 08 08 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/32eb54bc-17a4-49a8-9c2e-b18daf80d3a0">
 
 # Week 4
 ## January 25, 2024
@@ -27,5 +30,7 @@ Welcome to my Virtual Notebook for VIP: Cyber Physical Systems!
 # Week 5
 ## February 1, 2024
 - Outlined objectives to be fulfilled before the physical meeting, including cloning the repository on local device and executing the HELICS simulation (README document was assigned to read for brief background information).
+- Reviewed basic notebook setup via provided link on discord.
 - Assigned tasks to perform before the physical meeting including executing the run_example_sh and simple_gridlab_example files.
+<img width="446" alt="Screenshot 2024-01-31 at 10 10 57 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/5e180359-c43e-4038-ac1e-0b024586bc43">
 
