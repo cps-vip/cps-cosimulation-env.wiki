@@ -232,5 +232,5 @@ My section:
 
   * Created a new plan for this semester, taking some inspiration from the generalized plan made last semester for spring 2024
     * Gantt Chart of general plan made last semester (created by me for last semester's final presentation)
-[Gantt Chart (final presentation).pdf](https://github.com/cps-vip/cps-cosimulation-env/files/14118705/Gantt.Chart.final.presentation.pdf)
 
+![Gantt Chart (final presentation)](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/aa5648fa-92ef-436d-b91b-cf67a1a661f8)
