@@ -282,6 +282,7 @@ Slides Assigned to Me:
 * Measuring Progress
 
 Finally, we decided we will take a 20 hour course on ROS over the next 3 weeks, to learn the basics and get more comfortable with C++
+* https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/
 
 ## 1/24
 
@@ -301,3 +302,21 @@ Finished Slides:
 
 * Measuring Progress
 ![Measuring Progress slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/e8aecdc9-9b20-425d-8328-8d23520af128)
+
+## 1/25
+
+* presented kick-off presentations over discord
+
+## 1/30
+
+* The ROS course we were taking ended up asking for a subscription fee, so it was really only a demo
+  * ROS course: https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/
+
+* We looked at alternate options
+  * https://youtu.be/Gg25GfA456o?si=o8kbAG6r1MAwmYbB (youtube video found by Suraj)
+  * https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ (youtube playlist found by Safiy)
+  * https://foxglove.dev/tutorials (Website with tutorials found by me)
+
+* We decides to try the tutorials provided in the ROS documentaion:
+  * https://docs.ros.org/en/humble/Tutorials.html
+  * We are going to try and finish the tutorial up until Beginner: Client libraries in the next two weeks. Next meeting we will track our collective progress and adjust our plan accordingly
