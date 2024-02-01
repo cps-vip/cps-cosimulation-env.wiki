@@ -33,7 +33,18 @@ Fall 2023 Final Presentation: https://docs.google.com/presentation/d/1I_N87Nr7LH
 
 **1/30/2024:** The team met Tuesday to discuss our plans for becoming trained in ROS2. We learned that our original planned online course is behind a paywall, so we looked and talked about alternative plans. We came up with several crash course videos to follow, as well as official ROS documentation in Humble to follow. I will be working on the ROS documentation first, then follow crash courses next week.
 
-**2/1/2024:** 
+**2/1/2024:** Today was a work session in class, so I got started with the CLI tools documentation for Humble at this link: https://docs.ros.org/en/humble/Tutorials/Beginner-CLI-Tools.html
 
+It looks like the Ubuntu image keeps the ROS environment active by saving the shells state - the first two commands to setup the environment did not work, but ```printing | grep -i ROS``` gives the correct results.
+
+<img width="434" alt="Screenshot 2024-02-01 at 3 49 51 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/07256c7d-3386-41a3-a8f9-7b512ab0a6cd">
+
+I read through additional documentation for choosing a ROS_DOMAIN_ID and settled on 0 for simplicity. I followed documentation to install TurtleSim and opened it successfully in Ubuntu.
+
+<img width="1348" alt="Screenshot 2024-02-01 at 3 54 47 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/0ffa2321-53d7-42b5-aee7-b03358b81ea3">
+
+Finally, I was able to install rqt to add GUI services and move and draw with one of the turtles, as well as spawn a second one in.
+
+<img width="1048" alt="Screenshot 2024-02-01 at 4 04 03 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/2a852745-eed7-44bd-ba35-8ec866e84435">
 
 
