@@ -13,3 +13,5 @@ This week I attempted to install the cosimulation environment. First, I tried us
 
 **DNP3** \
 From what I can see, DNP3 seems to be mainly used in utility infrastructure. It is a master/slave protocol. In the context of powerlines, slave devices are outstations that send data either by request of the master control station, or by its own accord. 
+
+It appears that currently, DNP3 is implemented in dnp3_interface.py, but this file seems to be empty? 
