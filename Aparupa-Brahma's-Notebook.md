@@ -22,3 +22,11 @@
 
 *What I Completed*
 * Created notebook
+* Practiced my part of introductory presentation
+* Delivered my part of introductory presentation
+
+**1/11/24**  
+
+*What I Completed*
+* Listened to overview of VIP project
+* Decided what subteam I'd like to be on
