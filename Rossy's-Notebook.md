@@ -5,7 +5,7 @@ During this week I was introduced to the team and class.
 
 **Week 2: January 18th** \
 
-**Week 3: January 25th ** \
+**Week 3: January 25th** \
 This week, I helped create and present slides for the kickoff presentation. I assigned myself on the networking subteam because I felt that having taken computer networking 1 here at GT, I would be more familiar with the concepts in the subteam.
 
 **Week 4: February 1s** \
