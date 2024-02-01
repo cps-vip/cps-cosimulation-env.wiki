@@ -44,4 +44,7 @@ Git & GitHub: https://product.hubspot.com/blog/git-and-github-tutorial-for-begi
 - Reviewed basic notebook setup via provided link on discord.
 - Assigned tasks to perform before the physical meeting including executing the run_example_sh and simple_gridlab_example files.
 <img width="446" alt="Screenshot 2024-01-31 at 10 10 57 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/5e180359-c43e-4038-ac1e-0b024586bc43">
+--------
+***
+
 
