@@ -1,4 +1,13 @@
-Schedule:
+### TODO List For Spring 2024:
+
+- [ ] Kickoff Presentation
+- [ ] Get Cosimulation environment and GRIDLAB-D Working
+- [x] Look into DNP3
+- [ ] Look into MODBUS
+- [ ] Begin CS 6263: Intro to Cyber-Physical Systems Security Course Videos
+
+
+**Schedule:**
 
 **Week 1: January 11th** \
 During this week I was introduced to the team and class. 
