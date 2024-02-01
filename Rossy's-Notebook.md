@@ -1,7 +1,7 @@
 Schedule:
 
 **Week 1 January 11th** \
-During this week I was introduced to the team and class. \
+During this week I was introduced to the team and class. 
 
 **Week 2 January 18th** \
 
