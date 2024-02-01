@@ -12,3 +12,4 @@
 ## Spring 2024
 [[Adam's Notebook|Adam-McAndrews-Notebook]]<br>
 [[Aparupa's Notebook|Aparupa-Brahma's-Notebook]]<br>
+[[Quintin's Notebook|quintin's-notebook]]<br>
