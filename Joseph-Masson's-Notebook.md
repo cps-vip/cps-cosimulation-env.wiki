@@ -1,6 +1,6 @@
 # Week 1 (1/14-1/20)
 
-To get up to speed with the ROS-HELICS sub-team, I worked on installing and running the ROS2 Docker Image at https://hub.docker.com/r/tiryoh/ros2-desktop-vnc. Since I am using a M2 Pro chip MacBook on ARM architecture, I tried to install a specific tag with these commands.
+**1/19/2024:** To get up to speed with the ROS-HELICS sub-team, I worked on installing and running the ROS2 Docker Image at https://hub.docker.com/r/tiryoh/ros2-desktop-vnc. Since I am using a M2 Pro chip MacBook on ARM architecture, I tried to install a specific tag with these commands.
 
 ```
 docker pull tiryoh/ros2-desktop-vnc:humble-20240114T0416
@@ -18,20 +18,22 @@ I'm hopeful that this is correct and will be able to verify when we start workin
 
 # Week 2 (1/21 - 1/27)
 
-The team met Tuesday to prepare for our kickoff presentation. I was assigned to talk about our proposed solution of using line-inspection robots to collect data and make repairs to parts of power grids. I found these two resources from the sub-team helpful in understanding the project at this phase and used them to develop slides and collect graphics.
+**1/23/2024:** The team met Tuesday to prepare for our kickoff presentation. I was assigned to talk about our proposed solution of using line-inspection robots to collect data and make repairs to parts of power grids. I found these two resources from the sub-team helpful in understanding the project at this phase and used them to develop slides and collect graphics.
 
 Fall 2023 Midterm Research Paper: https://drive.google.com/file/d/1Xx9eKL_qrykQch-r0lwdZmC3rKyrWP0P/view?usp=sharing
 
 Fall 2023 Final Presentation: https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2Erq3luHvZWur0h_-rJcflmg/edit?usp=sharing
 
-On Thursday, I presented the slide talking about our solution and the team discussed the steps we would take this semester to progress.
+**1/25/2024:** On Thursday, I presented the slide talking about our solution and the team discussed the steps we would take this semester to progress.
 
 <img width="864" alt="Screenshot 2024-01-28 at 3 57 18 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/0d22e789-2c3b-47f5-912d-8f44004e2412">
 
 
 # Week 3 (1/28 - 2/3)
 
-The team met Tuesday to discuss our plans for becoming trained in ROS2. We learned that our original planned online course is behind a paywall, so we looked and talked about alternative plans. We came up with several crash course videos to follow, as well as official ROS documentation in Humble to follow. I will be working on the ROS documentation first, then follow crash courses next week.
+**1/30/2024:** The team met Tuesday to discuss our plans for becoming trained in ROS2. We learned that our original planned online course is behind a paywall, so we looked and talked about alternative plans. We came up with several crash course videos to follow, as well as official ROS documentation in Humble to follow. I will be working on the ROS documentation first, then follow crash courses next week.
+
+**2/1/2024:** 
 
 
 
