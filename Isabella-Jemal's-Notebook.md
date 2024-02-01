@@ -1,8 +1,8 @@
-## Fall Semester (Fall 2023)
+# Fall Semester (Fall 2023)
 
 
 
-# Week 2 (8/24 - 8/31) 
+## Week 2 (8/24 - 8/31) 
 Researched utility power grids, HELICS/ROS, and the elements of a substation to brainstorm ideas for the semester project. Examined files in the git e.g. the gridlab-D example to familiarize myself with the structure of gridlab-D and the elements of a robot and substation components in the simulation environment.
 
 Some Examples of Resources: 
@@ -11,7 +11,7 @@ Some Examples of Resources:
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/f2a0df27-30f3-4f6b-a649-065601d835b5)
 
-# Week 3 (9/1-9/9)
+## Week 3 (9/1-9/9)
 Worked on Kickoff Presentation leading to Thursday. Decided to present the idea of a brachiating robot that can perform inspection and maintenance tasks. 
 Established timeline to finish the presentation:
 
@@ -24,7 +24,7 @@ Timeline
 
 Link to Kickoff Presentation: https://docs.google.com/presentation/d/15490h0M_5-xv-1Q4tV9VQxXZRbNctMNfSbw7KUxmiaY/edit?usp=sharing
 
-# Week 4 (9/10 - 9/16)
+## Week 4 (9/10 - 9/16)
 Researched more about brachiating robots and technical topics that we presented last week to obtain a clearer image on how to move forward with our big idea.
  
 Research Topics For This Week:
@@ -34,7 +34,7 @@ Research Topics For This Week:
 * Read into C++ documentation and try to understand the language.
 
 
-# Week 5 (9/17 - 9/23)
+## Week 5 (9/17 - 9/23)
 Was running into an issue setting up Helics on MAC and running GridLab-D example co-simulation from git. https://github.com/cps-vip/cps-cosimulation-env/tree/main/simple_gridlabd_example
 
 Could not run nix-develop using the instructions from the ReadMe. 
@@ -130,6 +130,41 @@ Worked on our team's final presentation, and looked at notes and the score from 
 <img width="876" alt="Screenshot 2023-12-08 at 5 26 53 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/77e4cdf6-a099-49ff-abe2-17d54324b037">
 
 Final presentation: https://docs.google.com/presentation/d/1I_N87Nr7LH8UvbbR0zB2Erq3luHvZWur0h_-rJcflmg/edit?usp=sharing
+
+# Spring 2024
+## Week 1 (1/14-1/20)
+I went to office hours to get the ROS2 Docker up and running using the steps provided on the GitHub page: https://github.com/Tiryoh/docker-ros2-desktop-vnc
+
+Since I have an M2 chip on Mac and already had Docker installed, I enabled the Docker container from my Desktop to access Ubuntu Desktop + ROS2.
+
+<img width="915" alt="Screenshot 2024-01-31 at 7 41 35 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/1c994813-6604-41e4-8621-f363a1f5d2d6">
+
+
+<img width="1434" alt="Screenshot 2024-01-31 at 7 25 22 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/0b758304-9384-4901-9fa4-cbd847294d5e">
+
+
+## Week 2 (1/21 - 1/27)
+Met up with my ROS Subteam to discuss how we were going to compile and present our Kickoff Presentation later that week.
+We presented virtually from Discord and I introduced ROS and HElICS and their applications to utility grid systems. I also discussed our main goals for the semester and the steps we will take to achieve them.
+
+<img width="781" alt="Screenshot 2024-01-31 at 7 25 46 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/2c041d54-1997-4d01-96bc-2d1373f6deb2">
+
+<img width="790" alt="Screenshot 2024-01-31 at 7 26 11 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/2d0b9ab5-4d0a-42fa-8de3-f45a8362f970">
+
+
+Research: https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit
+KickOff Presentation: https://docs.google.com/presentation/d/1wfKMIMarJHZlLdrHP2mIvXGuAuns_ht-SCO553caG4s/edit?usp=sharing
+
+## Week 3 (1/28 - 2/3)
+The ROS Subteam met virtually to discuss how to ensure each member becomes trained in ROS2. Several tutorials and sites explaining ROS2 documentation were shared, and we established that each member should complete the Beginner: CLI tools part of the ROS2 tutorial before next week's meeting.
+
+ROS2 Tutorial: https://docs.ros.org/en/humble/Tutorials.html
+
+Other ROS2 tutorials/resouces: https://foxglove.dev/tutorials
+https://youtu.be/Gg25GfA456o?si=o8kbAG6r1MAwmYbB
+https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ
+
+
 
 
 
