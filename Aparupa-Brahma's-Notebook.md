@@ -17,7 +17,7 @@
 * Get simulation example working
 * Go into Distribution, Transmission, Relay and understand .py files
 
-**1/25/24**  
+**1/25/24 -- Personal Work/Class Meeting**  
 
 *What I Completed*
 * Created notebook
