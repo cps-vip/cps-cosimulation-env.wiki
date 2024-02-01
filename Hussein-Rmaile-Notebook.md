@@ -234,3 +234,70 @@ My section:
     * Gantt Chart of general plan made last semester (created by me for last semester's final presentation)
 
 ![Gantt Chart (final presentation)](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/aa5648fa-92ef-436d-b91b-cf67a1a661f8)
+
+Full Notes from our meeting: https://docs.google.com/document/d/1YrfRtfqJ-8Sp38xcAWemr9T-_OnCfSPBzRrkhOjC2qM/edit
+
+Section regarding our new plan:
+
+Key Items from KickOff Rubric:
+
+What is the big idea and why should you receive funding? 
+• Preliminary Project Roadmap 
+o What tasks are necessary to make progress?
+Integrate ROS (Gazebo) and HELICS
+Get working ROS Turtlebot with arm
+Understand Gridlab-D simulation and how we can merge it with Gazebo
+ o How do these tasks fit into the co-simulation use case?
+
+ o How will you measure progress at the first check-in? 
+	Weekly subteam meeting and tasks
+• Which of your peers are helping with which tasks? 
+	Subteams: 
+Required Skills:
+ROS - Course
+C++ - Learn along with the course, most team members only need to know syntax
+
+Do at least mention all subtasks briefly, even if you don’t think it is the most relevant to the audience.
+
+Plan:
+Take 3 weeks to complete the course and C++
+Split into subteams:
+Integrating ROS and HELICS
+ROS prototype 
+GridLab-D (Integrate with Device Modeling Team)
+
+Week 4 to week 8 - Split into subteams
+ROS/HELICS Integrations - How to get the federates in ROS/Gazebo and publish to the broker
+ROS prototype - Remote controlled robot, have a moving
+Gridlab-D - Research on how to integrate device modeling equipment into Gazebo
+
+Week 8 to Week 10 -
+Merge everything together - get a simulation running, rudimentary communication between cosimulations and try to parallel equipment in gazebo
+
+* We also finalized assigned slides by writing names next to each slide title, with everybody getting 3 slides
+
+Slides Assigned to Me:
+* Required Skills
+* Roadmap (Timeline)
+* Measuring Progress
+
+Finally, we decided we will take a 20 hour course on ROS over the next 3 weeks, to learn the basics and get more comfortable with C++
+
+## 1/24
+
+Worked on and completed my slides in the morning
+
+Slide prep:
+[Kickoff presentation slide prep.docx](https://github.com/cps-vip/cps-cosimulation-env/files/14118768/Kickoff.presentation.slide.prep.docx)
+* took our loose plan decided yesterday and made a Gantt chart visual for it, also decided what the required skills would be based on our discussion yesterday but also just what would be necessary to accomplish our goal
+
+Finished Slides:
+* Required Skills
+![Required Skills slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/1adf6418-05a8-41fb-851b-403016e788ae)
+
+* Roadmap (Timeline)
+![Roadmap (Timeline) slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/054a94dd-5646-4e25-8fc6-c431f180ce3b)
+[Spring Semester Plan Gantt Chart.xlsx](https://github.com/cps-vip/cps-cosimulation-env/files/14118821/Spring.Semester.Plan.Gantt.Chart.xlsx)
+
+* Measuring Progress
+![Measuring Progress slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/e8aecdc9-9b20-425d-8328-8d23520af128)
