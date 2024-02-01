@@ -208,6 +208,26 @@ My section:
 
 [Hussein_Final_Term_Paper_Section.docx](https://github.com/cps-vip/cps-cosimulation-env/files/13622736/Hussein_Final_Term_Paper_Section.docx)
 
-### Semester 2:
+# Spring 2024:
 
+## 1/11
 
+* first VIP meeting of the Spring 2024 semester
+* met all of the new members
+* discussed project with new members
+
+## 1/18
+
+* Split into new members into the subteams based on their preferences from the survey, and met each of them and discussed the goal of the project with them
+* Decided when our subteam meetings would be held
+  * Every Tuesday from 3:30 - 4:20, since everybody should be free at that time since that is when the VIP meets on Thursdays
+* Docker container was created for running ROS/HELICs to avoid issues with macs/m2 chips, Will shared it with us today
+  * https://github.com/Tiryoh/docker-ros2-desktop-vnc
+
+## 1/23
+
+* Met to discuss kick-off presentation, as well as come up with our new plan for this semester based on how much we were able to accomplish last semester and the skills of the new members joining this semester
+
+  * new member Sabina has some experience working with ROS from her summer 2023 internship, which is great
+
+  * Created a new plan for this semester, taking some inspiration from the generalized plan made last semester for spring 2024
