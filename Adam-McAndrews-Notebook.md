@@ -1,7 +1,26 @@
 # Spring 2024
 ## January
 ### 1/21-1/27
+This week we welcomed the new members to the Device Modeling subteam. Filippos, Vidur, and I are the only returning members from the Fall '23 semester. We presented an overview of the [Fall 2023 Final Presentation](https://github.com/cps-vip/cps-cosimulation-env/files/14128307/Final.Presentation_.Device.Modeling.Team.pptx) to catch our new members up to speed. The most important parts were the targets and goals we didn't reach last semester as that is a natural starting point for this semester's work.
+
+Our task this week was to create the kickoff presentation. We were able to use the feedback from last semester's kickoff to create a better presentation. Specifically, we better focused our presentation to revolve around the critical infrastructure grant. This included adding a context slide about the US power grid where we specified our research would focus on simulating the substations. We also tried to include fewer walls of text, and more visuals. However, we thought it was still important to have enough text that someone from a future semester could look at it and understand without our live commentary. We also changed our roadmap from a basic graphic to a Gantt chart with approximated timelines.
+
+**Old Roadmap (left) vs New Roadmap (right)**
+
+<img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/4a02c2d9-f268-4505-8150-13bc633e4ea0" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/e6bad8e9-6b8d-4bc0-b0f0-e98dba703ea5" width="500">
+
+
+> [!NOTE]
+> My contributions were primarily on the US Power Grid slide and the Networking slides, but I also assisted on other slides using the feedback we had received from last semester.
+
+Here is a copy of the complete 
+[Spring 2024 Kickoff Presentation](https://github.com/cps-vip/cps-cosimulation-env/files/14128259/Spring.2024.Kickoff.presentation.pptx)
 ### 1/28-2/3
+
+
+
 ## February
 ### 2/4-2/10
 ### 2/11-2/17
