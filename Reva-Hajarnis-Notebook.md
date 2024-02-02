@@ -28,3 +28,9 @@ Online Meeting Notes:
 * Goals before Thursday: Run HELICS simulation, Clone repository, read the READ ME for the GitHub page and follow instructions.
 * Directory: cps-cosimulation-env > gridlabd testing environment > Transmission_simulator.py
 * Run simple_gridlab_example, run_example_sh, Relay, Transmission Distribution folders, understand how they work by looking at code
+
+# Week 4
+## 2/1/24
+Spent the entire meeting following the Read Me on the git repo and trying to get nix installed. In terms of steps and commands that I managed to get through:
+
+The main error I keep running into is when running the command 'make all' and 'git submodule update recursive'
