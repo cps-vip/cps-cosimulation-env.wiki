@@ -52,13 +52,15 @@
 ## 2/1/24 - Individual
 * Began working through the official humble tutorial by reading about ROS2 background information and environment configuration
 * Sourced setup files for workspace, checked environment variables, and set domain ID by referencing [this documentation](https://docs.ros.org/en/humble/Concepts/Intermediate/About-Domain-ID.html)
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/1cfe9407-2655-4787-a9b4-d8a8f6452842)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/8f73113b-c5f9-4706-913d-248239bf4cf0)
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/a50d0fd3-9899-4c1a-87e7-37f375d67fc9)
 
 # Week 5
 ## 2/5/24 - Individual
 * Continued working through the official humble tutorial by reading about turtlesim and rqt
 * Explored turtlesim by creating a turtlesim node with `ros2 run turtlesim turtlesim_node` and then manipulating the graphic with `ros2 run turtlesim turtle_teleop_key`
+
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/bc552a34-b1ed-4adf-bb4d-8cdb5698d806)
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/999ba822-10b6-4091-bd21-f9733b73e8cf)
 * Attempted to "spawn" the turtlesim service via rqt, but ran into roadblock with the GUI (not showing all service options)
