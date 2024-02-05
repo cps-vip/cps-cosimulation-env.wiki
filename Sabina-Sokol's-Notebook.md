@@ -1,11 +1,11 @@
-# Week 1
+# Week 0
 ## 1/11/24 - Class Meeting
 * Discussed basic power grid and cyber-physical system concepts
 * Reviewed project structure and teams (ROS/HELICS and Device Modeling)
 * Completed Welcome Survey to indicate preference for team assignment (I chose ROS/HELICS)
 * Joined CPS Discord
 
-# Week 2 
+# Week 1 
 ## 1/18/24 - Class Meeting
 * Reviewed Kickoff Presentation requirements and assignment dates (1/25/24)
 * Broke off into subteams and reviewed last semester's goals, progress, and major challenges --> main focus will be integrating ROS2 with HELICS, which I can use my HELICS background to help with
@@ -18,7 +18,7 @@
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/3f7eb0a9-cc90-428c-8d2a-a317da931426)
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/752ed3d6-ded5-42f6-8047-8f7249e371d9)
 
-# Week 3 
+# Week 2 
 ## 1/23/24 - Subteam Meeting
 * Reviewed previous background research, presentation slides, midterm paper, and other notes to construct Kickoff Presentation
 * Delegated presentation components based on status in the team (new vs. returning)
@@ -35,7 +35,7 @@
 * Presented Kickoff Presentation (roughly 20 min.)
 * Received feedback about better defining the significance of our work and the problem we're trying to solve at the beginning of the presentation (was just sprinkled in everyone's individual slides)
 
-# Week 4
+# Week 3
 ## 1/29/24 - Individual
 * Began reading ROS2 documentation online about nodes, packages, client libraries, etc.
 > * [https://ubuntu.com/tutorials/getting-started-with-ros-2#1-overview](https://ubuntu.com/tutorials/getting-started-with-ros-2#1-overview)
@@ -64,7 +64,7 @@
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/ffdab827-db5f-4926-9eed-ce689f40455d)
 * Plan to raise issue with group during the next subteam meeting 
 
-# Week 5
+# Week 4
 ## 2/5/24 - Individual
 * Continued working through humble tutorial by reading about remapping and nodes
 * Explored remapping with turtlesim nodes by reviewing [documents/rules](https://design.ros2.org/articles/ros_command_line_arguments.html#name-remapping-rules) with regards to non-default parameter configuration, name reassignment, logging settings, and other custom node configurations
