@@ -1,0 +1,2 @@
+1/28-2/5
+This week was more of set up of environments. Some of the newer members of the VIP were having some trouble with nix installation. There was also a bit more discussion on subteam selection. We should aim to hit the ground running next meeting.
