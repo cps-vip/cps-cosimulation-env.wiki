@@ -143,3 +143,6 @@ We split into subteams, and then started planning out the material for our initi
 
 Most of the tasks this semester are refining what we learned last semester by brining them into the actual context of the simulation. A lot of last semester was spent wrangling with HELICS not working on  various platforms, but with this ironed out, we should be able to hit the ground running this winter.
 
+### 1/28-2/5
+This week was more of set up of environments. Some of the newer members of the VIP were having some trouble with nix installation. There was also a bit more discussion on subteam selection. We should aim to hit the ground running next meeting.
+
