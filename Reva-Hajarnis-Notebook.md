@@ -33,4 +33,5 @@ Online Meeting Notes:
 ## 2/1/24
 Spent the entire meeting following the Read Me on the git repo and trying to get nix installed. In terms of steps and commands that I managed to get through:
 
-The main error I keep running into is when running the command 'make all' and 'git submodule update recursive'
+The main error I keep running into is when running the command 'make all':
+/Users/Reva/Library/Messages/Attachments/de/14/D5651BB9-3594-4A48-9E5B-BAE245899831/submission_198233050.pdf![](/Users/Reva/Library/Messages/Attachments/de/14/D5651BB9-3594-4A48-9E5B-BAE245899831/submission_198233050.pdf)
