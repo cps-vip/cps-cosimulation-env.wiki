@@ -55,7 +55,7 @@ Git & GitHub: https://product.hubspot.com/blog/git-and-github-tutorial-for-begi
 - Began class by addressing pressing concerns related to gridlab-d installation.
 
  
-## Gridlab-D doesn't install alongside HELICS with the `make all` command.
+### Gridlab-D doesn't install alongside HELICS with the `make all` command.
 ### To resolve: 
 1. If you receive a `zsh: command not found: cmake` error when attempting to `cmake ../ -DCMAKE_INSTALL_PREFIX=../../install -DGLD_USE_HELICS=ON` -> make sure you correctly installed nix using the `nix develop` command.
 2. To check, I ran `nix develop` in the `cps-cosimulation-env` folder, and if you properly installed it/or installed it in general you should receive/output:
