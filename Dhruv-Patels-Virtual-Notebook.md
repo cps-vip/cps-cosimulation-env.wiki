@@ -71,7 +71,9 @@ Note: There might be a slight difference in the return statement for each user; 
 - `cmake ../ -DCMAKE_INSTALL_PREFIX=../../install -DGLD_USE_HELICS=ON`
 
 - Now I received an error stating `/Users/myusername/desktop/cps-cosimulation-env/gridlab-d" does not appear to contain CMakeLists.txt.
-- What we did afterward was we ran ...
+- What we did afterward was we ran:
+- deleted junk files processed and developed by mac
+- 
 
 
 
