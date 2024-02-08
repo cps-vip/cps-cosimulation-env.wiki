@@ -108,4 +108,5 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 - This week we have the first presentation of the semester
 - We split the slides, I took the Modbus network
 
-
+**01/29 - 02/11**
+- h
