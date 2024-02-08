@@ -95,3 +95,22 @@ Example of command-line publication (one time vs loop):
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d68b338a-8555-4420-bb8f-318754f2e381)
 
+## 2/8/24 - Class Meeting
+* Gave brief summary of my week's work during the team stand-up
+* Continued working through humble tutorial by reading about services (call-response model), parameters, actions (client-service model), and logging
+* Learned several new commands for making service calls and setting/ammending parameters
+> * ros2 service call <service_name> <service_type> <arguments> (make a service call)
+> * ros2 param get <node_name> <parameter_name> (view current value of a parameter)
+> * ros2 param set <node_name> <parameter_name> <value> (set new value for a parameter)
+> * ros2 param dump <node_name> (view all current parameter values)
+> * ros2 param load <node_name> <parameter_file> (configure parameters from a file)
+
+Example of command-line service call to clear the turtlesim window:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/904087de-25a8-492e-b6a6-1426036528c5)
+
+Example of rqt_console displaying error messages:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/75081928-1a2b-4c35-83b1-d4cd33ad16e4)
+
+Information about keyboard controls for teleop_turtle:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/8e3b3fc9-aee4-4643-b4cb-b77fe4211d95)
+
