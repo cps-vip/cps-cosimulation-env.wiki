@@ -9,15 +9,14 @@
 * Clones repositories of cps-cosimulation-env
 
 **2/1/24 -- Class Meeting**  
-
-*What I Completed*
-* Went through the README
-* Pulled Helics code
-
 *Tasks*
 * Install Python
 * Pull Gridlab-d code
 * Read code
+
+*What I Completed*
+* Went through the README
+* Pulled Helics code
 
 **1/31/24 -- Personal Work**  
 
