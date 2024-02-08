@@ -71,6 +71,27 @@
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/eedd0f98-4533-4df8-9845-e7bf1ca31b91)
 
-* Refined understanding nodes by reviewing additional document [here](https://docs.ros.org/en/humble/Concepts/Basic/About-Nodes.html) and [here](https://docs.ros.org/en/humble/Concepts/Basic/About-Client-Libraries.html)
+* Refined understanding of nodes by reviewing additional document [here](https://docs.ros.org/en/humble/Concepts/Basic/About-Nodes.html) and [here](https://docs.ros.org/en/humble/Concepts/Basic/About-Client-Libraries.html)
 
+## 2/6/24 - Individual
+* Had brief check-in with subteam via Discord and agreed that there was no need for a formal meeting as everyone was working through the tutorial
+* Continued working through humble tutorial by reading more about nodes and topics
+* Reminded me of MQTT communication in which there are also publishers and subscribers to different threads
+* Used `rqt_graph` to model communication between `turtlesim` and `teleop_turtle`
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/84a56630-caeb-46da-a4b1-939fb3056626)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/531e7b12-dd3d-4b87-ad61-06f746010362)
+
+* Learned several new commands related to gathering more information about topics, publishers, and subscribers, which will be incredibly useful when debugging our own node networks in the future
+> * ros2 topic echo <topic_name> (view the traffic being passed about the topic)
+> * ros2 topic list -t (list all active topics with their type)
+> * ros2 topic info <topic_name> (view type, publisher count, and subscriber count of topic)
+> * ros2 interface show <msg_type> (breaks down the expected structure of sent/received data for that message type)
+> * ros2 topic pub <topic_name> <msg_type> '<args>' (publish data to a topic directly from the command line)
+> * ros2 topic hz <topic_name> (view rate of data transmission for topic)
+
+Example of command-line publication (one time vs loop):
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/13981402-8369-44e0-8dd0-17855b430beb)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d68b338a-8555-4420-bb8f-318754f2e381)
 
