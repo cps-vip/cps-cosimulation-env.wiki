@@ -1,12 +1,14 @@
 **2/7/24 -- Personal Work**  
 
 *Tasks*
-* Pull Helics code
+* Install Python
 * Pull Gridlab-d code
 * Read code
 
 *What I Completed*
-* Clones repositories of cps-cosimulation-env
+* Tried to install Python
+* Getting error in image below
+![](https://drive.google.com/file/d/1Sj2WO8NIKggUuFIEoC19OxiK2qe4C3lp/view?usp=sharing)
 
 **2/1/24 -- Class Meeting**  
 
