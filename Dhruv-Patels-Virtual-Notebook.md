@@ -76,7 +76,9 @@ Note: There might be a slight difference in the return statement for each user; 
 - pushed and committed changes to the original repository.
 - changes: deleted and removed unnecessary instructions (since we alter the submodule for examples that was maintained/removed the submodule from its location and it resolved the error with the `make all` command).
 - Now the `make all` command properly develops and compiles the necessary files, and the `make all-install` command correctly deposits the resulting files into a folder, within a directory, to which the computer and user can access.  
+<img width="389" alt="Screenshot 2024-02-08 at 4 33 03 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/dcb8f8a9-30ba-42d4-ae81-5f6f0cc360d7">
 
+<img width="1440" alt="Screenshot 2024-02-08 at 4 34 09 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/41c232e9-70f2-4358-9e4d-4c3d8f5c5f7c">
 
 
 
