@@ -115,9 +115,9 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 - Set the task to the others to read the code in the gridlabd_example and in the device modelling folder
 - Started looking again: https://pymodbus.readthedocs.io/en/latest/source/client.html
 - I will start by using the coils instead of the registers
-'''
+```
 client.write_coil(1, True, slave=1)        # set information in device
 
 result = client.read_coils(2, 3, slave=1)  # get information from device
 print(result.bits[0])                      # use information
-'''
+```
