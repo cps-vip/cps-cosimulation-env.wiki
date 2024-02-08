@@ -9,7 +9,9 @@
 *What I Completed*
 * Tried to install Python
 * Getting error in image below
-![New Image](https://drive.google.com/file/d/1Sj2WO8NIKggUuFIEoC19OxiK2qe4C3lp/view?usp=sharing)
+<img src="https://drive.google.com/file/d/1Sj2WO8NIKggUuFIEoC19OxiK2qe4C3lp/view?usp=sharing" width="500">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
 
 ---
 # Week 4
