@@ -1,10 +1,15 @@
+**2/1/24 -- Class Meeting**  
+
+*What I Completed*
+* Went through the README
+* Pulled Helics code
+
 **1/31/24 -- Personal Work**  
 
 *Tasks*
-* Look at GitHub
-* Clone repositories of cps-cosimulation-env
-* Get simulation example working
-* Go into Distribution, Transmission, Relay and understand .py files
+* Install Python
+* Pull Gridlab-d code
+* Read code
 
 *What I Completed*
 * Clones repositories of cps-cosimulation-env
