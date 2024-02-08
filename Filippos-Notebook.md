@@ -109,4 +109,6 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 - We split the slides, I took the Modbus network
 
 **01/29 - 02/11**
-- h
+- In the meeting we tried to set up everyones computer in the team to run gridlab_d
+- They where some issues, with most of the resolved in the meeting on Tuesday 02/01
+-
