@@ -32,4 +32,5 @@ It appears that currently, DNP3 is implemented in dnp3_interface.py, but this fi
 
 The next steps for me are to look into the example gridlab-d stuff and see what they do, and how to use gridlab-d. 
 
-
+Currently, I am watching this video in an attempt to understand more gridlab-d stuff:
+https://www.youtube.com/watch?v=YFg8ISDhlAg&t=36s
