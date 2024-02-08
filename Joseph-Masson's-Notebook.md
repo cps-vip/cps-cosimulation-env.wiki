@@ -55,5 +55,8 @@ Finally, I was able to install rqt to add GUI services and move and draw with on
 **2/7/2024** I was able to continue documentation and covered ROS2 parameters.
 <img width="1352" alt="Screenshot 2024-02-07 at 7 42 00 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/876abfcd-f445-4e96-9669-61a11f40bb7b">
 
+**2/8/2024** Today we presented during standup and I was able to get through the ROS2 actions tutorial with turtlebot.
+<img width="1352" alt="Screenshot 2024-02-08 at 4 02 57 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/c995bcab-e5a2-4afd-b4d0-86319ea922d7">
+
 
 
