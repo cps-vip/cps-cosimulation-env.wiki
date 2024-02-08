@@ -51,3 +51,29 @@ Git & GitHub: https://product.hubspot.com/blog/git-and-github-tutorial-for-begi
 - once inside the run make all -> installs and develops HELICS and GridLab-D
 - make all command in terminal skips the download for HELICS but not GridLab-D
 
+## February 8, 2024
+- Began class by addressing pressing concerns related to gridlab-d installation.
+
+ 
+## Gridlab-D doesn't install alongside HELICS with the `make all` command.
+### To resolve: 
+1. If you receive a `zsh: command not found: cmake` error when attempting to `cmake ../ -DCMAKE_INSTALL_PREFIX=../../install -DGLD_USE_HELICS=ON` -> make sure you correctly installed nix using the `nix develop` command.
+2. To check, I ran `nix develop` in the `cps-cosimulation-env` folder, and if you properly installed it/or installed it in general you should receive/output:
+- Installing dependencies from lock file
+- No dependencies to install or update.
+- You can also check the location/if you're in the correct nix environment by running the `which make` command (in the same cps-cosimulation-env folder). If you're in the proper environment you should receive: 
+`/nix/store/assortment of numbers and letters-cmake/bin/cmake`
+Note: There might be a slight difference in the return statement for each user; however, the key is the `/nix/store/` (<- that is not a command, it's and output).
+3. Then rerun the commands in the following order:
+- `cd gridlab-d`
+- `mkdir build` <- if you already ran the command the terminal would return "mkdir: cannot create directory build: File exists", don't worry, it means the file/folder was already developed -> continue with the commands.
+- `cd build`
+- `cmake ../ -DCMAKE_INSTALL_PREFIX=../../install -DGLD_USE_HELICS=ON`
+
+- Now I received an error stating `/Users/myusername/desktop/cps-cosimulation-env/gridlab-d" does not appear to contain CMakeLists.txt.
+- What we did afterward was we ran ...
+
+
+
+
+
