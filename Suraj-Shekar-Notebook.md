@@ -155,6 +155,36 @@ https://www.overleaf.com/7763997931rbvkzgfmhsng
 1. Presented virtually through discord.
 
 
+[[Week 2|1/28/2024]]
+
+## 1/30/2024
+1. We met with our group to see where everyone is on the course.
+2. During this session, we found out that the original crash course that we expected to do was paid. So we brainstormed and found some youtube videos that walks you through beginner modules.
+https://youtu.be/Gg25GfA456o?si=o8kbAG6r1MAwmYbB
+
+## 1/31/2024
+1. I started the video tutorials, but then found it hard to follow along and was getting unexpected errors while trying to run $ brew install
+<img width="963" alt="Screenshot 2024-02-08 at 5 53 37 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/e29f9ebd-9c56-425f-b016-a56f6f15d64a">
+
+## 2/1/2024
+1. During this class session I was trying to trouble shoot why brew commands were not working and why I could not get Xcode to work, but after discussing with a few group members I found out I was following the instructions for MacOS and not UBUNTU. 
+2. We also decided as a group to start browsing through this new documentation linked below.
+https://docs.ros.org/en/humble/Tutorials.html
+3. The goal that we are trying to reach is to get to Beginner: Client libraries in the next two weeks and then from there we will divide into sub-groups within the team to cover more ground. 
+
+## 2/3/2024
+1. After figuring out that I was following the incorrect tutorials I started the Ubuntu tutorials. 
+<img width="1512" alt="Screenshot 2024-02-04 at 8 00 14 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/c95c3ea4-c5f0-4187-85e7-1673f4dc5035">
+2. I was able to install all the ROS2 packages onto the VNC server and play with the packages.
+
+[[Week 3|2/4/2024]]
+
+## 2/5/2024
+1. While trying to play around with the Humble package I was getting unexpected errors in the VNC server. 
+<img width="1512" alt="Screenshot 2024-02-04 at 8 01 50 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/e306be20-9c0d-40c3-bd35-9291f808017c">
+2. I solved this by updating the packages and installing additional packages that were not included in the original download. 
+3. I was also able to get TurtleBot running on the server as seen below. However, I am unable to get the bot to move itself using the keys. 
+<img width="1512" alt="Screenshot 2024-02-05 at 8 28 44 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/302d8dda-69cb-4033-946d-943232487f3e">
 
 
 
