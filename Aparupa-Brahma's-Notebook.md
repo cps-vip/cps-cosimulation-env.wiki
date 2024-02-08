@@ -1,3 +1,4 @@
+# Week 5
 **2/7/24 -- Personal Work**  
 
 *Tasks*
@@ -9,6 +10,9 @@
 * Tried to install Python
 * Getting error in image below
 ![](https://drive.google.com/file/d/1Sj2WO8NIKggUuFIEoC19OxiK2qe4C3lp/view?usp=sharing)
+
+---
+# Week 4
 
 **2/1/24 -- Class Meeting**  
 
@@ -39,6 +43,9 @@
 * Get simulation example working
 * Go into Distribution, Transmission, Relay and understand .py files
 
+---
+# Week 3
+
 **1/25/24 -- Personal Work/Class Meeting**  
 
 *What I Completed*
@@ -46,12 +53,18 @@
 * Practiced my part of introductory presentation
 * Delivered my part of introductory presentation
 
+---
+# Week 2
+
 **1/18/24 -- Class Meeting**  
 
 *What I Completed*
 * Listened to kickoff presentations
 * Decided what subteam I'd like to be on
 * Shared availability for supplementary team meetings
+
+---
+# Week 1
 
 **1/11/24 -- Class Meeting**  
 
