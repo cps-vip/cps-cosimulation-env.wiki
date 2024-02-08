@@ -117,18 +117,20 @@ Information about keyboard controls for teleop_turtle:
 ## 2/9/24 - Individual
 * Continued working through humble tutorial by reading about launching multiple nodes from a single file
 * Can write simple python/yaml/xml script:
-`# turtlesim/launch/multisim.launch.py
+```
+# turtlesim/launch/multisim.launch.py
 
 from launch import LaunchDescription
 import launch_ros.actions
 
-`def generate_launch_description():
+def generate_launch_description():
     return LaunchDescription([
         launch_ros.actions.Node(
             namespace= "turtlesim1", package='turtlesim', executable='turtlesim_node', output='screen'),
         launch_ros.actions.Node(
             namespace= "turtlesim2", package='turtlesim', executable='turtlesim_node', output='screen'),
-    ])`
+    ])
+```
 
 and then run `ros2 launch turtlesim multisim.launch.py`
 
