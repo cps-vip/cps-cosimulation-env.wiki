@@ -99,3 +99,13 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 - I also enabled wireshark for package analysis. 
 -found tcp handshake and modbus protocol.
 - I pushed my project under the branch **ph/modbus**
+
+**01/08 - 01/21**
+- Beginning of the spring semester
+- In the first meeting, met the new team and schedule weekly meetings in Sunday 15:00
+
+**01/22 - 01/28**
+- This week we have the first presentation of the semester
+- We split the slides, I took the Modbus network
+
+
