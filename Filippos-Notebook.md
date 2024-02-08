@@ -111,4 +111,5 @@ socat -d -d pty,raw,echo=0 pty,raw,echo=0
 **01/29 - 02/11**
 - In the meeting we tried to set up everyones computer in the team to run gridlab_d
 - They where some issues, with most of the resolved in the meeting on Tuesday 02/01
--
+- From 02/06 we will start researching and making new models as to ubgrade the Modbus and DNP3 connections
+- Set the task to the others to read the code in the gridlabd_example and in the device modelling folder
