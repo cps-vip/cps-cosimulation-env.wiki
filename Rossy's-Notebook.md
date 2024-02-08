@@ -28,33 +28,7 @@ It appears that currently, DNP3 is implemented in dnp3_interface.py, but this fi
 
 2/8/2024
 
--Installed ubuntu virtual machine my windows PC. Managed to get nix and HELICS built on my machine. For some reason, I am getting this error when I try to build gridlab-d
-
-CMake Error at connection/CMakeLists.txt:29 (FIND_PACKAGE):
-
-  Could not find a package configuration file provided by "HELICS" (requested
-
-  version 3) with any of the following names:
-
-
-
-    HELICSConfig.cmake
-
-    helics-config.cmake
-
-
-
-  Add the installation prefix of "HELICS" to CMAKE_PREFIX_PATH or set
-
-  "HELICS_DIR" to a directory containing one of the above files.  If "HELICS"
-
-  provides a separate development package or SDK, be sure it has been
-
-  installed.
-
-
-
-
+-Installed ubuntu virtual machine my windows PC. Managed to get nix and HELICS built on my machine. Initially, there was some awkwardness due to me not fully knowing how git submodules worked, but I figured out and managed to get the entire project built.
 
 
 
