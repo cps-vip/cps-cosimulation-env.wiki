@@ -4,10 +4,15 @@
 * Went through the README
 * Pulled Helics code
 
+*Tasks*
+* Install Python
+* Pull Gridlab-d code
+* Read code
+
 **1/31/24 -- Personal Work**  
 
 *Tasks*
-* Install Python
+* Pull Helics code
 * Pull Gridlab-d code
 * Read code
 
