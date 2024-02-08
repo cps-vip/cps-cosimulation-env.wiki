@@ -30,30 +30,6 @@ It appears that currently, DNP3 is implemented in dnp3_interface.py, but this fi
 
 -Installed ubuntu virtual machine my windows PC. Managed to get nix and HELICS built on my machine. For some reason, I am getting this error when I try to build gridlab-d
 
-CMake Error at CMakeLists.txt:313 (add_subdirectory):
-
-  The source directory
-
-
-
-    /home/ross/cps-cosimulation-env/gridlab-d/third_party/jsoncpp_lib
-
-
-
-  does not contain a CMakeLists.txt file.
-
-
-
-
-
-CMake Error at CMakeLists.txt:314 (get_target_property):
-
-  get_target_property() called with non-existent target "jsoncpp_lib".
-
-
-
-
-
 CMake Error at connection/CMakeLists.txt:29 (FIND_PACKAGE):
 
   Could not find a package configuration file provided by "HELICS" (requested
@@ -75,6 +51,10 @@ CMake Error at connection/CMakeLists.txt:29 (FIND_PACKAGE):
   provides a separate development package or SDK, be sure it has been
 
   installed.
+
+
+
+
 
 
 
