@@ -134,3 +134,5 @@ def generate_launch_description():
 
 and then run `ros2 launch turtlesim multisim.launch.py`
 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/39260da3-21c4-41d6-aeff-b175997410b6)
+
