@@ -1,3 +1,21 @@
+**2/7/24 -- Personal Work**  
+
+*Tasks*
+* Pull Helics code
+* Pull Gridlab-d code
+* Read code
+
+*What I Completed*
+* Clones repositories of cps-cosimulation-env
+
+**1/28/24 -- Supplementary Team Meeting**  
+
+*Tasks*
+* Look at GitHub
+* Clone repositories of cps-cosimulation-env
+* Get simulation example working
+* Go into Distribution, Transmission, Relay and understand .py files
+
 **2/1/24 -- Class Meeting**  
 
 *What I Completed*
