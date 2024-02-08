@@ -33,4 +33,9 @@ Online Meeting Notes:
 ## 2/1/24
 Spent the entire meeting following the Read Me on the git repo and trying to get nix installed. In terms of steps and commands that I managed to get through:
 
+## 2/6/24
 The main error I keep running into is when running the command 'make all':
+
+# Week 5
+## 2/8/24
+Worked through trying to build HELICS and gridlab-d and realized that Mac has a .DS_Store file that was preventing the command make all-install and git submodule update from running. Once we deleted those files from gridlab-d and HELICS, I was able to build both of them with the command 'make all-install'.
