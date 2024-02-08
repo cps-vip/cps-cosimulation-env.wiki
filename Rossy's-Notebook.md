@@ -30,6 +30,6 @@ It appears that currently, DNP3 is implemented in dnp3_interface.py, but this fi
 
 -Installed ubuntu virtual machine my windows PC. Managed to get nix and HELICS built on my machine. Initially, there was some awkwardness due to me not fully knowing how git submodules worked, but I figured out and managed to get the entire project built.
 
-
+The next steps for me are to look into the example gridlab-d stuff and see what they do, and how to use gridlab-d. 
 
 
