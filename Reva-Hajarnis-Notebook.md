@@ -35,6 +35,7 @@ Spent the entire meeting following the Read Me on the git repo and trying to get
 
 ## 2/6/24
 The main error I keep running into is when running the command 'make all':
+`<iframe src="https://drive.google.com/file/d/1ZS89HgwPN3NGE7K6fWiexJgSqQWDcoQT/preview" width="640" height="480" allow="autoplay"></iframe>`
 
 # Week 5
 ## 2/8/24
