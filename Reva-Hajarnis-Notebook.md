@@ -32,11 +32,14 @@ Online Meeting Notes:
 # Week 4
 ## 2/1/24
 Spent the entire meeting following the Read Me on the git repo and trying to get nix installed. In terms of steps and commands that I managed to get through:
+![](https://drive.google.com/file/d/1KmrhlLDGMSOx_W_5KJlgHXao_vWvXx_M/preview)
 
 ## 2/6/24
 The main error I keep running into is when running the command `make all`:
 ![](https://media.discordapp.net/attachments/1143367768658415639/1204528624817021038/image.png?ex=65d50fb3&is=65c29ab3&hm=d2dd59f97f960b6e0f77559c7a8703349d1ee04e02ae5496da8655727e17a9fd&=&width=2566&height=952)
+I attempted to fix this by clearing out the HELICS and gridlab-d folders of any build folders or extraneous items, but this didn't work.
 
 # Week 5
 ## 2/8/24
 Worked through trying to build HELICS and gridlab-d and realized that Mac has a `.DS_Store` file that was preventing the command `make all-install` and `git submodule update` from running. Once we deleted those files from gridlab-d and HELICS, I was able to build both of them with the command `make all-install`.
+My goal for this week is to run the example files and work through the code to understand what everything is doing.
