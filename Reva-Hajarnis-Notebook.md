@@ -32,7 +32,7 @@ Online Meeting Notes:
 # Week 4
 ## 2/1/24
 Spent the entire meeting following the Read Me on the git repo and trying to get nix installed. In terms of steps and commands that I managed to get through:
-![](https://drive.google.com/file/d/1KmrhlLDGMSOx_W_5KJlgHXao_vWvXx_M/preview)
+![](https://media.discordapp.net/attachments/1123412265509589063/1205352084099170314/Screenshot_2024-02-01_at_6.48.30_PM.png?ex=65d80e9b&is=65c5999b&hm=ef88fbf3acc0eaf77f869a571d6278aec44f6470bf4850e57564da0de3f78482&=&width=2396&height=696)
 
 ## 2/6/24
 The main error I keep running into is when running the command `make all`:
