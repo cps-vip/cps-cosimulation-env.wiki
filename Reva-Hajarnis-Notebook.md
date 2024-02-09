@@ -35,6 +35,7 @@ Spent the entire meeting following the Read Me on the git repo and trying to get
 
 ## 2/6/24
 The main error I keep running into is when running the command `make all`:
+![](https://media.discordapp.net/attachments/1143367768658415639/1204528624817021038/image.png?ex=65d50fb3&is=65c29ab3&hm=d2dd59f97f960b6e0f77559c7a8703349d1ee04e02ae5496da8655727e17a9fd&=&width=2566&height=952)
 
 # Week 5
 ## 2/8/24
