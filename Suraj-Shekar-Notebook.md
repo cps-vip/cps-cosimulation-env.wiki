@@ -187,4 +187,18 @@ https://docs.ros.org/en/humble/Tutorials.html
 <img width="1512" alt="Screenshot 2024-02-05 at 8 28 44 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/302d8dda-69cb-4033-946d-943232487f3e">
 
 
+## 2/6/2024
+1. Our group did not meet this week over call and instead we updated the discord with our progress in the ROS2 course so far. 
+2. I seem to be way behind than everyone else in my group so I spent this doing the using turtlesim, ros2, and rqt and understanding nodes and topics modules in the tutorial
+3. In the screenshot below I learned how to use rqt on the command line in UBUNTU but the while trying to look up the plug ins I was not able to find the /spawn service for the turtlesim.
+<img width="1512" alt="Screenshot 2024-02-12 at 10 09 13 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/8f3caa89-5d22-49b6-b123-3f983b2d6bb1">
+. 
+
+## 2/7/2024
+1. I came back to the issue of not being able to find the /spawn service which shows the attributes that the turtlesim has. I looked at this forum and had a thought that I was running command line on the wrong window. I was supposed to be running the 
+'''
+ros2 run turtlesim turtlesim_node
+'''
+
+![Screenshot 2024-02-12 at 7 40 09 PM](https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/11117030-0dbb-4408-9989-3257a3cb9550)
 
