@@ -195,10 +195,9 @@ https://docs.ros.org/en/humble/Tutorials.html
 . 
 
 ## 2/7/2024
-1. I came back to the issue of not being able to find the /spawn service which shows the attributes that the turtlesim has. I looked at this forum and had a thought that I was running command line on the wrong window. I was supposed to be running the 
-'''
-ros2 run turtlesim turtlesim_node
-'''
+1. I came back to the issue of not being able to find the /spawn service which shows the attributes that the turtlesim has. I looked at this forum and had a thought that I was running command line on the wrong window. I was supposed to be running the rqt command on the turtlesim_teleop_key.
 
 ![Screenshot 2024-02-12 at 7 40 09 PM](https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/11117030-0dbb-4408-9989-3257a3cb9550)
+2. I was also having difficulty trying to understand the nodes and how they interact with each other, but after using rqt GUI functionality **attached below** it made it easier to grasp the concept. 
+<img width="1512" alt="Screenshot 2024-02-12 at 10 13 04 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/baf493aa-35cd-4207-855e-53e3429bbd2e">
 
