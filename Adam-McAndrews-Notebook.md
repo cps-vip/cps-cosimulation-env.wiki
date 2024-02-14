@@ -30,6 +30,11 @@ Here is a copy of the complete
 - verified that this line was always in the script
 - verified scipy is installed. Maybe scipy.io is different somehow?
 ### 2/11-2/17
+TODO:
+- enhance last weeks notebook entry with links, external sources, etc
+- fix errors preventing me from running simple_gridlabd_example's ./run_example.sh
+
+- starting to go to Thursday meetings. Disconnected me from the project team. I can catch up on my networking class at another time, it isn't as difficult as I thought so attendance is not required.
 ### 2/18-2/24
 ### 2/25-3/2
 ## March
