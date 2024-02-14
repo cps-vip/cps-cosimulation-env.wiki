@@ -23,6 +23,12 @@ Here is a copy of the complete
 
 ## February
 ### 2/4-2/10
+(fill in details later)
+- error running simple_gridlabd_example? even though it worked before. TODO: look at old notebook entries for guidance
+- initially didn't have permissions to run ./run_example, but was able to search for solution and use chmod to give execution permissions
+- current error is `ImportError: No module named scipy.io`
+- verified that this line was always in the script
+- verified scipy is installed. Maybe scipy.io is different somehow?
 ### 2/11-2/17
 ### 2/18-2/24
 ### 2/25-3/2
