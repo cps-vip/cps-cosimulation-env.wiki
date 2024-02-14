@@ -25,7 +25,7 @@ Here is a copy of the complete
 ### 2/4-2/10
 (fill in details later)
 - error running simple_gridlabd_example? even though it worked before. TODO: look at old notebook entries for guidance
-- initially didn't have permissions to run ./run_example, but was able to search for solution and use chmod to give execution permissions
+- initially didn't have permissions to run ./run_example, but was able to search for solution and use chmod to give execution permissions [chmod command](https://ioflood.com/blog/bash-permission-denied/#:~:text=The%20'permission%20denied'%20error%20in%20bash%20typically%20occurs%20when%20you,option%5D%20%5Bpermissions%5D%20filename%20.&text=This%20command%20gives%20the%20user,file%2C%20allowing%20it%20to%20run.)
 - current error is `ImportError: No module named scipy.io`
 - verified that this line was always in the script
 - verified scipy is installed. Maybe scipy.io is different somehow?
