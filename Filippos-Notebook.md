@@ -125,3 +125,5 @@ print(result.bits[0])                      # use information
 **02/12 - 02/18**
 - Write coil can be only used to send boolean values, so in our can for now we should stick with write register
 - With in a single register we can send values 0 up to 65535, for bigger values multiple registers should be used
+- For multiple register, write registers should be used.
+- An idea could be to write in one register the imaginary part and in two the real part (first for before and second for after the floating point)
