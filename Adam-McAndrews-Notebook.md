@@ -8,7 +8,7 @@ Our task this week was to create the kickoff presentation. We were able to use t
 **Old Roadmap (left) vs New Roadmap (right)**
 
 <img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/4a02c2d9-f268-4505-8150-13bc633e4ea0" width="500">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/e6bad8e9-6b8d-4bc0-b0f0-e98dba703ea5" width="500">
 
 
