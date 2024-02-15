@@ -123,4 +123,4 @@ print(result.bits[0])                      # use information
 ```
 
 **02/12 - 02/18**
-Write coil can be only used to send boolean values, so in our can for now we should stick with write register
+- Write coil can be only used to send boolean values, so in our can for now we should stick with write register
