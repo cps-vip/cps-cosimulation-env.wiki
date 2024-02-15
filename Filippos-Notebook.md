@@ -121,3 +121,6 @@ client.write_coil(1, True, slave=1)        # set information in device
 result = client.read_coils(2, 3, slave=1)  # get information from device
 print(result.bits[0])                      # use information
 ```
+
+**02/12 - 02/18**
+Write coil can be only used to send boolean values, so in our can for now we should stick with write register
