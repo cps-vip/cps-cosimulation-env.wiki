@@ -5,10 +5,10 @@ This week we welcomed the new members to the Device Modeling subteam. Filippos, 
 
 Our task this week was to create the kickoff presentation. We were able to use the feedback from last semester's kickoff to create a better presentation. Specifically, we better focused our presentation to revolve around the critical infrastructure grant. This included adding a context slide about the US power grid where we specified our research would focus on simulating the substations. We also tried to include fewer walls of text, and more visuals. However, we thought it was still important to have enough text that someone from a future semester could look at it and understand without our live commentary. We also changed our roadmap from a basic graphic to a Gantt chart with approximated timelines.
 
-**Old Roadmap (left) vs New Roadmap (right)**
+**Old Roadmap (top) vs New Roadmap (bottom)**
 
 <img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/4a02c2d9-f268-4505-8150-13bc633e4ea0" width="500">
-&nbsp;
+
 <img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/e6bad8e9-6b8d-4bc0-b0f0-e98dba703ea5" width="500">
 
 
