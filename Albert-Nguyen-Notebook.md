@@ -17,3 +17,5 @@ Got Sam to try and help me here is a brief overview of what he tried:
 - tried to make new directory to try and run things
 - apparently one of three submodules was misbehaving:
  - we fixed this by updating the other two submodules (not the one misbehaving), this way when running "make all install", we did not run into the misbehaving submodule.
+
+I am for sure able to access nix, you can tell because (cps-cosim-env) appears to the left of the root command.
