@@ -42,10 +42,16 @@ TODO:
 TODO:
 - meet with team to discuss assignments
 - implement dnp3 communication between circuit breakers and voltage sensors class. sensors read dangerously high voltage -> flip breaker
+- attempt to run dnp3-demo from repo. error saying missing module pydnp3. first pip install pydnp3 (failed building wheels). Then tried 'pip install dnp3-python'. Successfully ran after that.
+![pip install dnp3-python](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/8061bc19-8ed9-4726-80ef-8818ae66e763)
+![python3 dnp3-demo.py](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/5a50bd5f-4e86-4669-b9af-be5dd286611f)
+
 ### 2/18-2/24
 ### 2/25-3/2
 ## March
 ### 3/3-3/9
+
+
 ### 3/10-3/16
 ### 3/17-3/23
 ### 3/24-3/30
