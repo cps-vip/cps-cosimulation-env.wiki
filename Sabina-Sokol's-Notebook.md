@@ -1,11 +1,11 @@
-# Week 0
+# Week 1
 ## 1/11/24 - Class Meeting
 * Discussed basic power grid and cyber-physical system concepts
 * Reviewed project structure and teams (ROS/HELICS and Device Modeling)
 * Completed Welcome Survey to indicate preference for team assignment (I chose ROS/HELICS)
 * Joined CPS Discord
 
-# Week 1 
+# Week 2 
 ## 1/18/24 - Class Meeting
 * Reviewed Kickoff Presentation requirements and assignment dates (1/25/24)
 * Broke off into subteams and reviewed last semester's goals, progress, and major challenges --> main focus will be integrating ROS2 with HELICS, which I can use my HELICS background to help with
@@ -18,8 +18,8 @@
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/3f7eb0a9-cc90-428c-8d2a-a317da931426)
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/752ed3d6-ded5-42f6-8047-8f7249e371d9)
 
-# Week 2 
-## 1/23/24 - Subteam Meeting
+# Week 3 
+## 1/23/24 - Team Meeting
 * Reviewed previous background research, presentation slides, midterm paper, and other notes to construct Kickoff Presentation
 * Delegated presentation components based on status in the team (new vs. returning)
 * Discussed semester timeline for tasking 
@@ -35,13 +35,13 @@
 * Presented Kickoff Presentation (roughly 20 min.)
 * Received feedback about better defining the significance of our work and the problem we're trying to solve at the beginning of the presentation (was just sprinkled in everyone's individual slides)
 
-# Week 3
+# Week 4
 ## 1/29/24 - Individual
 * Began reading ROS2 documentation online about nodes, packages, client libraries, etc.
 > * [https://ubuntu.com/tutorials/getting-started-with-ros-2#1-overview](https://ubuntu.com/tutorials/getting-started-with-ros-2#1-overview)
 > * [https://www.udemy.com/course/ros2-for-beginners/?couponCode=JAN_24](https://www.udemy.com/course/ros2-for-beginners/?couponCode=JAN_24)
 
-## 1/30/24 - Subteam Meeting
+## 1/30/24 - Team Meeting
 * Roadblock with original ROS2 course (40 euro paywall) --> looked for alternative sources of information
 > * [https://www.youtube.com/watch?v=Gg25GfA456o](https://www.youtube.com/watch?v=Gg25GfA456o)
 > * [https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ](https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ)
@@ -64,7 +64,7 @@
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/ffdab827-db5f-4926-9eed-ce689f40455d)
 * Plan to raise issue with group during the next subteam meeting 
 
-# Week 4
+# Week 5
 ## 2/5/24 - Individual
 * Continued working through humble tutorial by reading about remapping and nodes
 * Explored remapping with turtlesim nodes by reviewing [documents/rules](https://design.ros2.org/articles/ros_command_line_arguments.html#name-remapping-rules) with regards to non-default parameter configuration, name reassignment, logging settings, and other custom node configurations
@@ -74,7 +74,7 @@
 * Refined understanding of nodes by reviewing additional document [here](https://docs.ros.org/en/humble/Concepts/Basic/About-Nodes.html) and [here](https://docs.ros.org/en/humble/Concepts/Basic/About-Client-Libraries.html)
 
 ## 2/6/24 - Individual
-* Had brief check-in with subteam via Discord and agreed that there was no need for a formal meeting as everyone was working through the tutorial
+* Had brief check-in with team via Discord and agreed that there was no need for a formal meeting as everyone was working through the tutorial
 * Continued working through humble tutorial by reading more about nodes and topics
 * Reminded me of MQTT communication in which there are also publishers and subscribers to different threads
 * Used `rqt_graph` to model communication between `turtlesim` and `teleop_turtle`
@@ -136,3 +136,34 @@ and then run `ros2 launch turtlesim multisim.launch.py`
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/39260da3-21c4-41d6-aeff-b175997410b6)
 
+# Week 6
+## 2/13/24 - Team Meeting
+* None of us finished the humble tutorial through the client libraries sections because of other class work loads --> agreed to move deadline for completing the tutorial to EOD Friday, 2/16/24
+* We seem to have an idea on what sub teams we each want to be on so we will decide on Thursday during class since it is a group work day
+* After we divide into subteams, we will spend some time doing research relevant to the paper
+* We will begin working on our midterm paper next Tuesday, 2/20/24 and divide up the sections to finish it by Wednesday, 2/21/24
+* To-Do:
+> * continue working on humble tutorial by building packages, workspaces, and publishers/subscriber models
+
+## 2/15/24 - Class Meeting
+* Had full class standup to recap what we've done and what we're learning
+* Had team meeting with Will to re-establish semester goals, subteam divisions, and specific robot simulation milestones
+* Began discussing potential subteam assignments and corresponding paper sections ([planning document](https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit?usp=sharing))
+
+* Milestones for Robot Simulation
+> * complete introductory tutorials for TurtleBot ([link](https://learn.turtlebot.com/))
+> * review fundamentals of nodes/publishers
+> * complete TurtleBot simulations ("Seeing" the world and avoiding obstacles) 
+> * Translating to real life
+> * Develop metric for safety and implement in code
+
+* Subteam Divisons
+> * ROS2/HELICS integration
+> * Substation environment + mission
+> * mission and trajectory planning
+> * nodes and sensors for TurtleBot
+
+* To-Do:
+> * finish humble tutorial by EOD Friday
+> * begin TurtleBot tutorial and finish by EOW/EO2W next week
+> * begin writing the "Introduction" section of the paper and finish by next Wednesday, 2/21/24
