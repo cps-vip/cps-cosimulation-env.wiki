@@ -127,3 +127,13 @@ print(result.bits[0])                      # use information
 - With in a single register we can send values 0 up to 65535, for bigger values multiple registers should be used
 - For multiple register, write registers should be used.
 - An idea could be to write in one register the imaginary part and in two the real part (first for before and second for after the floating point)
+- In a tcp packet you can have up to 125 registers
+- This is in reader
+```
+di_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Discrete Inputs: OFF state
+co_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Coils: OFF state
+hr_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Holding Registers: Zero-initialized
+ir_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Input Registers: Zero-initialize
+```
+- Address is set to start from 0
+- The initial values are 0 and then you set up the quantity
