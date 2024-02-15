@@ -35,6 +35,9 @@ TODO:
 - fix errors preventing me from running simple_gridlabd_example's ./run_example.sh
 
 - starting to go to Thursday meetings. Disconnected me from the project team. I can catch up on my networking class at another time, it isn't as difficult as I thought so attendance is not required.
+- realized I never used the 'nix develop' command after looking through old entries smh
+- got error using nix develop
+- missing some files from repo like flake.nix, 'git pull' didn't bring them back so I cloned the project again
 ### 2/18-2/24
 ### 2/25-3/2
 ## March
