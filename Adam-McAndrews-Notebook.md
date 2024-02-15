@@ -38,6 +38,10 @@ TODO:
 - realized I never used the 'nix develop' command after looking through old entries smh
 - got error using nix develop
 - missing some files from repo like flake.nix, 'git pull' didn't bring them back so I cloned the project again
+- able to run simple example now
+TODO:
+- meet with team to discuss assignments
+- implement dnp3 communication between circuit breakers and voltage sensors class. sensors read dangerously high voltage -> flip breaker
 ### 2/18-2/24
 ### 2/25-3/2
 ## March
