@@ -19,3 +19,9 @@ Got Sam to try and help me here is a brief overview of what he tried:
  - we fixed this by updating the other two submodules (not the one misbehaving), this way when running "make all install", we did not run into the misbehaving submodule.
 
 I am for sure able to access nix, you can tell because (cps-cosim-env) appears to the left of the root command.
+
+Now talked to Will since "make all install" failed, apparently not enough swap space. I have a lot of memory remaining (66 GB), but WSL is not using it.
+Fix this by creating new file called .wslconfig in my user profile (in File Explorer), then edited with a text editor to say 
+[wsl2]
+swap=32G
+
