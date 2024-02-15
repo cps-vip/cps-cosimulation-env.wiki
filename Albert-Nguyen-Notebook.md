@@ -6,3 +6,14 @@ Attempted to install nix, was unsuccessful. Tutorials online were not very helpf
 
 # 2/1:
 Nix installed with the help of some individuals in class, notably I have to use the WSL app rather than command prompt. In addition, steps 5 and 6 are outdated and are not necessary anymore.
+
+# 2/8: 
+Have been struggling to get the nix develop command to run, think I may not have enough space on my laptop. Will clear out 40 GB of RAM to try and run it later with the "make all-install" command.
+
+#2/15:
+Tried to build today, a lot of stuff got spat at me from the terminal, nix develop is still not working for me.
+
+Got Sam to try and help me here is a brief overview of what he tried:
+- tried to make new directory to try and run things
+- apparently one of three submodules was misbehaving:
+ - we fixed this by updating the other two submodules (not the one misbehaving), this way when running "make all install", we did not run into the misbehaving submodule.
