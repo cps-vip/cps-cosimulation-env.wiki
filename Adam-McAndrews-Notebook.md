@@ -25,24 +25,24 @@ Here is a copy of the complete
 ### 2/4-2/10
 (fill in details later)
 - error running simple_gridlabd_example? even though it worked before. TODO: look at old notebook entries for guidance
-- initially didn't have permissions to run ./run_example, but was able to search for solution and use chmod to give execution permissions [chmod command](https://ioflood.com/blog/bash-permission-denied/#:~:text=The%20'permission%20denied'%20error%20in%20bash%20typically%20occurs%20when%20you,option%5D%20%5Bpermissions%5D%20filename%20.&text=This%20command%20gives%20the%20user,file%2C%20allowing%20it%20to%20run.)
+- initially didn't have permissions to run `./run_example`, but was able to search for solution and use chmod to give execution permissions [chmod command](https://ioflood.com/blog/bash-permission-denied/#:~:text=The%20'permission%20denied'%20error%20in%20bash%20typically%20occurs%20when%20you,option%5D%20%5Bpermissions%5D%20filename%20.&text=This%20command%20gives%20the%20user,file%2C%20allowing%20it%20to%20run.)
 - current error is `ImportError: No module named scipy.io`
 - verified that this line was always in the script
 - verified scipy is installed. Maybe scipy.io is different somehow?
 ### 2/11-2/17
 TODO:
 - enhance last weeks notebook entry with links, external sources, etc
-- fix errors preventing me from running simple_gridlabd_example's ./run_example.sh
+- fix errors preventing me from running simple_gridlabd_example's `./run_example.sh`
 
 - starting to go to Thursday meetings. Disconnected me from the project team. I can catch up on my networking class at another time, it isn't as difficult as I thought so attendance is not required.
-- realized I never used the 'nix develop' command after looking through old entries smh
+- realized I never used the `nix develop` command after looking through old entries smh
 - got error using nix develop
-- missing some files from repo like flake.nix, 'git pull' didn't bring them back so I cloned the project again
+- missing some files from repo like flake.nix, `git pull` didn't bring them back so I cloned the project again
 - able to run simple example now
 TODO:
 - meet with team to discuss assignments
 - implement dnp3 communication between circuit breakers and voltage sensors class. sensors read dangerously high voltage -> flip breaker
-- attempt to run dnp3-demo from repo. error saying missing module pydnp3. first pip install pydnp3 (failed building wheels). Then tried 'pip install dnp3-python'. Successfully ran after that.
+- attempt to run dnp3-demo from repo. error saying missing module pydnp3. first pip install pydnp3 (failed building wheels). Then tried `pip install dnp3-python`. Successfully ran after that.
 ![pip install dnp3-python](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/8061bc19-8ed9-4726-80ef-8818ae66e763)
 ![python3 dnp3-demo.py](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/5a50bd5f-4e86-4669-b9af-be5dd286611f)
 
