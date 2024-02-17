@@ -143,7 +143,11 @@ and then run `ros2 launch turtlesim multisim.launch.py`
 * After we divide into subteams, we will spend some time doing research relevant to the paper
 * We will begin working on our midterm paper next Tuesday, 2/20/24 and divide up the sections to finish it by Wednesday, 2/21/24
 * To-Do:
-> * continue working on humble tutorial by building packages, workspaces, and publishers/subscriber models
+> * continue working on humble tutorial by building packages, workspaces, and publishers/subscriber model
+> * Note: make sure to run `source /opt/ros/humble/setup.bash` in the terminal if the Docker container restarts or else packages/builds won't go through
+
+> ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/58ae9fbd-a1d9-4eaf-b538-37e89cf894b4)
+
 
 ## 2/15/24 - Class Meeting
 * Had full class standup to recap what we've done and what we're learning
@@ -167,3 +171,7 @@ and then run `ros2 launch turtlesim multisim.launch.py`
 > * finish humble tutorial by EOD Friday
 > * begin TurtleBot tutorial and finish by EOW/EO2W next week
 > * begin writing the "Introduction" section of the paper and finish by next Wednesday, 2/21/24
+
+## 2/16/24 - Individual
+* Finished up humble tutorial by building the simple service/client, creating custom msg/srv files, implementing custom interfaces, and using parameters
+* Ran into small issue 
