@@ -145,9 +145,15 @@ and then run `ros2 launch turtlesim multisim.launch.py`
 * To-Do:
 > * continue working on humble tutorial by building packages, workspaces, and publishers/subscriber model
 > * Note: make sure to run `source /opt/ros/humble/setup.bash` in the terminal if the Docker container restarts or else packages/builds won't go through
-
 > ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/58ae9fbd-a1d9-4eaf-b538-37e89cf894b4)
 
+Other important notes about overlays:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/90a25380-f31e-4d47-877f-8318db1566ce)
+
+Reference for publishers/subscribers: [https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Publisher-And-Subscriber.html)
+
+Demo of publisher/subscriber model with colcon sample package:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/327d9b78-2bd6-4e38-9262-b4503a7121be)
 
 ## 2/15/24 - Class Meeting
 * Had full class standup to recap what we've done and what we're learning
@@ -174,4 +180,12 @@ and then run `ros2 launch turtlesim multisim.launch.py`
 
 ## 2/16/24 - Individual
 * Finished up humble tutorial by building the simple service/client, creating custom msg/srv files, implementing custom interfaces, and using parameters
-* Ran into small issue 
+* Used a [vim cheat sheet](https://vim.rtorr.com/) to help me create and edit the appropriate cmake, xml, and cpp files
+
+Reference for clients/servers: [https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Service-And-Client.html](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Writing-A-Simple-Cpp-Service-And-Client.html)
+
+Demo of client/server model with sample package:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/73eaf6de-989b-49ec-afca-72c8e48aab1f)
+
+Demo of custom msg and srv files with client/server model:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/83b93a6a-6997-4b44-8b5a-e26870464d42)
