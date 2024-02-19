@@ -197,3 +197,8 @@ Demo of custom msg and srv files with client/server model:
 * Revised the introduction section of the midterm paper using our [Kickoff presentation slides](https://docs.google.com/presentation/d/1wfKMIMarJHZlLdrHP2mIvXGuAuns_ht-SCO553caG4s/edit?usp=sharing) and [planning document](https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit?usp=sharing) to better align with our vision for this semester
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/0cbf546a-c9be-4a98-abd0-6d4da70209ff)
 * Reviewed the rubric for the paper to ensure that my section meets all of the criteria
+* Began reviewing the [turtlebot introduction](https://learn.turtlebot.com/) we had agreed on during our class meeting, but it appears to have been written in February 2015. Given that the distribution of ROS and Ubuntu required for the tutorial (indigo and 14.04 LTS), I believe it is best that we pivot and find something more recent. I will raise this with the rest of the group during tomorrow's team meeting. I have found several other tutorials that we could reference instead:
+> * [https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/](https://emanual.robotis.com/docs/en/platform/turtlebot3/quick-start/)
+> * [https://ros2-industrial-workshop.readthedocs.io/en/latest/_source/navigation/ROS2-Turtlebot.html](https://ros2-industrial-workshop.readthedocs.io/en/latest/_source/navigation/ROS2-Turtlebot.html)
+> * [https://turtlebot.github.io/turtlebot4-user-manual/](https://turtlebot.github.io/turtlebot4-user-manual/)
+> * [https://www.youtube.com/watch?v=TUh6Fx2iOdg](https://www.youtube.com/watch?v=TUh6Fx2iOdg)
