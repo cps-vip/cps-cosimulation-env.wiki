@@ -60,5 +60,27 @@ Finally, I was able to install rqt to add GUI services and move and draw with on
 
 <img width="1352" alt="Screenshot 2024-02-08 at 4 12 07 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/27486a15-f51c-4292-9603-16e8d9e0386d">
 
+**2/13/2024** The group met shortly today virtually to discuss our midterm research paper and progress on tutorials. I finished the CLI tools tutorial with the sections on launching nodes to see how different files get launched with ROS2. I think it would be worthwhile to pursue the additional material on Launch Files, specifically the different ways these can be created: 
+
+https://docs.ros.org/en/humble/How-To-Guides/Launch-file-different-formats.html
+
+Finally, I completed the CLI tools tutorials with ```ros2 bag``` and learned how to record and track data done with our TurtleBots. This means that I have finished part one of the team's documentation, and need to put in some work to catch up after I complete the busy week ahead.
+
+**2/16/2024** I was unable to come to the Thursday meeting time due to my exams in other classes. The next day, I took some time to catch up on the next part of the ROS2 documentation, Client Libraries. I started by creating building a workspace with ```colcon```.
+
+My Ubuntu system had trouble running ```colcon build --symlink-install```, and I'm interested if others had this issue. I checked Docker when VNC froze and saw it using 1000/100% container usage, and the VNC would freeze intermittently as it tried to build. The entire build took 4 minutes and package ```examples_rclccpp_async_client``` failed while 9 others were aborted. As such, my tests and .bash setup did not work without that package.
+
+![Screenshot 2024-02-19 at 4 22 57 PM](https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/2da4944a-23fd-4831-866a-d881225312d7)
+
+Next, I created a package and learned file structures, including how to edit package information and descriptions. Notably, building this package took much less time and Ubuntu was seamless in processing ```colcon build```.
+![Screenshot 2024-02-19 at 4 30 54 PM](https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/360861a5-c7cc-4355-916a-b2c204b2efa1)
+
+I completed my work today with the C++ publishers and clients tutorial and successfully got a talker/listener functioning. I also skimmed the parallel Python tutorials.
+
+**2/18/2024** The goal for today was to finish as much of the documentation as possible so I could focus on the research paper due this week. I was successful in building custom message files and creating the AddressBook interface. Finally, I reviewed the C++ code examples to see how to include parameters into our classes, which will undoubtedly be necessary as we create packages. I skimmed the final module about ```ros2doctor```, and I'm going to link the suggested in-depth README.md in case I need to reference this in the future.
+
+https://github.com/ros2/ros2cli/tree/humble/ros2doctor
+
+I'm now up-to-date on the ROS2 documentation for now, and will be working on our research paper before we split into our subteams for the rest of the semester.
 
 
