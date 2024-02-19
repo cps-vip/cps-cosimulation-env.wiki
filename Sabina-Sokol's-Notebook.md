@@ -189,3 +189,11 @@ Demo of client/server model with sample package:
 
 Demo of custom msg and srv files with client/server model:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/83b93a6a-6997-4b44-8b5a-e26870464d42)
+
+# Week 7
+## 2/19/24 - Individual
+* Began the VIP Peer Evaluation but could not complete it due to a submission error on Question 15
+* Emailed vip@gatech.edu with a screenshot of the issue
+* Revised the introduction section of the midterm paper using our [Kickoff presentation slides](https://docs.google.com/presentation/d/1wfKMIMarJHZlLdrHP2mIvXGuAuns_ht-SCO553caG4s/edit?usp=sharing) and [planning document](https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit?usp=sharing) to better align with our vision for this semester
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/0cbf546a-c9be-4a98-abd0-6d4da70209ff)
+* Reviewed the rubric for the paper to ensure that my section meets all of the criteria
