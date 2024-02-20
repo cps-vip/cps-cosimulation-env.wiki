@@ -2,13 +2,13 @@
 **2/20/24 -- Personal Work**  
 
 *Tasks*
-* Install Python
-* Pull Gridlab-d code
+* Get an SSH key
+* Pull fixed changes
+* Run simple_gridlabd_example
 * Read code
 
-*What I Completed*
-* Tried to install Python
-* Getting error in image below
+
+***
 
 # Week 6
 **2/15/24 -- Class Meeting**  
@@ -19,8 +19,30 @@
 * Read code
 
 *What I Completed*
-* Tried to install Python
-* Getting error in image below
+* I successfully installed Python. While I had Homebrew on my system, running brew install python in the command line did not work. To fix this, I tried to first run brew update && brew upgrade. I found these commands at this tutorial: [Homebrew Tutorial](https://www.scaler.com/topics/python/how-to-install-python-on-macos/). While these commands successfully ran, running brew install python did not work again. So, I ended up installing Python from the Python website at this link [Python Website](https://www.python.org/downloads/). While this downloaded Python, I also needed to install Xcode tools. I installed this using the command given by the terminal. After this, I was able to successfully install Python.
+* After installing Python, I attempted to run the simple_gridlabd_example. My first issue was that I was running nix develop only within this directory. To fix this, I ran cd.. to go one directory up. However, when I ran bash run_example.sh, it would not run. We discovered that since I had an M1 chip, gridlabd would not run well on my system. However, gridlabd posted a fix for this last semester. The fixes were simply not merged into the branch that I cloned. Therefore, one member will submit a pull request to the fixed repository and push it to our current branch. After this, I will be able to pull and have the fixes, so that I can run the simple_gridlabd_example.
+* Below are the procedures we took to submit a pull request to the fixed repository. 
+
+`Go to terminal
+Git checkout
+Copy blue url
+Git pull
+Git checkout [url]
+Git status
+Git stash
+Git checks [url]
+Go up a directory
+Git status
+Change directory to grid lab-d
+Git status
+Git remote -v
+Git remote add upstream
+——
+Git checkout git upstream
+Git status
+Git push origin bugfix-
+Git checkout -v macos
+Git status`
 
 # Week 5
 **2/8/24 -- Class Meeting**  
