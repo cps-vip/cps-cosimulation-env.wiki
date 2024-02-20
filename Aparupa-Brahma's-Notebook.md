@@ -55,8 +55,69 @@ Git status
 * Read code
 
 *What I Completed*
-* Tried to install Python
-* Getting error in image below
+* Successfully pulled the helics and gridlabd code.
+* Began looking at the code base. Looking through the device_modeling directory, I found the directory_structure.txt file, which will be helpful in understanding the organization of the code. I started looking into the device_base directory and the the device.py python file within that. From what I can understand, this is the base class (or a template) for all of the devices that have been created so far. It has six different functions: init, activate, deactivate, get_status, get_device_name, and get_communication_protocol. These functions will be inherited by the child device classes since they will all require this basic functionality. The init function acts like a constructor and initializes all the instance variables of the Device class. The instance variables are name, protocol, and status. The activate and deactivate functions act as "setter" methods and set the status as "Active" and "Inactive," respectively. The get_status, get_device_name, and get_communication_protocol functions acts as a getter functions for the status, name, and protocol instance variables, respectively. 
+ 
+ ```
+device_modeling/
+│
+├── documentation/
+│   ├── requirements.txt                       # Project dependencies list
+│   └── README.md                              # Project documentation
+│
+├── simulations/
+│   ├── helics-config.json                     # Configuration file for HELICS co-simulation
+│   ├── gridlab-d-config.glm                   # Configuration file for GridLAB-D co-simulation
+│   ├── run_simulation.py                      # Python script to execute the co-simulation
+│   └── results/                               # Directory to store simulation results
+│
+├── src/
+│   ├── device_base/
+│   │   ├── device.py                          # Base class for devices
+│   │   └── ...
+│   ├── process_level/                         # Layer 1: Process Level components
+│   │   ├── process_device.py                  # Base class for process-level devices
+│   │   ├── circuit_breakers.py                # Implementation for Circuit Breakers
+│   │   ├── relay_house.py                     # Implementation for the Relay House
+│   │   ├── protection_relays.py               # Implementation for Protection Relays
+│   │   ├── sensors/                           # Directory for Sensors (CTs and VTs)
+│   │   │   ├── sensor_device.py               # Base class for sensors
+│   │   │   ├── current_transformer_sensor.py  # Implementation for Current Transformers (CTs)
+│   │   │   └── voltage_transformer_sensor.py  # Implementation for Voltage Transformers (VTs)
+│   │   ├── transformers/                      # Directory for Transformers
+│   │   │   ├── transformer_device.py          # Base class for transformers
+│   │   │   ├── distribution_transformer.py    # Implementation for Distribution Transformers
+│   │   │   └── power_transformer.py           # Implementation for Power Transformers
+│   │   └── ...
+│   ├── bay_level/                             # Layer 2: Bay Level components
+│   │   ├── bay_device.py                      # Base class for bay-level devices
+│   │   ├── bay_controllers.py                 # Implementation for Bay Controllers
+│   │   ├── switchgear.py                      # Implementation for Switchgear components
+│   │   └── ...
+│   ├── station_level/                         # Layer 3: Station Level components
+│   │   ├── station_device.py                  # Base class for station-level devices
+│   │   ├── station_gateway.py                 # Implementation for the Station Gateway
+│   │   ├── human_machine_interface.py         # Implementation for Human-Machine Interface (HMI)
+│   │   └── ...
+│   ├── common/                                # Common components shared across layers
+│   │   ├── modbus_interface.py                # Implementation for Modbus communication
+│   │   ├── dnp3_interface.py                  # Implementation for DNP3 communication
+│   │   ├── iec61850_interface.py              # Implementation for IEC 61850 communication
+│   │   └── ...
+│   └── main.py                                # Main Python script to orchestrate the simulation
+│
+├── tests/
+│   ├── unit_tests/                            # Directory for unit tests
+│   │   ├── circuitbreaker_unit_test.py        # Unit test file for Circuit Breakers
+│   │   ├── baycontroller_unit_test.py         # Unit test file for Bay Controller
+│   │   └── ...
+│   ├── integration_tests/                     # Directory for integration tests
+│   └── formal_verification/                   # Directory for formal verification tests
+│
+└── data/                                      # Directory for storing data or configuration files
+    ├── test.csv                               # Sample data file
+    └── ...
+```
 
 **2/7/24 -- Personal Work**  
 
