@@ -7,6 +7,11 @@
 * Run simple_gridlabd_example
 * Read code
 
+*What I Completed*
+* I began reading through the code for the Process Level components under the process_level directory. 
+* process_device.py creates a new class ProcessDevice that extends from the Device class created in device.py. This class just calls to super constructor (which is in the Device class) and initializes the name and protocol to the values that were passed into the constructor. 
+* circuit_breakers.py involves creating the template for circuit breakers. The CircuitBreaker class's constructor has the following instance variables: name, protocol, max_current, is_closed, position, and trip_cmd. The CircuitBreaker class's constructor passes the name and protocol to the super constructor. It then sets the max_current to the values passed into the constructor. The is_closed, position, and trip_cmd instance variables are initially set to True, 0, False, respectively. The CircuitBreaker class defines the following functions: close, open, get_max_current, is_closed_status, trip. It also defines the following "getter" functions: get_node_name and get_status_data. 
+
 
 ***
 
