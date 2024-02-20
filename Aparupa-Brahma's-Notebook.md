@@ -1,4 +1,39 @@
+# Week 7
+**2/20/24 -- Personal Work**  
+
+*Tasks*
+* Install Python
+* Pull Gridlab-d code
+* Read code
+
+*What I Completed*
+* Tried to install Python
+* Getting error in image below
+
+# Week 6
+**2/15/24 -- Class Meeting**  
+
+*Tasks*
+* Install Python
+* Pull Gridlab-d code
+* Read code
+
+*What I Completed*
+* Tried to install Python
+* Getting error in image below
+
 # Week 5
+**2/8/24 -- Class Meeting**  
+
+*Tasks*
+* Install Python
+* Pull Gridlab-d code
+* Read code
+
+*What I Completed*
+* Tried to install Python
+* Getting error in image below
+
 **2/7/24 -- Personal Work**  
 
 *Tasks*
