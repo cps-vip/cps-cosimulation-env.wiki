@@ -202,3 +202,11 @@ Demo of custom msg and srv files with client/server model:
 > * [https://ros2-industrial-workshop.readthedocs.io/en/latest/_source/navigation/ROS2-Turtlebot.html](https://ros2-industrial-workshop.readthedocs.io/en/latest/_source/navigation/ROS2-Turtlebot.html)
 > * [https://turtlebot.github.io/turtlebot4-user-manual/](https://turtlebot.github.io/turtlebot4-user-manual/)
 > * [https://www.youtube.com/watch?v=TUh6Fx2iOdg](https://www.youtube.com/watch?v=TUh6Fx2iOdg)
+
+## 2/20/24 - Team Meeting
+* Other group members encountered issues with running the TurtleBot tutorial with Ubuntu 22.04 LTS
+* There are only tutorials with indigo (deprecated) and foxy
+* Found a list of TurtleBot resources: [https://robots.ros.org/turtlebot3/](https://robots.ros.org/turtlebot3/)
+* Plan for midterm presentation: split off into the ROS2/HELICS integration and physical environment teams to start building custom federate (this is the biggest obstacle)
+* Reviewed assigned sections and agreed to finish midterm paper by tomorrow at 6:00 pm
+* To-Do: Reach out to HELICS developers at LLNL to ask about ROS integrations
