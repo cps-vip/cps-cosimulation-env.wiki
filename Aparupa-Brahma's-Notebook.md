@@ -23,7 +23,8 @@
 * After installing Python, I attempted to run the simple_gridlabd_example. My first issue was that I was running nix develop only within this directory. To fix this, I ran cd.. to go one directory up. However, when I ran bash run_example.sh, it would not run. We discovered that since I had an M1 chip, gridlabd would not run well on my system. However, gridlabd posted a fix for this last semester. The fixes were simply not merged into the branch that I cloned. Therefore, one member will submit a pull request to the fixed repository and push it to our current branch. After this, I will be able to pull and have the fixes, so that I can run the simple_gridlabd_example.
 * Below are the procedures we took to submit a pull request to the fixed repository. 
 
-`Go to terminal
+```
+Go to terminal
 Git checkout
 Copy blue url
 Git pull
@@ -42,7 +43,8 @@ Git checkout git upstream
 Git status
 Git push origin bugfix-
 Git checkout -v macos
-Git status`
+Git status
+```
 
 # Week 5
 **2/8/24 -- Class Meeting**  
