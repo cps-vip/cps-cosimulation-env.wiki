@@ -53,4 +53,4 @@ In this session we worked on fixing the python issues that prevented the example
 2. Navigate to `cd poetry.lock` which is where we located python
 3. Now when running the `bash run_example.sh` the example begins to run but takes too long so I had to stop it by using control z.
 4. We then started a new branch on the repository called `macOS_fix` and pushed changes to GitHub.
-> 1. I had to figure out how to connect my SSH key onto GitHub first so I used [Manchi Telugu abbayi ](Connect SSH Key to Github)
+> 1. I had to figure out how to connect my SSH key onto GitHub first so I used [https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
