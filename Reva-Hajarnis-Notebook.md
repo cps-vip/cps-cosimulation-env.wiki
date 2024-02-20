@@ -51,4 +51,4 @@ Tried to run the "simple gradlab-d example" files but was running into the error
 In this session we worked on fixing the python issues that prevented the example from running.
 1. First check if python was on my Mac by running the command `python`
 2. Navigate to `cd poetry.lock` which is where we located python
-3. Now when running the `bash run_example.sh` the example begins to run because takes too long so I had to stop it by using control z.
+3. Now when running the `bash run_example.sh` the example begins to run but takes too long so I had to stop it by using control z.
