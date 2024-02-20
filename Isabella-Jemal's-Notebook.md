@@ -160,11 +160,14 @@ The ROS Subteam met virtually to discuss how to ensure each member becomes train
 
 ROS2 Tutorial: https://docs.ros.org/en/humble/Tutorials.html
 
-Other ROS2 tutorials/resouces: https://foxglove.dev/tutorials
+Other ROS2 tutorials/resources: https://foxglove.dev/tutorials
 https://youtu.be/Gg25GfA456o?si=o8kbAG6r1MAwmYbB
 https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ
 
 
+
+## Week 6 (2/15-)
+Deciding how to split into subteams. We designated one subteam for mission and trajectory planning. Certain milestones would be to see the real world and anticipate its obstacles, after finishing the ROS tutorials. We need to work on the turtle bot simulations first, before starting to implement examples of HELICS integrating with ROS.
 
 
 
