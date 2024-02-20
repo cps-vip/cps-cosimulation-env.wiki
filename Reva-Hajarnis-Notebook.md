@@ -43,3 +43,12 @@ I attempted to fix this by clearing out the HELICS and gridlab-d folders of any 
 ## 2/8/24
 Worked through trying to build HELICS and gridlab-d and realized that Mac has a `.DS_Store` file that was preventing the command `make all-install` and `git submodule update` from running. Once we deleted those files from gridlab-d and HELICS, I was able to build both of them with the command `make all-install`.
 My goal for this week is to run the example files and work through the code to understand what everything is doing.
+## 2/11/24
+Tried to run the "simple gradlab-d example" files but was running into the error of "python not found". I knew that nix gets python onto your computer but I couldn't figure out how to fix this issue so I began looking through the "Transmission_Simulation.py" file.
+
+# Week 6
+## 2/15/24
+In this session we worked on fixing the python issues that prevented the example from running.
+1. First check if python was on my Mac by running the command `python`
+2. Navigate to `cd poetry.lock` which is where we located python
+3. Now when running the `bash run_example.sh` the example begins to run because takes too long so I had to stop it by using control z.
