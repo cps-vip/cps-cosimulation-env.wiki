@@ -16,7 +16,7 @@
 *Tasks*
 * Install Python
 * Pull Gridlab-d code
-* Read code
+* Begin understanding the python files under the process_level directory
 
 *What I Completed*
 * I successfully installed Python. While I had Homebrew on my system, running brew install python in the command line did not work. To fix this, I tried to first run brew update && brew upgrade. I found these commands at this tutorial: [Homebrew Tutorial](https://www.scaler.com/topics/python/how-to-install-python-on-macos/). While these commands successfully ran, running brew install python did not work again. So, I ended up installing Python from the Python website at this link [Python Website](https://www.python.org/downloads/). While this downloaded Python, I also needed to install Xcode tools. I installed this using the command given by the terminal. After this, I was able to successfully install Python.
