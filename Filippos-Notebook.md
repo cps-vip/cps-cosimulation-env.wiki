@@ -137,3 +137,9 @@ ir_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Input Registers: Zero-i
 ```
 - Address is set to start from 0
 - The initial values are 0 and then you set up the quantity
+
+**02/19 - 02/25**
+- There is a better way to send the voltage through the registers:
+   - Assign registers for the real and imaginary part
+   - Convert the number to bytes and pass them through the registers
+   - Convert them back to numbers at the destination
