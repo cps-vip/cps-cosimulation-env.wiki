@@ -83,4 +83,14 @@ https://github.com/ros2/ros2cli/tree/humble/ros2doctor
 
 I'm now up-to-date on the ROS2 documentation for now, and will be working on our research paper before we split into our subteams for the rest of the semester.
 
+**2/20/2024** The sub team met in person today to discuss details on our midterm research paper. I collected a variety of resources that I found pertaining to the robotic arm that we want to simulate in ROS2/Gazebo.
+
+[OpenManipulator-X](https://emanual.robotis.com/docs/en/platform/openmanipulator_x/quick_start_guide/) - Arguably the high-end model, and I think pretty expensive. Also pretty bulky and probably hard to put on a TurtleBot, but this is what comes up first.
+
+[Robotic Arm Environment](https://github.com/dvalenciar/robotic_arm_environment) - This is an alternative but it doesn't look like a physical model. This does work with Gazebo and ROS2, but it runs on Foxy. I'm not super aware of how deprecated different ROS2 versions are, or how parallel they can be implemented, but that is an issue that stands out. This repo includes tutorials that might be a good starting point for our subsubteam.
+
+[Trossen Robotics Robot Arm Kit](https://www.trossenrobotics.com/p/PhantomX-Pincher-Robot-Arm.aspx) A middle-end solution in terms of price, but something that would be easy to integrate with a TurtleBot. I want to research its ROS2 stack a little more.
+
+
+
 
