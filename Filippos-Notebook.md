@@ -149,4 +149,6 @@ ir_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Input Registers: Zero-i
 - I will use:
 ```
 packed_float = struct.pack('>f', float_value)  # '>f' for big-endian 32-bit float
+reg1, reg2 = struct.unpack('>HH', packed_float)  # '>HH' for two big-endian 16-bit parts
 ```
+- But may need to split this up to more registers because the numbers may be bigger or more precise
