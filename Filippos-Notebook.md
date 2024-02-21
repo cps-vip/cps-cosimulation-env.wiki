@@ -182,7 +182,7 @@ Read Values: (143001.90625 + 0.0j) V
 Read Values: (142956.984375 + 0.0j) V 
 Read Values: (142959.703125 + 0.0j) V 
 Read Values: (142961-078125 + 0.0j) V
-Read Values: (142957.6875 + 0.0j)
+Read Values: (142957.6875 + 0.0j) V
 ...
 ```
 
