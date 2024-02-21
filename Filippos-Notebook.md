@@ -170,3 +170,19 @@ reg3, reg4 = struct.unpack('>HH', packed_voltage_imag)  # '>HH' for two big-endi
 client.write_registers(address, [reg1, reg2, reg3, reg4])
 ```
 - After doing that and running the simulation I found out that all imaginary values where 0, so I may remove them
+- Reader output:
+```
+Read Values: (136593.359375 + 0.0j) V 
+Read Values: (143009.28125 + 0.0j) V 
+Read Values: (142973.140625 + 0.0j) V 
+Read Values: (143027-65625 + 0.0j) V 
+Read Values: (142983.921875 + 0.0j) V 
+Read Values: (142988.65625 + 0.0j) V 
+Read Values: (143001.90625 + 0.0j) V 
+Read Values: (142956.984375 + 0.0j) V 
+Read Values: (142959.703125 + 0.0j) V 
+Read Values: (142961-078125 + 0.0j) V
+Read Values: (142957.6875 + 0.0j)
+...
+```
+
