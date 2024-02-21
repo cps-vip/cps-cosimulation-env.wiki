@@ -154,3 +154,8 @@ packed_float = struct.pack('>f', float_value)  # '>f' for big-endian 32-bit floa
 reg1, reg2 = struct.unpack('>HH', packed_float)  # '>HH' for two big-endian 16-bit parts
 ```
 - But may need to split this up to more registers because the numbers may be bigger or more precise
+- To convert it back to float:
+```
+packed_float = struct.pack('>HH', reg1, reg2)
+float_value = struct.unpack('>f', packed_float)[0]
+```
