@@ -146,6 +146,8 @@ ir_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Input Registers: Zero-i
 - Some useful links for the byte conversions:
    - https://blog.finxter.com/5-best-ways-to-convert-python-float-to-bytes/
    - https://forum.pycom.io/topic/3355/converting-float-to-bytes/3
+   - https://docs.python.org/3/library/struct.html
+   - https://www.digitalocean.com/community/tutorials/python-struct-pack-unpack
 - I will use:
 ```
 packed_float = struct.pack('>f', float_value)  # '>f' for big-endian 32-bit float
