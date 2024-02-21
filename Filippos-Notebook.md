@@ -159,3 +159,13 @@ reg1, reg2 = struct.unpack('>HH', packed_float)  # '>HH' for two big-endian 16-b
 packed_float = struct.pack('>HH', reg1, reg2)
 float_value = struct.unpack('>f', packed_float)[0]
 ```
+- Nov we can do the same for real and imaginary part:
+```
+packed_voltage_real = struct.pack('>f', voltage_gld.real)  # '>f' for big-endian 32-bit float
+reg1, reg2 = struct.unpack('>HH', packed_voltage_real)  # '>HH' for two big-endian 16-bit parts
+
+packed_voltage_imag = struct.pack('>f', voltage_gld.imag)  # '>f' for big-endian 32-bit float
+reg3, reg4 = struct.unpack('>HH', packed_voltage_imag)  # '>HH' for two big-endian 16-bit parts
+
+client.write_registers(address, [reg1, reg2, reg3, reg4])
+```
