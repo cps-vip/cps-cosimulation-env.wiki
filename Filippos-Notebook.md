@@ -143,3 +143,6 @@ ir_data_block = ModbusSequentialDataBlock(0, [0]*100)  # Input Registers: Zero-i
    - Assign registers for the real and imaginary part
    - Convert the number to bytes and pass them through the registers
    - Convert them back to numbers at the destination
+- Some useful links for the byte conversions:
+   - https://blog.finxter.com/5-best-ways-to-convert-python-float-to-bytes/
+   - https://forum.pycom.io/topic/3355/converting-float-to-bytes/3
