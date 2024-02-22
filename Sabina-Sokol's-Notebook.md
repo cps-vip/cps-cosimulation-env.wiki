@@ -210,3 +210,11 @@ Demo of custom msg and srv files with client/server model:
 * Plan for midterm presentation: split off into the ROS2/HELICS integration and physical environment teams to start building custom federate (this is the biggest obstacle)
 * Reviewed assigned sections and agreed to finish midterm paper by tomorrow at 6:00 pm
 * To-Do: Reach out to HELICS developers at LLNL to ask about ROS integrations
+
+## 2/22/24 - Class Meeting
+* Did quick class standup to go over our current progress 
+* Worked with Will to debug an error with a link library by deleting the build directory from the ros2 workspace (the Docker container already builds it), which got the publisher/subscriber example to run
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/8679611b-6f36-4ec7-b08c-4f1e48bcdc93)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/2036ac3d-22c9-4038-a75f-dba455cd9be2)
+* To-Do: Start brainstorming for midterm presentation (due next Wednesday!)
+
