@@ -54,3 +54,10 @@ In this session we worked on fixing the python issues that prevented the example
 3. Now when running the `bash run_example.sh` the example begins to run but takes too long so I had to stop it by using control z.
 4. We then started a new branch on the repository called `macOS_fix` and pushed changes to GitHub.
 > 1. I had to figure out how to connect my SSH key onto GitHub first so I used [https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account)
+
+## 2/20/24
+Worked on the research paper by looking at last year's paper and then changing a few things so they are updated for this semester. I was responsible for the executive summary portion.
+
+# Week 7
+## 2/22/24
+I ran `bash run_example.sh` and now I am getting the error `no module name 'scipy'` and that I need to `import spicy.io as spio`
