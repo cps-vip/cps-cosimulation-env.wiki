@@ -92,5 +92,6 @@ I'm now up-to-date on the ROS2 documentation for now, and will be working on our
 [Trossen Robotics Robot Arm Kit](https://www.trossenrobotics.com/p/PhantomX-Pincher-Robot-Arm.aspx) A middle-end solution in terms of price, but something that would be easy to integrate with a TurtleBot. I want to research its ROS2 stack a little more.
 
 
+https://stackoverflow.com/questions/44533319/how-to-assign-more-memory-to-docker-container
 
 
