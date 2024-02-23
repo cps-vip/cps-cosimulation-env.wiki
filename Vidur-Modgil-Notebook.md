@@ -146,3 +146,8 @@ Most of the tasks this semester are refining what we learned last semester by br
 ### 1/28-2/5
 This week was more of set up of environments. Some of the newer members of the VIP were having some trouble with nix installation. There was also a bit more discussion on subteam selection. We should aim to hit the ground running next meeting.
 
+### 2/5-2/17
+I wasn't able to make much progress as the first wave of midterms came in. I hope to be able to make up this deficit in the coming weeks
+
+### 2/17-2/24
+We worked on the midterm paper. It was interesting being a leader this time around with the development of the paper being a second semester student, giving advice to people asking for it and helping to organize meetings. It is a little bit more work without Xin organizing everything. 
