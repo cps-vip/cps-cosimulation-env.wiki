@@ -92,6 +92,9 @@ I'm now up-to-date on the ROS2 documentation for now, and will be working on our
 [Trossen Robotics Robot Arm Kit](https://www.trossenrobotics.com/p/PhantomX-Pincher-Robot-Arm.aspx) A middle-end solution in terms of price, but something that would be easy to integrate with a TurtleBot. I want to research its ROS2 stack a little more.
 
 
-https://stackoverflow.com/questions/44533319/how-to-assign-more-memory-to-docker-container
+**2/22/2024** During stand-up today, myself and other members of the sub team shared our issues with the ```colcon build``` command used to create packages with ROS2. We recreated the error and did some research into the error message. We learned that the issue was related to use of memory and swap storage by Docker to run the ROS2 virtual environment. We followed the following guide: https://stackoverflow.com/questions/44533319/how-to-assign-more-memory-to-docker-container
+I upped my Docker's memory by a few gigabytes and increased the swap space. The next time we ran the command, Docker ran smoothly. The exception took a few seconds and completed successfully.
+
+
 
 
