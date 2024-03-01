@@ -218,3 +218,21 @@ Demo of custom msg and srv files with client/server model:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/2036ac3d-22c9-4038-a75f-dba455cd9be2)
 * To-Do: Start brainstorming for midterm presentation (due next Wednesday!)
 
+## 2/27/24 - Team Meeting
+* Reviewed feedback from Kickoff Presentation and assigned roles for everyone in the IPR1 Presentation
+* Made a copy of the Kickoff Presentation slide deck and added/modified slides to fit the IPR1 rubric (referred to the midterm report notes)
+* Reworked the introduction slides to ensure we start with a high-level overview of the problem statement (this was our biggest piece of feedback last time)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/5b175aeb-5ba9-4c2c-95af-3840de3a6e0c)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/e7d62170-b507-4c07-994d-c3d2dadf164c)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/48ebe275-6096-4aa7-8f97-90e7a512c326)
+* To-Do: Outline and practice talking points for introduction slides 
+
+## 2/28/24 - Individual
+* Reviewed the introduction I wrote in the midterm paper to compose my talking points for the slides in the IPR1 presentation
+* Checked with team on Discord to ensure that everyone finished their slides and that we submitted on time
+
+## 2/29/24 - Class Meeting
+* Presented our IPR1 slides to Will, Sam, and the Device Modeling team
+* Received great feedback about our new introduction
+* Were advised to modify one of our end-of-semester goals to just hooking up a sensor to the TurtleBot and getting temperature/magnetic field readings instead of a full robotic arm
+
