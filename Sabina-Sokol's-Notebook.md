@@ -218,6 +218,7 @@ Demo of custom msg and srv files with client/server model:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/2036ac3d-22c9-4038-a75f-dba455cd9be2)
 * To-Do: Start brainstorming for midterm presentation (due next Wednesday!)
 
+# Week 8
 ## 2/27/24 - Team Meeting
 * Reviewed feedback from Kickoff Presentation and assigned roles for everyone in the IPR1 Presentation
 * Made a copy of the Kickoff Presentation slide deck and added/modified slides to fit the IPR1 rubric (referred to the midterm report notes)
