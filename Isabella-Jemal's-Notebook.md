@@ -184,14 +184,13 @@ Deciding how to split into subteams. We designated one subteam for mission and t
 Worked on deleting work and deciding what to add and revise for the Midterm Paper this semester. Wrote up ideas and discussed who was writing certain sections for the paper during our weekly subteam meeting on Tuesday. 
 
 Link to notes for the paper: https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit
-Link to Midterm Paper: INSERT HERE
 
 ## Week 8 (2/26-2/29)
 Began working on our IPR1 presentation that was due Wednesday. Used our midterm paper as a reference to what new sections we're going to highlight in the presentation. During our subteam meeting, we delegated topic to team members and established a deadline to finish the slides by.
 
 <img width="1355" alt="Screenshot 2024-03-04 at 12 00 02 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/468a5f9f-6383-4264-8af1-da6e107fcd9d">
 
-Link to IPR1 pres:https://docs.google.com/presentation/d/1DOxVHZrLHYOb6mse5kZj_tmNZMZiAGJa7emtyZ4sTcM/edit?usp=sharing
+Link to IPR1 pres: https://docs.google.com/presentation/d/1DOxVHZrLHYOb6mse5kZj_tmNZMZiAGJa7emtyZ4sTcM/edit?usp=sharing
 
 
 
