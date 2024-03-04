@@ -201,3 +201,26 @@ https://docs.ros.org/en/humble/Tutorials.html
 2. I was also having difficulty trying to understand the nodes and how they interact with each other, but after using rqt GUI functionality **attached below** it made it easier to grasp the concept. 
 <img width="1512" alt="Screenshot 2024-02-12 at 10 13 04 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/baf493aa-35cd-4207-855e-53e3429bbd2e">
 
+[[Week 4|2/11/2024]]
+
+##2/11/2024
+1. This week I plan on finishing the CLI tools tutorial and learn more about the nodes in ROS2.
+2. In the attached images below I was able to install colcon to set up a talker-listener node
+<img width="1512" alt="Screenshot 2024-03-04 at 8 49 36 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/a7b0ff23-16a8-4835-ab90-fa3d04634a56">
+
+<img width="1512" alt="Screenshot 2024-03-04 at 8 29 01 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/ee2aafc9-1a9c-47d1-8710-85be5f81055c">
+3. TODO
+- Finish up the Beginner Client Library tutorials. 
+- Finalize what sub group I should be on. 
+- Start talking about Midterm Research Paper.
+
+##2/13/2024
+1. Since none of us finished the tutorials by the expected date, we are planning to finish and wrap up these tutorials by the end of the week. 
+2. We started to talk about the midterm research paper and divide up the groups based on what everyone's interest in the group is. 
+
+##2/15/2024
+1. In class today we had a group stand up where we all mentioned how far we have progressed and if we have are having any issues.
+2. During this class we were given advice on how to split up our teams for the assignment. We changed our goals for the semester to make it more feasible and not too stressful on the group. 
+
+
+[[Week 4|2/11/2024]]
