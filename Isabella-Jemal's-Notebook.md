@@ -155,7 +155,7 @@ We presented virtually from Discord and I introduced ROS and HElICS and their ap
 Research: https://docs.google.com/document/d/1vUHT9XwADFZxCfK7lMaYlcHBuzMqFm49LTq8F0QHT9Q/edit
 KickOff Presentation: https://docs.google.com/presentation/d/1wfKMIMarJHZlLdrHP2mIvXGuAuns_ht-SCO553caG4s/edit?usp=sharing
 
-##Week 3 (1/28 - 2/3)
+## Week 3 (1/28 - 2/3)
 The ROS Subteam met virtually to discuss how to ensure each member becomes trained in ROS2. Several tutorials and sites explaining ROS2 documentation were shared, and we established that each member should complete the Beginner: CLI tools part of the ROS2 tutorial before next week's meeting.
 
 ROS2 Tutorial: https://docs.ros.org/en/humble/Tutorials.html
@@ -164,11 +164,11 @@ Other ROS2 tutorials/resources: https://foxglove.dev/tutorials
 https://youtu.be/Gg25GfA456o?si=o8kbAG6r1MAwmYbB
 https://www.youtube.com/playlist?list=PLK0b4e05LnzYNBzqXNm9vFD9YXWp6honJ
 
-##Week 4 (2/5 - 2/9)
+## Week 4 (2/5 - 2/9)
 Began completing the ROS2 tutorial on my own and was able to work through understanding nodes, topics, and servers. The online VnC was working as expected but was running into issues using colcon to build packages that I didn't know how to solve. My terminal would stop running before all the packages had finished downloading. 
 <img width="1440" alt="Screenshot 2024-02-18 at 9 30 05 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/d7d961b7-a37f-4f32-b677-4dd991c9994c">
 
-Brought up this issue to Will in class Thursday and one of my other team members was having the same issue. We researched possible solutions to this and increased the amount of memory and swap Docker was taking up in the computer. I increased the memory from 6 to 6.5 GB and the son my computer and the swap from 2 to 4 GB. 
+Brought up this issue to Will in class Thursday and one of my other team members was having the same issue. We researched possible solutions to this and increased the amount of memory and swap Docker was taking up in the computer. I increased the memory from 6 to 6.5 GB on my computer and the swap from 2 to 4 GB. 
 
 <img width="1040" alt="Screenshot 2024-02-28 at 1 12 25 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/65476fac-f1da-448c-b74a-52b7bdab5497">
 
@@ -177,16 +177,22 @@ This seemed to fix the previous issue, as I was able to download all the require
 <img width="1440" alt="Screenshot 2024-02-22 at 3 55 40 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/5d93d1db-a40f-4554-829f-ce0b8498bfd7">
 
 
-##Week 6 (2/12- 2/16)
+## Week 6 (2/12- 2/16)
 Deciding how to split into subteams. We designated one subteam for mission and trajectory planning. Certain milestones would be to see the real world and anticipate its obstacles, after finishing the ROS tutorials. We need to work on the turtle bot simulations first, before starting to implement examples of HELICS integrating with ROS.
 
-##Week 7 (2/19-2/23) 
+## Week 7 (2/19-2/23) 
 Worked on deleting work and deciding what to add and revise for the Midterm Paper this semester. Wrote up ideas and discussed who was writing certain sections for the paper during our weekly subteam meeting on Tuesday. 
 
 Link to notes for the paper: https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit
 Link to Midterm Paper: INSERT HERE
 
-##Week 8 (2/26-2/29)
-Began working on our IPR1 presentation that was due Wednesday. Used our midterm paper
+## Week 8 (2/26-2/29)
+Began working on our IPR1 presentation that was due Wednesday. Used our midterm paper as a reference to what new sections we're going to highlight in the presentation. During our subteam meeting, we delegated topic to team members and established a deadline to finish the slides by.
+
+<img width="1355" alt="Screenshot 2024-03-04 at 12 00 02 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/468a5f9f-6383-4264-8af1-da6e107fcd9d">
+
+Link to IPR1 pres:https://docs.google.com/presentation/d/1DOxVHZrLHYOb6mse5kZj_tmNZMZiAGJa7emtyZ4sTcM/edit?usp=sharing
+
+
 
 
