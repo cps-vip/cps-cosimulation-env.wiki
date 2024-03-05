@@ -223,7 +223,7 @@ https://docs.ros.org/en/humble/Tutorials.html
 2. During this class we were given advice on how to split up our teams for the assignment. We changed our goals for the semester to make it more feasible and not too stressful on the group. 
 
 
-[[Week 4|2/18/2024]]
+[[Week 5|2/18/2024]]
 
 ## 2/19/24
 1. Successfully set up Subscriber-Publisher in UBUNTU in the picture below.
@@ -246,7 +246,7 @@ https://www.overleaf.com/read/nynhvjwkyzgq#a7b985
 1. I was not in class today. 
 2. I was having troubles trying to start the TurtleBot3, but was having some troubles because it was using ROS Foxy which is an outdated version of ROS2 which we are not using.
 
-[[Week 4|2/25/24]]
+[[Week 6|2/25/24]]
 
 ## 2/26/24
 1. I was able to implement a publisher and subscriber method which can be used to mimic the talker-listener node model.
@@ -264,3 +264,7 @@ https://www.overleaf.com/read/nynhvjwkyzgq#a7b985
 ## 2/29/24
 1. Presented IPR1 in class.
 
+[[Week 7|3/3/24]]
+
+## 3/5/24
+1. At this team meeting we planned to skim through HELICS documentation to get a better feel for how the integration of ROS2 and HELICS would work.
