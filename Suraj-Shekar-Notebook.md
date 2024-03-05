@@ -223,4 +223,44 @@ https://docs.ros.org/en/humble/Tutorials.html
 2. During this class we were given advice on how to split up our teams for the assignment. We changed our goals for the semester to make it more feasible and not too stressful on the group. 
 
 
-[[Week 4|2/11/2024]]
+[[Week 4|2/18/2024]]
+
+## 2/19/24
+1. Successfully set up Subscriber-Publisher in UBUNTU in the picture below.
+<img width="1512" alt="Screenshot 2024-03-04 at 8 49 33 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/b32836f1-ad47-4932-9456-347a30ebd5ec">
+
+TODO:
+- Finish Midterm paper
+- Finish ROS2 documentation
+- Research TurtleBot3
+- Start TurtleBot3 tutorial 
+- Peer Eval
+
+#2/20/24
+1. Started the midterm paper with the group and divided up each person's section
+https://www.overleaf.com/read/nynhvjwkyzgq#a7b985
+2. For this paper, Me and Joseph did the TurtleBot3 section.
+3. Completed the VIP Peer Eval
+
+#2/22/24
+1. I was not in class today. 
+2. I was having troubles trying to start the TurtleBot3, but was having some troubles because it was using ROS Foxy which is an outdated version of ROS2 which we are not using.
+
+[[Week 4|2/25/24]]
+
+## 2/26/24
+1. I was able to implement a publisher and subscriber method which can be used to mimic the talker-listener node model.
+<img width="1512" alt="Screenshot 2024-03-04 at 4 00 08 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/7d85cc76-4019-4646-a842-a474133838a8">
+<img width="1512" alt="Screenshot 2024-03-04 at 4 00 03 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/df0d0024-a7f8-4d54-b877-d2e59daef9b4">
+
+2. While I was working on completing the Beginner CLI tools, but was running into some problems while trying to run colcon build. I have tried to check the CMake.txt file, but had no luck on figuring out why it would not complete the build. While running rosdep commands it showed that all the files were correct. 
+<img width="1512" alt="Screenshot 2024-03-04 at 4 13 24 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/6c18e26a-6b03-4449-bb16-2ecaaf8708eb">
+
+
+## 2/27/24 
+1. At this team meeting we started the IPR1 presentation and divided up the groups into what tasks we chose for the midterm paper
+2. For the presentation, I added TurtleBot3 slide and included a few pictures of the simulation. 
+
+## 2/29/24
+1. Presented IPR1 in class.
+
