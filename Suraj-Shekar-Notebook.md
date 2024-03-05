@@ -203,7 +203,7 @@ https://docs.ros.org/en/humble/Tutorials.html
 
 [[Week 4|2/11/2024]]
 
-##2/11/2024
+## 2/11/2024
 1. This week I plan on finishing the CLI tools tutorial and learn more about the nodes in ROS2.
 2. In the attached images below I was able to install colcon to set up a talker-listener node
 <img width="1512" alt="Screenshot 2024-03-04 at 8 49 36 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/a7b0ff23-16a8-4835-ab90-fa3d04634a56">
@@ -214,11 +214,11 @@ https://docs.ros.org/en/humble/Tutorials.html
 - Finalize what sub group I should be on. 
 - Start talking about Midterm Research Paper.
 
-##2/13/2024
+## 2/13/2024
 1. Since none of us finished the tutorials by the expected date, we are planning to finish and wrap up these tutorials by the end of the week. 
 2. We started to talk about the midterm research paper and divide up the groups based on what everyone's interest in the group is. 
 
-##2/15/2024
+## 2/15/2024
 1. In class today we had a group stand up where we all mentioned how far we have progressed and if we have are having any issues.
 2. During this class we were given advice on how to split up our teams for the assignment. We changed our goals for the semester to make it more feasible and not too stressful on the group. 
 
@@ -236,13 +236,13 @@ TODO:
 - Start TurtleBot3 tutorial 
 - Peer Eval
 
-#2/20/24
+## 2/20/24
 1. Started the midterm paper with the group and divided up each person's section
 https://www.overleaf.com/read/nynhvjwkyzgq#a7b985
 2. For this paper, Me and Joseph did the TurtleBot3 section.
 3. Completed the VIP Peer Eval
 
-#2/22/24
+## 2/22/24
 1. I was not in class today. 
 2. I was having troubles trying to start the TurtleBot3, but was having some troubles because it was using ROS Foxy which is an outdated version of ROS2 which we are not using.
 
