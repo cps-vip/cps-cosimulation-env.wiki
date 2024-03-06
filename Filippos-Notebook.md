@@ -193,3 +193,5 @@ Read Values: (142957.6875 + 0.0j) V
 - I explained everything found in wireshark in the slides
 - Then I also wrote the about the code I wrote with the encoding
 - And I wrote the goals fot this and the next semesters
+**03/04 - 03/10**
+-
