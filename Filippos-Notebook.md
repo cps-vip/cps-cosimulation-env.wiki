@@ -185,6 +185,7 @@ Read Values: (142961-078125 + 0.0j) V
 Read Values: (142957.6875 + 0.0j) V
 ...
 ```
+
 **02/26 - 03/03**
 - This week we had to make a presentation
 - We split up all the parts (there is a file in google dock with those details)
@@ -195,4 +196,4 @@ Read Values: (142957.6875 + 0.0j) V
 - And I wrote the goals fot this and the next semesters
 
 **03/04 - 03/10**
--
+- .
