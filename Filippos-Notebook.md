@@ -187,3 +187,9 @@ Read Values: (142957.6875 + 0.0j) V
 ```
 **02/26 - 03/03**
 - This week we had to make a presentation
+- We split up all the parts (there is a file in google dock with those details)
+- I had the modbus networking part
+- In order to create the slides I had to make a new capture of data using wireshark
+- I explained everything found in wireshark in the slides
+- Then I also wrote the about the code I wrote with the encoding
+- And I wrote the goals fot this and the next semesters
