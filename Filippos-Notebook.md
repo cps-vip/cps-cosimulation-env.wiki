@@ -185,4 +185,5 @@ Read Values: (142961-078125 + 0.0j) V
 Read Values: (142957.6875 + 0.0j) V
 ...
 ```
-
+**02/26 - 03/03**
+- This week we had to make a presentation
