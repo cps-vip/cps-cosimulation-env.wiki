@@ -102,5 +102,29 @@ I upped my Docker's memory by a few gigabytes and increased the swap space. The 
 **2/29/2024** We presented today and got really good feedback, especially concerning the arm I was looking into. I agree that it'll be better to have a very basic and responsive bot in the simulation first, and then we can build up some advancements for it. Now that we are working in sub-sub-teams, I need to do some work to learn my around Gazebo and ROS2's specific TurtleBot commands. I have a busy week in terms of exams, so next week I can start working on getting Gazebo in the VM and getting acquainted with the VIP's GitHub for collaborating on ROS2 code.
 
 
+**3/5/2024** Back to doing technical work. I wanted to accomplish the goal of getting Gazebo running on the Ubuntu VM so that the team could have some documentation as well. It looked to me like the classic Gazebo (which we have screenshots for in our presentations) is unsupported, and there is a newer version optimized for Ubuntu development.
+
+_Quick Note - I tried installing the classic Gazebo, and its been delisted from Ubuntu repos and can't be installed per the original documentation._
+
+I used this quick start in my Docker image: https://gazebosim.org/docs/harmonic/install_ubuntu
+
+I had no issues, just ran the code in my Ubuntu terminal. I moved on to the succeeding Getting Started guide (https://gazebosim.org/docs/all/getstarted). With that, I was able to get their basic simulator running.
+
+
+![Screenshot 2024-03-05 at 7 56 40 PM](https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/1ea34bc7-424a-43d7-bd13-d6d68632f6fe)
+
+I wanted to get a TurtleBot model into a base simulation. I started by executing ```gz sim``` in my Terminal. This pulls up a simulation quick start menu. I chose the "Empty" preset, in the bottom right corner. Pressing the x in the top right to close the window also opens an empty sim. You can also use ```gz sim empty.sdf```.
+
+I'm noting the file path for gz files, which is where assets are stored: ```/usr/share/gz/(sim)```. It's also available in the right sidebar.
+
+The Getting Started guide provides a model collection website for SDF assets to add to your simulation. They have a TurtleBot one (https://app.gazebosim.org/OpenRobotics/fuel/models/TurtleBot). This guide was really helpful (https://gazebosim.org/docs/harmonic/fuel_insert), and showed me how to find these resources in Gazebo and add them directly. I got some errors trying to add it in.
+![Screenshot 2024-03-05 at 8 26 00 PM](https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/634ce6d6-c299-419e-af05-50585241b573)
+
+This is an error with the model, and probably means we'll need to download and modify its code to add some joints to satisfy the message.
+
+I did notice my Mac heating up a bit running the simulation, here's my Docker data.
+<img width="824" alt="Screenshot 2024-03-05 at 8 32 11 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/6c449876-c111-4176-9baa-eaff2eecf58a">
+
+It plummeted after shutting down Gazebo.
 
 
