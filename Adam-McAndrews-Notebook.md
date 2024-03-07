@@ -57,6 +57,9 @@ TODO:
 - [ ] Add progress to notebook entries in weeks 2/18-2/24 and 2/25-3/2
 - [ ] Revise all notebook entries in the Spring '24 semester to include the following improvements: external supporting resources like stack overflow pages and website tutorials that were helpful to debug issues, TODO lists with checkboxes clearly display progress completed that week and tasks to complete in future weeks, and improved frequency
 
+> [!NOTE]
+> I will be making a concerted effort to update this notebook 2-3 times per week as I make progress to avoid having tasks that deal with updating past weeks.
+
 ### 3/10-3/16
 ### 3/17-3/23
 ### 3/24-3/30
