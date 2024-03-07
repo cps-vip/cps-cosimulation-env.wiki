@@ -11,6 +11,11 @@
 * Controller: sends information
 * Might send sensor information, status codes, setpoints. The command will be a small packet. Command and status packets will probably be regular. 
 * HMI: human machine interface. A rack that has a screen and a keyboard. It is for an engineer to come and observe the system. The interface between the human and the machine. The connection between the human and the controller. 
+* Database
+* HMI streams video data
+*224 typically means multicast. Multiple machines can be listening to the data going to the 224 address. The data belongs to the netwroking equipment. The newtorking equipment will duplicate the messages.
+* 255 is broadcast message.
+* Filter: ip.src==172.16.1.10
 
 **3/6/24 -- Personal Work**
 * I continued reading through the code for the Process Level components under the process_level directory. 
