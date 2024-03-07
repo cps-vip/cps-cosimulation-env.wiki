@@ -16,6 +16,12 @@
 *224 typically means multicast. Multiple machines can be listening to the data going to the 224 address. The data belongs to the netwroking equipment. The newtorking equipment will duplicate the messages.
 * 255 is broadcast message.
 * Filter: ip.src==172.16.1.10
+* 172.16.1.10 is an HMI
+* Might have some robots, cameras, video, ROS2
+* .10 cannot reach .194 ICMP protocol. Ublox creates wireless semiconductor modules.
+* igmp manages multicast
+* dhcp assigns ip addresses
+* Ethernet controlls data link layer
 
 **3/6/24 -- Personal Work**
 * I continued reading through the code for the Process Level components under the process_level directory. 
