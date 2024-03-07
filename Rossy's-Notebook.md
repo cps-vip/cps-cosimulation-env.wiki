@@ -40,34 +40,10 @@ https://www.youtube.com/watch?v=YFg8ISDhlAg&t=36s
 
 I attempted to run run_simulation.py in the device modeling subfolder. For some reason, it doesn't seem to work, and I suspect the issue is how I'm getting nix to work with it. I decided to spend some time looking into nix and seeing what it actually was and how to use it. 
 
-In the process, I learned that nix helps configure systems to run and build software. What makes it special compared to other ways of creating development environments is its declarative syntax used for specifying dependencies and other commands to configure a system. After playing around for a bit, I found a way to run run_simulation.py, only to get this error: 
+In the process, I learned that nix helps configure systems to run and build software. What makes it special compared to other ways of creating development environments is its declarative syntax used for specifying dependencies and other commands to configure a system. After playing around for a bit, I found a way to run run_simulation.py, only to then get errors. Looking into it further, I realized that the file was actually still incomplete because there are still a ton of placeholder functions that need to be implemented. 
 
-[2024-03-07 10:17:22.277] [console] [error]  (1)[connected]::mainbroker sent abort message: 'Traceback (most recent call last):
+As a goal for the end of the semester, I think I would like to be able to get this file working once I ask the rest of the team and find out what the purpose of this file is. 
 
-  File "/home/ross/cps-cosimulation-env/device_modeling/simulations/run_simulation.py", line 147, in <module>
-
-    fed, endpoint_bc, endpoint_mt, endpoint_pr, endpoint_cb = setup_federate()
-
-TypeError: cannot unpack non-iterable NoneType object'
-
-[2024-03-07 10:17:22.277] [console] [error] mainbroker (1)[connected_error]::mainbroker sent abort message: 'Traceback (most recent call last):
-
-  File "/home/ross/cps-cosimulation-env/device_modeling/simulations/run_simulation.py", line 147, in <module>
-
-    fed, endpoint_bc, endpoint_mt, endpoint_pr, endpoint_cb = setup_federate()
-
-TypeError: cannot unpack non-iterable NoneType object'
-
-Traceback (most recent call last):
-
-  File "/home/ross/cps-cosimulation-env/device_modeling/simulations/run_simulation.py", line 147, in <module>
-
-    fed, endpoint_bc, endpoint_mt, endpoint_pr, endpoint_cb = setup_federate()
-
-TypeError: cannot unpack non-iterable NoneType object
-
-
-I'm guessing this file needs a bit more work.
 
 I also kept continuing to look at gridlab-d. Mainly trying to understand how the power grid works and how gridlab-d simulates it. The concept of power flow equations is really intimidating to me, and while I know understanding them would require learning about differential equations, I still think there is value in looking at how gridlab-d works internally. 
 
