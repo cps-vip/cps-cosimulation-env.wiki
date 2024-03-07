@@ -1,9 +1,19 @@
 # Week 8
+**2/28/24 -- Personal Work**  
+* I completed my part of the presentation, which was the introduction
+* To get an idea of what this portion should look like, I looked through last semester's final presentation and midterm presentation. 
+* I noticed that the introduction slide included an explanation of the purpose behind our research as well as a restatement of our problem. Pacific Northwest National Laboratory's mission and how it aligns with our mission is also mentioned.
+
 **2/27/24 -- Supplementary Team Meeting**  
 *Tasks*
 * Complete my part of the midterm presentation (introduction)
 
-*Tasks*
+*What We Did*
+* We went over the kickoff presentation feedback
+* We divided the presentation into separate parts like the introduction, device modeling progress, network protocol progress, etc.
+* We discussed who should complete which part of the presentation
+
+*Notes*
 * Slides should not have too many words on them
 * Emphasize the criteria for success and failure
 * Keep the hypothetical situation in mind when presenting
