@@ -34,3 +34,20 @@ The next steps for me are to look into the example gridlab-d stuff and see what 
 
 Currently, I am watching this video in an attempt to understand more gridlab-d stuff:
 https://www.youtube.com/watch?v=YFg8ISDhlAg&t=36s
+
+
+3/6/2024
+
+I attempted to run run_simulation.py in the device modeling subfolder. For some reason, it doesn't seem to work, and I suspect the issue is how I'm getting nix to work with it. I decided to spend some time looking into nix and seeing what it actually was and how to use it. 
+
+In the process, I learned that nix helps configure systems to run and build software. What makes it special compared to other ways of creating development environments is its declarative syntax used for specifying dependencies and other commands to configure a system. I'm still trying to see why nix isn't working for that specific example though. 
+
+I also kept continuing to look at gridlab-d. Mainly trying to understand how the power grid works and how gridlab-d simulates it. The concept of power flow equations is really intimidating to me, and while I know understanding them would require learning about differential equations, I still think there is value in looking at how gridlab-d works internally. 
+
+
+
+
+
+
+
+
