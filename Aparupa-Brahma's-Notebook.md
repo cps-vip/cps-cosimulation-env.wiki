@@ -1,7 +1,16 @@
 # Week 9
 **3/7/24 -- Class Meeting**
+* What We Did*
 * Wireshark activity
 * Situation: laptop connected to some unknown network. Took a packetcap for about 3 mins. Trying to figure our what is on the system.
+* Discover a new IP Address
+* Discover who is talking to who
+
+*Notes*
+* Saw no traffic outside 172. This might mean that it is not connected to the internet.
+* Controller: sends information
+* Might send sensor information, status codes, setpoints. The command will be a small packet. Command and status packets will probably be regular. 
+* HMI: human machine interface. A rack that has a screen and a keyboard. It is for an engineer to come and observe the system. The interface between the human and the machine. The connection between the human and the controller. 
 
 **3/6/24 -- Personal Work**
 * I continued reading through the code for the Process Level components under the process_level directory. 
