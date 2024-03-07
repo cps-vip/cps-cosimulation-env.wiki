@@ -23,6 +23,10 @@
 * igmp manages multicast
 * dhcp assigns ip addresses
 * Ethernet controlls data link layer
+* ip.src==172.16.1.31||ip.dst==172.16.31
+* 6 robots
+* arp
+* .52 is doing vision process to find objects on the soccer field
 
 **3/6/24 -- Personal Work**
 * I continued reading through the code for the Process Level components under the process_level directory. 
