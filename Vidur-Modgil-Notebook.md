@@ -155,3 +155,5 @@ We worked on the midterm paper. It was interesting being a leader this time arou
 
 ### 2/25-3/2
 Not much in terms of technical work got done this week. It was mainly presentation preperation. In addition to completing my slides I aided some of the newwer members, like Dhruv, in preparation for the actual presentation (what to expect in terms of questions/flow of the project, etc. It is really satisfying to see this coming together like last semester.
+
+After this first stage of the VIP, where we trained the new members, I am looking forward to the boost of progress that this growth will provide our subteam and the project as a whole.
