@@ -67,3 +67,12 @@ We realized that the reason why I was getting an error was because we accidental
 # Week 8
 ## 2/29/24
 This week we worked on our midterm progress presentation and presented that in class. We decided to create a new sub team dedicated to Monitoring.
+
+# Week 9
+## 3/7/24
+We did a red teaming packet capture activity in Wireshark.
+Takeaways:
+* Look at the source to get a sense of where the packets are coming from.
+* Commands tend to be small packets and data would be large packets.
+* HMI: Human Machine Interface, for engineers to observe the state of the substation, collects information from the controllers and displays it
+* 224 is a special type of IP address because multiple machines can listen to the data
