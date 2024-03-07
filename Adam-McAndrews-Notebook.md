@@ -47,11 +47,15 @@ TODO:
 ![python3 dnp3-demo.py](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/5a50bd5f-4e86-4669-b9af-be5dd286611f)
 
 ### 2/18-2/24
-add src as root sources
+add src as root sources stuff to overcome pycharm issues. explain goal to create a demonstation of dnp3 with circuit breaker we have modeled.
 ### 2/25-3/2
+explain how i added dnp3 to circuit breaker. commit it to github and link. explain how I created the script to run an example of the circuit breaker reading current values from dnp3 outstation. explain confusion on group and variation. explain limitations listed in midterm presentation and future plans.
 ## March
 ### 3/3-3/9
-
+TODO:
+- [ ] Read the [DNP3 Specification](https://github.com/cps-vip/cps-cosimulation-env/files/14529079/dnp3Specification.pdf) to get a better understanding of how it works. Specifically the group and variation tags.
+- [ ] Add progress to notebook entries in weeks 2/18-2/24 and 2/25-3/2
+- [ ] Revise all notebook entries in the Spring '24 semester to include the following improvements: external supporting resources like stack overflow pages and website tutorials that were helpful to debug issues, TODO lists with checkboxes clearly display progress completed that week and tasks to complete in future weeks, and improved frequency
 
 ### 3/10-3/16
 ### 3/17-3/23
