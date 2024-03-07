@@ -61,5 +61,9 @@ Worked on the research paper by looking at last year's paper and then changing a
 # Week 7
 ## 2/22/24
 I ran `bash run_example.sh` and now I am getting the error `no module name 'scipy'` and that I need to `import spicy.io as spio`
-## 2/25/24
+## 2/26/24
 We realized that the reason why I was getting an error was because we accidentally pulled the wrong gridlab-d version from the repository, so we worked on pulling the correct version and pushed those changes to the `macOS_fix` branch.
+
+# Week 8
+## 2/29/24
+This week we worked on our midterm progress presentation and presented that in class. We decided to create a new sub team dedicated to Monitoring.
