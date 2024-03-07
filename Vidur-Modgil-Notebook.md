@@ -151,3 +151,6 @@ I wasn't able to make much progress as the first wave of midterms came in. I hop
 
 ### 2/17-2/24
 We worked on the midterm paper. It was interesting being a leader this time around with the development of the paper being a second semester student, giving advice to people asking for it and helping to organize meetings. It is a little bit more work without Xin organizing everything. 
+
+### 2/25-3/2
+Not much in terms of technical work got done this week. It was mainly presentation preperation. In addition to completing my slides I aided some of the newwer members, like Dhruv, in preparation for the actual presentation (what to expect in terms of questions/flow of the project, etc. It is really satisfying to see this coming together like last semester.
