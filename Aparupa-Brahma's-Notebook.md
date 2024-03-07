@@ -1,6 +1,6 @@
 # Week 9
 **3/7/24 -- Class Meeting**
-* What We Did*
+*What We Did*
 * Wireshark activity
 * Situation: laptop connected to some unknown network. Took a packetcap for about 3 mins. Trying to figure our what is on the system.
 * Discover a new IP Address
