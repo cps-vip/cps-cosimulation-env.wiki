@@ -1,3 +1,14 @@
+# Week 8
+**2/27/24 -- Supplementary Team Meeting**  
+*Tasks*
+* Complete my part of the midterm presentation (introduction)
+
+*Tasks*
+* Slides should not have too many words on them
+* Emphasize the criteria for success and failure
+* Keep the hypothetical situation in mind when presenting
+* Introduction should frame the problem and provide an overview of our work this semester
+
 # Week 7
 **2/20/24 -- Personal Work**  
 
