@@ -1,4 +1,20 @@
+# Week 9
+**3/6/24 -- Personal Work**
+* I continued reading through the code for the Process Level components under the process_level directory. 
+* protection_relays.py involves creating the template for protection relays. The ProtectionRelay class's constructor has the following instance variables: name, communication protocol, relay type, current rating, and voltage rating. The ProtectionRelay class's constructor passes the name and communication protocol to the super constructor. It then sets the relay_type, current_rating, and voltage_rating to the values passed into the constructor. The ProtectionRelay class defines the following functions: trip, reset, communicate. According to the documentation, the trip function is supposed to simulate the protection relay tripping. It sets the status variable, which is inherited from device.py, to "tripped." The reset function models the reset of the protection relay after tripping. It sets the status variable back to "active." The communication function simulates the communication behavior according to the communication protocol. It doesn't seem to have been implemented yet.
+
+
 # Week 8
+**2/29/24 -- Class Meeting**  
+* We presented our presentation.
+
+*Notes*
+* Some questions we got asked:
+* What is our plan for deciding between Modbus and DNP3?
+  - From what I remember, our answer was we will use reality as a metric. In other words, we will attempt to model our simulation protocol after what happens in real life.
+* What is our plan for conducting fault testing?
+  - We will simulate some erratic events in the code, such as a voltage drop. These programmed faults in the code will serve our simulation for now.
+
 **2/28/24 -- Personal Work**  
 * I completed my part of the presentation, which was the introduction
 * To get an idea of what this portion should look like, I looked through last semester's final presentation and midterm presentation. 
