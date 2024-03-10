@@ -237,3 +237,13 @@ Demo of custom msg and srv files with client/server model:
 * Received great feedback about our new introduction
 * Were advised to modify one of our end-of-semester goals to just hooking up a sensor to the TurtleBot and getting temperature/magnetic field readings instead of a full robotic arm
 
+# Week 9
+## 3/4/24 - Individual
+* Began looking into HELICS source code and [developer guide](https://docs.helics.org/en/latest/Public_API.html) to find a way of integrating it with a ROS2 publisher/subscriber
+* To-Do:
+* > Talk to Safiy and other team members that were part of CPS last semester to locate existing code/resources
+
+## 3/7/24 - Class Meeting
+* Will and Sam walked us through a cyber--physical system education activity that involved parsing through a packet capture file in Wireshark and identifying what the network traffic could be indicative of
+* Deduced based on ARP, DHCP, SMTP, IGMP, and communication patterns that there was a network of ublox robots communicating with at least one HMI
+* Talked to Safiy, who said to reference HELICS public API documentation and try to embed those headers into a basic "Hello, World" type publisher/subscriber in ROS2
