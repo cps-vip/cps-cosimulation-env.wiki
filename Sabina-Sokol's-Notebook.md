@@ -240,6 +240,10 @@ Demo of custom msg and srv files with client/server model:
 # Week 9
 ## 3/4/24 - Individual
 * Began looking into HELICS source code and [developer guide](https://docs.helics.org/en/latest/Public_API.html) to find a way of integrating it with a ROS2 publisher/subscriber
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/8fdef228-ee78-4ccc-b9f0-0e8a8e2d8c30)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/f6c886ec-6991-42dc-ab5f-9ec19fab109d)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/4cba5d44-8bef-42d2-97c7-981c9a88269e)
+
 * To-Do:
 * Talk to Safiy and other team members that were part of CPS last semester to locate existing code/resources
 
