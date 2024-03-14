@@ -97,6 +97,10 @@ I also read into the group and variation aspect of DNP3 which I was confused abo
 > Static analog values are assigned as group 30, and event analog values are assigned as group 32. Static analog values, group 30, can be formatted in one of 6 variations, and event analog values, group 32, can be formatted in one of 8 variations.
 
 Those values can be used as a quick reference in the future. Additional groups, variations, and their meanings can be found [here](https://www.vtscada.com/help/Content/D_Tags/Dev_DNPObjTypes.htm).
+
+TODO:
+ [ ] Fix issue in demo where values take 2 passes to update
+ [ ] Change implementation so that master polls the outstation then outstation sends data (maybe that is already happening? and is why the data isn't always updated immediately?
 ### 3/17-3/23
 ### 3/24-3/30
 ### 3-31-4/6
