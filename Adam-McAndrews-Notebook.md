@@ -101,6 +101,13 @@ Those values can be used as a quick reference in the future. Additional groups, 
 TODO:
  [ ] Fix issue in demo where values take 2 passes to update
  [ ] Change implementation so that master polls the outstation then outstation sends data (maybe that is already happening? and is why the data isn't always updated immediately?
+ [ ] Learn what `outstation.add_outstation_app(cls, outstation_id, outstation_app)` does
+ [ ] Learn what `outstation.set_outstation_application(cls, outstation_application)` does
+ [ ] Learn what `outstation.process_point_value(self, command_type, command, op_type)` does
+ [ ] Learn what `outstation.configure_database(db_config)` does
+ [ ] Learn what `outstation.configure_stack(self)` does
+ [ ] Learn what the masterstation commands to as well (started to become too many to enumerate)
+ 
 ### 3/17-3/23
 ### 3/24-3/30
 ### 3-31-4/6
