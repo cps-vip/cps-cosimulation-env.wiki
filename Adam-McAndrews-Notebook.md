@@ -61,6 +61,17 @@ TODO:
 > I will be making a concerted effort to update this notebook 2-3 times per week as I make progress to avoid having tasks that deal with updating past weeks.
 
 ### 3/10-3/16
+I pushed the dnp3_circuit_breaker_py file to GitHub. When I went to stage the file and commit it, the process went smoothly. However, when I attempted to push it, I got a message that password authentication was no longer supported.
+
+![Screenshot 2024-03-14 144652](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/b3d6c080-fd49-4fd8-a3c5-f3664cd68d85)
+
+I followed the link in the screenshot to [GitHub's page about remote repos](https://docs.github.com/en/get-started/getting-started-with-git/about-remote-repositories#cloning-with-https-urls). I learned that I needed to create a personal access token to act as a password. To do that, I used [GitHub's page about managing and creating personal access tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens). I was easily able to create a token and use it in place of my password on the command line push.
+<img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/02fe9592-c9fb-4928-8c8f-d00e472bff6b" alt="creating personal access token" height="250"/>
+<img src="https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/bdd6947f-50d7-4fd9-8271-6e1937959017" alt="success in command line" height="250"/>
+
+Those images were way too large when I originally uploaded them, so I followed a [Stack Overflow question to resize them](https://stackoverflow.com/questions/14675913/changing-image-size-in-markdown).
+
+
 ### 3/17-3/23
 ### 3/24-3/30
 ### 3-31-4/6
