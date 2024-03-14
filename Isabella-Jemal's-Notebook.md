@@ -193,6 +193,9 @@ Began working on our IPR1 presentation that was due Wednesday. Used our midterm 
 Link to IPR1 pres: https://docs.google.com/presentation/d/1DOxVHZrLHYOb6mse5kZj_tmNZMZiAGJa7emtyZ4sTcM/edit?usp=sharing
 
 using helics C++98 API - need to link to shared library, find a way to keep time in helics
+Going through helics documentation:
+- https://docs.helics.org/en/latest/doxygen/namespacehelics.html
+- https://docs.helics.org/en/latest/doxygen/dir_1c0454af7f4a9fcd3c5d1acfee8465af.html
 
 
 
