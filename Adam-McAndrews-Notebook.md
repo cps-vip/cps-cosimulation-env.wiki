@@ -71,7 +71,32 @@ I followed the link in the screenshot to [GitHub's page about remote repos](http
 
 Those images were way too large when I originally uploaded them, so I followed a [Stack Overflow question to resize them](https://stackoverflow.com/questions/14675913/changing-image-size-in-markdown).
 
+I also read into the group and variation aspect of DNP3 which I was confused about in the [DNP3 Primer Article](https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf). Some key highlights:
 
+> Static, present value, analog data can be represented by variation numbers as follows:
+> 1. A 32-bit integer value with flag
+> 2. A 16-bit integer value with flag
+> 3. A 32-bit integer value
+> 4. A 16-bit integer value
+> 5. A 32-bit floating point value with flag
+> 6. A 64-bit floating point value with flag
+> The flag referred to is a single octet with bit fields indicating whether the source is on-line, the data source restarted,
+> communications are lost with a downstream source, the data is forced and the value is over range. 
+
+> Event analog data can be represented by these variations:
+> 1. A 32-bit integer value with flag
+> 2. A 16-bit integer value with flag
+> 3. A 32-bit integer value with flag and event time
+> 4. A 16-bit integer value with flag and event time
+> 5. A 32-bit floating point value with flag
+> 6. A 64-bit floating point value with flag
+> 7. A 32-bit floating point value with flag and event time
+> 8. A 64-bit floating point value with flag and event time
+> The flag has the same bit fields as for the static variations. 
+
+> Static analog values are assigned as group 30, and event analog values are assigned as group 32. Static analog values, group 30, can be formatted in one of 6 variations, and event analog values, group 32, can be formatted in one of 8 variations.
+
+Those values can be used as a quick reference in the future. Additional groups, variations, and their meanings can be found [here](https://www.vtscada.com/help/Content/D_Tags/Dev_DNPObjTypes.htm).
 ### 3/17-3/23
 ### 3/24-3/30
 ### 3-31-4/6
