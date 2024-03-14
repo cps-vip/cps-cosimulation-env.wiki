@@ -61,7 +61,7 @@ TODO:
 > I will be making a concerted effort to update this notebook 2-3 times per week as I make progress to avoid having tasks that deal with updating past weeks.
 
 ### 3/10-3/16
-I pushed the dnp3_circuit_breaker_py file to GitHub. When I went to stage the file and commit it, the process went smoothly. However, when I attempted to push it, I got a message that password authentication was no longer supported.
+I [pushed the dnp3_circuit_breaker_py file to GitHub](https://github.com/cps-vip/cps-cosimulation-env/commit/84a468a904cb33e096e186d29086c222f3a33aeb). When I went to stage the file and commit it, the process went smoothly. However, when I attempted to push it, I got a message that password authentication was no longer supported.
 
 ![Screenshot 2024-03-14 144652](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/b3d6c080-fd49-4fd8-a3c5-f3664cd68d85)
 
