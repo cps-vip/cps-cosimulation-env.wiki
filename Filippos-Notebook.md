@@ -196,4 +196,7 @@ Read Values: (142957.6875 + 0.0j) V
 - And I wrote the goals fot this and the next semesters
 
 **03/04 - 03/10**
-- .
+- We analysed a network capture in class
+- We used Wireshark
+- It was communication network between robots, playing football, and their sensors
+- There is a writeup word file form more informations
