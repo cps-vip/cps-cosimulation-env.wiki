@@ -251,3 +251,46 @@ Demo of custom msg and srv files with client/server model:
 * Will and Sam walked us through a cyber--physical system education activity that involved parsing through a packet capture file in Wireshark and identifying what the network traffic could be indicative of
 * Deduced based on ARP, DHCP, SMTP, IGMP, and communication patterns that there was a network of ublox robots communicating with at least one HMI
 * Talked to Safiy, who said to reference HELICS public API documentation and try to embed those headers into a basic "Hello, World" type publisher/subscriber in ROS2
+
+# Week 10
+## 3/11/24 - Individual
+* Received a response from the lead developer of HELICS at LLNL about the best way to approach the HELICS/ROS2 integration
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/e500f4e5-99b0-442e-9031-e79844ef3926)
+* Looked at the HELICS Installation [documentation](https://docs.helics.org/en/latest/user-guide/installation/index.html#helics-installation-methods) to determine the steps I needed to take specifically for implementing the C++98 API 
+* Downloaded the [latest release](https://github.com/GMLC-TDC/HELICS/releases/tag/v3.5.1) of pre-compiled libraries on my local machine and used `docker cp` (referencing [this](https://docs.docker.com/reference/cli/docker/container/cp/) documentation) to copy the unzipped directory to my ROS2 VM
+* Watched [this](https://www.youtube.com/watch?v=Slfwk28vhws&t=2s) video to better understand how to link shared libraries together and reviewed [this page](https://stackoverflow.com/questions/30055777/what-is-a-header-only-library) on Stack Overflow to better understand what a header only library was
+* Referenced an older cpp [example](https://github.com/GMLC-TDC/HELICS-Examples/blob/main/cpp98/pi-exchange/pi_sender.cpp) in the HELICS-examples GitHub repository and attempted to add the header and code required to print the HELICS software version to the pub/sub example introduced in the humble tutorial [here](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/e31e0995-fd46-4cf0-9f54-59236d5d2f12)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/34f0a2e0-0610-4fac-adc8-53321a7c4414)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/550eaf56-2334-440c-af6f-75901199376f)
+* Referenced a vim [cheat sheet](https://vim.rtorr.com/) to help edit the member_function.cpp file quickly
+* After running `rosdep install -i --from-path src --rosdistro humble -y` as per the guidelines in the pub/sub humble tutorial to check for missing dependencies, I got an error indicating that HELICS was not linked properly
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/fd1bfda1-3ad6-46a8-adf4-c9a97010edd0) based on a response in the older [ROS2 forum](https://answers.ros.org/question/320734/cannot-locate-rosdep-definition/)
+* After watching a [video](https://www.youtube.com/watch?v=-N3gKZ3OhXo) about the C interface (which is what is underneath the C++98 API) on the HELICS [Youtube Channel](https://www.youtube.com/@tdc-helics9643/videos), I realized that I needed to export the HELICS install path to the ~/.bashrc file, which I referenced [this](https://stackoverflow.com/questions/13428910/how-to-set-the-environment-variable-ld-library-path-in-linux) Stack Overflow page to do
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/2b16779f-7423-4f07-8569-c4dc96578b38)
+* I kept getting the same error, so I decided to take a break and come back at it from a different angle the next day
+
+## 3/12/24 - Team Meeting & Individual
+* Briefly updated my team about how I was attempting the link the HELICS and ROS2 client libraries together and sent links in the Discord channel to the documentation I was referencing
+* I decided to look into whether my CMakeLists.txt file was written correctly and referenced [this](https://stackoverflow.com/questions/8774593/cmake-link-to-external-library) Stack Overflow page for some guidance
+* I also double checked the HELICS [documentation](https://docs.helics.org/en/latest/user-guide/installation/linking.html) about linking it into other software
+* After a couple more hours of dead ends, I messaged the lead developer for HELICS at LLNL that I had previously spoken with about for help
+* We agreed that I would join Thursday's HELICS office hours at 11:00 am PT to troubleshoot the issue live
+
+## 3/14/24 - Class Meeting & Individual
+* Joined HELICS office hours and deduced that cmake was not finding my HELICS config.cmake file even after verifying that my ~/.bashrc file had all the necessary lines
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d3cc060e-2c98-4dbb-a6ed-1e4db9c0a0b6)
+* After playing around with the CMakeLists.txt file again and the `ament_target_dependencies` option, I decided to try linking the libraries via regular cmake commands like `target_link_libraries` and `target_include_directories`
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/6ab75eb2-5b7b-466f-9e89-65babd7e0ad4)
+* Linking the client libraries was now resolved, but I kept getting "could not import symbols" errors from HELICS when running the `colcon build --packages-select examples_rclcpp_minimal_subscriber` command, indicating that either there was some sort of cross-complication happening the background or that there was an architecture mismatch between the HELICS and ROS2 libraries
+* Using the `dpkg --print-architecture` in a new terminal on the ROS2 VM, I realized that the Docker container was an arm64 and not an amd64 like I had originally assumed, which explained the issue because the pre-compiled HELICS libraries I downloaded were for the latter architecture. Apparently, ROS2 has cross-compilation capabilities according to [this](https://stackoverflow.com/questions/75332588/ros2-cross-compile-for-arm-native-method) Stack Overflow page!
+* I generated a custom config.cmake file for HELICS within my current directory using an example file from HELICS GitHub page [here](https://github.com/GMLC-TDC/HELICS-FMI/blob/main/config/cmake/addHELICSsubproject.cmake) because the existing one was unsuitable for arm64
+* From there, I troubleshooted through a handful of ZMQ related errors (a dependency of HELICS) using the list of HELICS CMake options [here](https://docs.helics.org/en/latest/user-guide/installation/helics_cmake_options.html)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/58f3d43b-222e-4f39-b7f5-461f8add633c)
+* I also found and reported several bugs in the HELICS CMakeLists.txt files that required me to roll back to a previous version (3.4.0) and manipulate some build files
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/cc3899a0-a08a-4732-a6a6-492720c343c5)
+* I rebuilt the examples_rclcpp_minimal_subscriber package and finally got no errors!
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/798ac9d4-ee17-4adc-b4f0-4fb80ea63991)
+* I copied my custom HELICS config.cmake file and all of the additions I made in the CMakeLists.txt file to the minimal_publisher directory and built the examples_rclcpp_minimal_publisher package with no errors as well
+* Finally, I referenced the humble [documentation](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html) once again to ensure I ran the publisher and subscriber packages correctly. The subscriber (top) is printing what the publisher (bottom) has sent along with the HELICS version using the helicsGetVersion() command found in the C++98 Doxygen [documentation](https://docs.helics.org/en/latest/doxygen/helicsCore_8h.html#a09ce7e2dda0bdee3fb77602c1f451554)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/f0917a62-d649-4db0-b018-09936e9933f6)
