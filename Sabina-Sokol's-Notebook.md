@@ -265,8 +265,12 @@ Demo of custom msg and srv files with client/server model:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/550eaf56-2334-440c-af6f-75901199376f)
 * Referenced a vim [cheat sheet](https://vim.rtorr.com/) to help edit the member_function.cpp file quickly
 * After running `rosdep install -i --from-path src --rosdistro humble -y` as per the guidelines in the pub/sub humble tutorial to check for missing dependencies, I got an error indicating that HELICS was not linked properly
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/fd1bfda1-3ad6-46a8-adf4-c9a97010edd0) based on a response in the older [ROS2 forum](https://answers.ros.org/question/320734/cannot-locate-rosdep-definition/)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/fd1bfda1-3ad6-46a8-adf4-c9a97010edd0) 
+
+based on a response in the older [ROS2 forum](https://answers.ros.org/question/320734/cannot-locate-rosdep-definition/)
 * After watching a [video](https://www.youtube.com/watch?v=-N3gKZ3OhXo) about the C interface (which is what is underneath the C++98 API) on the HELICS [Youtube Channel](https://www.youtube.com/@tdc-helics9643/videos), I realized that I needed to export the HELICS install path to the ~/.bashrc file, which I referenced [this](https://stackoverflow.com/questions/13428910/how-to-set-the-environment-variable-ld-library-path-in-linux) Stack Overflow page to do
+
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/2b16779f-7423-4f07-8569-c4dc96578b38)
 * I kept getting the same error, so I decided to take a break and come back at it from a different angle the next day
 
