@@ -4,6 +4,7 @@
 
 *Tasks*
 * Read through bay_controllers.py
+* ./run_example.sh
 
 # Week 10
 
