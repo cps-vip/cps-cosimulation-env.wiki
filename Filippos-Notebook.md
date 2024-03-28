@@ -202,7 +202,10 @@ Read Values: (142957.6875 + 0.0j) V
 - There is a writeup word file form more informations
 
 **03/11 - 03/17**
-- d
+- Tried to run device_modeling folder
+- To work I should open on device_modeling folder the vs_code
+- And move the bay_controller_demo outside src
+- If I want to keep it inside I should remove src from the beginnings in the imports
 
 **03/18 - 03/24**
 - Spring break
