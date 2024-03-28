@@ -185,17 +185,25 @@ Worked on deleting work and deciding what to add and revise for the Midterm Pape
 
 Link to notes for the paper: https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit
 
-## Week 8 (2/26-2/29)
+## Week 8 (2/26- 3/3)
 Began working on our IPR1 presentation that was due Wednesday. Used our midterm paper as a reference to what new sections we're going to highlight in the presentation. During our subteam meeting, we delegated topic to team members and established a deadline to finish the slides by.
 
 <img width="1355" alt="Screenshot 2024-03-04 at 12 00 02 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/468a5f9f-6383-4264-8af1-da6e107fcd9d">
 
 Link to IPR1 pres: https://docs.google.com/presentation/d/1DOxVHZrLHYOb6mse5kZj_tmNZMZiAGJa7emtyZ4sTcM/edit?usp=sharing
 
-using helics C++98 API - need to link to shared library, find a way to keep time in helics
-Going through helics documentation:
+using Helics C++98 API - need to link to shared library, find a way to keep time in helics
+Going through Helics documentation:
 - https://docs.helics.org/en/latest/doxygen/namespacehelics.html
 - https://docs.helics.org/en/latest/doxygen/dir_1c0454af7f4a9fcd3c5d1acfee8465af.html
+
+## Week 9 (3/4 - 3/10)
+
+
+## Week 10 (3/8-3/14)
+
+## Week 11 (3/15 - 3/21)
+
 
 
 
