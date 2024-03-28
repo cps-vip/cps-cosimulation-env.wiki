@@ -1,4 +1,9 @@
 # Week 11
+**3/28/24 -- Class Meeting**
+* Bug Fix #1397
+
+*Tasks*
+* Read through bay_controllers.py
 
 # Week 10
 
