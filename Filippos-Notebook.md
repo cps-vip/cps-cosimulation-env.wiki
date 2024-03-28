@@ -206,6 +206,8 @@ Read Values: (142957.6875 + 0.0j) V
 - To work I should open on device_modeling folder the vs_code
 - And move the bay_controller_demo outside src
 - If I want to keep it inside I should remove src from the beginnings in the imports
+- The current summation just generates random data but this can be integrated in the gridlabd_example and use helics
+- Thats what we are going to work on the next days
 
 **03/18 - 03/24**
 - Spring break
