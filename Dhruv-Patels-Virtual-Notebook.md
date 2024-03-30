@@ -126,6 +126,35 @@ Future Plans:
 
 # Week 9
 ## March 7, 2024
+- This week I started the functions module within the book.
+- Notes:
+- Finding the maximum and minimum values in a list using the max() and min() functions. max() returns largest character in string, min() returns smallest character in string.
+`>>> max('Hello world')
+'w'
+>>> min('Hello world')
+' '`
+- len() : returns number of items in its argument/parameter list,
+`>>> len('Hello world')
+11`
+- This string contains 11 characters including the space.
+
+- Type Conversion Functions:
+- int() : can turn a string with a integer value present into an actual integer
+`>>> int('32')
+32
+>>> int('Hello')
+ValueError: invalid literal for int() with base 10: 'Hello'`
+- The reason the 2nd portion is invalid is due to the string input. If it was an integer representation of a string, as displayed in the previous example, it would actually return an integer.
+
+- Python has built in math functions; however, these are limited to certain operations. If we want to utilize the full range of operation that python has to offer for mathematical computations we need to import the math module (not class). In python, we import modules (file containing python definitions and statements. Modules can also contain classes, functions, variables, or runnable code. importing it practically imports its contents within your current file) not classes.
+- `import math` -> imports math module for operations such as `math.sin()` -> Ex: `math.sin(0.7)` => 0.64421768.
+- `import random` -> imports random module generating pseudorandom numbers between 0.0 and 1.0. It works similarly to the java random class. However, in java you need to make a random object to generate the numbers and initialize the variables with that random number.
+- Ex in java: 
+import java.util.Random;
+Random rand = new Random();
+int num = rand.nextInt();
+
+
 
 # Week 10
 ## March 14, 2024
