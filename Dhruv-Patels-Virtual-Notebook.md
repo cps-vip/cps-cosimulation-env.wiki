@@ -90,13 +90,13 @@ Note: There might be a slight difference in the return statement for each user; 
 - Exploring concise learning materials found at https://do1.dr-chuck.com/pythonlearn/EN_us/pythonlearn.pdf.
 
 As I transitioned from Java, the initial disparities between the two languages became apparent:
-In Java:
-Printing statements/functions: System.out.print(), System.out.println(), System.out.printf()
+- In Java:
+- Printing statements/functions: System.out.print(), System.out.println(), System.out.printf()
 
-In Python:
-Printing is simplified to the print() function.
-Retrieving the type of object/data stored in a data type is accomplished using the type() function. For example, type('Hello, World!') would return str. Notably, Python employs single quotes (' ') to denote strings, differing from Java where single quotes represent characters (char: ' ').
-Additionally, I progressed through Chapter 2: Variables, expressions, and statements in the book "Python for Everybody" (pdf).
+- In Python:
+- Printing is simplified to the print() function.
+- Retrieving the type of object/data stored in a data type is accomplished using the type() function. For example, type('Hello, World!') would return str. Notably, Python employs single quotes (' ') to denote strings, differing from Java where single quotes represent characters (char: ' ').
+- Additionally, I progressed through Chapter 2: Variables, expressions, and statements in the book "Python for Everybody" (pdf).
 
 # Week 7
 ## February 22, 2024
