@@ -100,7 +100,16 @@ As I transitioned from Java, the initial disparities between the two languages b
 
 # Week 7
 ## February 22, 2024
-- During this week, I dedicated my efforts to my section of the research paper. Specifically, my task involved developing the monitoring slide. I concentrated on leveraging our previously outlined potential scenario to track the advancement in monitoring the performance and consistency of co-simulation environments amidst faults and unforeseen occurrences.
+- During this week, I worked on my portion of the research paper. Specifically, I had to implement the Enhanced Device-Communication Integration section.
+My contributions:
+A. Enhanced Device-Communication Integration
+- Our ongoing research endeavors are focused on the contin- ual implementation of the Modbus protocol as the primary communication protocol within the intricate smart grid in- frastructure. Modbus remains at the forefront of our efforts, serving as a foundational block for establishing communica- tion among various grid components. Not only does it support various data types allowing diverse application requirements, but its simplicity proves to be crucial as it eases the implemen- tation phase. As we delve deeper into our research, we are also continuing the integration of more advanced protocols, such as DNP-3, to further enhance our communication framework. While initially considering the implementation of IEC 61850, we encountered functional complexities that prompted us to reassess our approach. Consequently, we decided to terminate our usage of this protocol and focus our attention on DNP-3, which offers heightened security measures better aligned with the demands of the smart grid ecosystem [15].
+- The usage of the PyModbus library underscores our current endeavors aimed at creating models that facilitate seamless communication among smart grid devices. This adaptable Python library serves as a crucial stepping stone towards the integration of more sophisticated and secure communication protocols [16]. Our transition from Modbus to protocols like DNP-3 in subsequent research phases is strategic, as it enables the development of a comprehensive and adaptable communi- cation framework tailored to meet the evolving cybersecurity needs and complexities within the grid environment. This approach aligns with industry trends and ensures the continued evolution and resilience of the smart grid’s communication infrastructure.
+
+
+# Week 8
+## February 29, 2024
+- During this week, I dedicated my efforts to my section of the midterm presentation. Specifically, my task involved developing the monitoring slide. I concentrated on leveraging our previously outlined potential scenario to track the advancement in monitoring the performance and consistency of co-simulation environments amidst faults and unforeseen occurrences.
 My contributions:
 Scenario:
 1. Initial State (3:00): Co-simulation in state of normal operation, network voltage levels maintaining stability. 
@@ -113,7 +122,13 @@ Scenario:
 8. End State (9:00): simulation concludes with equipment monitoring voltage levels ensuring stability. 
 Future Plans: 
 - Develop python scripts to aid us in our efforts to monitor the co-simulation environment as it faces and resolves unforeseen incidents and faults.
-- Log changes occurring within the environment to provide a live feed of the ever changing environment in its efforts to facilitate stability.  
+- Log changes occurring within the environment to provide a live feed of the ever changing environment in its efforts to facilitate stability.
 
+# Week 9
+## March 7, 2024
 
+# Week 10
+## March 14, 2024
 
+# Week 11
+## March 21, 2024
