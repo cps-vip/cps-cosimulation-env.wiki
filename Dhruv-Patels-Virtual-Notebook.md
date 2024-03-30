@@ -110,8 +110,8 @@ As I transitioned from Java, the initial disparities between the two languages b
 # Week 8
 ## February 29, 2024
 - During this week, I dedicated my efforts to my section of the midterm presentation. Specifically, my task involved developing the monitoring slide. I concentrated on leveraging our previously outlined potential scenario to track the advancement in monitoring the performance and consistency of co-simulation environments amidst faults and unforeseen occurrences.
-My contributions:
-Scenario:
+- My contributions:
+- Scenario:
 1. Initial State (3:00): Co-simulation in state of normal operation, network voltage levels maintaining stability. 
 2. Simulated Fault (4:00): introduce a simulated fault (Ex: power surge) to assess systems response.
 3. DNP3 Communication for Fault Information (5:00): Use DNP3 protocol to share fault information, helps environment automatically disconnect affected lines. 
