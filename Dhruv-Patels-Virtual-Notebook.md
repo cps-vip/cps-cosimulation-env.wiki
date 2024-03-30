@@ -150,9 +150,9 @@ ValueError: invalid literal for int() with base 10: 'Hello'`
 - `import math` -> imports math module for operations such as `math.sin()` -> Ex: `math.sin(0.7)` => 0.64421768.
 - `import random` -> imports random module generating pseudorandom numbers between 0.0 and 1.0. It works similarly to the java random class. However, in java you need to make a random object to generate the numbers and initialize the variables with that random number.
 - Ex in java: 
-import java.util.Random;
-Random rand = new Random();
-int num = rand.nextInt();
+- `import java.util.Random;`
+- `Random rand = new Random();`
+- `int num = rand.nextInt();`
 
 
 
