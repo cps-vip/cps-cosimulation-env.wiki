@@ -80,6 +80,40 @@ Note: There might be a slight difference in the return statement for each user; 
 
 <img width="1440" alt="Screenshot 2024-02-08 at 4 34 09 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/41c232e9-70f2-4358-9e4d-4c3d8f5c5f7c">
 
+# Week 6
+## February 15, 2024
+
+- This week marked the beginning of my journey with Python. I delved into various resources to kickstart my learning process, including but not limited to:
+
+- Utilizing the beginner documentation at https://docs.python.org/3/tutorial/index.html.
+- Engaging in basic practice sessions at https://www.w3schools.com/python/.
+- Exploring concise learning materials found at https://do1.dr-chuck.com/pythonlearn/EN_us/pythonlearn.pdf.
+
+As I transitioned from Java, the initial disparities between the two languages became apparent:
+In Java:
+Printing statements/functions: System.out.print(), System.out.println(), System.out.printf()
+
+In Python:
+Printing is simplified to the print() function.
+Retrieving the type of object/data stored in a data type is accomplished using the type() function. For example, type('Hello, World!') would return str. Notably, Python employs single quotes (' ') to denote strings, differing from Java where single quotes represent characters (char: ' ').
+Additionally, I progressed through Chapter 2: Variables, expressions, and statements in the book "Python for Everybody" (pdf).
+
+# Week 7
+## February 22, 2024
+- During this week, I dedicated my efforts to my section of the research paper. Specifically, my task involved developing the monitoring slide. I concentrated on leveraging our previously outlined potential scenario to track the advancement in monitoring the performance and consistency of co-simulation environments amidst faults and unforeseen occurrences.
+My contributions:
+Scenario:
+1. Initial State (3:00): Co-simulation in state of normal operation, network voltage levels maintaining stability. 
+2. Simulated Fault (4:00): introduce a simulated fault (Ex: power surge) to assess systems response.
+3. DNP3 Communication for Fault Information (5:00): Use DNP3 protocol to share fault information, helps environment automatically disconnect affected lines. 
+4. Fault Recovery (6:30): system properly recovers from fault, voltage levels gradually return to normal.
+5. Load Increase (7:30): unforeseen event generates load decrease, increasing voltage levels.
+6. Modbus Communication for Voltage Adjustment (7:35): Use Modbus protocol to deploy communication between the Bay Controller and the main transformer, adjusts tap setting to restore voltage levels. 
+7. Tap Setting Response (8:00): transformed responds to tap setting set by Bay Controller, restores voltage levels to normal.
+8. End State (9:00): simulation concludes with equipment monitoring voltage levels ensuring stability. 
+Future Plans: 
+- Develop python scripts to aid us in our efforts to monitor the co-simulation environment as it faces and resolves unforeseen incidents and faults.
+- Log changes occurring within the environment to provide a live feed of the ever changing environment in its efforts to facilitate stability.  
 
 
 
