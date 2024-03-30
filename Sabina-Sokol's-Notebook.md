@@ -253,7 +253,7 @@ Demo of custom msg and srv files with client/server model:
 * Talked to Safiy, who said to reference HELICS public API documentation and try to embed those headers into a basic "Hello, World" type publisher/subscriber in ROS2
 
 # Week 10
-## 3/11/24 - Individual
+## 3/18/24 - Individual
 * Received a response from the lead developer of HELICS at LLNL about the best way to approach the HELICS/ROS2 integration
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/e500f4e5-99b0-442e-9031-e79844ef3926)
 * Looked at the HELICS Installation [documentation](https://docs.helics.org/en/latest/user-guide/installation/index.html#helics-installation-methods) to determine the steps I needed to take specifically for implementing the C++98 API 
@@ -274,14 +274,13 @@ based on a response in the older [ROS2 forum](https://answers.ros.org/question/3
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/2b16779f-7423-4f07-8569-c4dc96578b38)
 * I kept getting the same error, so I decided to take a break and come back at it from a different angle the next day
 
-## 3/12/24 - Team Meeting & Individual
-* Briefly updated my team about how I was attempting the link the HELICS and ROS2 client libraries together and sent links in the Discord channel to the documentation I was referencing
+## 3/20/24 - Team Meeting & Individual
 * I decided to look into whether my CMakeLists.txt file was written correctly and referenced [this](https://stackoverflow.com/questions/8774593/cmake-link-to-external-library) Stack Overflow page for some guidance
 * I also double checked the HELICS [documentation](https://docs.helics.org/en/latest/user-guide/installation/linking.html) about linking it into other software
 * After a couple more hours of dead ends, I messaged the lead developer for HELICS at LLNL that I had previously spoken with about for help
 * We agreed that I would join Thursday's HELICS office hours at 11:00 am PT to troubleshoot the issue live
 
-## 3/14/24 - Class Meeting & Individual
+## 3/21/24 - Individual
 * Joined HELICS office hours and deduced that cmake was not finding my HELICS config.cmake file even after verifying that my ~/.bashrc file had all the necessary lines
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d3cc060e-2c98-4dbb-a6ed-1e4db9c0a0b6)
 * After playing around with the CMakeLists.txt file again and the `ament_target_dependencies` option, I decided to try linking the libraries via regular cmake commands like `target_link_libraries` and `target_include_directories`
@@ -298,3 +297,49 @@ based on a response in the older [ROS2 forum](https://answers.ros.org/question/3
 * I copied my custom HELICS config.cmake file and all of the additions I made in the CMakeLists.txt file to the minimal_publisher directory and built the examples_rclcpp_minimal_publisher package with no errors as well
 * Finally, I referenced the humble [documentation](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html) once again to ensure I ran the publisher and subscriber packages correctly. The subscriber (top) is printing what the publisher (bottom) has sent along with the HELICS version using the helicsGetVersion() command found in the C++98 Doxygen [documentation](https://docs.helics.org/en/latest/doxygen/helicsCore_8h.html#a09ce7e2dda0bdee3fb77602c1f451554)
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/f0917a62-d649-4db0-b018-09936e9933f6)
+
+# Week 11
+## 3/26/24 - Team Meeting
+* Provided brief explanation of my integration process between ROS2 and HELICS
+* Agreed that the next step was to integrate GridLab-D and run the example posted in the cps-cosimulation-env repository
+* Posted code and steps to recreate my progress in my own repository [here](https://github.com/fizzyforever101/ros2-helics/tree/main)
+* To-Do: Build GridLab-D using the flags that automatically integrate it with HELICS
+
+## 3/28/24 - Class Meeting
+* Provided a brief description of my progress with the ROS2/HELICS integration during the standup
+* Began trying to build GLD from source in the ROS2 Ubuntu VM using [this documentation](https://github.com/gridlab-d/gridlab-d/blob/master/README.md)
+* In order to link GLD and HELICS, I added the flags `-DGLD_USE_HELICS=ON` and `-DGLD_HELICS_DIR=~/software/HELICS/build/lib` when running `cmake -DCMAKE_INSTALL_PREFIX=~/software/GridLAB-D -DCMAKE_BUILD_TYPE=Release -G "CodeBlocks - Unix Makefiles" ..`
+* Ran into the same "resolving symbols" issue I faced when first trying to build ROS2 packages with HELICS pre-compiled libraries installed, which was to be expected because of the architecture mismatch
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/716a7774-f716-4064-8b0a-6a9809ed35bb)
+
+* The only viable option for fixing this issue was to build HELICS from source so that GLD had access to correct the files, so I referenced the instructions to do so [here](https://docs.helics.org/en/latest/user-guide/installation/linux.html)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d8a3ec5a-0d5f-4c17-9563-bf595d060f24)
+
+* After exporting the installation path to my .bashrc file, I did a quick version grab to verify that the build was successful
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/6a43e022-e16c-49f6-b6c4-fae1a4f44b05)
+
+* I then re-built GLD and did a similar version check to verify that the installation was also successful
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/10ed1862-2ec8-43f1-a2e0-441fbb50817a)
+
+* I then rebuilt the publisher and subscriber packages so that I could re-run the program I had previously used to test my integration
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/7c1a07b4-ba54-4d23-823d-bf1c17b47911)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/e87c96d2-43c0-44c9-8349-21a1831d0604)
+
+* While my the publisher/subscriber ran, the HELICS version that was printed out did not update from 3.4.0 (the version I originally downgraded to in order to get the original integration to work) to 3.5.1 with the new build from source. So I scoured my cmake cache, lib, and include files across my packages to remove all instances of the libhelics.so.3.4.0. However, after spending several hours doing so, I still couldn't resolve the issue. Tomorrow, I plan to start with a fresh ROS2 container and see if I can build HELICS and GLD from scratch along with ROS2 example packages.
+
+## 3/29/24 - Individual
+* Created a fresh ROS2 container and followed [this](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html) tutorial to pull the example packages 
+* I then followed the GLD and HELICS tutorials from above to build the two softwares from source and successfully installed them
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/83b780f8-b68d-46ee-92fa-844b48c4dae4)
+
+* I then exported the HELICS libraries to my $PATH in order to complete the integration between ROS2 and HELICS once more, which only required a few modifications to the CMakeLists.txt file 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/03c0df16-7d87-4dcb-8906-d821264a8d0f)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d914ab0b-5903-4e56-a47b-b76901be00f1)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/433b0233-26b2-4f24-9c84-3b2a3b6c0462)
+
+* With these changes, I was able to successfully run the program! The next step is to run the GLD example from the cps-cosimulation-env repository
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/47ac34a5-0419-4123-84e4-53984cc145df)
+
+
+
