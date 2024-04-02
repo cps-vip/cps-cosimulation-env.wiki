@@ -127,16 +127,22 @@ I did notice my Mac heating up a bit running the simulation, here's my Docker da
 
 It plummeted after shutting down Gazebo.
 
-**3/14/2023**
+**3/14/2024**
 Met with entire team and talked about my Gazebo work in standup. Looked around at some prebuilt sim rooms, but nothing really stood out. Going to keep looking through .sdf file structure next week.
 
-**3/26/2023**
+**3/26/2024**
 Met with the team earlier today to discuss our progress. Started reviewing the documentation from Sabina about our HELICS/ROS integration. I also found some documentation on TurtleBot3 that might be useful for troubleshooting across different ROS versions: https://www.google.com/search?client=safari&rls=en&q=turtlebot+3+pc&ie=UTF-8&oe=UTF-8
 
-**4/1/2023**
+**4/1/2024**
 I continued reviewing the TurtleBot3 docs I had found and started working on finding a good .sdf for a Turtlebot, although I think that if we are moving forward as quickly as we are with HELICS integration, the priority of the sub team might need to shift to get ROS2/Gazebo integrated.
 
 I met with the team today to focus on the HELICS integration. Sabina helped me debug some stuff from her guide on GitHub (see her notebook) and I was able to get everything done right, but I am still not getting the right outputs. I think my HELICS is not rolled back like hers might be in the notebook.
 
 <img width="1281" alt="Screenshot 2024-04-01 at 5 34 45 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/191eb8fa-6927-4cdd-afc1-262d393f2f1d">
+
+**4/2/2024**
+
+During the team meeting, Sabina clarified a fix I was missing to rebuild the packages and I was able to get the HELICS integration running on my VM!
+<img width="1352" alt="Screenshot 2024-04-02 at 3 46 47 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/54cde8fa-fcaa-4ed3-9c25-1a59e050f29a">
+
 
