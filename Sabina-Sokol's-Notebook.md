@@ -341,5 +341,12 @@ based on a response in the older [ROS2 forum](https://answers.ros.org/question/3
 * With these changes, I was able to successfully run the program! The next step is to run the GLD example from the cps-cosimulation-env repository
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/47ac34a5-0419-4123-84e4-53984cc145df)
 
+# Week 12
+## 4/1/24 - Team Meeting
+* Met with group for 2 hours to guide them through the ROS2/HELICS integration process on their own Docker containers
+* Agreed that the next step was to convert the [gld example](https://github.com/cps-vip/cps-cosimulation-env/tree/main/simple_gridlabd_example) from python to c++ using the HELICS cpp98 [documentation](https://docs.helics.org/en/latest/doxygen/helicsCore_8h.html#ac18e1635c1f6905be371d108a0126fe5)
+* Managed to convert the `Transmission_simulator.py` and `Relay_simulator.py` files to cpp, without the PyPower or MATLAB code. 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/1d9dfce6-04d2-4460-98a5-839d85388eeb)
 
-
+We will need to check in Will and Sam on Thursday about how to incorporate the PyPower processing capabilities required for the TurtleBot to make decisions about what actions to take.
+* The next challenge is to figure out where the HELICS broker will run in relation to the ROS2 federates given that there is no command line utility for HELICS in c++ like there is for python. I believe that we'll need to mimic the CMakeLists.txt file like in [this](https://github.com/GMLC-TDC/HELICS-Examples/blob/main/cpp98/pi-exchange/CMakeLists.txt) pi_exchange example. However, the example uses a bash script to run the broker and federates, which I'm not sure will work with the ROS2 model of launching a package. The best approach in my opinion is one that will be most realistic for our entire simulation: have a machine specifically to the run the HELICS broker that is on the same network as the ROS2 federates. When that json file is run, it will then look for the federates on the ROS2 container and initiate communication. That way, we just have to the include the code to create the federates in the publisher/subscriber nodes for ROS2, which can run infinitely. I will ask the developer at LLNL whether a simulation can have a python-based HELICS broker and then cpp-based federates.
