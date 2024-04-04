@@ -3,12 +3,17 @@
 
 *Notes*
 * cd cps-cosimulation-env/
-*
-*
-*
-*
-*
-*
+* git fetch origin
+* git status
+* git reset --hard
+* git checkout DPatel/setupinstructions
+* git submodule update --recursive
+* make gridlab-all-install
+* nix develop
+* make gridlab-all-install
+* cd simple_gridlabd_example/
+* ./run_example.sh
+
 # Week 11
 **3/28/24 -- Class Meeting**
 * Bug Fix #1397
