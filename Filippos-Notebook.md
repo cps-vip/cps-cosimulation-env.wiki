@@ -213,4 +213,10 @@ Read Values: (142957.6875 + 0.0j) V
 - Spring break
 
 **03/25 - 03/31**
-- .
+- Having two ideas
+   - Implement Modbus with TCP externally of the Helics
+   - Make a Modbus packate and send it through helics
+- With the second option we will have more control over the package
+- But it will be more difficult to implement
+- Some links I was looking:
+   - https://docs.helics.org/en/latest/user-guide/fundamental_topics/message_federates.html
