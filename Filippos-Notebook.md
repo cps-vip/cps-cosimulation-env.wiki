@@ -223,3 +223,6 @@ Read Values: (142957.6875 + 0.0j) V
 - General goal is to connect device_modelling folder with simple_gridlabd_example.
 - Now device modelling is just working with random values, no Helics.
 - Some other observation, is that the current devices in Relay are imported in helecs, from IEEE. So I should check how this works
+
+**04/01 - 04/07**
+- https://docs.helics.org/_/downloads/en/latest/pdf/
