@@ -161,3 +161,16 @@ ValueError: invalid literal for int() with base 10: 'Hello'`
 
 # Week 11
 ## March 21, 2024
+
+## April 4, 2024
+- Worked on debugging my attempt on running ./run_example.sh.
+- Had to pull from my remote branch to obtain changes made previously.
+- Commands used:
+- `make all-install`
+- `make gridlab-all-install`
+- `make helics-all-install`
+Errors:
+<img width="218" alt="Screenshot 2024-04-07 at 9 53 13 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/84d6734a-ff74-4c50-a6ac-f75676af85fe">
+
+<img width="223" alt="Screenshot 2024-04-07 at 10 02 46 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/05e91167-eaee-4d79-98ba-c55f57f9bffb">
+
