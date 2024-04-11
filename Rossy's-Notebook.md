@@ -51,7 +51,9 @@ I also kept continuing to look at gridlab-d. Mainly trying to understand how the
 
 I accomplished a lot this week. 
 
-First, I looked further into why my ubuntu virtualbox wasn't displaying a graph whenever the examples were run. Apparently, it works for other people running linux, and it might be due to some graphics card settings on virtualbox. So, I will continue looking to that next week.
+First, I looked further into why my ubuntu virtualbox wasn't displaying a graph whenever the examples were run. I believe that this is because inside the nix environment, there is python310, but not python-tk, which as tkinter installed so that matplotlib has a graphics backend. 
+
+Apparently, it works for other people running linux, and it might be due to some graphics card settings on virtualbox. So, I will continue looking to that next week.
 
 I also read up on Modbus. I learned that Modbus is pretty simple. It is a master/slave protocol, where the master sends messages to every device on a shared bus, but with an address so that the right slave knows that the master is talking to it. I'm a little confused about the memory mappings, but from my understanding, there are 4 different memory areas, each of which with different attributes. 
 
