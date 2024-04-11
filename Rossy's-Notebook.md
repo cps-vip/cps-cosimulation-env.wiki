@@ -67,7 +67,7 @@ In the process of trying to learn about Modbus, I went down a rabbit hole of lea
 
 4/11/2024
 
-Today, I installed RealVNC on my desktop. This should make troubleshooting faster and allow me to show my work in the meetings. I should have done this a long time ago. 
+Today, I installed TightVNC on my desktop. This should make troubleshooting faster and allow me to show my work in the meetings. I should have done this a long time ago. 
 
 
 
