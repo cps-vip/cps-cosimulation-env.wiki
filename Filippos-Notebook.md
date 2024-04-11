@@ -232,3 +232,5 @@ Read Values: (142957.6875 + 0.0j) V
 - Aim is to start manipulating switches from glm and py scripts
 - I will have to change the publications and subscriptors
 - In particular, in gridlab-d a switch should be a subscriptor and in helics a publication
+
+**04/08 - 04/14**
