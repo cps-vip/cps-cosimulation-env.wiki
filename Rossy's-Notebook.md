@@ -47,6 +47,19 @@ As a goal for the end of the semester, I think I would like to be able to get th
 
 I also kept continuing to look at gridlab-d. Mainly trying to understand how the power grid works and how gridlab-d simulates it. The concept of power flow equations is really intimidating to me, and while I know understanding them would require learning about differential equations, I still think there is value in looking at how gridlab-d works internally. 
 
+4/4/2024
+
+I accomplished a lot this week. 
+
+First, I looked further into why my ubuntu virtualbox wasn't displaying a graph whenever the examples were run. Apparently, it works for other people running linux, and it might be due to some graphics card settings on virtualbox. So, I will continue looking to that next week.
+
+I also read up on Modbus. I learned that Modbus is pretty simple. It is a master/slave protocol, where the master sends messages to every device on a shared bus, but with an address so that the right slave knows that the master is talking to it. I'm a little confused about the memory mappings, but from my understanding, there are 4 different memory areas, each of which with different attributes. 
+
+The attributes of each memory area are shown below. 
+
+
+
+
 
 
 
