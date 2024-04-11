@@ -71,7 +71,7 @@ In the process of trying to learn about Modbus, I went down a rabbit hole of lea
 
 Today, I installed TightVNC on my desktop. This should make troubleshooting faster and allow me to show my work in the meetings. I should have done this a long time ago. 
 
-Playing around with my virtualbox ubuntu environment more, I am doubting that it is my virtualbox that is preventing the matplotlib backend from working. Outside of my nix environment, I am able to create and display matplotlib graphs. It is only within the nix environment that I have this issue.  So far, I have found that inserting this somewhere inside nix.flakes will work, but I'm not sure where to place this because I don't know how the nix language works. 
+Playing around with my virtualbox ubuntu environment more, I am doubting that it is my virtualbox that is preventing the matplotlib backend from working. Outside of my nix environment, I am able to create and display matplotlib graphs. It is only within the nix environment that I have this issue.  So far, I have found that inserting this somewhere inside nix.flakes will work, but I'm not sure where to place this because I don't know how the nix language works.
 
 
 
