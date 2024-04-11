@@ -58,6 +58,19 @@ I also read up on Modbus. I learned that Modbus is pretty simple. It is a master
 The attributes of each memory area are shown below. 
 
 
+https://i.ytimg.com/vi/GlblujGwX9c/mqdefault.jpg
+
+Each address in a memory address controls a specific output. If the address is readable, it will display the state of some input like a switch.
+
+
+In the process of trying to learn about Modbus, I went down a rabbit hole of learning about what a PLC is, because Modbus is built on top of PLC's. 
+
+4/11/2024
+
+Today, I installed RealVNC on my desktop. This should make troubleshooting faster and allow me to show my work in the meetings. I should have done this a long time ago. 
+
+
+
 
 
 
