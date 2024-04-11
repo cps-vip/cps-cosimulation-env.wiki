@@ -145,4 +145,13 @@ I met with the team today to focus on the HELICS integration. Sabina helped me d
 During the team meeting, Sabina clarified a fix I was missing to rebuild the packages and I was able to get the HELICS integration running on my VM!
 <img width="1352" alt="Screenshot 2024-04-02 at 3 46 47 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/54cde8fa-fcaa-4ed3-9c25-1a59e050f29a">
 
+**4/6/2024**
+
+I am going to get started on linking a ROS2 simulation to Gazebo. It looks like I need to avoid any Gazebo classic documentation, like I've mentioned above. The new Gazebo documentation is very barebones, so here is what I have to work with: https://gazebosim.org/docs/harmonic/ros_installation, and then move onto https://gazebosim.org/docs/harmonic/ros2_integration hopefully.
+
+Luckily, Gazebo recommends using ROS2 Humble with Gazebo Fortress, so we picked a good ROS2 release. I started working on learning ```gz-bridge```, which is how ROS2 and Gazebo interoperate. There is a keypress tutorial that I haven't been able to get working, so I will follow up on the video for it soon.
+
+This also looks really viable - it is in the new Gazebo (you can tell because its bright and pretty and not gray and depressing): https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Gazebo/Gazebo.html
+
+
 
