@@ -60,6 +60,8 @@ Finally, I was able to install rqt to add GUI services and move and draw with on
 
 <img width="1352" alt="Screenshot 2024-02-08 at 4 12 07 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/27486a15-f51c-4292-9603-16e8d9e0386d">
 
+# Week 5 (2/11-17)
+
 **2/13/2024** The group met shortly today virtually to discuss our midterm research paper and progress on tutorials. I finished the CLI tools tutorial with the sections on launching nodes to see how different files get launched with ROS2. I think it would be worthwhile to pursue the additional material on Launch Files, specifically the different ways these can be created: 
 
 https://docs.ros.org/en/humble/How-To-Guides/Launch-file-different-formats.html
@@ -76,6 +78,8 @@ Next, I created a package and learned file structures, including how to edit pac
 ![Screenshot 2024-02-19 at 4 30 54 PM](https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/360861a5-c7cc-4355-916a-b2c204b2efa1)
 
 I completed my work today with the C++ publishers and clients tutorial and successfully got a talker/listener functioning. I also skimmed the parallel Python tutorials.
+
+Week 6 (2/18-24)
 
 **2/18/2024** The goal for today was to finish as much of the documentation as possible so I could focus on the research paper due this week. I was successful in building custom message files and creating the AddressBook interface. Finally, I reviewed the C++ code examples to see how to include parameters into our classes, which will undoubtedly be necessary as we create packages. I skimmed the final module about ```ros2doctor```, and I'm going to link the suggested in-depth README.md in case I need to reference this in the future.
 
@@ -96,11 +100,14 @@ I'm now up-to-date on the ROS2 documentation for now, and will be working on our
 
 I upped my Docker's memory by a few gigabytes and increased the swap space. The next time we ran the command, Docker ran smoothly. The exception took a few seconds and completed successfully.
 
+# Week 7 - (2/25-3/2)
+
 
 **2/27/2024** The team met today and confirmed components of our IPR presentation this week. I'll be building off the TurtleBot research we included in our paper, and looking into the arm we set out to include from the Kick-Off.
 
 **2/29/2024** We presented today and got really good feedback, especially concerning the arm I was looking into. I agree that it'll be better to have a very basic and responsive bot in the simulation first, and then we can build up some advancements for it. Now that we are working in sub-sub-teams, I need to do some work to learn my around Gazebo and ROS2's specific TurtleBot commands. I have a busy week in terms of exams, so next week I can start working on getting Gazebo in the VM and getting acquainted with the VIP's GitHub for collaborating on ROS2 code.
 
+# Week 8 (3/3-9)
 
 **3/5/2024** Back to doing technical work. I wanted to accomplish the goal of getting Gazebo running on the Ubuntu VM so that the team could have some documentation as well. It looked to me like the classic Gazebo (which we have screenshots for in our presentations) is unsupported, and there is a newer version optimized for Ubuntu development.
 
@@ -127,11 +134,17 @@ I did notice my Mac heating up a bit running the simulation, here's my Docker da
 
 It plummeted after shutting down Gazebo.
 
+# Week 9 (3/10-16)
+
 **3/14/2024**
 Met with entire team and talked about my Gazebo work in standup. Looked around at some prebuilt sim rooms, but nothing really stood out. Going to keep looking through .sdf file structure next week.
 
+# Week 10 (3/24-30)
+
 **3/26/2024**
 Met with the team earlier today to discuss our progress. Started reviewing the documentation from Sabina about our HELICS/ROS integration. I also found some documentation on TurtleBot3 that might be useful for troubleshooting across different ROS versions: https://www.google.com/search?client=safari&rls=en&q=turtlebot+3+pc&ie=UTF-8&oe=UTF-8
+
+Week 11 (3/31-4/6)
 
 **4/1/2024**
 I continued reviewing the TurtleBot3 docs I had found and started working on finding a good .sdf for a Turtlebot, although I think that if we are moving forward as quickly as we are with HELICS integration, the priority of the sub team might need to shift to get ROS2/Gazebo integrated.
@@ -145,7 +158,9 @@ I met with the team today to focus on the HELICS integration. Sabina helped me d
 During the team meeting, Sabina clarified a fix I was missing to rebuild the packages and I was able to get the HELICS integration running on my VM!
 <img width="1352" alt="Screenshot 2024-04-02 at 3 46 47 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/54cde8fa-fcaa-4ed3-9c25-1a59e050f29a">
 
-**4/6/2024**
+Week 12 (4/7-13)
+
+**4/7/2024**
 
 I am going to get started on linking a ROS2 simulation to Gazebo. It looks like I need to avoid any Gazebo classic documentation, like I've mentioned above. The new Gazebo documentation is very barebones, so here is what I have to work with: https://gazebosim.org/docs/harmonic/ros_installation, and then move onto https://gazebosim.org/docs/harmonic/ros2_integration hopefully.
 
