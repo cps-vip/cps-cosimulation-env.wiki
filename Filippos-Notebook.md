@@ -226,3 +226,9 @@ Read Values: (142957.6875 + 0.0j) V
 
 **04/01 - 04/07**
 - https://docs.helics.org/_/downloads/en/latest/pdf/
+- Stopped for a moment looking at Modbus, and concentrated at helics
+- Found out that helics take the values from gridlab-d
+- Start checking Gridlab-d/powerflow/substation.cpp
+- Aim is to start manipulating switches from glm and py scripts
+- I will have to change the publications and subscriptors
+- In particular, in gridlab-d a switch should be a subscriptor and in helics a publication
