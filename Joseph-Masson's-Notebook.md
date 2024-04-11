@@ -100,7 +100,7 @@ I'm now up-to-date on the ROS2 documentation for now, and will be working on our
 
 I upped my Docker's memory by a few gigabytes and increased the swap space. The next time we ran the command, Docker ran smoothly. The exception took a few seconds and completed successfully.
 
-# Week 7 - (2/25-3/2)
+# Week 7 (2/25-3/2)
 
 
 **2/27/2024** The team met today and confirmed components of our IPR presentation this week. I'll be building off the TurtleBot research we included in our paper, and looking into the arm we set out to include from the Kick-Off.
