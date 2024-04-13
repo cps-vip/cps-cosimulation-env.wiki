@@ -157,3 +157,9 @@ We worked on the midterm paper. It was interesting being a leader this time arou
 Not much in terms of technical work got done this week. It was mainly presentation preperation. In addition to completing my slides I aided some of the newwer members, like Dhruv, in preparation for the actual presentation (what to expect in terms of questions/flow of the project, etc. It is really satisfying to see this coming together like last semester.
 
 After this first stage of the VIP, where we trained the new members, I am looking forward to the boost of progress that this growth will provide our subteam and the project as a whole.
+
+### 3/24-3/30
+After midterm exam season, I continued working on the powerflow-ml code. There was some issues with the gnn library looking at the metadata, so I will aim to look at that over the next few weeks.
+
+### 3/31-4/6
+I found that the issue was the way I was passing in tensors into tensorflow, so I changed over the way the tensors are shaped. The only problem is finding more data. While training on the existing gridlab-d simulation may be a good start, it would never surpass the simulations.
