@@ -366,3 +366,21 @@ We will need to check in Will and Sam on Thursday about how to incorporate the P
 * I scoured the web for documentation about pyhelics and found [this](https://docs.helics.org/en/latest/user-guide/examples/examples_index.html), [this](https://docs.helics.org/en/latest/user-guide/installation/index.html), [this](https://python.helics.org/installation/), and [this](https://github.com/gmlc-tdc/pyhelics). I also checked internal documentation I wrote last summer when working with helics on a Raspberry Pi 4 with Ubuntu Jammy Jellyfish installed, but didn't find any indication that I dealt with that problem. Running `python -c "import helics; print(helics.helicsGetVersion())"` gave me 3.5.1, which was the version of helics I had installed, so I still wasn't sure what the problem was. 
 * I decided to reach out to my contacts at LLNL to see if they could what I was missing. 
 
+# Week 13
+## 4/8/24 - Individual
+* As I was continuing to troubleshoot my PyHELICS error, I realized that my ~/.bashrc file was completely wiped. I attributed this to some weirdness with Honorlock running during my CS exam that morning. Luckily, I had screenshots of my ~/.bashrc file documented in this notebook, so I was able to copy a clean one from `/etc/skel` and manually add the ROS2, HELICS, and GridLAB-D paths I needed.
+
+## 4/9/24 - Team Meeting
+* Had brief meeting with to discuss progress on GAZEBO and running the simple_gld_example
+* HELICS developers are currently on vacation until Thursday, 4/11, so I will check in with them again about my error
+
+## 4/11/24 - Class Meeting
+* Heard back from HELICS developer at PNNL with troubleshooting steps
+* After re-running `pip install helics` and redirecting the output into a text file to send the HELICS developer, I noticed a permissions error printed at the top indicating the PyHELICS wasn't being install system-wide.
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/51d29500-21f0-4113-8f50-2ca07c518ab2)
+I decided to run the command again with `sudo` in front, which worked! PyHELICS was now properly installed in the VM
+* I then tried running the co-simulation again and ran into an error running the gld code, which I attributed to a $PATH error. Apparently I accidentally exported the wrong path to the gld install location, which I fixed by editing my ~/.bashrc file
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/68c58ae9-0031-4244-9a4a-ee0d5cb69903)
+* Finally, I re-ran the co-simulation and got the desired graphical output!
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/a08e4d59-bb1d-4169-a5d2-5ed72c3fd514)
+
