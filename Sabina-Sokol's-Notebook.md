@@ -375,6 +375,7 @@ We will need to check in Will and Sam on Thursday about how to incorporate the P
 * HELICS developers are currently on vacation until Thursday, 4/11, so I will check in with them again about my error
 
 ## 4/11/24 - Class Meeting
+* Agreed with team to prepare and construct our final presentation next Tuesday, 4/16, during our team meeting
 * Heard back from HELICS developer at PNNL with troubleshooting steps
 * After re-running `pip install helics` and redirecting the output into a text file to send the HELICS developer, I noticed a permissions error printed at the top indicating the PyHELICS wasn't being install system-wide.
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/51d29500-21f0-4113-8f50-2ca07c518ab2)
