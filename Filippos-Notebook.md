@@ -273,5 +273,5 @@ object switch {
 - The above is documented used for enumarations too (Tried later)
 - Then I created a publication in gridlab and a subscription in helics to check if the value was actually changed (Check code)
 - After running it the status value was chagned
-- After that I tried to change the value phase_A_state that is a variable from the parent class but it was unsuccessful, I will need to figure out what went wrong
+- After that I tried to change the value phase_A_state that is a variable from the parent class but it was unsuccessful, I will need to figure out what went wrong, I am guessing something else is affecting this value
 - Though I was able to read this value
