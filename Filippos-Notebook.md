@@ -234,3 +234,17 @@ Read Values: (142957.6875 + 0.0j) V
 - In particular, in gridlab-d a switch should be a subscriptor and in helics a publication
 
 **04/08 - 04/14**
+- What I tryed to do this week is publishing a value on a switch to gridlab-d
+- A link with usefull info for the switch is https://github.com/cps-vip/gridlab-d/blob/main/powerflow/switch_object.cpp
+- Firstly I found in Gridlabd_example the file IEEE_123_feeder_0.glm
+- In there there was the following:
+```
+object switch {
+    name sw13152;
+    phases "ABCN";
+    from n13;
+    to n152;
+    status CLOSED;
+};
+```
+
