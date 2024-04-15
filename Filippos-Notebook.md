@@ -247,4 +247,30 @@ object switch {
     status CLOSED;
 };
 ```
-
+- From there I tryed to change the value of the status
+- To do that I went into the IEEE_123_feeder_0.json and added a subscription
+```
+{
+     "required": true,
+     "key": "Relay/switchA",
+     "type": "string",
+     "info" : {
+          "object" : "sw13152",
+          "property": "status"
+     }
+}
+```
+- Then I went into the Relay_config.json and add a publication
+```
+{
+    "name": "SwitchA",
+    "key": "Relay/switchA",
+    "type": "string",
+    "global": true
+}
+```
+- Then in Relay_simulator.py I tried to to change the value by using: h.helicsPublicationPublishString(pub, "OPEN")
+- The above is documented used for enumarations too (Tried later)
+- Then I created a publication in gridlab and a subscription in helics to check if the value was actually changed (Check code)
+- After running it the status value was chagned
+- After that I tried to change the value phase_A_state that is a variable from the parent class but it was unsuccessful, I will need to figure out what went wrong
