@@ -168,5 +168,14 @@ Luckily, Gazebo recommends using ROS2 Humble with Gazebo Fortress, so we picked 
 
 This also looks really viable - it is in the new Gazebo (you can tell because its bright and pretty and not gray and depressing): https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Gazebo/Gazebo.html
 
+**4/15/2024**
+
+I was finishing up some Gazebo tutorials today, and I am seriously hitting roadblocks on performance. Gazebo through Docker/Ubuntu struggles to load and render files. I've found some SDFs that could relate to an electrical grid physical sim but I can't get it to open on my instance. Gazebo is also clunky at all times and manipulating small elements in an empty simulation is difficult. It will take a lot of practice (and maybe a performance fix) to make building a robot model or electrical grid possible.
+
+We previously raised Docker's usage limits for the ```colcon``` tutorials, so I'm not sure how much more power I can give to the container. I will note this in our presentation this week and we can look at solutions next semester.
+
+**4/16/2024**
+Met with the team to complete our presentation slideshow and prepare for tomorrow.
+
 
 
