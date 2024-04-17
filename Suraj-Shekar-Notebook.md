@@ -267,4 +267,16 @@ https://www.overleaf.com/read/nynhvjwkyzgq#a7b985
 [[Week 7|3/3/24]]
 
 ## 3/5/24
-1. At this team meeting we planned to skim through HELICS documentation to get a better feel for how the integration of ROS2 and HELICS would work.
+1. At this team meeting we planned to skim through HELICS documentation to get a better feel for how the integration of ROS2 and HELICS would work. We focused on integrating these two systems. Our goal was to assess potential challenges and develop a preliminary strategy for the integration process, ensuring compatibility. 
+
+## 3/6/24
+<img width="1512" alt="Screenshot 2024-04-01 at 4 21 06 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/6183b31e-c547-49ab-bf3a-acf9dde0e4ae">
+1. I kept getting this error message above while trying to open up GAZEBO on Ubuntu which shows that there is a malformed entry in one of the APT source lists. 
+2. To fix this, I used - https://stackoverflow.com/questions/59291199/malformed-entry-1-in-list-file
+I had to use the "sudo" function to remove the malformed file list which was not allowing me to delete the file originally. After successfully deleting the file I get a list of the new packages and then reinstalled VirtualBox. 
+
+## 3/7/24
+1. In this group meeting in class, I talked in my stand up on how I have started to run GAZEBO on UBUNTU. I mentioned how i was having problems trying to install the Gazebo packages so me and Joseph tried to debug this issue. 
+2. During this group session, one of the group members who was working on integrating ROS and HELICS showed the group a demonstration of a publisher/subscriber "Hello, World!".
+3. During this class session Will and Sam also gave brief seminar in Wireshark.
+
