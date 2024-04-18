@@ -385,3 +385,28 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 * Finally, I re-ran the co-simulation and got the desired graphical output!
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/a08e4d59-bb1d-4169-a5d2-5ed72c3fd514)
 
+# Week 14 
+## 4/15/24 - Individual
+* Recorded a demo video of the co-simulation running inside the VM for the final presentation
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d1681360-9719-4a01-9dc8-e203480d8b10)
+
+* Used `docker cp` to copy the "member_function.cpp" file from the minimal_publisher directory and added my converted Relay.py code to create a subscriber federate within the ROS2 publisher.
+* Began troubleshooting the federate instantiation
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d6198de7-571a-4bc8-9352-a483183d43cc)
+* My biggest challenge thus far is my lacking understanding of C++, particularly with implementing hashmaps to store all of the subscriber and publisher data
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/ebf992bb-0f72-48ea-8cb7-6e4fdf20d276)
+
+# 4/16/24 - Team Meeting
+* Broke up all of the slides in the final presentation
+* Agreed to add information about the applications of the ROS2/HELICS integration as well as next steps with adding sensors to the robot simulation
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/86434a82-e523-4f64-a488-78f2d201989e)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/6b90217a-0716-48b2-b860-673693d1a041)
+
+## 4/17/24 - Individual
+* Finished up slides for presentation and turned them in
+* Made some personal notes for myself about what to discuss:
+> * biggest challenges: cross-compiling x64-based HELICS binaries onto amr64 VM
+> * how the simulation currently runs: distribution, relay, and transmission are all running within the VM outside of ROS2
+> * next steps: currently working on creating a subscriber ROS2 federate to integrate with this existing simulation
+> * current challenges: limited knowledge of intermediate/advanced C++ concepts
+> * future milestones: have ROS2 publisher node publish data to ROS2 subscriber node that it subscribed to within co-simulation
