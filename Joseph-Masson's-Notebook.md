@@ -175,7 +175,10 @@ I was finishing up some Gazebo tutorials today, and I am seriously hitting roadb
 We previously raised Docker's usage limits for the ```colcon``` tutorials, so I'm not sure how much more power I can give to the container. I will note this in our presentation this week and we can look at solutions next semester.
 
 **4/16/2024**
-Met with the team to complete our presentation slideshow and prepare for tomorrow.
+Met with the team to complete our presentation slideshow and prepare for tomorrow. I worked on the slides about our physical environment progress.
+
+**4/18/2024**
+Presented today in the meeting. Promising progress this semester but still issues with the Docker that need to be addressed. Shifting focus to the paper.
 
 
 
