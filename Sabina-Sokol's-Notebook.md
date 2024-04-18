@@ -392,7 +392,6 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 
 * Used `docker cp` to copy the "member_function.cpp" file from the minimal_publisher directory and added my converted Relay.py code to create a subscriber federate within the ROS2 publisher.
 * Began troubleshooting the federate instantiation
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/d6198de7-571a-4bc8-9352-a483183d43cc)
 * My biggest challenge thus far is my lacking understanding of C++, particularly with implementing hashmaps to store all of the subscriber and publisher data
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/ebf992bb-0f72-48ea-8cb7-6e4fdf20d276)
 
