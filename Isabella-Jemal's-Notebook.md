@@ -186,23 +186,70 @@ Worked on deleting work and deciding what to add and revise for the Midterm Pape
 Link to notes for the paper: https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit
 
 ## Week 8 (2/26- 3/3)
-Began working on our IPR1 presentation that was due Wednesday. Used our midterm paper as a reference to what new sections we're going to highlight in the presentation. During our subteam meeting, we delegated topic to team members and established a deadline to finish the slides by.
+Began working on our IPR1 presentation that was due Wednesday. Used our midterm paper as a reference to what new sections we're going to highlight in the presentation. During our subteam meeting, we delegated topics to team members and established a deadline to finish the slides by.
 
 <img width="1355" alt="Screenshot 2024-03-04 at 12 00 02 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/468a5f9f-6383-4264-8af1-da6e107fcd9d">
 
 Link to IPR1 pres: https://docs.google.com/presentation/d/1DOxVHZrLHYOb6mse5kZj_tmNZMZiAGJa7emtyZ4sTcM/edit?usp=sharing
 
-using Helics C++98 API - need to link to shared library, find a way to keep time in helics
+We discussed roadblocks to using the Helics C++98 API - need to link to a shared library, find a way to keep time in HELICS
+
 Going through Helics documentation:
 - https://docs.helics.org/en/latest/doxygen/namespacehelics.html
 - https://docs.helics.org/en/latest/doxygen/dir_1c0454af7f4a9fcd3c5d1acfee8465af.html
 
 ## Week 9 (3/4 - 3/10)
+In class on Thursday, we had an Embedded Systems workshop where we used WireShark to look at the different information that was being relayed from different IP addresses. It was super helpful and interesting to learn about networks and the signals that travel between them and how to decipher the information and what it means.
+
+This week, I mainly worked on building HELICS on my Ubuntu and making sure the proper libraries were downloaded, so when our team eventually figures out how to integrate it with ROS2, I wouldn't run into any issues.
+
+<img width="1440" alt="Screenshot 2024-04-01 at 4 27 25 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/333f1c0c-9027-4b0a-923c-c75c9fe4b099">
+<img width="1440" alt="Screenshot 2024-04-01 at 4 27 42 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/158d5537-8f61-4d61-8cf9-0799c85e2bc6">
+<img width="1440" alt="Screenshot 2024-04-01 at 4 40 48 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/e1619fb3-ad0a-4d13-8edc-2fad7eb74e40">
 
 
 ## Week 10 (3/8-3/14)
+This week, I my time outside of class working on looking through the HELICS documentation and running the publisher-subscriber example to understand more about how it worked. I spent time looking at the different files in my directory in the Ubuntu server and trying to understand how my bash src file worked, because we were having issues trying to run HELICS because that script wasn't working after editing it.
 
-## Week 11 (3/15 - 3/21)
+<img width="1440" alt="Screenshot 2024-04-14 at 9 58 48 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/0f146b81-eb6b-4bab-96db-d83897fde7f0">
+
+<img width="1440" alt="Screenshot 2024-04-14 at 9 58 40 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/025244e5-1d32-4b5f-8d66-a0c819243c3a">
+
+<img width="1440" alt="Screenshot 2024-04-14 at 9 58 44 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/ea6f1324-b574-4d7a-a2d4-0b349308aa1d">
+
+<img width="1440" alt="Screenshot 2024-04-14 at 9 55 30 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/20938631-d40b-42fb-8e3a-13fa0efd4153">
+
+<img width="1440" alt="Screenshot 2024-04-14 at 9 58 00 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/e7fe3fa0-b2cc-4d1f-a709-0862791a10ec">
+
+## Spring Break--------------
+
+## Week 11 (3/25 - 3/31)
+One of our team members successfully integrated HELICS and ROS@ using the HELICS C++ 98 API and the files in our ROS2 directory from the humble tutorials we completed. I sent out a LettuceMeet so we could all do a hackathon outside of class so each member could run through the instructions on how to do it on their individual computers. We agreed to meet the following week on Monday from 4 - 6 pm. Going forward, we also identified the next biggest challenges we would have in our integration and we need to accomplish next.
+
+*  Troubleshooting issues with building gridlab-d in the container due to architecture mismatches
+*  Publish sensor data (temperature, magnetic field)
+*  Implementing helics python federates in ros2 cpp files
+*  How to parse helics publications into ros2 publications
+
+## Week 12 (4/1 - 4/7)
+Met up for our subteam's hackathon on Monday to implement the HELICS/ROS2 integration example that Sabina published on her github. I was able to follow the steps and run the simulation successfully.
+
+Steps to make sure ROS2 files (pusblisher and subsciber) are edited with the right information to relay to HELICS:
+* colcon build --packages
+* select examples_rclcpp_minimal_publisher
+* source install/setup.bash
+* Run them with ros2 run examples_rclcpp_minimal_subscriber subscriber_member_function and ros2 run examples_rclcpp_minimal_publisher publisher_member_function
+
+Example output from my terminal:
+<img width="1440" alt="Screenshot 2024-04-01 at 6 46 21 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/22670f7e-c9ca-4b22-af9a-f9beee44747b">
+
+
+## Week 13 (4/8- 4/14)
+We began working on our Final Presentation for the ROS/HELICS subteam this semester. We built off the information from our midterm presentation as well as the new findings we have and the progress we've made in Gazebo as well as HElICS and GridLab-d. 
+
+
+
+## Week 14 (4/15 - 4/21)
 
 
 
