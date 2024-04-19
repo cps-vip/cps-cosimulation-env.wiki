@@ -399,7 +399,6 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 * Broke up all of the slides in the final presentation
 * Agreed to add information about the applications of the ROS2/HELICS integration as well as next steps with adding sensors to the robot simulation
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/86434a82-e523-4f64-a488-78f2d201989e)
-![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/6b90217a-0716-48b2-b860-673693d1a041)
 
 ## 4/17/24 - Individual
 * Finished up slides for presentation and turned them in
@@ -409,3 +408,9 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 > * next steps: currently working on creating a subscriber ROS2 federate to integrate with this existing simulation
 > * current challenges: limited knowledge of intermediate/advanced C++ concepts
 > * future milestones: have ROS2 publisher node publish data to ROS2 subscriber node that it subscribed to within co-simulation
+
+## 4/18/24 - Class Meeting & Individual
+* Presented current progress on ROS2/HELICS integration and GAZEBO simulation
+* Continued debugging federate code with ROS2 publisher node using HELICS C API [documentation](https://docs.helics.org/en/latest/references/api-reference/C_API.html#input) to understand the methods being called, and their return values.
+* Reached out to HELICS develop at LLNL and PNNL with the following error and asked about the next HELICS office hours:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/156be580-91c8-4248-9083-c63c2956a2d4)
