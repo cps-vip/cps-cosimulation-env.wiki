@@ -177,15 +177,15 @@ This seemed to fix the previous issue, as I was able to download all the require
 <img width="1440" alt="Screenshot 2024-02-22 at 3 55 40 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/5d93d1db-a40f-4554-829f-ce0b8498bfd7">
 
 
-## Week 6 (2/12- 2/16)
+## Week 5 (2/12- 2/16)
 Deciding how to split into subteams. We designated one subteam for mission and trajectory planning. Certain milestones would be to see the real world and anticipate its obstacles, after finishing the ROS tutorials. We need to work on the turtle bot simulations first, before starting to implement examples of HELICS integrating with ROS.
 
-## Week 7 (2/19-2/23) 
+## Week 6 (2/19-2/23) 
 Worked on deleting work and deciding what to add and revise for the Midterm Paper this semester. Wrote up ideas and discussed who was writing certain sections for the paper during our weekly subteam meeting on Tuesday. 
 
 Link to notes for the paper: https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit
 
-## Week 8 (2/26- 3/3)
+## Week 7 (2/26- 3/3)
 Began working on our IPR1 presentation that was due Wednesday. Used our midterm paper as a reference to what new sections we're going to highlight in the presentation. During our subteam meeting, we delegated topics to team members and established a deadline to finish the slides by.
 
 <img width="1355" alt="Screenshot 2024-03-04 at 12 00 02 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/468a5f9f-6383-4264-8af1-da6e107fcd9d">
@@ -198,7 +198,7 @@ Going through Helics documentation:
 - https://docs.helics.org/en/latest/doxygen/namespacehelics.html
 - https://docs.helics.org/en/latest/doxygen/dir_1c0454af7f4a9fcd3c5d1acfee8465af.html
 
-## Week 9 (3/4 - 3/10)
+## Week 8 (3/4 - 3/10)
 In class on Thursday, we had an Embedded Systems workshop where we used WireShark to look at the different information that was being relayed from different IP addresses. It was super helpful and interesting to learn about networks and the signals that travel between them and how to decipher the information and what it means.
 
 This week, I mainly worked on building HELICS on my Ubuntu and making sure the proper libraries were downloaded, so when our team eventually figures out how to integrate it with ROS2, I wouldn't run into any issues.
@@ -208,7 +208,7 @@ This week, I mainly worked on building HELICS on my Ubuntu and making sure the p
 <img width="1440" alt="Screenshot 2024-04-01 at 4 40 48 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/e1619fb3-ad0a-4d13-8edc-2fad7eb74e40">
 
 
-## Week 10 (3/8-3/14)
+## Week 9 (3/8-3/14)
 This week, I my time outside of class working on looking through the HELICS documentation and running the publisher-subscriber example to understand more about how it worked. I spent time looking at the different files in my directory in the Ubuntu server and trying to understand how my bash src file worked, because we were having issues trying to run HELICS because that script wasn't working after editing it.
 
 <img width="1440" alt="Screenshot 2024-04-14 at 9 58 48 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/0f146b81-eb6b-4bab-96db-d83897fde7f0">
@@ -223,16 +223,16 @@ This week, I my time outside of class working on looking through the HELICS docu
 
 ## Spring Break--------------
 
-## Week 11 (3/25 - 3/31)
-One of our team members successfully integrated HELICS and ROS@ using the HELICS C++ 98 API and the files in our ROS2 directory from the humble tutorials we completed. I sent out a LettuceMeet so we could all do a hackathon outside of class so each member could run through the instructions on how to do it on their individual computers. We agreed to meet the following week on Monday from 4 - 6 pm. Going forward, we also identified the next biggest challenges we would have in our integration and we need to accomplish next.
+## Week 10 (3/25 - 3/31)
+One of our team members successfully integrated HELICS and ROS2 using the HELICS C++ 98 API and the files in our ROS2 directory from the humble tutorials we completed. I sent out a LettuceMeet so we could all do a hackathon outside of class so each member could run through the instructions on how to do it on their individual computers. We agreed to meet the following week on Monday from 4 - 6 pm. Going forward, we also identified the next biggest challenges we would have in our integration and we need to accomplish next:
 
 *  Troubleshooting issues with building gridlab-d in the container due to architecture mismatches
 *  Publish sensor data (temperature, magnetic field)
 *  Implementing helics python federates in ros2 cpp files
 *  How to parse helics publications into ros2 publications
 
-## Week 12 (4/1 - 4/7)
-Met up for our subteam's hackathon on Monday to implement the HELICS/ROS2 integration example that Sabina published on her github. I was able to follow the steps and run the simulation successfully.
+## Week 11 (4/1 - 4/7)
+Met up for our subteam's hackathon on Monday to implement the HELICS/ROS2 integration example that Sabina published on her Github. I was able to follow the steps and run the simulation successfully.
 
 Steps to make sure ROS2 files (pusblisher and subsciber) are edited with the right information to relay to HELICS:
 * colcon build --packages
@@ -244,12 +244,22 @@ Example output from my terminal:
 <img width="1440" alt="Screenshot 2024-04-01 at 6 46 21 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/103383648/22670f7e-c9ca-4b22-af9a-f9beee44747b">
 
 
-## Week 13 (4/8- 4/14)
+## Week 12 (4/8- 4/14)
 We began working on our Final Presentation for the ROS/HELICS subteam this semester. We built off the information from our midterm presentation as well as the new findings we have and the progress we've made in Gazebo as well as HElICS and GridLab-d. 
 
 
+## Week 13 (4/15 - 4/21)
+We presented our Final Presentation in class Thursday and identified the main goals that we want to work on going into the next semester. This semester, we have accomplished integration with HELICS, ROS2 and GridLab-d using shared libraries and are able to run the simple gridlab-d example in the CPS VIP's git with the Ubuntu VM. We have also created physical objects in the Gazebo environment and ran TurtleBot demos, although manipulating objects in Gazebo takes up too much CPU and is very laggy.
 
-## Week 14 (4/15 - 4/21)
+Some Goals For Next Semester:
+* Write code to simulate a magnetic field in our physical environment
+* Add infrared sensor to our Turtlebot
+* Create a simple path algo to prevent the robot from getting stuck on the uneven terrain or falling over
+
+Link to Final Presentation: https://docs.google.com/presentation/d/1aM4M4pZJlwo5GOHF-WE0dNjA1v5fH6Mi2wvGKIGDnaM/edit?usp=sharing
+
+## Week 14 (4/22 - 4/28) 
+
 
 
 
