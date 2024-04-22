@@ -316,3 +316,11 @@ I had to use the "sudo" function to remove the malformed file list which was not
 2. While troubleshooting with my group in class, I was able to check the directory manually if the file existed which it did. I think the problem I am having is that the tutorial is using the calling the wrong address which would explain the error. 
 <img width="504" alt="Screenshot 2024-04-22 at 9 41 31 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/96851cca-88b1-4c15-b64e-92043d6b64ce">
 3. During this time, our team also assessed each of our contributions and if we had any problems with the specific sub teams we all chose and if we wanted to change our tasks. Everyone seemed to like where they were so it was fine. 
+
+
+[[Week 8|3/31/24]]
+
+## 4/1/24
+1. Our team had a mini hackathon today to demo the ROS-HELICS integration of the publisher and subscriber using the made from scratch code. During this session we all tried to run the script in our own VM and it was not working for me. 
+<img width="747" alt="Screenshot 2024-04-22 at 4 20 40 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/62dfecad-d382-4eb8-9da6-7e3c785cc453">
+2. This issue was resolved by using 'sudo make install' instead of 'make install' 
