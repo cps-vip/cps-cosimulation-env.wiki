@@ -289,14 +289,14 @@ I had to use the "sudo" function to remove the malformed file list which was not
 
 ## 3/13/24 
 1. Today was basically a solo work day on trying to get Gazebo to run and experiment with it. 
-2. I installed GAZEBO using [this] (https://classic.gazebosim.org/tutorials?tut=install_ubuntu) and tried to play around with it. 
+2. I installed GAZEBO using [this](https://classic.gazebosim.org/tutorials?tut=install_ubuntu) and tried to play around with it. 
 3. I was having trouble with 'gz harmonic' 
 <img width="1512" alt="Screenshot 2024-04-15 at 3 06 46 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/8d7bec81-6171-42dc-afa5-da168996cd09">
 
 ## 3/14/24
 1. Did the weekly stand up meeting with the entire class and discussed on our setbacks with Gazebo and how we can overcome it. 
 2. Found out the type of Gazebo that I was running was compatible with Ubunutu 22.04 and not the one I was running. 
-3. I found tips [here] (http://answers.gazebosim.org/question/28083/which-gazebo-versions-supported-for-ubuntu-2204jammy/) on how to debug this issues.
+3. I found tips [here](http://answers.gazebosim.org/question/28083/which-gazebo-versions-supported-for-ubuntu-2204jammy/) on how to debug this issues.
 
 [[Week 8|3/24/24]]
 
@@ -306,13 +306,13 @@ I had to use the "sudo" function to remove the malformed file list which was not
 3. From here the next step was to integrate GridLab-D and run the class example 
 
 ## 3/27/24
-1. For my work day today, I decided to take a break from Gazebo nightmare and instead tried the ros-helics team's [tutorial] (https://github.com/fizzyforever101/ros2-helics) on how to integrate the subscriber and publisher
+1. For my work day today, I decided to take a break from Gazebo nightmare and instead tried the ros-helics team's [tutorial](https://github.com/fizzyforever101/ros2-helics) on how to integrate the subscriber and publisher
 2. I kept getting this error while running 'colcon build' and kept getting cannot find source file.
 <img width="759" alt="Screenshot 2024-04-22 at 9 36 08 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/192a6158-0f43-4645-a171-f68a88403d00">
-3. [This] (https://stackoverflow.com/questions/43400453/cmake-cannot-find-source-file-add-executable) was the most information I could find online about the missing source file so I decided to call it a day since I would have to troubleshoot this with the ros-helics teams
+3. [This](https://stackoverflow.com/questions/43400453/cmake-cannot-find-source-file-add-executable) was the most information I could find online about the missing source file so I decided to call it a day since I would have to troubleshoot this with the ros-helics teams
 
 ## 3/28/24
-1. I was not able to complete the [tutorial] (https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html) I was following because of the build error i kept getting. 
+1. I was not able to complete the [tutorial](https://docs.ros.org/en/humble/Tutorials/Beginner-Client-Libraries/Colcon-Tutorial.html) I was following because of the build error i kept getting. 
 2. While troubleshooting with my group in class, I was able to check the directory manually if the file existed which it did. I think the problem I am having is that the tutorial is using the calling the wrong address which would explain the error. 
 <img width="504" alt="Screenshot 2024-04-22 at 9 41 31 AM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/96851cca-88b1-4c15-b64e-92043d6b64ce">
 3. During this time, our team also assessed each of our contributions and if we had any problems with the specific sub teams we all chose and if we wanted to change our tasks. Everyone seemed to like where they were so it was fine. 
