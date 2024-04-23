@@ -144,7 +144,7 @@ Met with entire team and talked about my Gazebo work in standup. Looked around a
 **3/26/2024**
 Met with the team earlier today to discuss our progress. Started reviewing the documentation from Sabina about our HELICS/ROS integration. I also found some documentation on TurtleBot3 that might be useful for troubleshooting across different ROS versions: https://www.google.com/search?client=safari&rls=en&q=turtlebot+3+pc&ie=UTF-8&oe=UTF-8
 
-Week 11 (3/31-4/6)
+# Week 11 (3/31-4/6)
 
 **4/1/2024**
 I continued reviewing the TurtleBot3 docs I had found and started working on finding a good .sdf for a Turtlebot, although I think that if we are moving forward as quickly as we are with HELICS integration, the priority of the sub team might need to shift to get ROS2/Gazebo integrated.
@@ -158,7 +158,7 @@ I met with the team today to focus on the HELICS integration. Sabina helped me d
 During the team meeting, Sabina clarified a fix I was missing to rebuild the packages and I was able to get the HELICS integration running on my VM!
 <img width="1352" alt="Screenshot 2024-04-02 at 3 46 47 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/54cde8fa-fcaa-4ed3-9c25-1a59e050f29a">
 
-Week 12 (4/7-13)
+# Week 12 (4/7-13)
 
 **4/7/2024**
 
@@ -167,6 +167,8 @@ I am going to get started on linking a ROS2 simulation to Gazebo. It looks like 
 Luckily, Gazebo recommends using ROS2 Humble with Gazebo Fortress, so we picked a good ROS2 release. I started working on learning ```gz-bridge```, which is how ROS2 and Gazebo interoperate. There is a keypress tutorial that I haven't been able to get working, so I will follow up on the video for it soon.
 
 This also looks really viable - it is in the new Gazebo (you can tell because its bright and pretty and not gray and depressing): https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Gazebo/Gazebo.html
+
+# Week 13 (4/14-4/20)
 
 **4/15/2024**
 
@@ -180,5 +182,15 @@ Met with the team to complete our presentation slideshow and prepare for tomorro
 **4/18/2024**
 Presented today in the meeting. Promising progress this semester but still issues with the Docker that need to be addressed. Shifting focus to the paper.
 
+# Week 14 (4/21-27)
+
+**4/23/2024**
+Wrote my subsection on our Gazebo work into our paper and left spaces for Suraj to discuss our setbacks. I found this on Gazebo's site, which explains the version history really well. I incorporated some of this to my sections.
+
+![timeline](https://github.com/cps-vip/cps-cosimulation-env/assets/122403630/b19d5214-f783-433b-8eb8-3dccb2bd76e0)
+From: https://gazebosim.org/about
+
+**4/24/2024** 
+Team meeting today to discuss the paper. Probably going to find some images to update the old ones of Gazebo Classic in our appendices.
 
 
