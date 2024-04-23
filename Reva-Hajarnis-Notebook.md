@@ -44,11 +44,13 @@ I attempted to fix this by clearing out the HELICS and gridlab-d folders of any 
 Tasks:
 * Build HELICS and gridlab-d
 * Run example files
+
 What I did:
 Worked through trying to build HELICS and gridlab-d and realized that Mac has a `.DS_Store` file that was preventing the command `make all-install` and `git submodule update` from running. Once we deleted those files from gridlab-d and HELICS, I was able to build both of them with the command `make all-install`.
 ## 2/11/24
 Tasks:
 * Run simple gridlab-d example
+
 What I did:
 Tried to run the "simple gradlab-d example" files but was running into the error of "python not found". I knew that nix gets python onto your computer but I couldn't figure out how to fix this issue so I began looking through the "Transmission_Simulation.py" file.
 
