@@ -414,3 +414,10 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 * Continued debugging federate code with ROS2 publisher node using HELICS C API [documentation](https://docs.helics.org/en/latest/references/api-reference/C_API.html#input) to understand the methods being called, and their return values.
 * Reached out to HELICS develop at LLNL and PNNL with the following error and asked about the next HELICS office hours:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/156be580-91c8-4248-9083-c63c2956a2d4)
+
+# Week 15
+## 4/23/24 - Team Meeting
+* Divided up work for final paper
+* Agreed to finish writing by midnight tonight to leave time to edit and turn in tomorrow
+* Finished my sections about the ROS/HELICS integration and suggested modifications to the paper structure to minimize redundancy
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/3d017bf6-b5a6-4705-958f-069e5e00a05b)
