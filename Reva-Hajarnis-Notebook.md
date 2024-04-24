@@ -127,3 +127,17 @@ Notes about `protection_relays.py`
 * Constructor includes instance variables for name, communication protocol, relay type, current rating, and voltage rating.
 * The class contains the following methods: trip, reset, communicate.
 * The trip method simulates the protection relay tripping by setting the status variable to "tripped". The rest method reverses this process by setting the status variable back to "active".
+
+# Week 11
+Tasks:
+* Pull from BugFix branch
+* Continue reading through Python files
+
+## 3/28/24
+What I did:
+* We found the branch that has the fixes for the grid lab-d simulation: `BugFix#1397`.
+* We created a pull request from this branch onto `macOSFix`.
+
+## 3/30/24
+Notes about `process_device.py`
+* ProcessDevice extends the Device superclass. The only instance variables are name and protocol, which are initialized through the superclass's constructor.
