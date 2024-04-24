@@ -1,13 +1,27 @@
 # Week 14
 **4/18/24 -- Class Meeting**
 
+* We presented our presentation.
+
+**4/15/24 -- Supplementary Team Meeting**
+
+*What We Did*
+* We planned our presentation.
+
 # Week 13
 **4/11/24 -- Class Meeting**
+
+*What We Did*
+* I started looking into the Transmission_simulator.py
 
 # Week 12
 **4/4/24 -- Class Meeting**
 
+*What We Did*
+* We got the ./run_example.sh to run.
+
 *Notes*
+* The commands used to clone the correct branch of gridlabd is below.
 * cd cps-cosimulation-env/
 * git fetch origin
 * git status
@@ -22,7 +36,10 @@
 
 # Week 11
 **3/28/24 -- Class Meeting**
-* Bug Fix #1397
+
+*What We Did*
+* The branch that fixes the bugs for running the simulation in the gridlabd GitHub repository is Bug Fix #1397.
+* We need to create a pull request so that everyone has access to this branch.
 
 *Tasks*
 * Read through bay_controllers.py
@@ -30,6 +47,10 @@
 
 # Week 10
 **3/14/24 -- Class Meeting**
+
+*What We Did*
+* Continued to work on our respective subteam tasks
+* I worked on running the ./run_example.sh. I was not able to fix it, as I was getting the same errors before with the cmake command. However, building we realized that there was a branch of gridlabd that had the proper fix. The next step was to pull from that branch so we could have the fixes on our local machine.
 
 # Week 9
 **3/7/24 -- Class Meeting**
