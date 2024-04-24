@@ -80,6 +80,11 @@ Note: There might be a slight difference in the return statement for each user; 
 
 <img width="1440" alt="Screenshot 2024-02-08 at 4 34 09 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/41c232e9-70f2-4358-9e4d-4c3d8f5c5f7c">
 
+To Do List:
+- Begin journey with python.
+- Python is very similar to java so you can breeze through the fundamental mods such as variables.
+- Go over basics in python and compare to javas implementation. 
+
 # Week 6
 ## February 15, 2024
 
@@ -98,6 +103,11 @@ As I transitioned from Java, the initial disparities between the two languages b
 - Retrieving the type of object/data stored in a data type is accomplished using the type() function. For example, type('Hello, World!') would return str. Notably, Python employs single quotes (' ') to denote strings, differing from Java where single quotes represent characters (char: ' ').
 - Additionally, I progressed through Chapter 2: Variables, expressions, and statements in the book "Python for Everybody" (pdf).
 
+To Do List:
+- Work on my part of the research paper.
+- Implement the Enhanced Device-Communication Integration section.
+- Reread old presentation along with other articles to understand concepts discussed.
+
 # Week 7
 ## February 22, 2024
 - During this week, I worked on my portion of the research paper. Specifically, I had to implement the Enhanced Device-Communication Integration section.
@@ -105,6 +115,11 @@ As I transitioned from Java, the initial disparities between the two languages b
 - A. Enhanced Device-Communication Integration
 - Our ongoing research endeavors are focused on the continual implementation of the Modbus protocol as the primary communication protocol within the intricate smart grid infrastructure. Modbus remains at the forefront of our efforts, serving as a foundational block for establishing communication among various grid components. Not only does it support various data types allowing diverse application requirements, but its simplicity proves to be crucial as it eases the implementation phase. As we delve deeper into our research, we are also continuing the integration of more advanced protocols, such as DNP-3, to further enhance our communication framework. While initially considering the implementation of IEC 61850, we encountered functional complexities that prompted us to reassess our approach. Consequently, we decided to terminate our usage of this protocol and focus our attention on DNP-3, which offers heightened security measures better aligned with the demands of the smart grid ecosystem [15].
 - The usage of the PyModbus library underscores our current endeavors aimed at creating models that facilitate seamless communication among smart grid devices. This adaptable Python library serves as a crucial stepping stone towards the integration of more sophisticated and secure communication protocols [16]. Our transition from Modbus to protocols like DNP-3 in subsequent research phases is strategic, as it enables the development of a comprehensive and adaptable communication framework tailored to meet the evolving cybersecurity needs and complexities within the grid environment. This approach aligns with industry trends and ensures the continued evolution and resilience of the smart grid’s communication infrastructure.
+
+To Do List:
+- Work on my part of the midterm presentation.
+- Use potential scenario to work on monitoring slide and explain how we plan to develop it in the future.
+- learn the basics associated with what the scenario encompasses to obtain a fundamental understanding of topic.
 
 
 # Week 8
@@ -123,6 +138,13 @@ As I transitioned from Java, the initial disparities between the two languages b
 Future Plans: 
 - Develop python scripts to aid us in our efforts to monitor the co-simulation environment as it faces and resolves unforeseen incidents and faults.
 - Log changes occurring within the environment to provide a live feed of the ever changing environment in its efforts to facilitate stability.
+
+To Do List:
+- Continue working throughout the python book.
+- begin working on functions module
+- learn basic functions using list examples
+- engage with math module
+- work on any tasks given in class.
 
 # Week 9
 ## March 7, 2024
@@ -154,13 +176,48 @@ ValueError: invalid literal for int() with base 10: 'Hello'`
 - `Random rand = new Random();`
 - `int num = rand.nextInt();`
 
+- We also covered a red teaming packet capture activity in wireshark:
+- An IP address like 224 is unique because multiple machines can receive data through it.
+- HMI, or Human Machine Interface, serves as a platform for engineers to monitor the substation's status. It aggregates information from controllers and presents it.
+- Observation: No activity detected beyond the 172 range. This absence may indicate a lack of internet connectivity.
+- Controller: Source of information transmission, potentially relaying sensor data, status codes, and setpoints. Commands likely comprise small packets, while status packets may follow a regular pattern.
+- HMI (Human Machine Interface): Interface equipped with a screen and keyboard, facilitating engineers' system observation. Serves as a conduit between humans and machines, acting as the intermediary between users and controllers.
+- HMI streams video data via *224, commonly indicating multicast. Multiple machines can intercept data addressed to 224, which is managed by networking equipment responsible for duplicating messages.
+Broadcast message designation: 255
+
+To Do List:
+- Work on tasks if assigned next class/meeting period.
+- dive a little into ai using python and how/if we can connect it to our goal/research.
 
 
 # Week 10
 ## March 14, 2024
+- Continued to work on our respective subteam tasks
+- Tried to work on the error I encountered with running the ./run_example.sh file.
+- Also, I looked a little into scikit-learn: Simple and efficient tools for data mining and data analysis. Includes various machine learning algorithms, preprocessing techniques, and model evaluation tools.
+- looked into some code using sklearn that related to loading a dataset and using that dataset to train a machine learning model => `iris = load_iris(), `
+- Ai could be helpful in debugging a lot of miniature errors, and could be crucial in our attempts to work toward developing the monitoring aspect. 
+
+To Do List:
+- Continue to learn more about the various python packages that offer information on training AI and see if I can somehow connect it to monitoring rather than just the basic debugging aspect.
+- Continue to learn python via the book and online training using geeksforgeeks.
+
 
 # Week 11
 ## March 21, 2024
+- Learned more about lists and how I can use them in basic operations (Little bit into cs 1332 using python)
+- general examples:
+`my_list = [1, 2, 3, 4, 5]
+print(my_list[0])  # Output: 1
+print(my_list[-1])  # Output: 5my_list.append(6) # Appends 6 to the end of the list
+my_list.insert(2, 7)    # Inserts 7 at index 2
+my_list.remove(3)       # Removes the first occurrence of 3
+popped_element = my_list.pop()  # Removes and returns the last element`
+
+To Do List:
+- see if I can figure out how to debug my ./run_example.sh troubles.
+- Prepare for the presentations by doing research on the co-simulation environment and how its stability can be studied throughout many faults.
+
 
 ## April 4, 2024
 - Worked on debugging my attempt on running ./run_example.sh.
@@ -169,8 +226,45 @@ ValueError: invalid literal for int() with base 10: 'Hello'`
 - `make all-install`
 - `make gridlab-all-install`
 - `make helics-all-install`
+- downloaded newest verion of python to stay updated.
 Errors:
 <img width="218" alt="Screenshot 2024-04-07 at 9 53 13 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/84d6734a-ff74-4c50-a6ac-f75676af85fe">
 
 <img width="223" alt="Screenshot 2024-04-07 at 10 02 46 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/05e91167-eaee-4d79-98ba-c55f57f9bffb">
+
+To Do List:
+
+## April 11, 2024
+To Do List:
+
+## April 18, 2024
+- Today we gave a live presentation for our topics. I specifically had the task to deal with the monitoring slides and the key takeaways alongside future plans.
+- Slides I implemented:
+- Scenario:
+1. Initial State (3:00): Co-simulation in state of normal operation, network voltage levels stable. 
+2. Simulated Fault (4:00): introduce a simulated fault (Ex: power surge) to assess systems response.
+3. DNP3 Communication for Fault Information (5:00): Use DNP3 protocol to share fault information, helps environment automatically disconnect affected lines. 
+4. Fault Recovery (6:30): system properly recovers from fault, voltage levels gradually return to normal.
+5. Load Increase (7:30): unforeseen event generates load decrease, increasing voltage levels.
+6. Modbus Communication for Voltage Adjustment (7:35): Use Modbus protocol to deploy communication between the Bay Controller and the main transformer, adjusts tap setting to restore voltage levels. 
+7. Tap Setting Response (8:00): transformer responds to tap setting set by Bay Controller, restores voltage levels to normal.
+8. End State (9:00): simulation concludes with equipment monitoring voltage levels ensuring stability. 
+- Future Plans: 
+1. Develop python scripts to aid us in our efforts to monitor the co-simulation environment as it faces and resolves unforeseen incidents and faults.
+2. Log changes occurring within the environment to provide a live feed of the ever changing environment in its efforts to facilitate stability. 
+
+- I altered the gridlab-d installation instructions via a personal branch on github. To summarize, the update iterates over all of the instructions to properly install Gridlab-D alongside HELICS via the make all/make all-install command instead of throwing a cmake error.
+- In the near future, we plan to initiate the simulations for monitoring the environment by writing and structuring python code to optimally support a live simulation with additive measures to stimulate faults. 
+
+To Do List:
+- Work on research paper thats due on the 24th.
+- Specifically, implement the Co-Simulation: Scenario and Process(Monitoring), and Enhanced Device-Communication Integration slides.
+- Develop future plans/things I plan to implement for the monitoring portion.
+
+## April 25, 2024
+- This week we don't have class we just have to work on our final research paper and update notebooks if we haven't.
+To do list:
+- Wish peers and professors/Vip leaders a happy summer break, and we will hopefully meet in the Fall.
+
+
 
