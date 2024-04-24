@@ -141,3 +141,23 @@ What I did:
 ## 3/30/24
 Notes about `process_device.py`
 * ProcessDevice extends the Device superclass. The only instance variables are name and protocol, which are initialized through the superclass's constructor.
+
+# Week 12
+## 4/4/24
+Tasks:
+* Run the example file
+* Push fix changes to branch
+
+What I did:
+We got the simple_example.sh to run by using the following commands to get the correct gridlab-d simulation.
+* `cd cps-cosimulation-env/`
+* `nix develop`
+* `git fetch origin`
+* `git status`
+* `git reset --hard`
+* `git checkout DPatel/setupinstructions`
+* `git submodule update --recursive`
+* `make gridlab-all-install`
+* `make gridlab-all-install`
+* `cd simple_gridlabd_example/`
+* `./run_example.sh`
