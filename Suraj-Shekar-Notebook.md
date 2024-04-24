@@ -298,7 +298,7 @@ I had to use the "sudo" function to remove the malformed file list which was not
 2. Found out the type of Gazebo that I was running was compatible with Ubunutu 22.04 and not the one I was running. 
 3. I found tips [here](http://answers.gazebosim.org/question/28083/which-gazebo-versions-supported-for-ubuntu-2204jammy/) on how to debug this issues.
 
-[[Week 8|3/24/24]]
+[[Week 9|3/24/24]]
 
 ## 3/26/24
 1. The group met to talk about the progress that we have made so far in each our assignments. 
@@ -318,9 +318,68 @@ I had to use the "sudo" function to remove the malformed file list which was not
 3. During this time, our team also assessed each of our contributions and if we had any problems with the specific sub teams we all chose and if we wanted to change our tasks. Everyone seemed to like where they were so it was fine. 
 
 
-[[Week 8|3/31/24]]
+[[Week 11|3/31/24]]
 
 ## 4/1/24
 1. Our team had a mini hackathon today to demo the ROS-HELICS integration of the publisher and subscriber using the made from scratch code. During this session we all tried to run the script in our own VM and it was not working for me. 
 <img width="747" alt="Screenshot 2024-04-22 at 4 20 40 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/62dfecad-d382-4eb8-9da6-7e3c785cc453">
-2. This issue was resolved by using 'sudo make install' instead of 'make install' 
+2. This issue was resolved by using ' sudo make install ' instead of ' make install ' 
+
+## 4/2/24
+1. Since we met with our group the day before I used this day as my personal work day. 
+2. Today I decided to take a step back from Ubuntu and Gazebo and do some more research into building a [robot](https://gazebosim.org/docs/garden/building_robot) in an SDF.
+3. I also took a closer look into SDFs at this [GitHub](https://github.com/gazebosim/sdformat)
+
+## 4/3/24
+1. During this session we did our weekly stand up and at this session I talked about the lack of documentation on Gazebo. 
+2. I also tried to get Gazebo to work and run a simple example below which ran a simulation where there were 3D objects in a plane and I was able to interact with them as seen below. 
+<img width="1512" alt="Screenshot 2024-04-15 at 3 21 25 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/fc5dbcb2-cbec-495e-8dfe-c3076b89568e">
+
+[[Week 12|4/7/24]]
+
+
+## 4/8/24
+1. I kept getting the error while trying to run colcon build from Sabina's repo. TO fix this error, i recloned the HELICS repo and then ran 'sudo make install' and then ran colcon build again which I was successful in doing. 
+
+
+<img width="720" alt="Screenshot 2024-04-24 at 3 33 09 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/37836d3d-a45e-4c1c-800f-2290cc28045e">
+
+2. After fixing that issue i was able to run Sabina's simple Hello World example successfully. 
+<img width="747" alt="Screenshot 2024-04-22 at 4 20 40 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/bf1058cb-1a27-4aa0-b278-611a5ee6cb79">
+
+<img width="727" alt="Screenshot 2024-04-24 at 3 36 04 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/124449845/2b506de1-404e-417f-b554-8804556600b2">
+
+## 4/9/24
+1. We had a brief subteam meeting to discuss progress in each of our select subteams. 
+2. I also got some help debugging and understanding some of the code that Sabina used to create her Hello world application with the publisher and subscriber. 
+
+## 4/10/24
+1. Today was a brief meeting with the group in class where we talked about our progress again and checked in on if anyone needed help with their tasks.
+2. This was a relatively short session so we decided to just postpone the task delegation to the next subteam meeting so we could get our affairs in order. 
+
+
+[[Week 13|4/14/24]]
+
+## 4/16/24
+1. We had a brief discord session where the Gazebo subteam talked about their progress and what the future steps are to integrate ROS2 and Gazebo. 
+2. We also briefly talked about the presentation and divided up the subsections into slides to start working on it. 
+
+## 4/17/24
+1. I worked on the [presentation].(https://docs.google.com/presentation/d/1aM4M4pZJlwo5GOHF-WE0dNjA1v5fH6Mi2wvGKIGDnaM/edit?usp=sharing)
+2. For the presentation I worked on the Physical Environment slides specifically the environments, resources, setbacks faced, improvement and problem resolution, and future directions and goals. 
+
+## 4/18/24
+1. Presented IPR2 to the class on our progress so far and what the future steps are for the upcoming semester. 
+
+[[Week 14|4/21/24]]
+
+## 4/22/24
+1. I decided to get a head start on our final [paper](https://www.overleaf.com/read/nynhvjwkyzgq#a7b985). 
+2. For the final paper I shifted the images of the Gazebo simulations and research to the end along with the pictures that the other subteams had. 
+3. I also worked on the updating the Gazebo section of the paper by adding and building upon information that our group put in the final presentation. 
+
+## 4/23/24
+1. I met with the group to go over the final paper one last time and made some finishing touches. 
+
+
+
