@@ -93,8 +93,11 @@ We realized that the reason why I was getting an error was because we accidental
 19. `Git status`
 
 # Week 8
+## 2/27/24
+This week we worked on our midterm progress presentation. We decided to create a new sub team dedicated to Monitoring which will be the focus of our progress for next semester.
+I was allocated the task of the conclusion and references slide.
 ## 2/29/24
-This week we worked on our midterm progress presentation and presented that in class. We decided to create a new sub team dedicated to Monitoring.
+We presented our midterm presentation in class. Some of the questions we got asked were regarding our plans for Modbus and DNP3, as well as conducting fault testing. We responded to the plan for fault testing by saying that our Monitoring subs team will handle this.
 
 # Week 9
 ## 3/7/24
