@@ -295,6 +295,21 @@ To Do List:
 
 ## April 25, 2024
 - This week we don't have class we just have to work on our final research paper and update notebooks if we haven't.
+- My parts:
+- Achieving seamless integration between HELICS and GridLAB-D is pivotal for establishing a dependable co-simulation environment. This enables the evaluation of system consistency and performance under diverse conditions, including faults and unforeseen events.
+
+1. Initial State (3:00): The co-simulation starts with normal substation operation, maintaining network voltage stability.
+2. Simulated Fault (4:00): A simulated fault, like a power surge, is introduced to assess the system's response.
+3. DNP3 Communication for Fault Information (05:00): DNP3 protocol facilitates communication among substation devices to share fault data, leading to automatic disconnection of affected lines.
+4. Fault Recovery (06:30): The system successfully recovers from the fault, with voltage levels gradually returning to normal.
+5. Load Increase (7:30): An unforeseen event causes a load decrease, elevating voltage levels across the network.
+Modbus Communication for Voltage Adjustment (7:35): Using Modbus protocol, the Bay Controller interacts with the main transformer to monitor and adjust tap settings, restoring voltage levels.
+6. Tap Setting Response (8:00): The transformer responds to the tap setting, gradually restoring voltage levels to normal.
+7. End State (09:00): The simulation concludes with substation equipment actively monitoring and controlling voltage levels, ensuring system stability and reliability.
+
+This timed sequence offers a comprehensive evaluation of the co-simulation's durability, reliability, and efficacy in responding to unexpected events and faults. It yields valuable insights into the integration of HELICS and GridLAB-D, ensuring robust system performance.
+
+
 To do list:
 - Wish peers and professors/Vip leaders a happy summer break, and we will hopefully meet in the Fall.
 
