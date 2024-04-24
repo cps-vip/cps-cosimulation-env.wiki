@@ -70,7 +70,27 @@ Worked on the research paper by looking at last year's paper and then changing a
 ## 2/22/24
 I ran `bash run_example.sh` and now I am getting the error `no module name 'scipy'` and that I need to `import spicy.io as spio`
 ## 2/26/24
-We realized that the reason why I was getting an error was because we accidentally pulled the wrong gridlab-d version from the repository, so we worked on pulling the correct version and pushed those changes to the `macOS_fix` branch.
+We realized that the reason why I was getting an error was because we accidentally pulled the wrong gridlab-d version from the repository, so we worked on pulling the correct version and pushed those changes to the `macOS_fix` branch. These are the commands we used to pull from the fixed repository:
+`Go to terminal
+Git checkout
+Copy blue url
+Git pull
+Git checkout [url]
+Git status
+Git stash
+Git checks [url]
+Go up a directory
+Git status
+Change directory to grid lab-d
+Git status
+Git remote -v
+Git remote add upstream
+——
+Git checkout git upstream
+Git status
+Git push origin bugfix-
+Git checkout -v macos
+Git status`
 
 # Week 8
 ## 2/29/24
