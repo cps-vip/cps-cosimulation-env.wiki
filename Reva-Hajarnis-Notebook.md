@@ -107,3 +107,9 @@ Takeaways:
 * Commands tend to be small packets and data would be large packets.
 * HMI: Human Machine Interface, for engineers to observe the state of the substation, collects information from the controllers and displays it
 * 224 is a special type of IP address because multiple machines can listen to the data
+
+# Week 10
+## 3/14/24
+Tasks:
+* Continue reading through Python files
+w
