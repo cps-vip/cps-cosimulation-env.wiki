@@ -112,4 +112,18 @@ Takeaways:
 ## 3/14/24
 Tasks:
 * Continue reading through Python files
-w
+
+What I did:
+Notes about the `circuit_breakers.py` script
+* Constructor includes instance variables for name, protocol, max_current, is_closed, position, and trip_cmd.
+* The circuit breakers class also has the following methods: close, open, get_max_current, is_closed_status, and trip. There are additional getter methods.
+
+## 3/17/24
+Tasks:
+* Continue reading through Python files
+
+What I did:
+Notes about `protection_relays.py`
+* Constructor includes instance variables for name, communication protocol, relay type, current rating, and voltage rating.
+* The class contains the following methods: trip, reset, communicate.
+* The trip method simulates the protection relay tripping by setting the status variable to "tripped". The rest method reverses this process by setting the status variable back to "active".
