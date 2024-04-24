@@ -7,10 +7,20 @@ Welcome to my Virtual Notebook for VIP: Cyber Physical Systems!
 - Successfully completed the Welcome Survey, thereby gaining access to the Cyber Physical Systems Discord server, and attempted to access the GitHub Organization/Repository.
 - Addressed rising concerns and questions about future work.
 
+To Do List:
+- Read over criteria/rubric for kickoff presentation.
+- meet with subteam to pick and give roles for the presentation.
+
+
+
 # Week 2
 ## January 18, 2024
 - Deliberated upon the stipulated requirements for the Kickoff Presentation and identified the dates alongside our roles.
 - Established meeting times to Sundays around 1 PM to coordinate efforts for planning the Kickoff Presentation and future tasks.
+To Do List:
+- work on my portion of the kickoff presentation: specifically I have to research the vast technologies and their purpose within our projects.
+- Compile list of sources needed for presentation.
+
 
 
 # Week 3
@@ -313,6 +323,13 @@ Modbus Communication for Voltage Adjustment (7:35): Using Modbus protocol, the B
 7. End State (09:00): The simulation concludes with substation equipment actively monitoring and controlling voltage levels, ensuring system stability and reliability.
 
 This timed sequence offers a comprehensive evaluation of the co-simulation's durability, reliability, and efficacy in responding to unexpected events and faults. It yields valuable insights into the integration of HELICS and GridLAB-D, ensuring robust system performance.
+
+- Our ongoing research efforts are dedicated to the continuous integration and refinement of the Modbus protocol within our smart grid infrastructure. Modbus stands as a cornerstone in our communication framework, facilitating seamless interaction among various grid components \cite{PyModbus}. Its versatility in supporting diverse data types meets a wide range of application needs, while its straightforward implementation process streamlines our development efforts.
+
+As we progress in our research, we are also expanding our communication capabilities by incorporating more advanced protocols like DNP-3. This integration enhances the robustness of our communication framework, offering additional security measures vital for the evolving demands of the smart grid ecosystem. Our decision to focus on DNP-3 aligns with our commitment to prioritizing security and efficiency in our communication protocols.
+
+The Modbus and DNP3 protocols are pivotal in monitoring and managing the co-simulation environment. Currently, Python scripts are in staging to be developed to leverage the Modbus protocol for real-time monitoring, particularly in facilitating communication between the Bay Controller and the main transformer to monitor and adjust tap settings in response to voltage fluctuations, while changes in voltage levels and tap settings are logged continuously for live feed updates. Additionally, the DNP3 protocol enables fault communication among substation devices, automating responses such as the automatic disconnection of affected lines upon fault detection to ensure system stability, with ongoing efforts focused on developing scripts to monitor the co-simulation environment, capturing real-time data on system behavior and responses to unforeseen incidents, thus enhancing overall surveillance capabilities \cite{DNP-3}. In the future, we plan to enhance our monitoring capabilities by integrating more advanced protocols, thus augmenting the system’s fault detection mechanisms, and allowing us to streamline data logging processes for improved efficiency.
+
 
 
 To do list:
