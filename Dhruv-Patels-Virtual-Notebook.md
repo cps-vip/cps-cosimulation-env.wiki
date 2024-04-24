@@ -245,24 +245,24 @@ To Do List:
 - `top_item = stack[-1]`
 
 
-`# Pushing elements onto the stack`
-`stack.append(1)`
-`stack.append(2)`
-`stack.append(3)`
+- `# Pushing elements onto the stack`
+- `stack.append(1)`
+- `stack.append(2)`
+- `stack.append(3)`
 
-`# Popping elements from the stack`
-`item = stack.pop()  # Removes and returns 3`
-`print("Popped item:", item)`
+- `# Popping elements from the stack`
+- `item = stack.pop()  # Removes and returns 3`
+- `print("Popped item:", item)`
 
-`# Viewing the top element of the stack`
-`top_item = stack[-1]  # Returns 2`
-`print("Top item:", top_item)`
+- `# Viewing the top element of the stack`
+- `top_item = stack[-1]  # Returns 2`
+- `print("Top item:", top_item)`
 
-`# Checking if the stack is empty`
-`if len(stack) == 0:
-    print("Stack is empty")
-else:
-    print("Stack is not empty")`
+- `# Checking if the stack is empty`
+- `if len(stack) == 0:`
+-     `print("Stack is empty")`
+- `else:`
+-     `print("Stack is not empty")`
 
 To Do List:
 - Work on presentation due next class period.
