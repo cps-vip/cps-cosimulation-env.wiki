@@ -206,7 +206,7 @@ To Do List:
 # Week 11
 ## March 21, 2024
 - Spring Break!!!
-To do list:
+- To do list:
 - Get back and rolling into learning python and go over the DSA topic of lists.
 
 ## March 28, 2024
