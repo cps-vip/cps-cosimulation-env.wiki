@@ -151,5 +151,177 @@ It will look like this (image from site):
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/e127d731-8764-4dab-960c-a0d8de3c10fb)
 We are yet to implement it.
 
+# Entry 15
+
+Understood the necessary environment variables for ROS in my WSL terminal. ROS_VERSION is set to 2, ROS_PYTHON_VERSION is set to 3 and ROS_DISTRO is set to humble. I also learned ROS communication is not limited to [[localhost](http://localhost/)](http://localhost) and can occur over local network. The environment variable ROS_LOCALHOST_ONLY controls this.
+
+# Entry 16
+
+Learned how to install turtlesim, a lightweight simulator to learn ROS2. Here is how I installed it:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/b8c50a8b-86af-44fa-ab98-58850f8193b3/Untitled.png)
+
+[]()
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/daf927e9-72f8-4e8c-b8f6-8327dc3b3a78/Untitled.png)
+
+We control it using a teleop keyboard:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/26b7ae32-eafb-41f8-8670-1d68db2026b6/Untitled.png)
+
+We can also see nodes and their associated services, topics and actions.
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/548b65dd-02d3-42e8-8201-23252e7f6364/Untitled.png)
+
+But what are nodes, topics, and services?
+
+At this stage the tutorial does not expand upon them but we used rqt to call some services and interact with turtlesim_node.
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/d40ba7a9-af03-4f26-a965-218c237370e9/Untitled.png)
+
+rqt is a GUI application where we navigate to Plugins > Services > Service Caller. From this, services seem like commands. We run /spawn which spawns a new turtle.
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/2853c70f-98b0-4b91-aabf-ddf1b2febe03/Untitled.png)
+
+We can see parameters, the name must be different from the original turtle. We click call to run it.
+
+However, if we want to use the teleop keyboard for this turtle, we must remap the cmd_vel topic. Topics appear to be variables from what we have seen. We run 
+
+```jsx
+ros2 run turtlesim turtle_teleop_key --ros-args --remap turtle1/cmd_vel:=turtle2/cmd_vel
+```
+
+# Entry 17
+
+ROS2 has a key concept called a ROS graph, which is a network of ROS2 elements simultaneous processing data. Here is what it looks like in the tutorial:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/bec6f2e4-7cd1-450a-9c0f-f59cbfc79693/Untitled.png)
+
+Nodes are responsible for a singular purpose and can send/receive data from other nodes via topics, services, actions, or parameters. When we run turtlesim_node and turtle_teleop_key, we get two nodes: “/turtlesim” and “/teleop turtle”. We can view them using “ros2 node list”.
+
+There is a concept of remapping that allows us to reassign default node properties to our own values. Previous we remapped cmd_vel topic in turtle_teleop_key.
+
+To see node information we run “ros2 node info /turtlesim”
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/ebc6e2f4-2b00-4cf0-a998-6caac4498619/Untitled.png)
+
+This provides all ROS graph connections interacting with the node.
+
+# Entry 18
+
+We saw in the previous entry the diagram in which there are nodes connected to each other. Some of these connections had topics. Topics are essentially a means for nodes to exchange messages, by either publishing data to a topic or subscribing to data from a topic. We can see the topics by running the command rqt_graph.
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/f7b674a6-522f-40df-ac80-748592ac175b/Untitled.png)
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/c7e29bf4-0f8c-470f-84d9-c83bc87b017e/Untitled.png)
+
+The topics are in rectangles. Topics carry messages and can be published to and subscribed from. For example, /teleop_turtle publishes to /turtle1/cmd_vel which /turtlesim subscribes to. Using the below commands we can see topics and their types too.
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/4253f419-4ef5-43b0-8d8d-e92b045177c2/Untitled.png)
+
+We can also subscribe to and monitor a topic from the command line:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/1aadd29a-94d5-4feb-8079-bee0a42d2ffe/Untitled.png)
+
+This format of data is a specific type that can be found through the following command:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/b506285b-cdad-40a2-84c1-80941bfe3bdd/Untitled.png)
+
+Once we know the type of data, we can see the format:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/6d20b59e-010d-4297-8015-ad50bcdeedbd/Untitled.png)
+
+# Entry 19
+
+Services are another means of transmitting data between ROS nodes, except they rely on a synchronous method of call and response. Only one node will serve data and will only provide the “response” (data) when “called” (requested) by other node(s).
+
+We can see the list of services using this command:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/c67ef740-4dd6-43f9-a1f0-4b39276cf697/Untitled.png)
+
+Similar to topics, we can find out the list and types of services. We can also show the interface. Replace topic in the commands from the previous entry with service. However, we cannot use echo. We must use call instead and provide arguments which we can discover from the interface.
+
+# Entry 19
+
+Parameters are a method of storing configuration values for ROS nodes. To list we simply use ros2 param list. We can use 
+
+`ros2 param get <node_name> <parameter_name>`
+
+to get the type and value of a parameter and use param set and append the value to the command to set the value. “param dump <node>” can get all the node’s parameters which can also be written to a file. “param load <node> <file>” can load them into a node from file.
+
+```jsx
+ros2 run turtlesim turtlesim_node --ros-args --params-file turtlesim.yaml
+```
+
+The above command will load parameters into the turtlesim_node from the turtlesim.yaml file on executing of the node.
+
+# Entry 20
+
+Actions are a communication method relying on a client-server model. They have a goal, feedback and result. They provide a steady stream of feedback to the client after it sends a goal to the server. The server finally returns a result. Actions can be cancelled.
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/77eceffe-fae5-41e0-8310-4b6ac22fd97b/Untitled.png)
+
+The key presses are actions in this case.
+
+Here are the results of key presses:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/eb613e90-205f-4274-a253-fe467a5489f7/Untitled.png)
+
+Again just like topics and services, we can check the interface and list with similar commands. However, instead of echo or call, we use send_goal:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/fdbeaeb0-ee11-40e5-b83c-1d1577b455c5/Untitled.png)
+
+We can also add a parameter to receive feedback:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/1cf25364-219e-4f82-b18a-0996857873c2/Untitled.png)
+
+# Entry 21
+
+Learned to use rqt_console to log errors in ROS. Run it via 
+
+```jsx
+ros2 run rqt_console rqt_console
+```
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/e8153c7c-7afd-4666-af6b-1d0d96c0923e/Untitled.png)
+
+Here we can see errors, warnings and other logs.
+
+# Entry 22
+
+If we want to run an entire robot, as our research aims to, multiple nodes must be launched at once which can be done via the “ros2 launch” command. You can run from launch files such as the example provided in the tutortial of [multisim.launch.py](http://multisim.launch.py/)
+
+```jsx
+# turtlesim/launch/multisim.launch.py
+
+from launch import LaunchDescription
+import launch_ros.actions
+
+def generate_launch_description():
+    return LaunchDescription([
+        launch_ros.actions.Node(
+            namespace= "turtlesim1", package='turtlesim', executable='turtlesim_node', output='screen'),
+        launch_ros.actions.Node(
+            namespace= "turtlesim2", package='turtlesim', executable='turtlesim_node', output='screen'),
+    ])
+```
+
+# Entry 23
+
+Learned how to record data published to topics in ROS and how to play it back to replicate conditions. This is useful during testing of the robot to ensure that conditions are repeated in order to ensure reliability. 
+
+We record topics for the turtlesim the following way:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/4d748d4c-c85a-464c-9cac-db4cf01a2fc6/Untitled.png)
+
+The data is stored in an sqlite3 database file:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/18db5003-7cac-4c64-9313-1f235da96033/Untitled.png)
+
+It can be replayed and relayed back the following way:
+
+![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/a1db3e8f-334d-4273-b92c-d8ebf3ddbf57/Untitled.png)
+
+
 
 
