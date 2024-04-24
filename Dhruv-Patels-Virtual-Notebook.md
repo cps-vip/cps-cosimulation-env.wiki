@@ -207,12 +207,13 @@ To Do List:
 ## March 21, 2024
 - Learned more about lists and how I can use them in basic operations (Little bit into cs 1332 using python)
 - general examples:
-`my_list = [1, 2, 3, 4, 5]`
-`print(my_list[0])  # Output: 1`
-`print(my_list[-1])  # Output: 5my_list.append(6) # Appends 6 to the end of the list`
-`my_list.insert(2, 7)    # Inserts 7 at index 2`
-`my_list.remove(3)       # Removes the first occurrence of 3`
-`popped_element = my_list.pop()  # Removes and returns the last element`
+- `my_list = [1, 2, 3, 4, 5]`
+- `print(my_list[0])  # Output: 1`
+- `print(my_list[-1])  # Output: 5
+- `my_list.append(6) # Appends 6 to the end of the list`
+- `my_list.insert(2, 7)    # Inserts 7 at index 2`
+- `my_list.remove(3)       # Removes the first occurrence of 3`
+- `popped_element = my_list.pop()  # Removes and returns the last element`
 
 To Do List:
 - see if I can figure out how to debug my ./run_example.sh troubles.
