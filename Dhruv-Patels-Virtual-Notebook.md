@@ -205,6 +205,11 @@ To Do List:
 
 # Week 11
 ## March 21, 2024
+- Spring Break!!!
+To do list:
+- Get back and rolling into learning python and go over the DSA topic of lists.
+
+## March 28, 2024
 - Learned more about lists and how I can use them in basic operations (Little bit into cs 1332 using python)
 - general examples:
 - `my_list = [1, 2, 3, 4, 5]`
