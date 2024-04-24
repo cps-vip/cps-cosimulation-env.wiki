@@ -207,12 +207,12 @@ To Do List:
 ## March 21, 2024
 - Learned more about lists and how I can use them in basic operations (Little bit into cs 1332 using python)
 - general examples:
-`my_list = [1, 2, 3, 4, 5]
-print(my_list[0])  # Output: 1
-print(my_list[-1])  # Output: 5my_list.append(6) # Appends 6 to the end of the list
-my_list.insert(2, 7)    # Inserts 7 at index 2
-my_list.remove(3)       # Removes the first occurrence of 3
-popped_element = my_list.pop()  # Removes and returns the last element`
+`my_list = [1, 2, 3, 4, 5]`
+`print(my_list[0])  # Output: 1`
+`print(my_list[-1])  # Output: 5my_list.append(6) # Appends 6 to the end of the list`
+`my_list.insert(2, 7)    # Inserts 7 at index 2`
+`my_list.remove(3)       # Removes the first occurrence of 3`
+`popped_element = my_list.pop()  # Removes and returns the last element`
 
 To Do List:
 - see if I can figure out how to debug my ./run_example.sh troubles.
@@ -239,27 +239,27 @@ To Do List:
 ## April 11, 2024
 - Looked at stacks today: follows LIFO (last in first out), practically the last element thats added to the stack is the first one to be removed.
 - Coded examples:
-- `stack = []
-stack.append(item)
-item = stack.pop()
-top_item = stack[-1]
+- `stack = []`
+- `stack.append(item)`
+- `item = stack.pop()`
+- `top_item = stack[-1]`
 
 
-# Pushing elements onto the stack
-stack.append(1)
-stack.append(2)
-stack.append(3)
+`# Pushing elements onto the stack`
+`stack.append(1)`
+`stack.append(2)`
+`stack.append(3)`
 
-# Popping elements from the stack
-item = stack.pop()  # Removes and returns 3
-print("Popped item:", item)
+`# Popping elements from the stack`
+`item = stack.pop()  # Removes and returns 3`
+`print("Popped item:", item)`
 
-# Viewing the top element of the stack
-top_item = stack[-1]  # Returns 2
-print("Top item:", top_item)
+`# Viewing the top element of the stack`
+`top_item = stack[-1]  # Returns 2`
+`print("Top item:", top_item)`
 
-# Checking if the stack is empty
-if len(stack) == 0:
+`# Checking if the stack is empty`
+`if len(stack) == 0:
     print("Stack is empty")
 else:
     print("Stack is not empty")`
