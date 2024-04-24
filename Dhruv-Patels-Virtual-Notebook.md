@@ -233,9 +233,40 @@ Errors:
 <img width="223" alt="Screenshot 2024-04-07 at 10 02 46 PM" src="https://github.com/cps-vip/cps-cosimulation-env/assets/134464077/05e91167-eaee-4d79-98ba-c55f57f9bffb">
 
 To Do List:
+- See if I can figure out stacks within python, traverse the various data structures but within python
+- look through coded examples using stacks.
 
 ## April 11, 2024
+- Looked at stacks today: follows LIFO (last in first out), practically the last element thats added to the stack is the first one to be removed.
+- Coded examples:
+- `stack = []
+stack.append(item)
+item = stack.pop()
+top_item = stack[-1]
+
+
+# Pushing elements onto the stack
+stack.append(1)
+stack.append(2)
+stack.append(3)
+
+# Popping elements from the stack
+item = stack.pop()  # Removes and returns 3
+print("Popped item:", item)
+
+# Viewing the top element of the stack
+top_item = stack[-1]  # Returns 2
+print("Top item:", top_item)
+
+# Checking if the stack is empty
+if len(stack) == 0:
+    print("Stack is empty")
+else:
+    print("Stack is not empty")`
+
 To Do List:
+- Work on presentation due next class period.
+- Specifically, you need to implement the monitoring slides and the key takeaways slide along with the future plans for monitoring in general.
 
 ## April 18, 2024
 - Today we gave a live presentation for our topics. I specifically had the task to deal with the monitoring slides and the key takeaways alongside future plans.
