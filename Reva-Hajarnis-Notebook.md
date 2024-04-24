@@ -161,3 +161,13 @@ We got the simple_example.sh to run by using the following commands to get the c
 * `make gridlab-all-install`
 * `cd simple_gridlabd_example/`
 * `./run_example.sh`
+
+# Week 13
+## 4/11/24
+This week I just continued reading through the Python files. I focused on and Relay_simulator.py and Transmission_simulator.py since the example now ran on my computer.
+
+## 4/13/24 - Personal Work
+I began looking through the powerflow.ml files, including server.py and gnn.py to get a better understanding of the simulation.
+
+# Week 14
+This week we only worked on the final presentation. I completed my part which was the Monitoring sub team slides and the conclusion slides. We presented this in class on 4/18/24.
