@@ -1,3 +1,9 @@
+# Week 14
+**4/18/24 -- Class Meeting**
+
+# Week 13
+**4/11/24 -- Class Meeting**
+
 # Week 12
 **4/4/24 -- Class Meeting**
 
@@ -23,6 +29,7 @@
 * ./run_example.sh
 
 # Week 10
+**3/14/24 -- Class Meeting**
 
 # Week 9
 **3/7/24 -- Class Meeting**
