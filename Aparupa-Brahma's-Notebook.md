@@ -1,12 +1,18 @@
 # Week 14
 **4/18/24 -- Class Meeting**
 
-* We presented our presentation.
+* During this meeting, both subteams presented their presentations.
+
+**4/17/24 -- Personal Work**
+* I continued to work on my part of the presentation. I completed the introduction, so I added my progress to the "Key Takeaways & Future Plans - Monitoring" slide. Since I worked on fixing the GridLAB-D bug this semester, I added a picture of the commands we used to fix the issue. These commands include the instructions to pull from the correct GridLAB-D branch so that the cmake error is no longer thrown.
+
+**4/16/24 -- Personal Work**
+* I worked on my part of the presentation, which was the introduction. For this part, I modified the slide to reflect the need to fulfill the requirements outlined by the CIA Triad. I also made sure to not have too much text on the slide.
 
 **4/15/24 -- Supplementary Team Meeting**
 
 *What We Did*
-* We planned our presentation.
+* During this meeting, we planned our presentation. We decided that everyone should work on the same parts of the presentation that they had worked on for the midterm presentation. Additionally, everyone should add their progress to their respective "Key Takeaways and Future Plans" slides.
 
 # Week 13
 **4/11/24 -- Class Meeting**
