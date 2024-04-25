@@ -25,6 +25,7 @@
 
 *What We Did*
 * We got the ./run_example.sh to run.
+* The commands we used to fix the bug are below.
 
 *Notes*
 * The commands used to clone the correct branch of gridlabd is below.
