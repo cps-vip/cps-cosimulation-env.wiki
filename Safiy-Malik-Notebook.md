@@ -403,13 +403,13 @@ colcon_cd can help us change directory to the workspace of a package.
 
 Learned how to create a workspace in ROS. Found out overlays exist where you can override existing packages in a secondary workspace.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/56caa410-840b-4c63-960f-4f5381b31e16/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/15f6cdb5-cf68-44c7-8960-e5fd70cec57e)
 
 Changed the code for turtlesim in the overlay.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/dcd58c73-2609-44c3-af15-2fc7ebf591da/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/2506f9f7-332a-4662-8a4a-40ab3af9c346)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/cba2e0f0-0b04-4b5a-86a7-9a37b6c08f90/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/f540309f-f7c9-443f-bf71-5600e5bca035)
 
 # Entry 29
 
@@ -417,19 +417,19 @@ Created ROS packages which allow sharing and distribution of code. I went forwar
 
 The following commands will create a package called cips_vip (mispelled cps_vip)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/4a6508f4-076e-4abe-a1f3-8e436bbe6129/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/a08c2d35-46d9-413e-909c-a46324261fc2)
 
 Once built, we can run the package.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/216deb54-b0e8-4617-9382-6c71d9e57faf/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/a1d9e1df-98be-4349-80a2-9bc8ff52fb20)
 
 We can also modify package.xml.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/e58d491a-d132-41a9-8e37-8115fb556646/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/0bdf4b8d-a5a0-416c-ae71-c183e154817f)
 
 We included a description here and modified license.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/ad28a0e4-ec61-43d8-a3d2-d29236169b2a/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/3f1c3428-d3ad-4874-9131-7d5435b8bdb7)
 
 # Entry 30
 
@@ -437,33 +437,33 @@ We included a description here and modified license.
 
 Learned how to write C++ code for a publisher and subscriber node in ROS. Looking at this model, it seems like these files will most likely be a target for our HELICS integration efforts.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/39edd81e-2062-4df9-aa4b-71fa0d28c9f7/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/af67de5a-7c73-4f19-bee7-85463d1b7172)
 
 The publisher code has two headers outside the STL. “rclcpp/rclcpp.hpp” is a standard ROS header than includes common ROS functionality. “std_msgs/msg/string.hpp” is a header that will define the messages our publisher will publish. These headers will have to be added to package.xml as dependencies.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/74771c2f-2fd5-4626-838f-7a2d766c67e5/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/54785f63-8209-4954-ae0c-98457e2382f6)
 
 The publisher has a class that inherits from Node. Seems like ROS relies on OOP with inheritance and constructors. There is a timer field that executes every 500ms and calls a timer callback that publishes the message. Basically that means the timer callback will be the main function to publish messages.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/89ec3eb4-b50d-4592-9576-2d73a7bb2cba/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/78c54680-cd92-44c8-90f2-9a1e04f84ece)
 
 Lastly, in the main function the node is initialized with arguments and then the class is initialized through rclcpp::spin.
 
 Now we edit the cmake file to add the dependencies.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/24f399f8-5e87-4896-8e49-eae900a5b9fa/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/28018a02-284a-4905-a343-251d1e4ea7ea)
 
 We name the executable talker so that we can run it as “ros2 run talker”
 
 We now create the subscriber file.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/2d11d03b-d27f-478f-b0d4-6338b115453a/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/72cbcf84-1fe9-4eeb-a48f-25a48c624175)
 
 The code sets a subscription to the topic called “topic in the constructor. The callback function will receive subscribed data and process it. In this case it simply outputs it to the console. Again we add this to the CMake file as an executable, naming it listener.
 
 We then build and run both nodes. Now the publisher and subscriber can talk.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/51503fca-3b61-4ffb-a073-e77064ab150f/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/74ec3197-b81c-453e-889c-b348ed516961)
 
 # Entry 31
 
