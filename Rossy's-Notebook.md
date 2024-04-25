@@ -36,6 +36,10 @@ Currently, I am watching this video in an attempt to understand more gridlab-d s
 https://www.youtube.com/watch?v=YFg8ISDhlAg&t=36s
 
 
+2/21/2024
+
+I worked on the draft for our final paper due this semester, mainly the case study and the conclusion to the paper. It was my first experience writing a research paper. 
+
 3/6/2024
 
 I attempted to run run_simulation.py in the device modeling subfolder. For some reason, it doesn't seem to work, and I suspect the issue is how I'm getting nix to work with it. I decided to spend some time looking into nix and seeing what it actually was and how to use it. 
