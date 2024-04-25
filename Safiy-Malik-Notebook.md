@@ -153,6 +153,22 @@ We are yet to implement it.
 
 # Entry 15
 
+On the first meeting we created a roadmap for progress this semester, especially the ROS/HELICS integration. We found a ROS tutorial system that had a built in sandbox environment and IDE we could use. It was a 22 hour course which we decided to span over 4 weeks based on the credit hours everyone took for the course. Here is the link: <https://app.theconstruct.ai/courses/61/>. 
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/f0ba07c9-b838-4c29-9bec-f0877dbbdbed)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/ec099658-6e5c-4799-94ac-e521e2549ff6)
+
+# Entry 16
+
+We soon discovered that this tutorial had a paywall that came in between and therefore was not feasible for all members to participate in without self funding. Therefore we decided to pivot to the official ROS2 documentation. We chose the Humble distro tutorial. Again we would span it over several weeks. Link: <https://docs.ros.org/en/humble/Tutorials.html>
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/2c6b834c-891e-476d-ba0b-a932cb3f2ffa)
+
+Here is our initial target content to cover. It is enough to gain coding knowledge to figure out a rudimentary ROS/HELICS integration.
+
+# Entry 15
+
 Understood the necessary environment variables for ROS in my WSL terminal. ROS_VERSION is set to 2, ROS_PYTHON_VERSION is set to 3 and ROS_DISTRO is set to humble. I also learned ROS communication is not limited to [[localhost](http://localhost/)](http://localhost) and can occur over local network. The environment variable ROS_LOCALHOST_ONLY controls this.
 
 # Entry 16
@@ -440,5 +456,42 @@ The code sets a subscription to the topic called “topic in the constructor. Th
 We then build and run both nodes. Now the publisher and subscriber can talk.
 
 ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/51503fca-3b61-4ffb-a073-e77064ab150f/Untitled.png)
+
+# Entry 28
+
+Sabina created a rudimentary HELICS/ROS integration (<https://github.com/fizzyforever101/ros2-helics>) and I attempted to replicate it. I began by building HELICS from source
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/ad59d60d-17fb-4d6b-8d01-7f635295d509)
+
+Built the publisher and subscriber with my own version
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/423bf81a-42a9-40bd-8287-983799ec9f9b)
+
+Ran both nodes:
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/c049047f-032c-4d60-a501-49af2aa5dbd4)
+
+HELICS has been successfully integrated.
+
+# Entry 29
+
+Architected a way to get ROS running with the Gridlab-D example. One node should be connected to the HELICS broker and act as a subscriber to the GLD federates within HELICS cosimulation. But within ROS it will be a publisher that will have a subscriber receiving data. This way it can easily be integrated into the GLD example without having to alter significant existing code.
+
+![IMG_0557](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/3e53afc3-2889-483a-9a51-a767b94f3beb)
+
+
+# Entry 30
+
+Came up with a tangible use case for diagnostics. This involves having a two node "robot" in the cosimulation where the magnetometer/sensor is connected to the HELICS broker and receives data from the GLD current and voltage federates. The slide below explains it further in detail. 
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/a8a7e600-af3a-4b0c-85ed-f7a2fd6dcf3f)
+
+The graphic is how it is designed in the cosimulation context.
+
+![IMG_0556](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/8b29625f-d8c3-471b-b653-58fe16e08b48)
+
+
+
+
+
 
 
