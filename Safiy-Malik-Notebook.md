@@ -151,7 +151,7 @@ It will look like this (image from site):
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/e127d731-8764-4dab-960c-a0d8de3c10fb)
 We are yet to implement it.
 
-# Entry 15
+# Entry 15 - 1/11/2024
 
 On the first meeting we created a roadmap for progress this semester, especially the ROS/HELICS integration. We found a ROS tutorial system that had a built in sandbox environment and IDE we could use. It was a 22 hour course which we decided to span over 4 weeks based on the credit hours everyone took for the course. Here is the link: <https://app.theconstruct.ai/courses/61/>. 
 
@@ -159,7 +159,7 @@ On the first meeting we created a roadmap for progress this semester, especially
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/ec099658-6e5c-4799-94ac-e521e2549ff6)
 
-# Entry 16
+# Entry 16 - 1/16/2024
 
 We soon discovered that this tutorial had a paywall that came in between and therefore was not feasible for all members to participate in without self funding. Therefore we decided to pivot to the official ROS2 documentation. We chose the Humble distro tutorial. Again we would span it over several weeks. Link: <https://docs.ros.org/en/humble/Tutorials.html>
 
@@ -167,11 +167,11 @@ We soon discovered that this tutorial had a paywall that came in between and the
 
 Here is our initial target content to cover. It is enough to gain coding knowledge to figure out a rudimentary ROS/HELICS integration.
 
-# Entry 17
+# Entry 17 - 1/20/2024
 
 Understood the necessary environment variables for ROS in my WSL terminal. ROS_VERSION is set to 2, ROS_PYTHON_VERSION is set to 3 and ROS_DISTRO is set to humble. I also learned ROS communication is not limited to localhost and can occur over local network. The environment variable ROS_LOCALHOST_ONLY controls this.
 
-# Entry 18
+# Entry 18 - 1/25/2024
 
 Learned how to install turtlesim, a lightweight simulator to learn ROS2. Here is how I installed it:
 
@@ -209,7 +209,7 @@ However, if we want to use the teleop keyboard for this turtle, we must remap th
 ros2 run turtlesim turtle_teleop_key --ros-args --remap turtle1/cmd_vel:=turtle2/cmd_vel
 ```
 
-# Entry 19
+# Entry 19 - 1/30/2024
 
 ROS2 has a key concept called a ROS graph, which is a network of ROS2 elements simultaneous processing data. Here is what it looks like in the tutorial:
 
@@ -227,7 +227,7 @@ To see node information we run “ros2 node info /turtlesim”
 
 This provides all ROS graph connections interacting with the node.
 
-# Entry 20
+# Entry 20 - 2/1/2024
 
 We saw in the previous entry the diagram in which there are nodes connected to each other. Some of these connections had topics. Topics are essentially a means for nodes to exchange messages, by either publishing data to a topic or subscribing to data from a topic. We can see the topics by running the command rqt_graph.
 
@@ -253,7 +253,7 @@ Once we know the type of data, we can see the format:
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/b78c024a-755a-4bed-bb8b-7d2742d03624)
 
-# Entry 21
+# Entry 21 - 2/6/2024
 
 Services are another means of transmitting data between ROS nodes, except they rely on a synchronous method of call and response. Only one node will serve data and will only provide the “response” (data) when “called” (requested) by other node(s).
 
@@ -263,7 +263,7 @@ We can see the list of services using this command:
 
 Similar to topics, we can find out the list and types of services. We can also show the interface. Replace topic in the commands from the previous entry with service. However, we cannot use echo. We must use call instead and provide arguments which we can discover from the interface.
 
-# Entry 22
+# Entry 22 - 2/11/2024
 
 Parameters are a method of storing configuration values for ROS nodes. To list we simply use ros2 param list. We can use 
 
@@ -277,7 +277,7 @@ ros2 run turtlesim turtlesim_node --ros-args --params-file turtlesim.yaml
 
 The above command will load parameters into the turtlesim_node from the turtlesim.yaml file on executing of the node.
 
-# Entry 23
+# Entry 23 - 2/16/2024
 
 Actions are a communication method relying on a client-server model. They have a goal, feedback and result. They provide a steady stream of feedback to the client after it sends a goal to the server. The server finally returns a result. Actions can be cancelled.
 
@@ -297,7 +297,7 @@ We can also add a parameter to receive feedback:
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/500e0cba-a9e0-4607-9c5c-7360159a428b)
 
 
-# Entry 24
+# Entry 24 - 2/21/2024
 
 Learned to use rqt_console to log errors in ROS. Run it via 
 
@@ -310,7 +310,7 @@ ros2 run rqt_console rqt_console
 
 Here we can see errors, warnings and other logs.
 
-# Entry 25
+# Entry 25 - 2/28/2024
 
 If we want to run an entire robot, as our research aims to, multiple nodes must be launched at once which can be done via the “ros2 launch” command. You can run from launch files such as the example provided in the tutortial of [multisim.launch.py](http://multisim.launch.py/)
 
@@ -329,7 +329,7 @@ def generate_launch_description():
     ])
 ```
 
-# Entry 26
+# Entry 26 - 3/5/2024
 
 Learned how to record data published to topics in ROS and how to play it back to replicate conditions. This is useful during testing of the robot to ensure that conditions are repeated in order to ensure reliability. 
 
@@ -345,7 +345,7 @@ It can be replayed and relayed back the following way:
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/2ea443fb-0f5a-4795-b3bf-cd440b097390)
 
-# Entry 27
+# Entry 27 - 3/10/2024
 
 Learned how to use colcon, the ROS build tools.
 
@@ -399,7 +399,7 @@ echo "export _colcon_cd_root=/opt/ros/humble/" >> ~/.bashrc
 
 colcon_cd can help us change directory to the workspace of a package.
 
-# Entry 28
+# Entry 28 - 3/14/2024
 
 Learned how to create a workspace in ROS. Found out overlays exist where you can override existing packages in a secondary workspace.
 
@@ -411,7 +411,7 @@ Changed the code for turtlesim in the overlay.
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/f540309f-f7c9-443f-bf71-5600e5bca035)
 
-# Entry 29
+# Entry 29 3/21/2024
 
 Created ROS packages which allow sharing and distribution of code. I went forward with CMake as we will use C++ for our project. We already created a workspace.
 
@@ -431,7 +431,7 @@ We included a description here and modified license.
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/3f1c3428-d3ad-4874-9131-7d5435b8bdb7)
 
-# Entry 30
+# Entry 30 - 3/23/2024
 
 ## Simple publisher and subscriber
 
@@ -465,7 +465,7 @@ We then build and run both nodes. Now the publisher and subscriber can talk.
 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/74ec3197-b81c-453e-889c-b348ed516961)
 
-# Entry 31
+# Entry 31 - 3/30/2024
 
 Sabina created a rudimentary HELICS/ROS integration (<https://github.com/fizzyforever101/ros2-helics>) and I attempted to replicate it. I began by building HELICS from source
 
@@ -481,14 +481,14 @@ Ran both nodes:
 
 HELICS has been successfully integrated.
 
-# Entry 32
+# Entry 32 - 4/10/2024
 
 Architected a way to get ROS running with the Gridlab-D example. One node should be connected to the HELICS broker and act as a subscriber to the GLD federates within HELICS cosimulation. But within ROS it will be a publisher that will have a subscriber receiving data. This way it can easily be integrated into the GLD example without having to alter significant existing code.
 
 ![IMG_0557](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/3e53afc3-2889-483a-9a51-a767b94f3beb)
 
 
-# Entry 33
+# Entry 33 - 4/18/2024
 
 Came up with a tangible use case for diagnostics. This involves having a two node "robot" in the cosimulation where the magnetometer/sensor is connected to the HELICS broker and receives data from the GLD current and voltage federates. The slide below explains it further in detail. 
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/a8a7e600-af3a-4b0c-85ed-f7a2fd6dcf3f)
