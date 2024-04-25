@@ -276,3 +276,6 @@ object switch {
 - After that I tried to change the value phase_A_state that is a variable from the parent class but it was unsuccessful, I will need to figure out what went wrong, I am guessing something else is affecting this value
 - Though I was able to read this value
 - What I realised it that if I change the status to OPEN, then phase_A_state will change to OPEN too so I guess those two are connected
+
+**04/15 - 04/24**
+- At that time the main focus was on creating the final presentation and paper.
