@@ -81,9 +81,9 @@ Playing around with my virtualbox ubuntu environment more, I am doubting that it
 ]
 
 
+4/24/2024
 
-
-
+I worked on 3 parts of the final paper today: the case study, research sections, and the transition from a time-step simulation to an event-based simulation. By working on the paper, I was able to get a better understanding of the past work done on the project along with work accomplished by my team members this semester. 
 
 
 
