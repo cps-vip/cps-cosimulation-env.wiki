@@ -18,7 +18,10 @@
 **4/11/24 -- Class Meeting**
 
 *What We Did*
-* I started looking into the Transmission_simulator.py
+* I started looking into the Transmission_simulator.py file.
+* The file has two primary functions: create_broker(), destroy_federate(fed).
+* create_broker() creates an initial string, creates a broker object, and initializes a boolean value "isconnected." The functionr returns the broker.
+* destroy_federate(fed) disconnects the fed object that is passed into the function.
 
 # Week 12
 **4/4/24 -- Class Meeting**
