@@ -169,35 +169,37 @@ Here is our initial target content to cover. It is enough to gain coding knowled
 
 # Entry 15
 
-Understood the necessary environment variables for ROS in my WSL terminal. ROS_VERSION is set to 2, ROS_PYTHON_VERSION is set to 3 and ROS_DISTRO is set to humble. I also learned ROS communication is not limited to [[localhost](http://localhost/)](http://localhost) and can occur over local network. The environment variable ROS_LOCALHOST_ONLY controls this.
+Understood the necessary environment variables for ROS in my WSL terminal. ROS_VERSION is set to 2, ROS_PYTHON_VERSION is set to 3 and ROS_DISTRO is set to humble. I also learned ROS communication is not limited to localhost and can occur over local network. The environment variable ROS_LOCALHOST_ONLY controls this.
 
 # Entry 16
 
 Learned how to install turtlesim, a lightweight simulator to learn ROS2. Here is how I installed it:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/b8c50a8b-86af-44fa-ab98-58850f8193b3/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/57883b5c-ddd5-4484-8054-6f16fbe33175)
 
-[]()
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/1b9de54c-253c-4838-8c89-8a9c13af3681)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/daf927e9-72f8-4e8c-b8f6-8327dc3b3a78/Untitled.png)
 
 We control it using a teleop keyboard:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/26b7ae32-eafb-41f8-8670-1d68db2026b6/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/c0916b0f-d83d-4ee8-ae82-49494a00baa8)
+
 
 We can also see nodes and their associated services, topics and actions.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/548b65dd-02d3-42e8-8201-23252e7f6364/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/d165fb20-c35c-405d-b4ce-824d22b0c7ab)
+
 
 But what are nodes, topics, and services?
 
 At this stage the tutorial does not expand upon them but we used rqt to call some services and interact with turtlesim_node.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/d40ba7a9-af03-4f26-a965-218c237370e9/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/338011a9-efb1-401e-a44a-64820c95a409)
 
 rqt is a GUI application where we navigate to Plugins > Services > Service Caller. From this, services seem like commands. We run /spawn which spawns a new turtle.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/2853c70f-98b0-4b91-aabf-ddf1b2febe03/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/bba32ee1-f6fc-45a6-be77-31d54a562ddb)
+
 
 We can see parameters, the name must be different from the original turtle. We click call to run it.
 
