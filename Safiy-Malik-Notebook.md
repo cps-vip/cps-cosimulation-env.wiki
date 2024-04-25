@@ -213,7 +213,8 @@ ros2 run turtlesim turtle_teleop_key --ros-args --remap turtle1/cmd_vel:=turtle2
 
 ROS2 has a key concept called a ROS graph, which is a network of ROS2 elements simultaneous processing data. Here is what it looks like in the tutorial:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/bec6f2e4-7cd1-450a-9c0f-f59cbfc79693/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/ac00469d-6059-4d94-927b-780888ef1cda)
+
 
 Nodes are responsible for a singular purpose and can send/receive data from other nodes via topics, services, actions, or parameters. When we run turtlesim_node and turtle_teleop_key, we get two nodes: “/turtlesim” and “/teleop turtle”. We can view them using “ros2 node list”.
 
@@ -221,7 +222,8 @@ There is a concept of remapping that allows us to reassign default node properti
 
 To see node information we run “ros2 node info /turtlesim”
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/ebc6e2f4-2b00-4cf0-a998-6caac4498619/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/89c9602d-25f7-425d-bbfe-92352a6416c5)
+
 
 This provides all ROS graph connections interacting with the node.
 
@@ -229,25 +231,27 @@ This provides all ROS graph connections interacting with the node.
 
 We saw in the previous entry the diagram in which there are nodes connected to each other. Some of these connections had topics. Topics are essentially a means for nodes to exchange messages, by either publishing data to a topic or subscribing to data from a topic. We can see the topics by running the command rqt_graph.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/f7b674a6-522f-40df-ac80-748592ac175b/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/462183e0-69a7-4f6f-92db-48e9ba3bf9ac)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/c7e29bf4-0f8c-470f-84d9-c83bc87b017e/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/58a7dc79-c003-4139-b5b3-7641c0556935)
+
 
 The topics are in rectangles. Topics carry messages and can be published to and subscribed from. For example, /teleop_turtle publishes to /turtle1/cmd_vel which /turtlesim subscribes to. Using the below commands we can see topics and their types too.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/4253f419-4ef5-43b0-8d8d-e92b045177c2/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/58a66487-9bf7-499a-996d-862bfbd47c74)
 
 We can also subscribe to and monitor a topic from the command line:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/1aadd29a-94d5-4feb-8079-bee0a42d2ffe/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/c45282e6-f6ba-45b4-93a2-4fc1abe42a3a)
+
 
 This format of data is a specific type that can be found through the following command:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/b506285b-cdad-40a2-84c1-80941bfe3bdd/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/54d01c3c-f1c1-40bc-892d-b96d6221a231)
 
 Once we know the type of data, we can see the format:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/6d20b59e-010d-4297-8015-ad50bcdeedbd/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/b78c024a-755a-4bed-bb8b-7d2742d03624)
 
 # Entry 21
 
@@ -255,7 +259,7 @@ Services are another means of transmitting data between ROS nodes, except they r
 
 We can see the list of services using this command:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/c67ef740-4dd6-43f9-a1f0-4b39276cf697/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/13e07e32-9162-4d0c-b2b2-fcf9e221f46f)
 
 Similar to topics, we can find out the list and types of services. We can also show the interface. Replace topic in the commands from the previous entry with service. However, we cannot use echo. We must use call instead and provide arguments which we can discover from the interface.
 
@@ -277,21 +281,21 @@ The above command will load parameters into the turtlesim_node from the turtlesi
 
 Actions are a communication method relying on a client-server model. They have a goal, feedback and result. They provide a steady stream of feedback to the client after it sends a goal to the server. The server finally returns a result. Actions can be cancelled.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/77eceffe-fae5-41e0-8310-4b6ac22fd97b/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/ba2d4bac-2fbe-4321-9632-cf611c1e5678)
 
 The key presses are actions in this case.
 
 Here are the results of key presses:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/eb613e90-205f-4274-a253-fe467a5489f7/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/f5321abf-3fd7-4d33-b69b-be455655e492)
 
 Again just like topics and services, we can check the interface and list with similar commands. However, instead of echo or call, we use send_goal:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/fdbeaeb0-ee11-40e5-b83c-1d1577b455c5/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/78d5d04b-79c1-4e37-9156-4e6288b9bb92)
 
 We can also add a parameter to receive feedback:
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/500e0cba-a9e0-4607-9c5c-7360159a428b)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/1cf25364-219e-4f82-b18a-0996857873c2/Untitled.png)
 
 # Entry 24
 
@@ -301,7 +305,8 @@ Learned to use rqt_console to log errors in ROS. Run it via
 ros2 run rqt_console rqt_console
 ```
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/e8153c7c-7afd-4666-af6b-1d0d96c0923e/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/c0dc0824-5900-4dfd-afe4-a99a8e146e63)
+
 
 Here we can see errors, warnings and other logs.
 
@@ -330,15 +335,15 @@ Learned how to record data published to topics in ROS and how to play it back to
 
 We record topics for the turtlesim the following way:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/4d748d4c-c85a-464c-9cac-db4cf01a2fc6/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/32552d61-aa22-4585-ab5c-4b5ae6ae17c4)
 
 The data is stored in an sqlite3 database file:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/18db5003-7cac-4c64-9313-1f235da96033/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/cbaaf0bc-8121-4d7a-aa5b-217a17e81192)
 
 It can be replayed and relayed back the following way:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/a1db3e8f-334d-4273-b92c-d8ebf3ddbf57/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/2ea443fb-0f5a-4795-b3bf-cd440b097390)
 
 # Entry 27
 
@@ -346,13 +351,14 @@ Learned how to use colcon, the ROS build tools.
 
 Installed an example package from git and ran build on it.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/d169ca26-f531-4282-a8dd-4a6fb88ceb0e/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/c2e81e9b-5627-439a-978c-fadc5a559341)
 
 But I experienced several errors as shown below.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/84beb45d-9504-479b-818a-3d68ecc98ab6/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/ec73b72f-7115-432a-ad59-f155377065bb)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/b981df7d-694a-4175-b3fe-408732976308/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/0f87f1cd-dec9-47f8-a83b-7ba30abae6dc)
+
 
 To remedy them I found the following solution that involved decreasing the number of threads. Link here: https://answers.ros.org/question/368106/c-fatal-moveit-2-error-killed-signal-terminated-program-cc1plus-compilation/
 
@@ -362,7 +368,7 @@ colcon build --parallel-workers 4 --cmake-args -DCMAKE_CXX_FLAGS="--param ggc-mi
 
 It still did not work entirely:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/21d394cc-7d06-4c3e-84aa-2da2efc0a1e4/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/d163161f-134e-4548-ac0a-b92557fb534b)
 
 Then I ran:
 
@@ -372,17 +378,17 @@ colcon build --parallel-workers 1 --cmake-args -DCMAKE_CXX_FLAGS="--param ggc-mi
 
 It was successful
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/e8913995-a12f-495b-8211-9ebf71514424/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/9fff32d2-4373-4c45-982b-634c466e282a)
 
 We can now test:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/ca39e971-505f-4ad7-8ea5-7111f7df8580/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/b8c084bc-5981-4c2c-9fe5-67a09be7a32e)
 
 Seems like the example was deprecated.
 
 Now to actually run nodes:
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ee4fe792-4944-4f52-8211-b72f9ac65270/1ea035bf-2e2b-4e4a-94a5-346f7b8afd50/Untitled.png)
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/0f6c0269-72b7-418a-97b5-708d803a5d89)
 
 We can use “ros2 pkg create” to create our own package from a template. We can set up colcon_cd using 
 
