@@ -161,6 +161,156 @@ After this first stage of the VIP, where we trained the new members, I am lookin
 
 ### 3/24-3/30
 After midterm exam season, I continued working on the powerflow-ml code. There was some issues with the gnn library looking at the metadata, so I will aim to look at that over the next few weeks. I also started looking into alternative models to GCN such as GAT (graph attention networks) and GIN (Graph Isomorphism Network).
+```python
+import torch
+import torch.nn.functional as F
+from torch_geometric.nn import GATConv
+
+class PowerFlowGAT(torch.nn.Module):
+    def __init__(self):
+        super(PowerFlowGAT, self).__init__()
+        self.conv1 = GATConv(1, 16, heads=4, dropout=0.5)
+
+    def forward(self, x, edge_index):
+        x = self.conv1(x, edge_index)
+        x = F.elu(x)
+        return x
+
+
+if (__name__ == "__main__"):
+    # Define a simple electrical grid as a graph
+    edge_index = torch.tensor([[0, 1, 1, 2, 2, 3, 3, 0], [1, 0, 2, 1, 3, 2, 0, 3]], dtype=torch.long)
+    num_nodes = 4
+
+    # Define initial node features (voltage magnitudes)
+    initial_voltage = torch.tensor([1.0, 1.0, 1.0, 1.0], dtype=torch.float).view(-1, 1)
+    x = initial_voltage.clone()
+
+    # Instantiate the GAT model
+    gat_model = PowerFlowGAT()
+
+    # Set the number of iterations for solving power flow equations
+    num_iterations = 10
+
+    # Simulate power flow iterations
+    for _ in range(num_iterations):
+        # Forward pass through the GAT model
+        x = gat_model(x, edge_index)
+        
+        # Clamp voltage magnitudes to ensure they remain positive
+        x = torch.relu(x)
+
+    # Display the final voltage magnitudes
+    print("Final Voltage Magnitudes (GAT):")
+    print(x)
+```
+
+```python
+import torch
+import torch.nn.functional as F
+from torch_geometric.nn import GINConv
+
+class PowerFlowGIN(torch.nn.Module):
+    def __init__(self):
+        super(PowerFlowGIN, self).__init__()
+        self.conv1 = GINConv(torch.nn.Sequential(torch.nn.Linear(1, 16), torch.nn.ReLU(), torch.nn.Linear(16, 16)))
+        self.conv2 = GINConv(torch.nn.Sequential(torch.nn.Linear(16, 16), torch.nn.ReLU(), torch.nn.Linear(16, 1)))
+
+    def forward(self, x, edge_index):
+        x = self.conv1(x, edge_index)
+        x = F.relu(x)
+        x = self.conv2(x, edge_index)
+        return x
+
+
+if (__name__ == "__main__"):
+
+    # Define a simple electrical grid as a graph
+    edge_index = torch.tensor([[0, 1, 1, 2, 2, 3, 3, 0], [1, 0, 2, 1, 3, 2, 0, 3]], dtype=torch.long)
+    num_nodes = 4
+
+    # Define initial node features (voltage magnitudes)
+    initial_voltage = torch.tensor([1.0, 1.0, 1.0, 1.0], dtype=torch.float).view(-1, 1)
+    x = initial_voltage.clone()
+
+    # Instantiate the GIN model
+    gin_model = PowerFlowGIN()
+
+    # Set the number of iterations for solving power flow equations
+    num_iterations = 10
+
+    # Simulate power flow iterations
+    for _ in range(num_iterations):
+        # Forward pass through the GIN model
+        x = gin_model(x, edge_index)
+        
+        # Clamp voltage magnitudes to ensure they remain positive
+        x = torch.relu(x)
+
+    # Display the final voltage magnitudes
+    print("Final Voltage Magnitudes (GIN):")
+    print(x)
+```
 
 ### 3/31-4/6
 I found that the issue was the way I was passing in tensors into tensorflow, so I changed over the way the tensors are shaped. The only problem is finding more data. While training on the existing gridlab-d simulation may be a good start, it would never surpass the simulations.
+```python
+from flask import Flask, request, jsonify
+import torch
+import torch.nn.functional as F
+from gnn import PowerFlowGCN
+from gat import PowerFlowGAT
+from gin import PowerFlowGIN
+from json import loads
+from flask_cors import CORS, cross_origin
+from enum import Enum
+
+app = Flask(__name__)
+cors = CORS(app)
+app.config['CORS_HEADERS'] = 'Content-Type'
+gcn_model = PowerFlowGCN()
+gat_model = PowerFlowGAT()
+gin_model = PowerFlowGIN()
+
+class ModelMode(Enum):
+    GCN = 1
+    GAT = 2
+    GIN = 3
+
+
+@app.route("/", methods=["POST", "GET"])
+@cross_origin()
+def callModel():
+    if (request.method == "GET"):
+        return dumps({
+            "hello": "world"
+        })
+    json = loads(request.data.decode("utf-8"))
+    print(json)
+    edge_index = torch.tensor([json["src"],json["dest"]], dtype=torch.long)
+    initialVoltage = torch.tensor(json["voltages"], dtype=torch.float).view(-1, 1)
+    x = initialVoltage.clone()
+
+    mode = json.get("mode", ModelMode.GCN)
+
+    for i in range(json["steps"]):
+        # Forward pass through the GCN model
+        x = None
+        
+        if (mode == ModelMode.GAT):
+            x = gat_model(x, edge_index)
+        elif (mode == ModelMode.GIN):
+            x = gin_model(x, edge_index)
+        else:
+            x = gcn_model(x, edge_index)
+        
+        # Clamp voltage magnitudes to ensure they remain positive
+        x = F.relu(x)
+    print(x.tolist())
+    return {
+        "voltages": x.tolist()
+    }
+
+if (__name__ == "__main__"):
+    app.run(port=8000)
+```
