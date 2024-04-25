@@ -20,8 +20,9 @@
 *What We Did*
 * I started looking into the Transmission_simulator.py file.
 * The file has two primary functions: create_broker(), destroy_federate(fed).
-* create_broker() creates an initial string, creates a broker object, and initializes a boolean value "isconnected." The functionr returns the broker.
+* create_broker() creates an initial string, creates a broker object, and initializes a boolean value "isconnected." The function returns the broker.
 * destroy_federate(fed) disconnects the fed object that is passed into the function.
+* After this, part of the code is registering the federate from json. To do this, the code is pulling from the "Transmission_json.json" file. With this information, a new fed object is created and its name, public keys, and subkeys are logged
 
 # Week 12
 **4/4/24 -- Class Meeting**
