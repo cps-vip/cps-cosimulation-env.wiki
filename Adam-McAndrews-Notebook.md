@@ -57,9 +57,6 @@ TODO:
 - [ ] Add progress to notebook entries in weeks 2/18-2/24 and 2/25-3/2
 - [ ] Revise all notebook entries in the Spring '24 semester to include the following improvements: external supporting resources like stack overflow pages and website tutorials that were helpful to debug issues, TODO lists with checkboxes clearly display progress completed that week and tasks to complete in future weeks, and improved frequency
 
-> [!NOTE]
-> I will be making a concerted effort to update this notebook 2-3 times per week as I make progress to avoid having tasks that deal with updating past weeks.
-
 ### 3/10-3/16
 I [pushed the dnp3_circuit_breaker_py file to GitHub](https://github.com/cps-vip/cps-cosimulation-env/commit/84a468a904cb33e096e186d29086c222f3a33aeb). When I went to stage the file and commit it, the process went smoothly. However, when I attempted to push it, I got a message that password authentication was no longer supported.
 
@@ -109,8 +106,32 @@ TODO:
  [ ] Learn what the masterstation commands to as well (started to become too many to enumerate)
  
 ### 3/17-3/23
+![giphy](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/a5f94238-3bc7-4f04-8a18-ec93710b1625)
+
 ### 3/24-3/30
+Before Spring Break, one my of goals was to understand the methods that are implemented in the dnp3-python library. I am already familiar with some of the methods like `.start()`, `.shutdown()`, `.apply_update(measurement, index)`, and `.get_val_by_group_variation_index` from creating the dnp3_circuit_breaker.py demo script. However, I know that the library has many more methods and functionality to offer because DNP3 is a robust protocol.
+
+I created a script called dnp3_functions.py. My goal is to add examples of each function offered by dnp3-python being used in a sample context. This will serve to educate future students on how to leverage the library effectively when contributing DNP3 code to our VIP.
+
+At the moment, I've only added examples of `.start`, `.get_config`, `.add_outstation_app`, and `.get_outstation_app`. However, as I become more familiar with the methods in dnp3-python, I plan to add more so that it can become a comprehensive resource on dnp3-python. I've uploaded the file to my branch, and it can be accessed [here](https://github.com/cps-vip/cps-cosimulation-env/blob/f5f4cace43ea0a999562c8a70dea45ebff9b2244/device_modeling/src/dnp3_functions.py)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/843148b8-0e6f-4ab0-ba6a-cd298dd14ca3)
+
 ### 3-31-4/6
+This week I tried to improve on the limitations of dnp3_circuit_breaker.py. In particular, I want to overcome the current limitation of only using 1 outstation and 1 master station. As a recap, the current implementation has a single "sensor" reading random current values. The sensor's outstation sends the floating point value to the circuit breaker's master station. The circuit breaker then reads the value and trips the breaker if the value is too high. I plan on adding a second sensor that sends its own values +- 2 from the first sensor's reading.
+
+In order to differentiate the readings, I will send values from sensor 1 on index 0, and values from sensor 2 on index 1.
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/5a77c09b-3166-4992-aa41-1f6ac3f7952e)
+
+The above image is the implementation I came up with. However, when running the script, I noticed that the behavior was not as expected. First, there was a warning printed to the console that an address was already in use. Second, the breaker did not read a valid value from the second sensor. The screenshots are displayed below.
+
+![warning: address already in use](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/83dc485a-90d6-41fd-a57e-70f987220df6)
+
+![master doesn't receive second value](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/dac6982e-12ce-4431-b912-afefd647d37b)
+
+I think both issues will be resolved if I can find a way to manually set the ports that each DNP3 object uses. To do this, I will need to find the illusive documentation for the library, or find the source files and figure it out myself.
+
 ## April
 ### 4/7-4/13
 ### 4/14-4/20
