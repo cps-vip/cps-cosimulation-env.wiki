@@ -96,14 +96,14 @@ I also read into the group and variation aspect of DNP3 which I was confused abo
 Those values can be used as a quick reference in the future. Additional groups, variations, and their meanings can be found [here](https://www.vtscada.com/help/Content/D_Tags/Dev_DNPObjTypes.htm).
 
 TODO:
- [ ] Fix issue in demo where values take 2 passes to update
- [ ] Change implementation so that master polls the outstation then outstation sends data (maybe that is already happening? and is why the data isn't always updated immediately?
- [ ] Learn what `outstation.add_outstation_app(cls, outstation_id, outstation_app)` does
- [ ] Learn what `outstation.set_outstation_application(cls, outstation_application)` does
- [ ] Learn what `outstation.process_point_value(self, command_type, command, op_type)` does
- [ ] Learn what `outstation.configure_database(db_config)` does
- [ ] Learn what `outstation.configure_stack(self)` does
- [ ] Learn what the masterstation commands to as well (started to become too many to enumerate)
+- [ ] Fix issue in demo where values take 2 passes to update when sleep(1) instead of sleep(2)
+- [ ] Change implementation so that master polls the outstation then outstation sends data (maybe that is already happening? and is why the data isn't always updated immediately?
+- [ ] Learn what `outstation.add_outstation_app(cls, outstation_id, outstation_app)` does
+- [ ] Learn what `outstation.set_outstation_application(cls, outstation_application)` does
+- [ ] Learn what `outstation.process_point_value(self, command_type, command, op_type)` does
+- [ ] Learn what `outstation.configure_database(db_config)` does
+- [ ] Learn what `outstation.configure_stack(self)` does
+- [ ] Learn what the masterstation commands to as well (started to become too many to enumerate)
  
 ### 3/17-3/23
 ![giphy](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/a5f94238-3bc7-4f04-8a18-ec93710b1625)
@@ -134,10 +134,51 @@ I think both issues will be resolved if I can find a way to manually set the por
 
 ## April
 ### 4/7-4/13
+This week, I tried yet again to search for existing documentation about the dnp3-python library. I want the documentation so I can better understand the library, particularly how to customize addresses. I searched the PyPi page where I found the library originally. It claims to be a thin wrapper around opendp3 classes and says documentation can be found [here](https://www.automatak.com/opendnp3/#documentation), but I have never been able to load the site.
+
+As an alternative to the official documentation, I decided to search for the source code to make sense of it myself. I knew that [the GitHub repo was located here](https://github.com/VOLTTRON/dnp3-python/tree/main/src/dnp3_python/dnp3station). I had struggled to make sense of which files were actually relevant to the Python code I was writing. To help me find the right filenames, I used PyCharm's **Go To -> Implementations** feature. 
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/7ea373b6-2404-4279-9bd0-994f55fc8726)
+
+From there, I found the outstation_new.py and master_new.py files that defined the methods for each station.
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/90f933ce-adf6-4012-9b4d-113fde8a8c6a)
+
+In the GitHub repo, I was able to find these same files through the **src -> dnp3_python -> dnp3station** path.
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/158be9f9-1f41-4b51-9f49-96926a52d55a)
+
+At this point I didn't have much time left to analyze the contents of the classes, but I noticed some red flags.
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/eae61e42-3859-44de-90a3-cbbed64423eb)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/652922b2-6e60-46b7-bed6-9219069b75e5)
+
+![image](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/54321d18-1395-42d0-b48d-f52c2e2f9409)
+
+As you can see, many TODO comments are still in the code. Some functions don't work properly, and others have a `pass` keyword instead of an actual implementation.
+
+This will have to be fixed, or another library will have to be used.
+
+
 ### 4/14-4/20
+
+
 ### 4/21-4/27
+This week, we modified our Midterm paper to include our progress to date. Like usual, my contributions focused on the Networking Integration, particularly DNP3. I link the final submission here.
+[Device_Modeling_Team_Research_Paper_Spring_2024___Final.pdf](https://github.com/cps-vip/cps-cosimulation-env/files/15136909/Device_Modeling_Team_Research_Paper_Spring_2024___Final.pdf)
 
+To fix the issues we noticed with the dnp3-python library next semester, it is necessary to fork the repository. I looked up [how to fork a GitHub repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo). I created a fork on my personal account, and [the repo is located here](https://github.com/adammacs1/dnp3-python-cps).
 
+Currently, it has no commits that differ from the original repository. However, this will serve as a starting point for my work in the Fall 2024 semester. It is a public repo, so anyone can view it. At the moment, I am the only collaborator, but I can invite others next semester who are also interested in working on the fork.
+
+Fall 2024 Todo
+- [ ] add address customization to dnp3-python fork to allow multiple out/master stations
+- [ ] note which functions are not fully/correctly implemented in the dnp3-python library
+- [ ] attempt to implement the above functionality as needed for the uses within our simulation
+- [ ] work dnp3-python into existing device models
+- [ ] add device models to Helics co-simulation
+
+In addition to the duties above, I will also help to train a new member on the Modbus parts of the networking integration. Filippos will be graduating, and since he was our Modbus expert, someone else will have to continue his work.
 
 # Fall 2023
 ## September
