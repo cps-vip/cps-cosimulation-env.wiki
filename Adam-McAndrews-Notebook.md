@@ -181,7 +181,7 @@ This week, we modified our Midterm paper to include our progress to date. Like u
 
 To fix the issues we noticed with the dnp3-python library next semester, it is necessary to fork the repository. I looked up [how to fork a GitHub repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo). I created a fork on my personal account, and [the repo is located here](https://github.com/adammacs1/dnp3-python-cps).
 
-Currently, it has no commits that differ from the original repository. However, this will serve as a starting point for my work in the Fall 2024 semester. It is a public repo, so anyone can view it. At the moment, I am the only collaborator, but I can invite others next semester who are also interested in working on the fork.
+Currently, it has no commits that differ from the original repository. However, this will serve as a starting point for my work in the Fall 2024 semester. It is a public repo, so anyone can view it. At the moment, I am the only collaborator, but I can invite others next semester who are also interested in working on the fork. I've cloned it to my local machine, and created a branch called **addresses** where I will work on solving the address issue.
 
 Fall 2024 Todo
 - [ ] add address customization to dnp3-python fork to allow multiple out/master stations
