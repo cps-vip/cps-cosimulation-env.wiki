@@ -161,7 +161,19 @@ This will have to be fixed, or another library will have to be used.
 
 
 ### 4/14-4/20
+This week, I spent most of my time focused on the Final presentation, which can be found here:
+[Spring 2024 Final presentation.pptx](https://github.com/cps-vip/cps-cosimulation-env/files/15136952/Spring.2024.Final.presentation.2.pptx)
 
+The key highlights were summarizing my attempts to create a second outstation and realizing that it was not possible because it tried to use the same address used by the first outstation.
+
+Since last week, I did have more time to look at the implementation of the DNP3 stations. There is currently no way to customize the addresses when instantiating a station. Every outstation is hardcoded to the same IP address / port combination. The same is true for the master stations.
+
+![outstation](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/7b2285ac-f91e-42c6-a575-cef9ef0fa264)
+![master](https://github.com/cps-vip/cps-cosimulation-env/assets/105577115/46b0e363-e843-4c1d-9689-8ec601ac6a4c)
+
+This should be a relatively simple fix. My proposed solution is to fork the repository. Then, I will change the constructor to take in port and id values for itself and the station it wants to connect to. Then use those values for creating the addresses. This makes it possible to have multiple outstations and master stations. However, it is not impossible to choose a repeating port number. We should probably implement safeguards against this. Perhaps by changing the implementation to maintain a static, class list of all used ports. Then, when a station is created, choose a port that is not being used.
+
+Perhaps this kind of error avoidance could be better implemented in another way.
 
 ### 4/21-4/27
 This week, we modified our Midterm paper to include our progress to date. Like usual, my contributions focused on the Networking Integration, particularly DNP3. I link the final submission here.
