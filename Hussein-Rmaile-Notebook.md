@@ -660,10 +660,54 @@ Helics Source
 
 # 4/16
 
+* Split up the slides for our final presentation
+  * My slides assignment:
+    * Why Magnetic Fields?
+      * Reasoning behind our decision to start with magnetic fields in the simulation next semester
+    * Simulation Starters
+      * General Roadmap for the big ideas we will try to implement next semester and the order for them
+    * Measuring Progress
+      * How we will ensure everyone stays on track (no changes from IPR1, same slide I made then)
+
+# 4/17
+
+* completed my slides for the final presentation
+  * final presentation link: https://docs.google.com/presentation/d/1aM4M4pZJlwo5GOHF-WE0dNjA1v5fH6Mi2wvGKIGDnaM/edit#slide=id.g2bdc21486d8_0_7457
+
+![why magnetic fields slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/a53e7c94-5fea-45f9-9701-15800a7007fd)
+
+![simulation starters slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/2983f1b0-b7cc-4e61-b8e8-592880badd8c)
+
+![measuring progress slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/fbb3873a-45da-4cae-aa44-17c9e0968e64)
+
 # 4/18
+
+* presented our final presentation and got feedback
+  * Will and Sam liked the roadmap I made
+    * magnetometer and magnetic field is a good starting sensor, as it will not be too complicated to implement but is still very useful
+    * LiDAR is a good next sensor, as it will be slightly more difficult but will be able to copy some of the magnetometer code and build upon it, but also a robot that can pathfind to magnetic disturbances and avoid obstacles is a great basis, and can be built upon greatly with those requirements out of the way
+  * Happy with our progress with ROS/HELICS integration, and discussed possibly making changes to the codebase over summer to different libraries and versions for easier progress next semester (to aid with getting our integration to be easily used without too much modification)
 
 # Week 16
 
 # 4/23
 
-# 4/25
+* Discussed how we would split up the paper sections to be completed, as well as our future plans for next semester
+  * I was assigned to the applications and roadmap section with Safiy
+  * Need to make a new Gantt chart, as well as detail why the roadmap has the assigned tasks and time allotted and what goal we are trying to accomplish
+
+# 4/24
+
+* completed my section of the final paper
+  * [my final paper section.docx](https://github.com/cps-vip/cps-cosimulation-env/files/15214890/my.final.paper.section.docx)
+* Our next semester roadmap (included in my paper section) is displayed below
+  * [fall 2024 plan.xlsx](https://github.com/cps-vip/cps-cosimulation-env/files/15214891/fall.2024.plan.xlsx)
+
+![fall 2024 semester plan](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/ddbe5807-c412-4253-be53-62bb223ab441)
+
+* Basically a more in-depth plan of what I put in the simulation starter slide for our final presentation
+  * Add magnetometer and magnetic field data
+  * Create algorithm that ripples out magnetic field data accurately from disturbances, and then create pathfinding algorithm that can locate the center of a magnetic disturbance and move toward it
+  * Add LiDAR and terrain height data
+  * Modify the pathfinding algorithm created with a reward function that avoids big height variations/prefers flat ground, so the robot doesn't get stuck on debris or uneven terrain
+  * This will create the basis of the robot that future semesters can more easily build upon, with the basis of the robot already set up and the ROS/HELICS integration mostly set up too (there will likely be changes made later to specify it's implementation more to the sensors being used)
