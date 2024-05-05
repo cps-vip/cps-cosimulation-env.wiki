@@ -461,32 +461,128 @@ be prepared to solve them
 # Week 7:
 
 ## 2/20
+* discussed how the midterm paper would be split up and agreed to be done with everything by 6:00 pm tomorrow
+* made this planning document as a group:
+  * https://docs.google.com/document/d/1cQEy5oKjeLAS_QxxomN7PL7i7qqpgHBGSyADpudrUpk/edit
+
+## 2/21
+* Midterm paper link:
+  * https://www.overleaf.com/project/6515dba56d63be60e047956b
+* adjusted the future plans section of our midterm paper to reflect our new future plans (that was my assigned section)
+* created a new gantt chart to match
+
+Previous Semester Future Plans Section:
+
+[Future Plans Section (previous semester).docx](https://github.com/cps-vip/cps-cosimulation-env/files/15212954/Future.Plans.Section.previous.semester.docx)
+
+New Future Plans Section:
+
+[Future Plans Section.docx](https://github.com/cps-vip/cps-cosimulation-env/files/15212957/Future.Plans.Section.docx)
+
+New Gantt Chart:
+
+![Midterm paper Gantt Chart](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/4acd6f09-0269-4b0d-9d88-3130fd0046f8)
+
+[Mid Semester Plan Gantt Chart.xlsx](https://github.com/cps-vip/cps-cosimulation-env/files/15212958/Mid.Semester.Plan.Gantt.Chart.xlsx)
 
 ## 2/22
+* we did a group check in to see how far along in the tutorials everybody was
+  * making good pace, not sure if we are going to do all the tutorials or not but we might at this point because they are much better than we initially thought they would be
+* I had to leave to work on a project for my AI class, didn't work for the full class session today
 
 # Week 8:
 
 ## 2/27
 
+* split up the slides for our IPR1 presentation
+  * My Slides:
+    * Why these Tasks?
+    * Original Timeline
+    * New Timeline
+    * Measuring Progress
+* discussed our plan for the rest of the semester
+  * our original goal was a bit wishful, so we made a more slow paced, concrete plan (detailed on the slides)
+
+## 2/28
+
+* completed my slides for IPR1
+  * IPR1 link: https://docs.google.com/presentation/d/1DOxVHZrLHYOb6mse5kZj_tmNZMZiAGJa7emtyZ4sTcM/edit#slide=id.g2bdc21486d8_0_7457
+
+![Why These tasks](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/348a4596-7b32-4661-a39f-8b07f5936f0e)
+
+(a look into the thought process and reasoning behind our tasks and why they were chosen over other potential options)
+
+![original timeline](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/864154a6-7e5e-46ff-89b0-13fb973d3af3)
+
+(this is from kickoff presentation)
+
+![new timeline](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/93469214-02d6-4ea9-aab6-b5ec14d5555b)
+
+(this is new, also included in midterm paper)
+
+[Mid Semester Plan Gantt Chart.xlsx](https://github.com/cps-vip/cps-cosimulation-env/files/15212992/Mid.Semester.Plan.Gantt.Chart.xlsx)
+
+![measuring progress](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/d9f96215-1c29-4436-bae6-fdddaabebf21)
+
+(this hasn't changed much)
+
 ## 2/29
+
+* presented IPR1 to the class
+* got a few bits of feedback:
+  * change goal of making a working arm to just getting one sensor hooked up that can respond to the environment
+  * long term plan is good, just underestimating the time it'll take to accomplish
+  * good progress being made with the tutorials, keep it up
 
 # Week 9:
 
 ## 3/5
 
+* Joseph got gazebo running, and shared it with us during the group meeting
+* I replicated it with some guidance during the meeting
+* The classic version of gazebo didn't seem to work in ubuntu, so we had to use the newer up-to-date one found here: 
+  * https://gazebosim.org/docs/harmonic/install_ubuntu
+* Then i completed the intro tutorial (https://gazebosim.org/docs/all/getstarted) and was able to display shapes in the simulation, nothing too crazy but it's a start
+
+![gazebo sim](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/4c7386c2-ff7b-4033-8bf9-b8039c568421)
+
 ## 3/7
+
+* Sam and Will showed us how we can deduce information from different aspects of a packet captured using applications such as wireshark
+  * overall it was pretty interesting, getting to see why data security is important, and how much info can be gained from just a small packet of info broadcasted and overheard
+
+  * [2.3 Embedded Network Workshop Instructor Reference.docx](https://github.com/cps-vip/cps-cosimulation-env/files/15213041/2.3.Embedded.Network.Workshop.Instructor.Reference.docx)
+
+![ip addresses](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/fcaf6548-cc97-4164-8004-bd0a4024f7b0)
+
+different ip addresses sending and receiving packets from each other
+
+![strings](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/626c5ccb-fa11-4acb-8132-650f170e0015)
+
+strings can reveal a lot, like here we see Robojackets and A-team in the strings, suggesting this is information relating to robots competing, possibly their instructions/controls or the scoring info
 
 # Week 10:
 
 ## 3/12
 
+* shared our progress with the ros tutorials
+* brainstormed ideas for ros/helics integration
+* looked at possible resources that might have information on how it could be integrated using existing infrastructure
+  * https://docs.helics.org/en/latest/Public_API.html
+
+![helics source](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/af4d6891-44ec-434d-a10a-07a7be212a71)
+
+Helics Source
+
 ## 3/14
+* revisited publisher subscriber example to see if anything more could be gleamed from it for trying to integrate ros/helics
+* edited bash files and other things to see how everything interacts
+
+![pub sub ex](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/562af05b-5c25-4844-baa5-34518b55507b)
 
 # Week 11
 
-## 3/19
-
-## 3/21
+~ ~ ~ ~ ~ ~ ~ ~ ~ Spring Break ~ ~ ~ ~ ~ ~ ~ ~ ~
 
 # Week 12
 
