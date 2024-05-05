@@ -588,19 +588,73 @@ Helics Source
 
 ## 3/26
 
+* Sabina shared the revelation that she managed to integrate ROS and HELICS over break with help from her internship team! This is huge progress for our subteam, and one of our biggest goals this semester. She created a new repository detailing the steps and code:
+  * https://github.com/fizzyforever101/ros2-helics/tree/main
+* Decided the next step was to integrate gridlab-d and run the cps-cosimulation-env example
+
+![integ1](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/17b280ff-ba8d-413f-bd4d-98d99a557f08)
+![integ 2](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/1613564c-f027-4d8c-a76d-9aa95e7d4e56)
+![integ 3](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/18664193-00fe-476a-ba3b-9c01376a2054)
+![integ 4](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/19c5b35b-375c-4556-baa4-122c6b09e2f7)
+![integ 5](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/abc05c22-2085-4771-86ca-2d02671800ef)
+
 ## 3/28
+
+* Talked with Will and Safiy about potential future applications and direction of our work as a subteam
+  * Sensors:
+    * Magnetometer: magnetic field has a direct relationship with current, so you can calculate current based off of magnetic field, and also any faults would disturb the magnetic field, so its a reliable data point that can be collected from a distance and is accurate. Also would not be too difficult to model.
+    * Temperature: Can be collected from a distance and is somewhat useful, and easy to model. This was our original idea, but magnetic fields seem to have all the benefits and more, and are just better than temperature.
+    * LiDAR: Can be used to map terrain height so the robot doesn't get stuck on debris or uneven terrain. The data modeling would be pretty easy, with LiDAR just being a black box at first, but in order to make it more realistic, it could be difficult to accurately represent LiDAR reflecting off surfaces and accounting for different materials diffraction and such.
+  * Need to consider more what drives the necessity for an autonomous robot. If it's just for constant surveillance, it would be cheaper and more reliable to just have stationary sensors at every point that don't move. How can we make the autonomous maintenance bot a necessity?
+* Decided as a group to do a mini-hackathon next Monday 4:00-6:00pm to try and replicate the ROS/HELICS integration Sabina was able to do over break on each of our machines
 
 # Week 13
 
+## 4/1
+
+* Mini hackathon today. I followed the steps on Sabina's notebook (https://github.com/cps-vip/cps-cosimulation-env/wiki/Sabina-Sokol's-Notebook) and repository (https://github.com/fizzyforever101/ros2-helics/tree/main), but I wasn't able to get the exact same outputs.
+
+![min pub](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/d7e9177d-1ade-4669-aa63-f4841116f25d)
+![min sub](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/1ae2ade3-f475-43c6-a57e-6ab21bca40eb)
+
+* Sabina integrated the two using an older version of ROS then the one we were using, but after some debugging she found the issue and the correct output was starting to display
+
+![pub sub ex](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/07f29680-293e-4247-b6c6-abf1bcee5c1f)
+
+* She documented the fix in her notebook and on her repository for future members
+
 ## 4/2
 
+* No team meeting today since we had the hackathon yesterday
+
 ## 4/4
+
+* I looked into the flags necessary for integrating gridlab-d and HELICS
+  * https://gridlab-d.shoutwiki.com/wiki/Connection:helics_msg
+
+* there is a helics_msg object in the connections module that allows gridlab-d to be run as a federate in HELICS cosimulation
+
+![helics_msg](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/eef4b235-e0e1-4084-9246-935493f48213)
+
+* Doesn't seem too difficult, we just need to get it running on people's machines
 
 # Week 14
 
 ## 4/9
 
+* We all checked in with each other on how the progress for our respective subteams was going
+  * We were mostly all able to run Sabina's ROS/HELICS integration, there were some different minor issues for people, but not too bad
+  * Need to figure out how to update the integration to use the current version of ROS if possible, or see if there'sa way to keep the rolled back version without too many issues
+*End of semester is coming up, discussed what we will try and accomplish in the last few weeks
+  * I shared some of the info on the gridlab-d flags for HELICS integration that i found last work session
+* Discussed our progress relative to our semester plan, and what we should try to accomplish next semester (more on that in the final presentation)
+
 ## 4/11
+
+* Sabina was able to install a GUI using pip that displayed a graph for the data being passed between ROS/HELICS from her integrated simulation (picture from her notebook below)
+  * This is good progress for our integration as well, we will likely build upon this more next semester
+
+![sabina notebook graph](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/f227cc4b-75a7-41f1-a4e4-55974d00e6fb)
 
 # Week 15
 
