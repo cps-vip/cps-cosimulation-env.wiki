@@ -711,3 +711,53 @@ Helics Source
   * Add LiDAR and terrain height data
   * Modify the pathfinding algorithm created with a reward function that avoids big height variations/prefers flat ground, so the robot doesn't get stuck on debris or uneven terrain
   * This will create the basis of the robot that future semesters can more easily build upon, with the basis of the robot already set up and the ROS/HELICS integration mostly set up too (there will likely be changes made later to specify it's implementation more to the sensors being used)
+
+## Fall 2024
+# Week 1
+#
+#
+# Week 2
+#
+#
+# Week 3
+#
+#
+# Week 4
+#
+#
+# Week 5
+#
+#
+# Week 6
+#
+#
+# Week 7
+#
+#
+# Week 8
+#
+#
+# Week 9
+#
+#
+# Week 10
+#
+#
+# Week 11
+#
+#
+# Week 12
+#
+#
+# Week 13
+#
+#
+# Week 14
+#
+#
+# Week 15
+#
+#
+# Week 16
+#
+#
