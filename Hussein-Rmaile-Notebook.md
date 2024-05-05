@@ -330,9 +330,17 @@ Finished Slides:
 
 # Week 4:
 
+## 1/28
+
+* got the talker/listener demo to work from our ROS tutorial in ubuntu
+
+![talker](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/75995d55-5443-4ad4-8720-781dd48f529a)
+
+![listener](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/76a2e6a8-8691-4de5-8078-9c4976cab3bc)
+
 ## 1/30
 
-* The ROS course we were taking ended up asking for a subscription fee, so it was really only a demo
+* The ROS course we were taking ended up asking for a $40 subscription fee, so it was really only a demo
   * ROS course: https://www.theconstructsim.com/the-ros-development-studio-by-the-construct/
 
 * We looked at alternate options
@@ -344,7 +352,22 @@ Finished Slides:
   * https://docs.ros.org/en/humble/Tutorials.html
   * We are going to try and finish the tutorial up until Beginner: Client libraries in the next two weeks. Next meeting we will track our collective progress and adjust our plan accordingly
 
+![ros tutorials website](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/fd8b7db3-1285-4ddf-9976-7899bfa83daf)
+
 ## 2/1
+
+* got the turtle sim running in ubuntu following the Ros documentation tutorial
+
+![turtle sim terminal](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/8fb2f5b6-b1cb-4819-a7cd-f0784ab56634)
+
+![turtlesim](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/5fb69655-b862-478d-b121-d94257d14ced)
+
+* also learned about how the nodes in ROS2 interact with each other:
+  * Nodes have a singular purpose and can send and receive data to other nodes through topics, services, actions, or parameters.
+  * Publisher nodes can publish a topic which all subscriber nodes can then access
+  * alternatively, a node can request a service, and another node can provide a response, as shown in the diagram below
+
+![ros 2 diagram](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/82c35669-8fc1-4a2a-98c8-b5f5b0b7c275)
 
 # Week 5:
 
