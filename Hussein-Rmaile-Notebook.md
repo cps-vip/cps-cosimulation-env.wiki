@@ -372,14 +372,91 @@ Finished Slides:
 # Week 5:
 
 ## 2/6
+* we worked independently today instead of having a meeting due to a member having an emergency
+* i ran into an issue building packages with colcon, the code would stop running before all packages were downloaded and error
+
+![ros error](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/201742a9-1cac-4ab5-a8a6-fba5811aa444)
 
 ## 2/8
 
+* Will examined the issue with the colcon packages and postulated that the memory allowed for the docker space might be the issue. After messing with the settings a little, I ended up giving Docker an 8GB memory limit and 4GB of Swap (the max for each). This seemed to fix the issue, and I was able to successfully download all the packages.
+
+![colcon successful](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/89100381-13d0-45f0-b60f-dc872cb9d425)
+
+## 2/10
+
+* I completed the actions tutorial with the turtlebot, and learned how to use rqt_console to view information on the turtlebots collisions and sensor info.
+
+
+![rqt terminal](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/b3a88901-dbe4-4a1e-95ea-bf0ab7835027)
+
+![rqt console](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/b47e9f74-f471-4f01-aeb5-e204889662ec)
+
 # Week 6:
+
+## 2/12
+* Learned how to launch multiple nodes from a single file in Ros tutorials
+* using code below, a simple script can be ran with the command "ros2 launch turtlesim multisim.launch.py" in the ubuntu terminal to get multiple sims:
+`# turtlesim/launch/multisim.launch.py
+
+from launch import LaunchDescription
+import launch_ros.actions
+
+def generate_launch_description():
+    return LaunchDescription([
+        launch_ros.actions.Node(
+            namespace= "turtlesim1", package='turtlesim', executable='turtlesim_node', output='screen'),
+        launch_ros.actions.Node(
+            namespace= "turtlesim2", package='turtlesim', executable='turtlesim_node', output='screen'),
+    ])`
+
+![turtles](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/e85471ed-5b3b-4d53-b3aa-4a6925d1c993)
 
 ## 2/13
 
+* Nobody was able to reach the point in the ros tutorials we set for today, so the deadline was extended until next team meeting in a week (2/20)
+* We also started discussing about subteams within our subteam for research and coding purposes
+* Subteams:
+  * ROS2/HELICS integration: 
+    * Build federate that subscribes to and publishes information within the HELICS co-sim
+    * Skills: C++, HELICS, ROS2
+  * Physical environment:
+    * Use Gazebo to simulate a bot in a controlled virtual setting before developing the real-world application of a Line Inspection Robot.
+    * Skills: C++, ROS2. GAZEBO, Git
+  * Nodes/sensors on robot:
+    * Add different nodes and sensors to the robot to improve functionality (cameras etc.)
+    * Skills: C++, ROS2. GAZEBO, Git
+  * Mission and trajectory planning:
+    * Identify possible obstacles the robot might face in its environment
+    * Create scenarios in which we anticipate challenges (change in weather, wear/tear) and 
+be prepared to solve them
+
+## 2/14
+* completed the publisher/subscriber tutorial in the ros documentation
+* the publisher in one terminal is able to publish topics, that the subscriber in the other terminal can then read from to receive the messages
+* this will likely be very important for our ros/helics integration, and its very good that it was included in the tutorial
+
+![publisher and subscriber example](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/615204cd-256f-4ca9-b74c-72e4c61adef8)
+
 ## 2/15
+
+* Had a group meeting with Will and updated our plan for the rest of the semester
+* Decided on how we were going to split up into subteams
+* Subteam delegation:
+  * ROS2/HELICS integration: 
+    * Isabella
+    * Sabina
+  * Physical environment:
+    * Suraj
+    * Joseph
+  * Nodes/sensors on robot:
+    * Isabella, Saffiy
+  * Mission and trajectory planning:
+    * Sabina
+    * Hussein
+    * Quintin
+
+* Because of the nature of how some subteams require a foundation built by other subteams to work, initially we will all be working on ROS2/HELICS integration and Physical environment to help speed up the process of getting a basis set up. After that, the Nodes/Sensors and mission/trajectory planning subteams will split off and work on their respective duties.
 
 # Week 7:
 
