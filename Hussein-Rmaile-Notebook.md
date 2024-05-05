@@ -214,6 +214,7 @@ My section:
 
 ## 1/11
 
+* syllabus week
 * first VIP meeting of the Spring 2024 semester
 * met all of the new members
 * discussed project with new members
@@ -225,8 +226,19 @@ My section:
 * Split into new members into the subteams based on their preferences from the survey, and met each of them and discussed the goal of the project with them
 * Decided when our subteam meetings would be held
   * Every Tuesday from 3:30 - 4:20, since everybody should be free at that time since that is when the VIP meets on Thursdays
+* our team is Quentin, Safiy, Joseph, Isabella, Suraj, and Sabina
+
 * Docker container was created for running ROS/HELICs to avoid issues with macs/m2 chips, Will shared it with us today
   * https://github.com/Tiryoh/docker-ros2-desktop-vnc
+
+## 1/19
+
+* got the docker container installed and running using this command in terminal:
+docker run -p 6080:80 --security-opt seccomp=unconfined --shm-size=512m tiryoh/ros2-desktop-vnc:humble
+
+![building docker install](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/85cd5bb5-7724-46bb-a9d1-b3be2ffd0040)
+
+![docker browser](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/5a6d32a2-6b59-4ace-ad7e-630ef7388b49)
 
 # Week 3:
 
@@ -300,13 +312,16 @@ Slide prep:
 
 Finished Slides:
 * Required Skills
+
 ![Required Skills slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/1adf6418-05a8-41fb-851b-403016e788ae)
 
 * Roadmap (Timeline)
+
 ![Roadmap (Timeline) slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/054a94dd-5646-4e25-8fc6-c431f180ce3b)
 [Spring Semester Plan Gantt Chart.xlsx](https://github.com/cps-vip/cps-cosimulation-env/files/14118821/Spring.Semester.Plan.Gantt.Chart.xlsx)
 
 * Measuring Progress
+
 ![Measuring Progress slide](https://github.com/cps-vip/cps-cosimulation-env/assets/113719604/e8aecdc9-9b20-425d-8328-8d23520af128)
 
 ## 1/25
