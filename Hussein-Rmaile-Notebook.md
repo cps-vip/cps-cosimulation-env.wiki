@@ -210,11 +210,15 @@ My section:
 
 # Spring 2024:
 
+# Week 1:
+
 ## 1/11
 
 * first VIP meeting of the Spring 2024 semester
 * met all of the new members
 * discussed project with new members
+
+# Week 2:
 
 ## 1/18
 
@@ -223,6 +227,8 @@ My section:
   * Every Tuesday from 3:30 - 4:20, since everybody should be free at that time since that is when the VIP meets on Thursdays
 * Docker container was created for running ROS/HELICs to avoid issues with macs/m2 chips, Will shared it with us today
   * https://github.com/Tiryoh/docker-ros2-desktop-vnc
+
+# Week 3:
 
 ## 1/23
 
@@ -307,6 +313,8 @@ Finished Slides:
 
 * presented kick-off presentations over discord
 
+# Week 4:
+
 ## 1/30
 
 * The ROS course we were taking ended up asking for a subscription fee, so it was really only a demo
@@ -320,3 +328,77 @@ Finished Slides:
 * We decides to try the tutorials provided in the ROS documentaion:
   * https://docs.ros.org/en/humble/Tutorials.html
   * We are going to try and finish the tutorial up until Beginner: Client libraries in the next two weeks. Next meeting we will track our collective progress and adjust our plan accordingly
+
+## 2/1
+
+# Week 5:
+
+## 2/6
+
+## 2/8
+
+# Week 6:
+
+## 2/13
+
+## 2/15
+
+# Week 7:
+
+## 2/20
+
+## 2/22
+
+# Week 8:
+
+## 2/27
+
+## 2/29
+
+# Week 9:
+
+## 3/5
+
+## 3/7
+
+# Week 10:
+
+## 3/12
+
+## 3/14
+
+# Week 11
+
+## 3/19
+
+## 3/21
+
+# Week 12
+
+## 3/26
+
+## 3/28
+
+# Week 13
+
+## 4/2
+
+## 4/4
+
+# Week 14
+
+## 4/9
+
+## 4/11
+
+# Week 15
+
+# 4/16
+
+# 4/18
+
+# Week 16
+
+# 4/23
+
+# 4/25
