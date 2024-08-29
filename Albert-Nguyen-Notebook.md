@@ -1,6 +1,6 @@
 
 
-# 8/29
+# 8/29/24
 Fresh start. 
 Currently running Kali instead of Windows for the OS. Hopefully will be better.
 
