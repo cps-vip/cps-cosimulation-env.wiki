@@ -2,7 +2,7 @@
 
 # 8/29/24
 Fresh start. 
-Currently running Kali instead of Windows for the OS. Hopefully will be better, make reinstalling the packages easier. Currently listening to the overview of the course.
+Currently running Kali instead of Windows for the OS. Hopefully will be better, make reinstalling the packages easier. Currently listening to the overview of the course. Grouped back into the Device Modeling Subteam and now am working on general details for the team.
 
 ***
 
