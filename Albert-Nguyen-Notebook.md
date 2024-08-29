@@ -1,3 +1,11 @@
+
+
+#8/29
+Fresh start. 
+Currently running Kali instead of Windows for the OS. Hopefully will be better.
+
+***
+
 # 1/28:
 Created Notebook
 
@@ -11,7 +19,7 @@ Nix installed with the help of some individuals in class, notably I have to use 
 Have been struggling to get the nix develop command to run, think I may not have enough space on my laptop. Will clear out 40 GB of RAM to try and run it later with the "make all-install" command.
 
 #2/15:
-Tried to build today, a lot of stuff got spat at me from the terminal, nix develop is still not working for me.
+Tried to build today, a lot of stuff got spat at me from the terminal, nix develop is still not working for me
 
 Got Sam to try and help me here is a brief overview of what he tried:
 - tried to make new directory to try and run things
