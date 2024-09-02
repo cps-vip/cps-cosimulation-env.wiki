@@ -205,7 +205,15 @@ Team meeting today to discuss the paper. Probably going to find some images to u
 
 ## Week 1 (8/22)
 
+**8/22/2024** Syllabus week - this was the introductory meeting, so I didn't complete too much work.
+
 ## Week 2 (8/29)
+
+**8/28/2024** During this meeting, we decided on an outside meeting time and talked specifics about our frameworks for the semester.
+
+**9/2/2024** I went back and dug up our Final and Kick-Off presentations from the Google Drive and shared them with the sub team for ease. We should make a decision soon about what template to reuse/if we need a new one and then start working on it soon. Since our old Kick-Off uses old Gazebo screenshots, I will probably boot up my VM instance sometime this week and get some newer screenshots, which will give me a chance to get an estimate on any performance changes from the summer (probably none).
+
+
 
 ## Week 3 (9/5)
 
