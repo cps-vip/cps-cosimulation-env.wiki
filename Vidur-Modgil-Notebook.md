@@ -314,3 +314,6 @@ def callModel():
 if (__name__ == "__main__"):
     app.run(port=8000)
 ```
+# Fall 2024
+## 8/25-8/31
+With the new year starting, we split into groups again with simulation and ROS, and got an influx of new members. Since this was our largest VIP subgroup yet, we had some trouble scheduling an outside meeting time. We also divided up work for the kickoff slides, but I was not able to attend the meeting.
