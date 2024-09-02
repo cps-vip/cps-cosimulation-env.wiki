@@ -203,4 +203,35 @@ Team meeting today to discuss the paper. Probably going to find some images to u
 
 # Fall-2024
 
+## Week 1 (8/22)
+
+## Week 2 (8/29)
+
+## Week 3 (9/5)
+
+## Week 4 (9/12)
+
+## Week 5 (9/19)
+
+## Week 6 (9/26)
+
+## Week 7 (10/3)
+
+## Week 8 (10/10)
+
+## Week 9 (10/17)
+
+## Week 10 (10/24)
+
+## Week 11 (10/31)
+
+## Week 12 (11/07)
+
+## Week 13 (11/14)
+
+## Week 14 (11/21)
+
+## Week 15 (11/28 - Thanksgiving)
+
+## Week 16 (12/04)
 
