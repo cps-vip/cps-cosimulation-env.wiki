@@ -214,8 +214,19 @@ Team meeting today to discuss the paper. Probably going to find some images to u
 **9/2/2024** I went back and dug up our Final and Kick-Off presentations from the Google Drive and shared them with the sub team for ease. We should make a decision soon about what template to reuse/if we need a new one and then start working on it soon. Since our old Kick-Off uses old Gazebo screenshots, I will probably boot up my VM instance sometime this week and get some newer screenshots, which will give me a chance to get an estimate on any performance changes from the summer (probably none).
 
 
-
 ## Week 3 (9/5)
+
+**9/4/2024** Finishing up my slides, needed to make some changes to make it broader/future-focused. I booted up GZ on the VM and got a few things of interest. I found a pretty interesting power grid SDF, as well as some utility poles I could link up to make more interesting.
+<img width="1321" alt="Screenshot 2024-09-04 at 12 21 23 PM" src="https://github.com/user-attachments/assets/261fe69a-13b0-4c94-8519-fec5e6d494fc">
+
+First, found some values for altering magnetic fields, which is our big push on the whole sub team this semester. I'll need to evaluate how I can change/detect those.
+ 
+Second, performance looked way more stable.
+<img width="335" alt="Screenshot 2024-09-04 at 12 22 20 PM" src="https://github.com/user-attachments/assets/d720400c-8bf2-4c49-b1cc-3bece78b40a3">
+
+Big spike when booting up, big spike when I inserted the power plant to an empty sim world, and then flatlines while I drag around. 
+I can't really track down a changelog, so I also need to verify 1) I have an up-to-date release and 2) Make a guide to install/update with ROS2. I'll probably work with a returner to build that for our new members.
+
 
 ## Week 4 (9/12)
 
