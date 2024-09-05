@@ -227,6 +227,11 @@ Second, performance looked way more stable.
 Big spike when booting up, big spike when I inserted the power plant to an empty sim world, and then flatlines while I drag around. 
 I can't really track down a changelog, so I also need to verify 1) I have an up-to-date release and 2) Make a guide to install/update with ROS2. I'll probably work with a returner to build that for our new members.
 
+**9/5/2024** Today we are presenting our kick-off presentation. I reworked the existing Gazebo/physical environment slides that Suraj and I made last semester and then updated some goals and text, as well as including the new photos. 
+
+<img width="230" alt="Screenshot 2024-09-05 at 9 32 28 AM" src="https://github.com/user-attachments/assets/18b2c86e-610a-4ef4-b996-24794c738893">
+
+Obviously, we'll hear feedback after our presentation and then I'll make some tweaks to my goals for the semester.
 
 ## Week 4 (9/12)
 
