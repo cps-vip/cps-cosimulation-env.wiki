@@ -33,7 +33,7 @@
 * VIP members were also divided into subteams and I chose the Device Modeling subteam as the network protocol work mentioned interests me and hopefully near the end of the semester I can get into the network security aspects of the subteam.
 * The Device Modeling subteam also agreed to meet for a Discord call every Sunday; the topics discussed in these meetings will be documented at the end of the in-class meetings documentation.
 
-### Device Modeling Meetings  
+### Device Modeling Meeting  
 * **Topics discussed**
   * The Device Modeling subteam agreed to further divide into three, more concentrated subteams:
      1. **Device Modeling** — In charge of creating the simulated models of physical systems within a substation
@@ -45,6 +45,6 @@
 ## Week 3
 ### In-Class Meeting
 * No new information was introduced, being that the kickoff presentations for each subteam were today!
-* The Device Modeling presentation went well, aside from a few key members not showing up to present. I presented my conclusion slide and I feel I delivered it successfully.
-### Device Modeling Meetings
+* The Device Modeling presentation went well, aside from a few key members not showing up to present. I presented my conclusion slide and I feel I delivered it effectively.
+### Device Modeling Meeting
 * Lorem
