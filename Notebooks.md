@@ -16,3 +16,4 @@
 [[Joseph's Notebook|Joseph-Masson's-Notebook]]<br>
 [[Albert Nguyen's Notebook|Albert-Nguyen-Notebook]]<br>
 [[Reva's Notebook|Reva-Hajarnis-Notebook]]<br>
+[[Kyle's Notebook|Kyle-Sanquist's-Notebook]]<br>
