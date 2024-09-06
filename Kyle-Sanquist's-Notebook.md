@@ -1,7 +1,7 @@
 # Fall 2024
 ## Week 1
 ### In-Class Meeting  
-* I got to meet my instructors for the Cyber-Physical Systems (CPS) VIP as well as the returning students from Spring 2024 and the other new students who are starting their VIP journey this semester.
+* I got to meet my instructors for the Cyber-Physical Systems (CPS) VIP, as well as the returning students from Spring 2024 and the other new students who are starting their VIP journey this semester.
 * An overview of the project was presented. A summary of the LINK[week 1 intro presentation] is as follows:
   * A **Cyber-Physical System** (CPS) is a physical system controlled by a single or set of networked computers.
   * The physical system is observed through **sensors** and _modified through **actuators** which form the **Control System**.
@@ -24,7 +24,7 @@
 * A diagram of the co-simulation:
 * [INSERT CO-SIM DIAGRAM]
 * Information was also provided on various files and scripts used to operate and set up aspects of the co-simulation
-  * **Helics Configuration** — HELICS can either be ran using a bash or JSON file, both require the same information and function similarly but require different syntax
+  * **Helics Configuration** — HELICS can either be run using a bash or JSON file, both require the same information and function similarly but require different syntax
   * **Transmission_simulator.py** — Handles the transmission side of a power grid by loading "Transmission_json.json" and executing Powerflow periodically
   * **Transmission_json.json** — Sets various simulation parameters and establishes pubs and subs
   * **GRIDLAB-D Config** — .glm file setting up the entire distribution network, pulls out values from GRIDLAB-D Federate JSON file
@@ -33,11 +33,18 @@
 * VIP members were also divided into subteams and I chose the Device Modeling subteam as the network protocol work mentioned interests me and hopefully near the end of the semester I can get into the network security aspects of the subteam.
 * The Device Modeling subteam also agreed to meet for a Discord call every Sunday; the topics discussed in these meetings will be documented at the end of the in-class meetings documentation.
 
-### Device Modeling Subteam Discord Call  
+### Device Modeling Meetings  
 * **Topics discussed**
   * The Device Modeling subteam agreed to further divide into three, more concentrated subteams:
      1. **Device Modeling** — In charge of creating the simulated models of physical systems within a substation
      2. **Network Protocol Integration** — In charge of providing stable network communication between various aspects of the co-simulation
      3. **Monitoring** — In charge of real-time monitoring of substation data as well as error and problem adaptation within the simulation
-  * Being that the kickoff presentation was due we also divided the slides amongst ourselves to finish before we had to present. I was given the responsibility of the conclusion slide in which I condensed a majority of the presentation into one easily digestable slide.
+  * Being interested in the networking aspects of the Device Modeling subteam, I chose to join the Networking Protocol Integration sub-subteam.
+  * Being that the kickoff presentation was coming up, we divided the slides amongst ourselves to finish before we had to present. I was given the responsibility of the conclusion slide, in which I condensed a majority of the presentation into one easily digestible slide.
 
+## Week 3
+### In-Class Meeting
+* No new information was introduced, being that the kickoff presentations for each subteam were today!
+* The Device Modeling presentation went well, aside from a few key members not showing up to present. I presented my conclusion slide and I feel I delivered it successfully.
+### Device Modeling Meetings
+* Lorem
