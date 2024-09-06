@@ -2,7 +2,7 @@
 ## Week 1
 ### In-Class Meeting  
 * I got to meet my instructors for the Cyber-Physical Systems (CPS) VIP, as well as the returning students from Spring 2024 and the other new students who are starting their VIP journey this semester.
-* An overview of the project was presented. A summary of the LINK[week 1 intro presentation] is as follows:
+* An overview of the project was presented. A summary of the week 1 intro presentation is as follows:
   * A **Cyber-Physical System** (CPS) is a physical system controlled by a single or set of networked computers.
   * The physical system is observed through **sensors** and _modified through **actuators** which form the **Control System**.
   * A **co-simulation** is a simulation in which models real-world separate, coupled, subsystems. For this VIP, the co-simulation we will be working with is a simulation of a **power system** as modeled below:
