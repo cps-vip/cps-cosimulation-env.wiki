@@ -1,0 +1,42 @@
+# Fall 2024
+## Week 1
+### In-Class Meeting  
+* I got to meet my instructors for the Cyber-Physical Systems (CPS) VIP as well as the returning students from Spring 2024 and the other new students who are starting their VIP journey this semester.
+* An overivew of the project was presented. A summary of the LINK[week 1 intro presentation] is as follows:
+  * A **Cyber-Physical System** (CPS) is a physical system controlled by a single or set of networked computers.
+  * The physical system is observed through **sensors** and _modified through **actuators** which form the **Control System**.
+  * A **co-simulation** is a simulation in which models real-world seperate, coupled, subsystems. For this VIP, the co-simulation we will be working with is a simulation of a **power system** as modeled below:
+  * [INSERT POWER SYSTEM HERE]
+* The entire VIP team will be divided into two subteams:
+  1. **ROS/HELICS subteam** — In charge of modeling robots made to maintain substations and building integration between ROS and HELICS frameworks
+  2. **Device Modeling subteam** — In charge of developing device models of physical systems, handling network communications, and substation monitoring. 
+
+## Week 2
+### In-Class Meeting
+* Further dive into how the co-simulation for the power system and how it works
+* **Definitions**  
+  * **Simulation** — Program that performs some analysis or simulates physics
+  * **Federate** — Instances of the simulator that are running
+  * **Model** — A simulated portion of reality managed by federate
+  * **Signals/inferace** — Method for passing info between federates about change in modeled reality
+  * **Publication (Pub)** — Data from a federate that is passed to another federate to communicate a change
+  * **Subscription (Sub)** — Data needed from a different federate for the current federate to function
+* A diagram of the co-simulation:
+* [INSERT CO-SIM DIAGRAM]
+* Information was also provided on various files and scripts used to operate and set-up aspects of the co-simulation
+  * **Helics Configuration** — HELICS can either be ran using bash or json file, both require the same information and function similarly but require different syntax
+  * **Transmission_simulator.py** — Handles the transmission side of a power grid by loading "Transmission_json.json" and executing Powerflow periodically
+  * **Transmission_json.json** — Sets various simulation parameters and establishes pubs and subs
+  * **GRIDLAB-D Config** — .glm file setting up entire distribution network, pulls out values from GRIDLAB-D Federate json file
+  * **GRIDLAB-D Federate Config** — .json file similar to .glm file, establishes HELICS federate parameters and establishes pubs and subs.
+  * Pubs and Subs are then referenced from the HELICS federate through a Python script; info is also published to GRIDLAB-D.
+* VIP members were also divided into subteams and I chose the Device Modeling subteam as the network protocol work mentioned interests me and hopefully near the end of the semester I can get into the network security aspects of the subteam.
+* The Device Modeling subteam also agreed to meet for a Discord call every Sunday; the topics discussed in these meetings will be documented at the end of the in-class meetings documentation.
+
+### Device Modeling Subteam Discord Call  
+* **Topics discussed**
+  * The Device Modeling subteam agreed to further divide into three, more concentrated subteams:
+     1. **Device Modeling** — In charge of creating the simulated models of physical systems within a substation
+     2. **Network Protocol Integration** — In charge of providing stable network communication between various aspects of the co-simulation
+     3. **Monitoring** — In charge of real-time monitoring of substation data as well as error and problem adaptation within the simulation
+  * Being that the kickoff presentation was due we also divided the slides amongst ourselves to finish before we had to present. I was given responsibility of the conclusion slide in which I condenced a majority of the presentation into one easily digestable slide.
