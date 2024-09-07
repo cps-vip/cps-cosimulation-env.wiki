@@ -317,3 +317,5 @@ if (__name__ == "__main__"):
 # Fall 2024
 ## 8/25-8/31
 With the new year starting, we split into groups again with simulation and ROS, and got an influx of new members. Since this was our largest VIP subgroup yet, we had some trouble scheduling an outside meeting time. We also divided up work for the kickoff slides, but I was not able to attend the meeting.
+## 9/1-9/7
+After breaking up into subteams, we got to work on the kickoff presentation. I was unable to attend the first subteam meeting because my family had come over. I got my slides done and presented the task and goals slides for the device modeling subteam as well as the monitoring goal slide. I presented the goal slide because Dhruv had a conflict with the meeting time.
