@@ -5,8 +5,8 @@
 * An overview of the project was presented. A summary of the week 1 intro presentation is as follows:
   * A **Cyber-Physical System** (CPS) is a physical system controlled by a single or set of networked computers.
   * The physical system is observed through **sensors** and _modified through **actuators** which form the **Control System**.
-  * A **co-simulation** is a simulation in which models real-world separate, coupled, subsystems. For this VIP, the co-simulation we will be working with is a simulation of a **power system** as modeled below:
-  * [INSERT POWER SYSTEM HERE]
+  * A **co-simulation** is a simulation in which models real-world separate, coupled, subsystems. For this VIP, the co-simulation we will be working with is a simulation of a **power system** as modeled below:  
+    <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/Power%20System%20Simulator%20Breakdown.png" width="750">
 * The entire VIP team will be divided into two subteams:
   1. **ROS/HELICS subteam** — In charge of modeling robots made to maintain substations and building integration between ROS and HELICS frameworks
   2. **Device Modeling subteam** — In charge of developing device models of physical systems, handling network communications, and substation monitoring. 
@@ -21,8 +21,8 @@
   * **Signals/interface** — Method for passing info between federates about change in modeled reality
   * **Publication (Pub)** — Data from a federate that is passed to another federate to communicate a change
   * **Subscription (Sub)** — Data needed from a different federate for the current federate to function
-* A diagram of the co-simulation:
-* [INSERT CO-SIM DIAGRAM]
+* A diagram of the co-simulation:  
+  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/co-simulation.png" width="400">
 * Information was also provided on various files and scripts used to operate and set up aspects of the co-simulation
   * **Helics Configuration** — HELICS can either be run using a bash or JSON file, both require the same information and function similarly but require different syntax
   * **Transmission_simulator.py** — Handles the transmission side of a power grid by loading "Transmission_json.json" and executing Powerflow periodically
