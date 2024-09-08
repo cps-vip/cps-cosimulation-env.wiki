@@ -1,7 +1,7 @@
 # Fall 2024
 ## September
 ### 09/08 - 09/14
-I followed the main instructions on the GitHub page to setup Nix and build the project. Everything went smoothly, and I was able to get simple_gridlabd_example working. 
+I followed the main instructions on the GitHub page to setup Nix and build the project. Everything went smoothly, and I was able to get simple_gridlabd_example working, along with Neovim LSP through `source .venv/bin/activate.fish`
 
 ![image](https://github.com/user-attachments/assets/631223cb-4c44-45c0-9349-842f7461f319)
 
