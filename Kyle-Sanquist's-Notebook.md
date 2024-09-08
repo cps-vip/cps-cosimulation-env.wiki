@@ -1,5 +1,5 @@
 # Fall 2024
-## Week 1
+## Week 1 (08/19–08/23)
 ### In-Class Meeting  
 * I got to meet my instructors for the Cyber-Physical Systems (CPS) VIP, as well as the returning students from Spring 2024 and the other new students who are starting their VIP journey this semester.
 * An overview of the project was presented. A summary of the week 1 intro presentation is as follows:
@@ -11,7 +11,7 @@
   1. **ROS/HELICS subteam** — In charge of modeling robots made to maintain substations and building integration between ROS and HELICS frameworks
   2. **Device Modeling subteam** — In charge of developing device models of physical systems, handling network communications, and substation monitoring. 
 
-## Week 2
+## Week 2 (08/26-08/30)
 ### In-Class Meeting
 * Further dive into how the co-simulation for the power system and how it works
 * **Definitions**  
@@ -42,9 +42,16 @@
   * Being interested in the networking aspects of the Device Modeling subteam, I chose to join the Networking Protocol Integration sub-subteam.
   * Being that the kickoff presentation was coming up, we divided the slides amongst ourselves to finish before we had to present. I was given the responsibility of the conclusion slide, in which I condensed a majority of the presentation into one easily digestible slide.
 
-## Week 3
+## Week 3 (09/02-09/06)
 ### In-Class Meeting
 * No new information was introduced, being that the kickoff presentations for each subteam were today!
 * The Device Modeling presentation went well, aside from a few key members not showing up to present. I presented my conclusion slide and I feel I delivered it effectively.
+### Device Modeling Meeting
+* Go through installation in README on GitHub repo. Will attempt before class and update notebook with progress under this note.
+* [WALKTHROUGH]
+
+## Week 4 (09/09-09/13)
+### In-Class Meeting
+* Lorem
 ### Device Modeling Meeting
 * Lorem
