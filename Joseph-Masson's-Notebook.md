@@ -233,6 +233,14 @@ I can't really track down a changelog, so I also need to verify 1) I have an up-
 
 Obviously, we'll hear feedback after our presentation and then I'll make some tweaks to my goals for the semester.
 
+**9/8/2024** We got great feedback after our presentation, I'm sure more will come when the instructors upload the written feedback. Before the team meets tomorrow (if we aren't interrupted by career fair), I'm checking to make sure Gazebo is up-to-date and installed correctly on my machine.
+
+Just running the install command ```sudo apt-get install ros-humble-ros-gz``` seems to show that I am up-to-date, although there must be a couple months of open-source contributions I'm missing based on the GitHub pull requests for gz-sim. The documentation points to an OSR dependency as well, but I'm not sure if that's what I need.
+
+Important note: Gazebo Ionic (Gazebo v9.0.0) is expected to release this month!
+
+I'm going to leave this here because I know this was discussed earlier this semester: https://github.com/gazebosim/gz-sim/pull/2081. This is the Python support available in gz-transport.
+
 ## Week 4 (9/12)
 
 ## Week 5 (9/19)
