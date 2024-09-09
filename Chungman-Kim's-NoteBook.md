@@ -34,10 +34,10 @@ AUGEST 29
 
 # Week 01
 AUGEST 22
-Class meeting 
+### Class meeting 
 * Attended the introduction meeting for the VIP project. The instructor provided an overview of the project goals and expectation for the semester.
 * Jointed the project Discord server to communicate with team member and get updated on upcoming tasks.
-**Next Step**
+### Next Step
 * Start familiarizing myself with the project materials (cosimulation, Helics, gridlab-d).
 
 ***
