@@ -7,7 +7,9 @@ Class Meeting
 
 * Presented the kickoff presentation
 * Invited to the GitHub repo for our project and joined
-> Team meeting
+
+Team meeting
+
 * Team discussed the installation of developing tools and environment set up (co-simulation, Helics, gridlab-d)
 
 TASK
@@ -15,7 +17,9 @@ TASK
 * Set up developing environment via reading 
 * Review the documentations on Github (especially README)
 * Start writing NOTEBOOK on GitHub wiki
+
 COMPLETED
+
 * Set up developing tools for co-simulation, Helics, gridlab-d
 * NOTEBOOK taking
 
