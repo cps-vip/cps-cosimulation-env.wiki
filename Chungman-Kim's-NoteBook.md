@@ -25,6 +25,12 @@ _SEPTEMBER 05 - SEPTEMBER 11_
 * Set up developing tools for co-simulation, Helics, gridlab-d
 * NOTEBOOK taking
 
+**Challenges**
+
+* 
+![Screenshot 2024-09-09 at 10 37 18 AM](https://github.com/user-attachments/assets/b8aa84a7-cdc2-418a-8083-a5fb66c8d10e)
+
+
 ***
 
 # Week 02
