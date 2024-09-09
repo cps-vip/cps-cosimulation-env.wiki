@@ -27,8 +27,9 @@ _SEPTEMBER 05 - SEPTEMBER 11_
 
 **Challenges**
 
-* 
-![Screenshot 2024-09-09 at 10 37 18 AM](https://github.com/user-attachments/assets/b8aa84a7-cdc2-418a-8083-a5fb66c8d10e)
+* Went though the installation steps in the README of the GitHub repo (co-simulation) However, not sure if the installation was successful. There were error , but seemed to complete somehow
+![Screenshot 2024-09-09 at 10 39 13 AM](https://github.com/user-attachments/assets/0452e4c5-ea36-4175-bf10-465ff70b4761)
+* _Potential Solutions_ : I will confirm that all necessary components are installed correctly in the next class meeting.
 
 
 ***
