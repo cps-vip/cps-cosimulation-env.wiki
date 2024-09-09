@@ -3,7 +3,7 @@
 
 # Week 03
 
-SEPTEMBER 05
+_SEPTEMBER 05_
 
 **Class Meeting**
 
@@ -29,7 +29,7 @@ SEPTEMBER 05
 
 # Week 02
 
-AUGEST 29
+_AUGEST 29_
 
 **Class meeting**
 
@@ -50,7 +50,7 @@ AUGEST 29
 
 # Week 01
 
-AUGEST 22
+_AUGEST 22 _
 
 **Class meeting**
 
