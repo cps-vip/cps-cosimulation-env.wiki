@@ -1,5 +1,8 @@
+
+***
+
 # Week 03
-Sep 05
+SEPTEMBER 05
 > Class Meeting
 * Presented the kickoff presentation
 * Invited to the GitHub repo for our project and joined
@@ -15,7 +18,7 @@ Sep 05
 
 ***
 
-# Week 2
+# Week 02
 AUGEST 29
 > Class meeting
 * During this week, we were divided into sub-teams. I chose to join the **Device Modeling** team.
@@ -29,11 +32,12 @@ AUGEST 29
 
 ***
 
-# Week 1
+# Week 01
 AUGEST 22
-##  Class meeting 
-> Overview
+Class meeting 
 * Attended the introduction meeting for the VIP project. The instructor provided an overview of the project goals and expectation for the semester.
 * Jointed the project Discord server to communicate with team member and get updated on upcoming tasks.
-> Next Step
+Next Step
 * Start familiarizing myself with the project materials (cosimulation, Helics, gridlab-d).
+
+***
