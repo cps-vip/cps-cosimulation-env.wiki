@@ -46,7 +46,8 @@ _AUGEST 29 - SEPTEMBER 4_
 
 * Prepare for the kickoff presentation: Road map slide.
 
-> Her is copy of the kickoff PPT 
+>  is copy of the kickoff PPT 
+
 ***
 
 # Week 01
