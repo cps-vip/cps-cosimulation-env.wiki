@@ -16,9 +16,9 @@ _SEPTEMBER 05 - SEPTEMBER 11_
 
 **TASK**
 
-- [ ]  Set up developing environment via reading 
-- [ ]  Review the documentations on Github (especially README)
-- [ ]  Start writing NOTEBOOK on GitHub wiki
+- [x]  Set up developing environment via reading 
+- [x]  Review the documentations on Github (especially README)
+- [x]  Start writing NOTEBOOK on GitHub wiki
 
 **Challenges**
 
