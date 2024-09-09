@@ -13,6 +13,7 @@
 * NOTEBOOK taking
 
 
+
 # Week 2: AUGEST 29
 ## Class meeting
 * During this week, we were divided into sub-teams. I chose to join the **Device Modeling** team.
@@ -23,6 +24,7 @@
 * Tasks were delegated to each members
 ## Completed
 * Prepare for the kickoff presentation: Road map slide.
+
 
 
 
