@@ -29,10 +29,10 @@ _SEPTEMBER 05 - SEPTEMBER 11_
 
 1.  Went though the installation steps in the README of the GitHub repo (co-simulation) However, not sure if the installation was successful. There were error , but seemed to complete somehow
 ![Screenshot 2024-09-09 at 10 39 13 AM](https://github.com/user-attachments/assets/0452e4c5-ea36-4175-bf10-465ff70b4761)
-* _Potential Solutions_ : I will confirm that all necessary components are installed correctly in the next class meeting.
+> _Potential Solutions_ : I will confirm that all necessary components are installed correctly in the next class meeting.
 
 2. To build gridlab-d, CMAKE installation is necessary but MacOS doesn't support raw CMAKE.
-* _Solutions_ : Installed CMAKE through the Homebrew
+> _Solutions_ : Installed CMAKE through the Homebrew
 
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
