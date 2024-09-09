@@ -33,7 +33,7 @@
 * 1st sub-team meeting on Monday, 9/9
     * Node/Sensors TODO:\
         [ ] Highlight sensors of relevance\
-            - Research current sensors that substations use\
-            - Find available data on these\
-        [ ] Check if these sensors are offered as ROS packages\
+        &nbsp;&nbsp;&nbsp;&nbsp;- Research current sensors that substations use\
+        &nbsp;&nbsp;&nbsp;&nbsp;- Find available data on these\
+        [ ] Check if these sensors are offered as ROS packages
 
