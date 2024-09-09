@@ -28,7 +28,7 @@ AUGEST 29
 * Prepare for the kickoff presentation: Road map slide.
 
 
-
+***
 
 # Week 1
 AUGEST 22
