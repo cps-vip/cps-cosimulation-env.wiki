@@ -31,9 +31,9 @@
 
 ## Week 4 (9/9 - 9/13)
 * 1st sub-team meeting on Monday, 9/9
-    * Node/Sensors TODO:
-        [ ] Highlight sensors of relevance \n
-            - Research current sensors that substations use\n
-            - Find available data on these\n
-        [ ] Check if these sensors are offered as ROS packages\n
+    * Node/Sensors TODO:\
+        [ ] Highlight sensors of relevance\
+            - Research current sensors that substations use\
+            - Find available data on these\
+        [ ] Check if these sensors are offered as ROS packages\
 
