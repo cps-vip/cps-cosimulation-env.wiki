@@ -252,6 +252,18 @@ This paper also deals with modeling substations (w/ LIDAR) and https://www.resea
 
 This is a substantial thread that talks about ROS magnetic sensors from 2014: https://github.com/gazebosim/gazebo-classic/issues/1294. This reply (https://github.com/gazebosim/gazebo-classic/issues/1294#issuecomment-616051697) points to using ```hector_gazebo_plugins``` (http://wiki.ros.org/hector_gazebo_plugins#GazeboRosMagnetic) and its magnetic topic for a bot to sense something, hopefully in Gazebo.
 
+Good news! I am finally able to open the electrical substation file from last semester after fixing my setup - I'm going to include some file tree structure and photos for that!
+
+I needed to create a folder in my home directory called ```my-local-models```. In that folder, add ```materials``` and ```meshes``` folders. Include the substation file Gazebo Fuel.
+
+<img width="528" alt="Screenshot 2024-09-09 at 7 30 23 PM" src="https://github.com/user-attachments/assets/a93c6ac5-68a4-4f4b-bc4b-c4272a24f502">
+
+Run ```gz sim electrical_substation_v3.sdf``` and give it a minute for the runtime warnings to clear.
+<img width="1352" alt="Screenshot 2024-09-09 at 7 32 20 PM" src="https://github.com/user-attachments/assets/b889775d-b860-413c-851f-df3e5479d326">
+
+
+
+
 **9/10/2024**I've been asked to look into ROS2 physical sims alternatives: it seems like the only one worth noting is called WeBots, and it's a lot less than Gazebo from what I can tell. I'm willing to be because Gazebo is more open-source and has more contributions, that's why I can find so many different resources and models to play with. WeBots doesn't seem to have any examples close to our problem space.
 
 
