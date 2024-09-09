@@ -3,16 +3,19 @@
 
 # Week 03
 SEPTEMBER 05
-> Class Meeting
+Class Meeting
+
 * Presented the kickoff presentation
 * Invited to the GitHub repo for our project and joined
 > Team meeting
 * Team discussed the installation of developing tools and environment set up (co-simulation, Helics, gridlab-d)
-> TASK
+
+TASK
+
 * Set up developing environment via reading 
 * Review the documentations on Github (especially README)
 * Start writing NOTEBOOK on GitHub wiki
-> COMPLETED
+COMPLETED
 * Set up developing tools for co-simulation, Helics, gridlab-d
 * NOTEBOOK taking
 
@@ -24,10 +27,14 @@ AUGEST 29
 * During this week, we were divided into sub-teams. I chose to join the **Device Modeling** team.
 * Set up a sub team meeting time: every Sunday at 15:30. This will help our communication.
 * We have to present the kickoff presentation at the next class meeting. We will discuss further about this topic at upcoming sub team meeting and prepare the contents.
+
 > Team meeting
+
 * Brainstormed the key points to cover in the presentation.
 * Tasks were delegated to each members
+
 > TASK
+
 * Prepare for the kickoff presentation: Road map slide.
 
 ***
