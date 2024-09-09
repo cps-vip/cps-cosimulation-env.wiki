@@ -2,8 +2,10 @@
 ***
 
 # Week 03
+
 SEPTEMBER 05
-Class Meeting
+
+**Class Meeting**
 
 * Presented the kickoff presentation
 * Invited to the GitHub repo for our project and joined
