@@ -16,14 +16,9 @@ _SEPTEMBER 05 - SEPTEMBER 11_
 
 **TASK**
 
-* Set up developing environment via reading 
-* Review the documentations on Github (especially README)
-* Start writing NOTEBOOK on GitHub wiki
-
-**COMPLETED**
-
-* Set up developing tools for co-simulation, Helics, gridlab-d
-* NOTEBOOK taking
+- [ ]  Set up developing environment via reading 
+- [ ]  Review the documentations on Github (especially README)
+- [ ]  Start writing NOTEBOOK on GitHub wiki
 
 **Challenges**
 
