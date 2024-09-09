@@ -29,7 +29,7 @@
 
 
 # Week 1: AUGEST 22
-##Class meeting 
+##  Class meeting 
 ### Overview
 * Attended the introduction meeting for the VIP project. The instructor provided an overview of the project goals and expectation for the semester.
 * Jointed the project Discord server to communicate with team member and get updated on upcoming tasks.
