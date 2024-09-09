@@ -243,6 +243,19 @@ I'm going to leave this here because I know this was discussed earlier this seme
 
 ## Week 4 (9/12)
 
+**9/9/2024** Good meeting in standup today. We have a few tasks on Physical Modeling. First, I'm looking for existing power grid simulations.
+
+This is a video of a program that does a similar proof-of-concept with flying inspections. https://www.youtube.com/watch?v=a7_lW9RJ-og
+They have some nice power lines, but nothing too fancy. 
+
+This paper also deals with modeling substations (w/ LIDAR) and https://www.researchgate.net/figure/Gazebo-simulation-substation-model-are-representative-equipment-for-evaluating-the_fig8_366076729 is a good representation of what we want.
+
+This is a substantial thread that talks about ROS magnetic sensors from 2014: https://github.com/gazebosim/gazebo-classic/issues/1294. This reply (https://github.com/gazebosim/gazebo-classic/issues/1294#issuecomment-616051697) points to using ```hector_gazebo_plugins``` (http://wiki.ros.org/hector_gazebo_plugins#GazeboRosMagnetic) and its magnetic topic for a bot to sense something, hopefully in Gazebo.
+
+**9/10/2024**I've been asked to look into ROS2 physical sims alternatives: it seems like the only one worth noting is called WeBots, and it's a lot less than Gazebo from what I can tell. I'm willing to be because Gazebo is more open-source and has more contributions, that's why I can find so many different resources and models to play with. WeBots doesn't seem to have any examples close to our problem space.
+
+
+
 ## Week 5 (9/19)
 
 ## Week 6 (9/26)
