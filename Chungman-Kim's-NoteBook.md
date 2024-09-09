@@ -32,7 +32,7 @@ _SEPTEMBER 05 - SEPTEMBER 11_
 > _Potential Solutions_ : I will confirm that all necessary components are installed correctly in the next class meeting.
 
 2. To build gridlab-d, CMAKE installation is necessary but MacOS doesn't support raw CMAKE.
-> _Solutions_ : Installed CMAKE through the Homebrew
+> Solution : Installed CMAKE through the Homebrew
 
 `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
