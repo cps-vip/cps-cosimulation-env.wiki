@@ -50,7 +50,7 @@ _AUGEST 29_
 
 # Week 01
 
-_AUGEST 22 _
+_AUGEST 22_
 
 **Class meeting**
 
