@@ -32,6 +32,6 @@ def destroy_federate(fed):
 
 However, the rest of this file seems unfinished, so I wasn't able to run this simulation.
 
-
+I also took a look Filippo's and Adam's notebook/branch to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
 
 
