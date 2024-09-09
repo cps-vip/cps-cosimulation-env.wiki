@@ -1,1 +1,35 @@
-WEEK 1
+# Week 3: Sep 05
+## Class Meeting
+* Presented the kickoff presentation
+* Invited to the GitHub repo for our project and joined
+## Team meeting
+* discussed the installation of developing tools and environment set up (co-simulation, Helics, gridlab-d)
+## TASK
+* Need to set up developing environment via reading 
+* Review the documentations on Github
+* Start writing NOTEBOOK on GitHub wiki
+## COMPLETED
+* Set up developing tools
+* NOTEBOOK taking
+
+
+# Week 2: AUGEST 29
+## Class meeting
+* During this week, we were divided into sub-teams. I chose to join the **Device Modeling** team.
+* Set up a sub team meeting time: every Sunday at 15:30. This will help our communication.
+* We have to present the kickoff presentation at the next class meeting. We will discuss further about this topic at upcoming sub team meeting and prepare the contents.
+## Team meeting
+* Brainstormed the key points to cover in the presentation.
+* Tasks were delegated to each members
+## Completed
+* Prepare for the kickoff presentation: Road map slide.
+
+
+
+# Week 1: AUGEST 22
+##Class meeting 
+### Overview
+* Attended the introduction meeting for the VIP project. The instructor provided an overview of the project goals and expectation for the semester.
+* Jointed the project Discord server to communicate with team member and get updated on upcoming tasks.
+### Next Step
+* Start familiarizing myself with the project materials (cosimulation, Helics, gridlab-d).
