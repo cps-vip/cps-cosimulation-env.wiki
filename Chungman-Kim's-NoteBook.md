@@ -52,7 +52,7 @@ _AUGEST 29 - SEPTEMBER 4_
 
 **TASK**
 
-* Prepare for the kickoff presentation: Road map slide.
+- [x] Prepare for the kickoff presentation: Road map slide.
 
 > [HERE](https://docs.google.com/presentation/d/1Lok1Im81wGqyypiGqCegNMvYp-YFHbz8/edit?rtpof=true&sd=true) is copy of the kickoff PPT 
 
