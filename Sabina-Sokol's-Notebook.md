@@ -1,3 +1,11 @@
+# Table of Contents
+  * [Spring 2024](#Spring-2024)
+  * [Fall 2024](#Fall-2024)
+
+***
+
+# Spring-2024
+
 # Week 1
 ## 1/11/24 - Class Meeting
 * Discussed basic power grid and cyber-physical system concepts
@@ -421,3 +429,50 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 * Agreed to finish writing by midnight tonight to leave time to edit and turn in tomorrow
 * Finished my sections about the ROS/HELICS integration and suggested modifications to the paper structure to minimize redundancy
 ![image](https://github.com/cps-vip/cps-cosimulation-env/assets/67799193/3d017bf6-b5a6-4705-958f-069e5e00a05b)
+
+***
+
+# Fall-2024
+
+# Week 1
+## 8/22/24 - Class Meeting
+* Reviewed premise of course
+* Filled out background information form to indicate research interests and team preference
+
+# Week 2
+## 8/29/24 - Class Meeting
+* Reviewed more in-depth information about HELICS, GridLAB-D, and ROS
+* Gave a detailed explanation of existing proof-of-concept simulation with ROS2, HELICS, and GridLAB-D
+* Outlined room for growth and development
+* Established team meeting time on Mondays at 1 pm
+
+# Week 3
+## 9/2/24 - Individual
+* Sent out previous semester's final paper and presentations for new members to review
+* Created new slides for kickoff presentation
+![image](https://github.com/user-attachments/assets/d460a353-26fc-4712-b662-aee8d9627f9e)
+* Created slide for new "Fault Detection" subteam
+![image](https://github.com/user-attachments/assets/2ee57fc9-7c3f-4c73-af71-cd50a2b3b55c)
+
+## 9/4/24 - Individual
+* Pinged sub-team members to finish up slides
+* Assigned slides to individuals based on knowledge of content
+
+## 9/5/24 - Class Meeting
+* Presented kickoff slides to class
+* Received feedback on our good subteam breakdown and introduction to the problem statement
+
+# Week 4
+## 9/9/24 - Individual
+* Reviewed team meeting notes (unable to attend due to illness)
+> * Review 1-2 papers about fault detection to present to team on Thursday
+> * To-Do: connect with monitoring team on device modeling side
+> * To-Do: ask Sam for information about existing GridLAB-D fault injection capabilities
+
+## 9/10/24 - Individual
+* Went through the steps I created at the end of last semester to re-build the proof-of-concept: [ros2-helics repo](https://github.com/fizzyforever101/ros2-helics/tree/main)
+* Had to review numpy and pypower version history because the latest versions (released last week) are not compatible with our example
+* Encountered issues with broker and registering federates, which I was not yet able to resolve
+![image](https://github.com/user-attachments/assets/5907cb46-c524-4b3b-a721-41f145be842d)
+* To-Do: Use Dedockify tool to build Dockerfile out of Docker image for easy of building
+
