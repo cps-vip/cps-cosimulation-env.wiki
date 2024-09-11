@@ -15,6 +15,7 @@ I decide to join the Network Protocol Integration subteam because it interests m
 3) Making the communication as efficient and secure as possible.
 
 Using Adam's and Filippos' notebooks, I summarized the tasks we must continue. 
+
 **Task 1 - Address Customization**
  Add address customization to DNP3-Python fork to allow multiple out/master stations (could choose repeating port #/create addresses)
 **Task 2 - DNP3-Python Functions** 
