@@ -2,6 +2,8 @@
 
 It completely slipped my mind that we had our meeting....Luckily, Adam put the summary. Essentially, it was what he told me last meeting. I should go through the installation steps in the README on the Github repo. 
 
+
+
 **9/1/2024-9/7/2024**
 
 It is the week of the kickoff presentations. I join the Discord call and we begin dividing ourselves up to create the slides. Within the subteam itself, we have three more subteams: 
@@ -86,6 +88,7 @@ Gridlab-D Federate Configuration(.json)
 -It also establishes Pubs/Subs
 
 At the end, we choose our respective teams. There are two main subteams: device-modeling and ros-helics. Many people choose ros-helics and device-modeling has only a couple of people. I choose device-modeling. We set up to meet Sundays at 3:30 pm over Discord. 
+
 
 
 **8/18/2024 - 8/24/2024**
