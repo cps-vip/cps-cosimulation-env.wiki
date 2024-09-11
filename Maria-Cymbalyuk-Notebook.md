@@ -16,20 +16,20 @@ I decide to join the Network Protocol Integration subteam because it interests m
 
 Using Adam's and Filippos' notebooks, I summarized the tasks we must continue. 
 
--**Task 1 - Address Customization**
+**Task 1 - Address Customization**
  Add address customization to DNP3-Python fork to allow multiple out/master stations (could choose repeating port #/create addresses)
 
--**Task 2 - DNP3-Python Functions** 
+**Task 2 - DNP3-Python Functions** 
 Take note of which functions are not fully/correctly implemented in the DNP3-Python library (may end up using different library)
 Try to implement above functionality as needed for the uses within our simulation
 
--**Task 3 - Synthesis between DNP3-Python and device models**
+**Task 3 - Synthesis between DNP3-Python and device models**
  Work DNP3-Python into existing device models
 
--**Task 4 - Synthesis between device models and HELICS co-simulation**
+**Task 4 - Synthesis between device models and HELICS co-simulation**
  Add device models to HELICS co-simulation
 
--**Task 5 - MODBUS Networking Integration**
+**Task 5 - MODBUS Networking Integration**
 Continue Modbus work on networking integration (need to train a new member)
 
 -**Time permitting:** Network Security (explore vulnerabilities and different scenarios)
@@ -41,15 +41,22 @@ For the network integration subteam, we need to understand network protocols (MO
 
 I learn later that instead of saying Adam during the presentation, I was saying Andrew....I ask ADAM what I should specifically do to get started with the team. He told me I should make sure the repository can work on my computer, download MODBUS, DNP3, Wireshark and other resources that may be needed.
 
-Tutorials
+**Tutorials**
+
 HELICS: https://docs.helics.org/
+
 Python: https://docs.python.org/3/tutorial/index.html
+
 ROS: http://wiki.ros.org/ROS/Tutorials
 
-Introductory Information:
+**Introductory Information:**
+
 MODBUS: https://www.csimn.com/CSI_pages/Modbus101.html
+
 DNP3: https://www.dpstele.com/dnp3/index.php
+
 Pypower: https://pypower.readthedocs.io/en/latest/
+
 Git & GitHub: https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
 
 **8/25/2024 - 8/31/2024**
