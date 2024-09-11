@@ -50,19 +50,19 @@
 * Go through installation in README on GitHub repo. Will attempt before class and update notebook with progress under this note.
 0. Installing WSL
     * Following [this tutorial](https://learn.microsoft.com/en-us/windows/wsl/install) I was able to successfully install WSL and set up my Unix account for my distribution.  
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/ubuntu success.png" width="400">
+  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/ubuntu success.png" width="400">    
 1. Installing nix
     * Using the command `$ sh <(curl -s -L https://nixos.org/nix/install) --daemon`, nix was successfully installed without problem.  
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix success.png" width="400">
+  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix success.png" width="400">  
 2. nix Development Environment
     * I enabled `nix develop` in `nix.conf` using the `gedit` text editor
-    * After cloning the repo, and attempting to run the `nix develop` command, I come across the following error
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix dev error.png" width="400">
+    * After cloning the repo, and attempting to run the `nix develop` command, I come across the following error  
+  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix dev error.png" width="400">  
     * [CONTINUE NIX DEV]
 3. Pulling Submodules
-    * HELICS and gridlab-d directories have been populated successfully
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/helics ls.png" width="400">
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/gridlab ls.png" width="400">
+    * HELICS and gridlab-d directories have been populated successfully  
+  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/helics ls.png" width="400">  
+  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/gridlab ls.png" width="400">  
   
 ## Week 4 (09/09-09/13)
 ### In-Class Meeting
