@@ -61,6 +61,10 @@ Pypower: https://pypower.readthedocs.io/en/latest/
 
 Git & GitHub: https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
 
+[Fall 2024 Kickoff Presentation](https://docs.google.com/presentation/d/1Lok1Im81wGqyypiGqCegNMvYp-YFHbz8/edit?usp=sharing&ouid=105542262729514165259&rtpof=true&sd=true)
+
+
+
 **8/25/2024 - 8/31/2024**
 
 We had our second meeting for the VIP and discussed the kick-off presentations coming up. We discussed the structure of the system. 
