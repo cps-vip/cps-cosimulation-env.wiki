@@ -6,7 +6,7 @@
   * A **Cyber-Physical System** (CPS) is a physical system controlled by a single or set of networked computers.
   * The physical system is observed through **sensors** and _modified through **actuators** which form the **Control System**.
   * A **co-simulation** is a simulation in which models real-world separate, coupled, subsystems. For this VIP, the co-simulation we will be working with is a simulation of a **power system** as modeled below:  
-    <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/Power%20System%20Simulator%20Breakdown.png" width="750">
+    <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/Power%20System%20Simulator%20Breakdown.png" width="750">  
 * The entire VIP team will be divided into two subteams:
   1. **ROS/HELICS subteam** — In charge of modeling robots made to maintain substations and building integration between ROS and HELICS frameworks
   2. **Device Modeling subteam** — In charge of developing device models of physical systems, handling network communications, and substation monitoring. 
@@ -50,19 +50,21 @@
 * Go through installation in README on GitHub repo. Will attempt before class and update notebook with progress under this note.
 0. Installing WSL
     * Following [this tutorial](https://learn.microsoft.com/en-us/windows/wsl/install) I was able to successfully install WSL and set up my Unix account for my distribution.  
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/ubuntu success.png" width="400">    
+        <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/ubuntu success.png" width="400">    
 1. Installing nix
     * Using the command `$ sh <(curl -s -L https://nixos.org/nix/install) --daemon`, nix was successfully installed without problem.  
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix success.png" width="400">  
+        <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix success.png" width="400">  
 2. nix Development Environment
     * I enabled `nix develop` in `nix.conf` using the `gedit` text editor
     * After cloning the repo, and attempting to run the `nix develop` command, I come across the following error  
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix dev error.png" width="400">  
+        <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix dev error.png" width="400">  
     * [CONTINUE NIX DEV]
 3. Pulling Submodules
     * HELICS and gridlab-d directories have been populated successfully  
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/helics ls.png" width="400">  
-  <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/gridlab ls.png" width="400">  
+        <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/helics ls.png" width="400">  
+        <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/gridlab ls.png" width="400">  
+4. Building HELICS and Gridlab-d
+    * lorem
   
 ## Week 4 (09/09-09/13)
 ### In-Class Meeting
