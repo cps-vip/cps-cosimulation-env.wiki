@@ -1,0 +1,119 @@
+**9/8/2024-9/14/2024**
+
+It completely slipped my mind that we had our meeting....Luckily, Adam put the summary. Essentially, it was what he told me last meeting. I should go through the installation steps in the README on the Github repo. 
+
+**9/1/2024-9/7/2024**
+
+It is the week of the kickoff presentations. I join the Discord call and we begin dividing ourselves up to create the slides. Within the subteam itself, we have three more subteams: 
+- Device Modeling Subteam
+- Network Protocol Integration Subteam
+- Monitoring Subteam
+
+I decide to join the Network Protocol Integration subteam because it interests me the most. I create the slide concerning the various tasks we have to do. Our team's goals are to:
+1) Implement strategy pattern with handling networking communications (MODBUS or DNP3)
+2) Forking DNP3 library (make custom IP address and port numbers)
+3) Making the communication as efficient and secure as possible.
+
+Using Adam's and Filippos' notebooks, I summarized the tasks we must continue. 
+**Task 1 - Address Customization**
+ Add address customization to DNP3-Python fork to allow multiple out/master stations (could choose repeating port #/create addresses)
+**Task 2 - DNP3-Python Functions** 
+Take note of which functions are not fully/correctly implemented in the DNP3-Python library (may end up using different library)
+Try to implement above functionality as needed for the uses within our simulation
+**Task 3 - Synthesis between DNP3-Python and device models**
+ Work DNP3-Python into existing device models
+**Task 4 - Synthesis between device models and HELICS co-simulation**
+ Add device models to HELICS co-simulation
+**Task 5 - MODBUS Networking Integration**
+Continue Modbus work on networking integration (need to train a new member)
+**Time permitting:** Network Security (explore vulnerabilities and different scenarios)
+
+The road map for us:
+![image](https://github.com/user-attachments/assets/21fede49-36a4-4d9f-b7cd-f4a5e86e8cd1)
+
+For the network integration subteam, we need to understand network protocols (MODBUS, DNP3). Our primary programming language is Python and our version control is Git/GitHub. 
+
+I learn later that instead of saying Adam during the presentation, I was saying Andrew....I ask ADAM what I should specifically do to get started with the team. He told me I should make sure the repository can work on my computer, download MODBUS, DNP3, Wireshark and other resources that may be needed.
+
+Tutorials
+HELICS: https://docs.helics.org/
+Python: https://docs.python.org/3/tutorial/index.html
+ROS: http://wiki.ros.org/ROS/Tutorials
+
+Introductory Information:
+MODBUS: https://www.csimn.com/CSI_pages/Modbus101.html
+DNP3: https://www.dpstele.com/dnp3/index.php
+Pypower: https://pypower.readthedocs.io/en/latest/
+Git & GitHub: https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
+
+**8/25/2024 - 8/31/2024**
+
+We had our second meeting for the VIP and discussed the kick-off presentations coming up. We discussed the structure of the system. 
+![vip2](https://github.com/user-attachments/assets/3816ad0b-d85f-4daa-b54c-924460e7844d)
+![image](https://github.com/user-attachments/assets/68f99573-0f5c-4fc9-a7b0-c256b30ee7b8)
+
+Frankly, quite a bit of information was shared this meeting. 
+There are two options for HELICS configuration:
+- Can start each program separately and relies on programs to understand how to communicate with HELICS (run_example.sh)
+OR
+- Can be run via a single json file where json lays out a list of federates (points to "exec", which is the specific program, can establish a "host" which allows programs to run on different servers, and names each federate with "name" (cosim_runner.json)
+
+Transmission_simulator.py Setups
+- Python script responsible for simulating transmission side of power grid. It starts by loading "Transmission_json.json" to create HELICS interface. One the simluation is setup, it executes Powerflow every so often. 
+
+Contents of Transmission_json.json
+- Sets some simulation parameters (coreName/Name, coreType, timing) and establishes Pubs/Subs (key, type, global)
+
+Girdlab-D Configuration (.glm)
+- .glm files sets up entire Distribution network
+- The key configuration occurs in "helics_msg" and named parent node. "helics_msg" points to another json file.
+
+Gridlab-D Federate Configuration(.json)
+-It is a very similar structure to Transmission_json.json. Establishes the same HELICS federate parameters.
+-It also establishes Pubs/Subs
+
+At the end, we choose our respective teams. There are two main subteams: device-modeling and ros-helics. Many people choose ros-helics and device-modeling has only a couple of people. I choose device-modeling. We set up to meet Sundays at 3:30 pm over Discord. 
+
+
+**8/18/2024 - 8/24/2024**
+
+This week, we had the first meeting for Cyber-Physical Systems. I am in my second year and joined this VIP in the hopes of acquiring experience in research, working with others, and cybersecurity/computer science. I was especially interested in doing something that connects the physical with the cyber space, which the VIP accomplishes. 
+
+The slides went over the structure of the course, as well as the frameworks we are working with and the various moving parts in the research project. This VIP is fairly new, only starting in the Fall of 2023 so it is exciting to be a part of something new. We are trying to integrate robot coordination with CPS, specifically substation equipment, and creating a robot co-simulation environment. The following information is from the instructor presentation of Fall 2024.
+
+CPS is defined as a physical system (the plant in this case) that is controlled by a single or multiple networked computers.
+The state of the physical system is seen through sensors.
+The state of the physical system is modified through actuators.
+The computers, sensors, and actuators create the control system. 
+
+![vip1](https://github.com/user-attachments/assets/35185bf3-18b8-4770-9545-debdc7e9fa54)
+
+A single system/local control are like drones, cars, etc.
+Multiple networked (distributed control) are like the power grid/factories.
+
+The power system is made up of the following: 
+![image](https://github.com/user-attachments/assets/65cd97e2-6d2c-4187-b091-3f81f40b10ec)
+
+Co-simulation is the modeling and simulation of separate, coupled, subsystems.
+![image](https://github.com/user-attachments/assets/1f75d3a0-6cc5-4400-bf06-c38f31d24f5d)
+
+![image](https://github.com/user-attachments/assets/f5ebd9f3-e897-472f-9a18-9fd31f3e781a)
+
+The main tasks are to develop ROS/Turtlebots and HELICS Integration and to develop HELICS device models and networking interface for substation devices. Each team needs to create a technical paper that details the work that was performed during the semester. 
+
+ROS/HELICS:
+Preliminary simulation environment developed over the past two semesters modeling robots maintaining substation.
+The goal is to continue building integration between ROS and HELICS frameworks. 
+
+Device Modeling:
+Example co-simulation of Device Model, Transmission Model, Distribution model developed.
+The goal is to develop template networked device models for realistic substation functions.
+
+Physical Modeling:
+Example co-simulation of Device Model, Transmission Model, Distribution model developed.
+The goal is to extend existing/develop new physical models to be used by other teams. 
+
+Our overall schedule for the semester is:
+![image](https://github.com/user-attachments/assets/ad6bb02d-7f30-4119-b797-a5f0f3c21901)
+
+At the end of the presentation, we were invited to the GitHub page, the Discord, and to state preferences for subteams and project ideas.
