@@ -21,12 +21,13 @@ The HELICS and gridlab-d submodules should be updated and cloned.
 
 ## Brief Update:
 
-The command for adding yourself to nix should be:
+The command for adding yourself to nix should be: 
 
-(To be added)
+`sudo usermod -aG nix-users (your user here)`
 
 Issues with nix, another permission error, reinstalled it using the 
 
+https://nix.dev/manual/nix/2.18/installation/uninstall
 
 ***
 
