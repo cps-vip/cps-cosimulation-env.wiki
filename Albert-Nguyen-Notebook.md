@@ -8,14 +8,16 @@ Currently running Kali instead of Windows for the OS. Hopefully will be better, 
 No new notes, just prepped the presentation
 
 # 9/12/24
-Attempted to prep nix again. Currently facing the issue of: 
+Attempted to prep nix again, using the Kali distro of Linux. Currently facing the issue of: 
 ![image](https://github.com/user-attachments/assets/a80033de-715d-4143-9603-9632b2a8d27c)
+
 Solve is [found here](https://discourse.nixos.org/t/nix-var-nix-daemon-socket-socket-permission-denied/39142)
 
 ![image](https://github.com/user-attachments/assets/cb170d9c-3f19-4679-8d3c-caf1fa86fd64)
+
 Will ask to add me to the nix-users list.
 
-
+The HELICS and gridlab-d submodules should be updated and clones.
 
 
 ***
