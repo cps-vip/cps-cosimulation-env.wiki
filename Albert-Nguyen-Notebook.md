@@ -10,6 +10,13 @@ No new notes, just prepped the presentation
 # 9/12/24
 Attempted to prep nix again. Currently facing the issue of: 
 ![image](https://github.com/user-attachments/assets/a80033de-715d-4143-9603-9632b2a8d27c)
+Solve is [found here](https://discourse.nixos.org/t/nix-var-nix-daemon-socket-socket-permission-denied/39142)
+
+![image](https://github.com/user-attachments/assets/cb170d9c-3f19-4679-8d3c-caf1fa86fd64)
+Will ask to add me to the nix-users list.
+
+
+
 
 ***
 
