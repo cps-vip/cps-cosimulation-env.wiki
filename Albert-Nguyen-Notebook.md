@@ -4,6 +4,13 @@
 Fresh start. 
 Currently running Kali instead of Windows for the OS. Hopefully will be better, make reinstalling the packages easier. Currently listening to the overview of the course. Grouped back into the Device Modeling Subteam and now am working on general details for the team.
 
+# 9/5/24
+No new notes, just prepped the presentation
+
+# 9/12/24
+Attempted to prep nix again. Currently facing the issue of: 
+![image](https://github.com/user-attachments/assets/a80033de-715d-4143-9603-9632b2a8d27c)
+
 ***
 
 # 1/28:
