@@ -17,7 +17,15 @@ Solve is [found here](https://discourse.nixos.org/t/nix-var-nix-daemon-socket-so
 
 Will ask to add me to the nix-users list.
 
-The HELICS and gridlab-d submodules should be updated and clones.
+The HELICS and gridlab-d submodules should be updated and cloned.
+
+## Brief Update:
+
+The command for adding yourself to nix should be:
+
+(To be added)
+
+Issues with nix, another permission error, reinstalled it using the 
 
 
 ***
