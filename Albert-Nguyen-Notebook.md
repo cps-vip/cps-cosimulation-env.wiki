@@ -29,6 +29,8 @@ Issues with nix, another permission error, reinstalled it using the
 
 https://nix.dev/manual/nix/2.18/installation/uninstall
 
+Other issue I faced: I ran `make all-install` after running `nix develop` and my laptop effectively exploded. You have to open the Makefile in the repository (I ran `nano Makefile`), and remove the `-js and the following command (the thing that starts with `$(...)`).
+
 ***
 
 # 1/28:
