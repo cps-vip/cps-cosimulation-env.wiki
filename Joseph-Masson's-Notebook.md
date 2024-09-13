@@ -264,8 +264,9 @@ Run ```gz sim electrical_substation_v3.sdf``` and give it a minute for the runti
 
 
 
-**9/10/2024**I've been asked to look into ROS2 physical sims alternatives: it seems like the only one worth noting is called WeBots, and it's a lot less than Gazebo from what I can tell. I'm willing to be because Gazebo is more open-source and has more contributions, that's why I can find so many different resources and models to play with. WeBots doesn't seem to have any examples close to our problem space.
+**9/10/2024** I've been asked to look into ROS2 physical sims alternatives: it seems like the only one worth noting is called WeBots, and it's a lot less than Gazebo from what I can tell. I'm willing to be because Gazebo is more open-source and has more contributions, that's why I can find so many different resources and models to play with. WeBots doesn't seem to have any examples close to our problem space.
 
+**9/12/2024** I did some research after the workday today to figure out how I can apply a magnetic field to a specific piece of the model, like our simulation will require. I've altered the substation's SDF to add a base magnetic field to the world, but changing an individual wire or part to have a field will be more complex. I'll need to try to build a custom model plugin that takes in the model and applies a physics force somehow. The other alternative seems to be faking magnetic field with ```<force>```, since our purposes don't require the magnets to actually push and pull, we just need to show detection. 
 
 
 ## Week 5 (9/19)
