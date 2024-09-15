@@ -58,16 +58,24 @@
     * I enabled `nix develop` in `nix.conf` using the `gedit` text editor
     * After cloning the repo, and attempting to run the `nix develop` command, I come across the following error  
         <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/nix dev error.png" width="400">  
-    * [CONTINUE NIX DEV]
+    * Error subsided on its own
 3. Pulling Submodules
     * HELICS and gridlab-d directories have been populated successfully  
         <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/helics ls.png" width="400">  
         <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/gridlab ls.png" width="400">  
 4. Building HELICS and Gridlab-d
-    * lorem
+    * HELICS and Gridlab-d built successfully
   
 ## Week 4 (09/09-09/13)
 ### In-Class Meeting
+* The Networking subteam created a Trello allowing us do divide ourselves among tasks.
+* Still struggling to run the `run_example.sh`, getting a new error now, will hopefully find a solution next week.
+    <img src="https://github.com/kSanquist/cps-notebook-res/blob/main/run_example error.png" width="600">  
+### Device Modeling Meeting
+* The Trello was populated with three tasks, I chose the task, "Research Rust-based DNP3 implementation," sounds to be the most interesting to me, however not sure how much research I'll get done considering I'm new and have no clue about DNP3.'
+
+## Week 5 (09/16 - 09/20)
+### In-Class Meeting
 * Lorem
 ### Device Modeling Meeting
-* Lorem
+* Loren
