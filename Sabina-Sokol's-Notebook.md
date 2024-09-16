@@ -476,3 +476,19 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 ![image](https://github.com/user-attachments/assets/5907cb46-c524-4b3b-a721-41f145be842d)
 * To-Do: Use Dedockify tool to build Dockerfile out of Docker image for easy of building
 
+## 9/12/24 - Individual
+* Could not make it to class because I was ill and lost my voice completely, but I reviewed the notes posted in the Discord channel
+* Began researching into GridLAB-D fault injection capability
+> * https://gridappsd.readthedocs.io/en/latest/using_gridappsd/index.html
+> * https://github.com/gridlab-d/gridlab-d/blob/master/powerflow/node.cpp
+> https://cmte.ieee.org/pes-testfeeders/temporary/
+
+# Week 5
+## 9/16/24 - Team Meeting
+* Reviewed each subteam's tasking from the previous week
+* Discussed ways of making ROS framework more lightweight
+> * Problem is building HELICS in order to compile
+> * Lifting the lib files and the header files
+> * Include HELICS as a submodule
+> * Dockerized build environment: Create a docker image, HELICS is built from source with appropriate flags, ROS installed, Can be used to build our ROS package, Image hosted on container registry
+* To-Do: build bash script to help terminate helics simulations cleanly (helics kill-all-brokers; ps aux | grep helics --> sudo kill -9 "pid")
