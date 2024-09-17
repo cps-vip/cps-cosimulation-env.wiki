@@ -492,3 +492,9 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 > * Include HELICS as a submodule
 > * Dockerized build environment: Create a docker image, HELICS is built from source with appropriate flags, ROS installed, Can be used to build our ROS package, Image hosted on container registry
 * To-Do: build bash script to help terminate helics simulations cleanly (helics kill-all-brokers; ps aux | grep helics --> sudo kill -9 "pid")
+
+## 9/17/24 - Individual
+* Created and tested simple bash script to help clear all helics and gridlabd threads after killing a simulation
+![image](https://github.com/user-attachments/assets/a05d4a7c-79d0-4e01-a1a4-de60d3eb2796)
+
+
