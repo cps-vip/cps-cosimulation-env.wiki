@@ -271,6 +271,12 @@ Run ```gz sim electrical_substation_v3.sdf``` and give it a minute for the runti
 
 ## Week 5 (9/19)
 
+**9/16/2024** We had our sub team meeting today. I presented my substation file and above research on ROS2 physical simulations. It looks like we will be continuing with Gazebo - I'm not complaining. A common idea is building a unique substation for the team using the models provided in the substation file, so my goal is to integrate Git/our GitHub into the Virtual Machine, along with get my sub-sub team partner on the Docker image as well.
+
+I created a repo in our organization (https://github.com/cps-vip/gazebo-physical-env) and pushed the SDF I've been doing exploration on to it. I moved the ```my_local_models``` file tree inside the cloned repo to maintain my working flow, and got the repo integrated to the VM's VSCode. Pretty easy to authenticate and push. I'm going to work on sharing the VM, installation guides, and repo to my teammates tomorrow!
+
+**9/17/2024** Share resources in thread!
+
 ## Week 6 (9/26)
 
 ## Week 7 (10/3)
