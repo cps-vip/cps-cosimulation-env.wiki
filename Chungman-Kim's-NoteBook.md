@@ -25,6 +25,8 @@ Since the primary programming language I learned was Java, I spent time learning
 2. Process Bus : handles realtime data and measure from the field device such as **Voltages* and **Currents** . This datas are transmitted to the IEDs.
 3. Station Bus : Manages communications b/t devices. Uses TCP/IP protocols to integrate w/ external systems and operators
 4. Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy (HSR) : maintaining the substation's operation integrity (security).
+![](https://www.automation.com/getmedia/5b7610bf-9d70-4473-a4ce-495f8613bacf/ElectricalIntegration-outline-01_560.jpg?width=500&height=317&ext=.jpg)
+
 
 # Week 03
 
