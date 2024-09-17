@@ -1,5 +1,6 @@
 # Week 04
 _SEPTEMBER 12 - SEPTEMBER 18_
+
 **Meeting Note**
 * Made 3 tasks on Trello Board
 * Network members take each task
@@ -7,8 +8,11 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 * team meeting will split into Monitor, Network, and Device modeling
 **Task**
 - [ ] Research Substation Networking Structure
-**
-
+- [x] Study Python
+**Task Note**
+* Study Python
+Since the primary programming language I learned was Java, I spent time learning Python. 
+>During this process, I referred to the [Python Tutorial](https://docs.python.org/3/tutorial/index.html)
 ***
 
 # Week 03
