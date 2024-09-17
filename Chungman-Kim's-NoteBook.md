@@ -6,9 +6,11 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 * Network members take each task
 * Research assigned task by Thursday
 * team meeting will split into Monitor, Network, and Device modeling
+
 **Task**
 - [ ] Research Substation Networking Structure
 - [x] Study Python
+
 **Task Note**
 * Study Python
 Since the primary programming language I learned was Java, I spent time learning Python. 
