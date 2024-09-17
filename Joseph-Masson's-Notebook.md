@@ -2,6 +2,7 @@
 
 - [Spring 2024](#Spring-2024)
 - [Fall 2024](#Fall-2024)
+- [Appendix](#Appendix)
 
 
 # Spring-2024
@@ -275,7 +276,7 @@ Run ```gz sim electrical_substation_v3.sdf``` and give it a minute for the runti
 
 I created a repo in our organization (https://github.com/cps-vip/gazebo-physical-env) and pushed the SDF I've been doing exploration on to it. I moved the ```my_local_models``` file tree inside the cloned repo to maintain my working flow, and got the repo integrated to the VM's VSCode. Pretty easy to authenticate and push. I'm going to work on sharing the VM, installation guides, and repo to my teammates tomorrow!
 
-**9/17/2024** Share resources in thread!
+**9/17/2024** I built a quick setup dictionary for my team members. It is a very wordy guide, so I am putting it at the bottom of this notebook in an Appendix section. I'm sharing it via Discord to the ROS/HELICS team as well.
 
 ## Week 6 (9/26)
 
@@ -299,3 +300,16 @@ I created a repo in our organization (https://github.com/cps-vip/gazebo-physical
 
 ## Week 16 (12/04)
 
+# Appendix
+
+## CPS Setup Guide (as of September 2024)
+
+1. Install a ROS2 Desktop VM via Docker. It’s available at https://hub.docker.com/r/tiryoh/ros2-desktop-vnc. You should browse the tags for “humble” and grab the most recent one. Install, run the image, and open the port to access the VM’s interface in your web browser. Everything else for this tutorial should be done in the VM using the Terminator or VSCodium apps, with Firefox as a web browser.
+2. Install ROS2 Humble following this tutorial: https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html. I can’t remember if it is already installed or not, but you should run all the steps to verify. If you get the talker/listener at the end of the guide to work, that’s perfect.
+3. Installing Gazebo: First, run the two terminal blocks in this page (https://gazebosim.org/docs/harmonic/install_ubuntu/). Then, you can follow the steps in this page (https://gazebosim.org/docs/all/getstarted/), excluding Step 1.
+4. I’ve set up a GH Repo for the sub team at https://github.com/cps-vip/gazebo-physical-env. Setting up Git in the VM can be a pain - I used the VSCodium (VM’s VSCode bootleg) GUI and authenticated within the VM. Once you clone, inside the repo’s my_local_models folder, you can run gz sim electrical_substation_v3.sdf to open the file we are working with. It’ll take a second. 
+5. If your VM struggles or there is very noticeable lag with Gazebo, try bumping up your resources in Docker.
+
+Other Resources:
+- Last semester, we used https://docs.ros.org/en/humble/Tutorials.html and did all of the Beginner: CLI Tools and Client Libraries guides to learn ROS. I think they are worth skimming to understand.
+- You can also refer to my section in our research paper (should be in Discord) or my notebook starting at Week 8 from Spring 2024 Semester to understand our progress/research so far.
