@@ -13,11 +13,13 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 - [x] Study Python
 
 ## **Task Note**
-* Study Python
+* Studied Python
+
 Since the primary programming language I learned was Java, I spent time learning Python. 
 >Referring to the [Python Tutorial](https://docs.python.org/3/tutorial/index.html)
 
-*Research Substation Networking Structure
+* Researched about Substation Networking Structure
+
 -DNP3
 
 
@@ -43,6 +45,7 @@ Since the primary programming language I learned was Java, I spent time learning
 * Can be hybrid
 
 
+***
 # Week 03
 
 _SEPTEMBER 05 - SEPTEMBER 11_
