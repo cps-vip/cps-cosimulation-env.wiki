@@ -20,7 +20,7 @@ Since the primary programming language I learned was Java, I spent time learning
 
 * Researched about Substation Networking Structure
 
-- DNP3
+**DNP3**
 
 Substation use DNP3 protocol to control system such as **Supervisory Control and Data Acquisition (SCADA) systems**
 
@@ -35,7 +35,8 @@ DNP3 has seven layers
 
 > [Reference](https://en.wikipedia.org/wiki/DNP3), [openDNP3](https://dnp3.github.io) , [OpenDNP3 Code Archive](https://code.google.com/archive/p/dnp3/)
 
-- Most modern substations follow the **IEC 61850** standard
+**IEC 61850**
+Most modern substations follow the **IEC 61850** standard
 > Here is [Wiki](https://en.wikipedia.org/wiki/IEC_61850) about IEC 61850
 
 1. IEDs (Intelligent electronic Device): IEC61850 integrates IEDs through Ethernet-based communication.
@@ -52,11 +53,14 @@ DNP3 has seven layers
 * Networking b/t device -> IEC 61850
 * Can be hybrid
 
-*Next Step
+* Next Step
 
 Find the way to integrate DNP3 with Python
 
 ***
+
+
+
 # Week 03
 
 _SEPTEMBER 05 - SEPTEMBER 11_
