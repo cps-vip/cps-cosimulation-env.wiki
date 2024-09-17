@@ -12,12 +12,19 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 - [ ] Research Substation Networking Structure
 - [x] Study Python
 
-**Task Note**
+## **Task Note**
 * Study Python
 Since the primary programming language I learned was Java, I spent time learning Python. 
 >Referring to the [Python Tutorial](https://docs.python.org/3/tutorial/index.html)
 
 *Research Substation Networking Structure
+-DNP3
+
+
+![](https://en.wikipedia.org/wiki/File:DNP-overview.png)
+> [Reference](https://en.wikipedia.org/wiki/DNP3)
+
+
 - Most modern substations follow the **IEC 61850** standard
 > Here is [Wiki](https://en.wikipedia.org/wiki/IEC_61850) about IEC 61850
 ***
@@ -30,10 +37,10 @@ Since the primary programming language I learned was Java, I spent time learning
 > [Reference](https://www.automation.com/en-us/articles/2003-1/iec-61850-power-industry-communications-standard#:~:text=IEC%2061850%20uses%20object%2Doriented,engineering%20process%20and%20conformance%20testing.)
 
 * Comparison to DNP3
-- DNP3 is more commonly used for older communication system.
-- Monitoring and Controlling -> DNP3
-- Networking b/t device -> IEC 61850
-- Can be hybrid
+* DNP3 is more commonly used for older communication system.
+* Monitoring and Controlling -> DNP3
+* Networking b/t device -> IEC 61850
+* Can be hybrid
 
 
 # Week 03
