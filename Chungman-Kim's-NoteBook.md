@@ -6,7 +6,7 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 * Research assigned task by Thursday
 * team meeting will split into Monitor, Network, and Device modeling
 **Task**
-- [] Research Substation Networking Structure
+- [ ] Research Substation Networking Structure
 **
 
 ***
