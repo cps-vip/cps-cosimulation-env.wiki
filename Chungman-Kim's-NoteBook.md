@@ -2,6 +2,7 @@
 _SEPTEMBER 12 - SEPTEMBER 18_
 
 **Meeting Note**
+* Will focus on DNP3 instead of MODBUS
 * Made 3 tasks on Trello Board
 * Network members take each task
 * Research assigned task by Thursday
@@ -15,7 +16,15 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 * Study Python
 Since the primary programming language I learned was Java, I spent time learning Python. 
 >Referring to the [Python Tutorial](https://docs.python.org/3/tutorial/index.html)
+
+*Research Substation Networking Structure
+- Most modern substations follow the **IEC 61850** standard
+> Here is [Wiki](https://en.wikipedia.org/wiki/IEC_61850) about IEC 61850
 ***
+1. IEDs (Intelligent electronic Device): IEC61850 integrates IEDs through Ethernet-based communication.
+2. Process Bus : handles realtime data and measure from the field device such as **Voltages* and **Currents** . This datas are transmitted to the IEDs.
+3. Station Bus : Manages communications b/t devices. Uses TCP/IP protocols to integrate w/ external systems and operators
+4. Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy (HSR) : maintaining the substation's operation integrity (security).
 
 # Week 03
 
