@@ -12,7 +12,7 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 **Task Note**
 * Study Python
 Since the primary programming language I learned was Java, I spent time learning Python. 
->During this process, I referred to the [Python Tutorial](https://docs.python.org/3/tutorial/index.html)
+>Referring to the [Python Tutorial](https://docs.python.org/3/tutorial/index.html)
 ***
 
 # Week 03
