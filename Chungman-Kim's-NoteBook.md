@@ -9,7 +9,7 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 * team meeting will split into Monitor, Network, and Device modeling
 
 **Task**
-- [ ] Research Substation Networking Structure
+- [x] Research Substation Networking Structure
 - [x] Study Python
 
 ## **Task Note**
@@ -20,7 +20,7 @@ Since the primary programming language I learned was Java, I spent time learning
 
 * Researched about Substation Networking Structure
 
--DNP3
+- DNP3
 
 Substation use DNP3 protocol to control system such as **Supervisory Control and Data Acquisition (SCADA) systems**
 
@@ -32,6 +32,7 @@ DNP3 has seven layers
 3. Application Layer 
 
 ![](https://en.wikipedia.org/wiki/File:DNP-overview.png)
+
 > [Reference](https://en.wikipedia.org/wiki/DNP3), [openDNP3](https://dnp3.github.io) , [OpenDNP3 Code Archive](https://code.google.com/archive/p/dnp3/)
 
 - Most modern substations follow the **IEC 61850** standard
