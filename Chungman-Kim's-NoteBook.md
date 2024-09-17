@@ -35,8 +35,12 @@ DNP3 has seven layers
 
 > [Reference](https://en.wikipedia.org/wiki/DNP3), [openDNP3](https://dnp3.github.io) , [OpenDNP3 Code Archive](https://code.google.com/archive/p/dnp3/)
 
+
+
+
 **IEC 61850**
 Most modern substations follow the **IEC 61850** standard
+
 > Here is [Wiki](https://en.wikipedia.org/wiki/IEC_61850) about IEC 61850
 
 1. IEDs (Intelligent electronic Device): IEC61850 integrates IEDs through Ethernet-based communication.
@@ -45,13 +49,17 @@ Most modern substations follow the **IEC 61850** standard
 4. Parallel Redundancy Protocol (PRP) and High-availability Seamless Redundancy (HSR) : maintaining the substation's operation integrity (security).
 
 ![](https://www.automation.com/getmedia/5b7610bf-9d70-4473-a4ce-495f8613bacf/ElectricalIntegration-outline-01_560.jpg?width=500&height=317&ext=.jpg)
+
 > [Reference](https://www.automation.com/en-us/articles/2003-1/iec-61850-power-industry-communications-standard#:~:text=IEC%2061850%20uses%20object%2Doriented,engineering%20process%20and%20conformance%20testing.)
 
-* Comparison to DNP3
-* DNP3 is more commonly used for older communication system.
-* Monitoring and Controlling -> DNP3
-* Networking b/t device -> IEC 61850
-* Can be hybrid
+
+
+**Comparison to DNP3**
+1.  DNP3 is more commonly used for older communication system.
+2.  Monitoring and Controlling -> DNP3
+3.  Networking b/t device -> IEC 61850
+4.  Can be hybrid
+
 
 * Next Step
 
