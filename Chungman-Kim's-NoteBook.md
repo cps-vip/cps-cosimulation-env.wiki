@@ -31,9 +31,7 @@ DNP3 has seven layers
 2. Data Link Layer 
 3. Application Layer 
 
-
-[![](https://en.wikipedia.org/wiki/File:DNP-overview.png)
-](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDNP3&psig=AOvVaw1_Ag1x-E0JO2tlMxbbIlSl&ust=1726689420095000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCKCZncvhyogDFQAAAAAdAAAAABAE)
+![image](https://github.com/user-attachments/assets/470ff874-9c0d-4669-8bd6-f5382ffab11b)
 
 > [Reference](https://en.wikipedia.org/wiki/DNP3), [openDNP3](https://dnp3.github.io) , [OpenDNP3 Code Archive](https://code.google.com/archive/p/dnp3/)
 
