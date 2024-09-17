@@ -1,3 +1,13 @@
+# Week 04
+_SEPTEMBER 12 - SEPTEMBER 18_
+**Meeting Note**
+* Made 3 tasks on Trello Board
+* Network members take each task
+* Research assigned task by Thursday
+* team meeting will split into Monitor, Network, and Device modeling
+**Task**
+- [] Research Substation Networking Structure
+**
 
 ***
 
