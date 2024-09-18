@@ -35,3 +35,13 @@ However, the rest of this file seems unfinished, so I wasn't able to run this si
 I also took a look Filippo's and Adam's notebook/branch to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
 
 
+### 09/15 - 09/21
+Since our main focus seems to be on DNP3, I started looking at DNP3 implementations. I noticed the current DNP3 example in Adam's branch uses [pydnp3](https://github.com/ChargePoint/pydnp3), which provides Python bindings for [opendnp3](https://github.com/dnp3/opendnp3). However, opendnp3 reached its end-of-life in 2022, with the Python bindings being even worse (no commits for the past 5 years).
+
+The developers of opendnp3 moved on to a new Rust based implementation, succinctly called [dnp3](https://github.com/stepfunc/dnp3). For this week, I tasked myself with looking into this repo.
+
+I found there are bindings for C, C++, C#, and Java. The documentation is available [here](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/guide), and the examples for the C/C++ bindings are [here](https://github.com/stepfunc/dnp3/tree/main/ffi/bindings/c).
+
+The dnp3 library can handle transport through TCP, TLS, and serial channels all through a common interface. I was able to get the example running by downloading the aforementioned example files, then running `./outstation_example tcp` and `./master_example tcp`. There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config it seems.
+
+If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python. 
