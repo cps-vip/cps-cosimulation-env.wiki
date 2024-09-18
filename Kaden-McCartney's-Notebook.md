@@ -42,6 +42,6 @@ The developers of opendnp3 moved on to a new Rust based implementation, succinct
 
 I found there are bindings for C, C++, C#, and Java. The documentation is available [here](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/guide), and the examples for the C/C++ bindings are [here](https://github.com/stepfunc/dnp3/tree/main/ffi/bindings/c).
 
-The dnp3 library can handle transport through TCP, TLS, and serial channels all through a common interface. I was able to get the example running by downloading the aforementioned example files, then running `./outstation_example tcp` and `./master_example tcp`. There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config it seems.
+The dnp3 library can handle transport through TCP, TLS, and serial channels all through a common interface. I was able to get the example running by downloading the aforementioned example files, building with CMake, then running `./outstation_example tcp` and `./master_example tcp`. There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config it seems.
 
 If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python. 
