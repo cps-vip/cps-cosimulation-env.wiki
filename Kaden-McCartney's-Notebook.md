@@ -40,8 +40,34 @@ Since our main focus seems to be on DNP3, I started looking at DNP3 implementati
 
 The developers of opendnp3 moved on to a new Rust based implementation, succinctly called [dnp3](https://github.com/stepfunc/dnp3). For this week, I tasked myself with looking into this repo.
 
-I found there are bindings for C, C++, C#, and Java. The documentation is available [here](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/guide), and the examples for the C/C++ bindings are [here](https://github.com/stepfunc/dnp3/tree/main/ffi/bindings/c).
+I found there are bindings for C, C++, C#, and Java, and support for TCP, TLS, and serial channels for the transport layer. The documentation is available [here](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/guide), and the examples for the C/C++ bindings are [here](https://github.com/stepfunc/dnp3/tree/main/ffi/bindings/c).
 
-The dnp3 library can handle transport through TCP, TLS, and serial channels all through a common interface. I was able to get the example running by downloading the aforementioned example files, building with CMake, then running `./outstation_example tcp` and `./master_example tcp`. There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config it seems.
+To use the example, first [download the example directory](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2Fstepfunc%2Fdnp3%2Ftree%2Fmain%2Fffi%2Fbindings%2Fc) (whole repo not required). 
 
-If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python. 
+```bash
+# Navigate to where you downloaded the file
+unzip 'stepfunc dnp3 main ffi-bindings_c.zip' -d dnp3_example
+rm 'stepfunc dnp3 main ffi-bindings_c.zip'
+cd dnp3_example
+mkdir build
+cd build
+
+# Exporting compile commands allows for proper LSP integration
+cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=1 ..
+cmake --build .
+
+# At this point, open another terminal in the same directory
+
+# In the first, run this:
+./outstation_example tcp
+# In the second, run this:
+./master_example tcp
+
+# In the terminal running the outstation, try entering 'co' (which stands for counter)
+# In the terminal running the master, you should see output that looks like 'Counter 7: Value=1 Flags=0x01 Time=0'
+# Enter 'co' again and the value will increment as expected
+```
+
+There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config it seems.
+
+If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python. I'm thinking it would be easiest to write most of the logic in C/C++, then have a few bindings for the devices to call from Python. We will need to flesh out the details on this as a group.
