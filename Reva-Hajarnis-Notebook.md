@@ -8,6 +8,7 @@ Attempted to run `nix develop` but was getting an error that send the command di
     . '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh'
  fi`
 
+This was found through the source: [https://www.reddit.com/r/Nix/comments/11ynxa5/every_macos_update_needs_me_to_rerun_the_nix/](https://www.reddit.com/r/Nix/comments/11ynxa5/every_macos_update_needs_me_to_rerun_the_nix/)
 
 # Spring 2024
 # Week 1
