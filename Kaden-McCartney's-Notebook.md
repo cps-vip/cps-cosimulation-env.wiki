@@ -90,4 +90,4 @@ I also took a look Adam's [notebook](https://github.com/cps-vip/cps-cosimulation
 During our meetings, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeling) set up for assigning tasks, and created two initial task. I took the task for looking at a DNP3 library that I identified, while the other task was for researching how substation networking usually looks like. 
 
 ## 09/01 - 09/07
-This week and the weeks before were mostly logistics (learning about the VIP, joining subteams, getting a meeting schedule for the subteams, kickoff presentation, etc.)
+This week and the weeks before were mostly logistics (learning about the VIP, joining subteams, getting a meeting schedule for the subteams, kickoff presentation, etc.). I joined the device modeling subteam and specifically the networking sub-subteam.
