@@ -85,7 +85,7 @@ def destroy_federate(fed):
 
 However, the rest of this file seems unfinished, so I wasn't able to run this simulation.
 
-I also took a look Filippo's and Adam's notebook/branch to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
+I also took a look Adam's [notebook](https://github.com/cps-vip/cps-cosimulation-env/wiki/Adam-McAndrews-Notebook)/[branch](https://github.com/cps-vip/cps-cosimulation-env/tree/AdamMcAndrews/dnp3) to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
 
 During our meetings, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeling) set up for assigning tasks, and created two initial task. I took the task for looking at a DNP3 library that I identified, while the other task was for researching how substation networking usually looks like. 
 
