@@ -1,7 +1,11 @@
 # Fall 2024
+# Week 1
 ## 9/5/24
-Attempted to run `nix develop` but was getting an error that send the command did not exist. \\
-Realized that after a macOS update, some nix files got erased.
+Attempted to run `nix develop` but was getting an error that send the command did not exist. Realized that after a macOS update, some nix files got erased, so we created a new `zshrc` file and added the following:
+> `if [ -e '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh' ]; 
+then
+  . '/nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh'
+fi`
 
 
 # Spring 2024
