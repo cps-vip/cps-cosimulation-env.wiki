@@ -1,6 +1,13 @@
 # Fall 2024
 ## September
+### 09/01 - 09/07
+This week was mostly logistics (getting a meeting schedule for the subteams, kickoff presentation, etc.).
+
 ### 09/08 - 09/14
+- [x] Get simple_gridlabd_example running
+- [x] Familiarize with existing networking work
+- [x] Get tasking
+
 I followed the main instructions on the GitHub page to setup Nix and build the project. Everything went smoothly, and I was able to get simple_gridlabd_example working, along with Neovim LSP through `source .venv/bin/activate.fish`
 
 ![image](https://github.com/user-attachments/assets/631223cb-4c44-45c0-9349-842f7461f319)
@@ -34,8 +41,14 @@ However, the rest of this file seems unfinished, so I wasn't able to run this si
 
 I also took a look Filippo's and Adam's notebook/branch to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
 
+During our meetings, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeling) set up for assigning tasks, and created two initial task. I took the task for looking at a DNP3 library that I identified, while the other task was for researching how substation networking usually looks like. 
 
 ### 09/15 - 09/21
+- [x] Look at DNP3 library; get example running
+- [] Get tasking for everyone in the networking team
+
+On our Sunday meeting, we didn't have many people, so we decided it would be better to split the meetings between the teams in the device modeling subteam. We also tentatively decided to focus on DNP3 for now, but we plan on getting some more direction from the instructors during class.
+
 Since our main focus seems to be on DNP3, I started looking at DNP3 implementations. I noticed the current DNP3 example in Adam's branch uses [pydnp3](https://github.com/ChargePoint/pydnp3), which provides Python bindings for [opendnp3](https://github.com/dnp3/opendnp3). However, opendnp3 reached its end-of-life in 2022, with the Python bindings being even worse (no commits for the past 5 years).
 
 The developers of opendnp3 moved on to a new Rust based implementation, succinctly called [dnp3](https://github.com/stepfunc/dnp3). For this week, I tasked myself with looking into this repo.
@@ -68,6 +81,10 @@ cmake --build .
 # Enter 'co' again and the value will increment as expected
 ```
 
-There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config it seems.
+There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config.
 
-If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python. I'm thinking it would be easiest to write most of the logic in C/C++, then have a few bindings for the devices to call from Python. We will need to flesh out the details on this as a group.
+If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python. I'm fairly confident I know how to do this now, but it will be a while before I can get a working example. I'm thinking it would be easiest to write most of the logic in C/C++, then have a few bindings for the devices to call from Python. 
+
+At the in-class meeting, I showed my findings to the group and explained what my plans are. Everyone seemed satisfied that this was a good path forward, so I'll be continuing by finalizing an API. We also decided to create a test project instead of working out of cps-cosimulation-env since the device modeling work isn't ready for networking yet. Class finished before we could properly assign people to tasks, so we will probably have to do that during the Sunday meeting.
+
+
