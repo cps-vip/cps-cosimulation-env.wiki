@@ -1,13 +1,13 @@
 # Fall 2024
 ## 09/15 - 09/21
-- [x] Look at DNP3 library; get example running
+- [x] Look at DNP3 libraries; get an example running
 - [ ] Get tasking for everyone in the networking team
 
-On our Sunday meeting, we didn't have many people, so we decided it would be better to split the meetings between the teams in the device modeling subteam. We also tentatively decided to focus on DNP3 for now, but we plan on getting some more direction from the instructors during class.
+On our Sunday meeting, we didn't have many people, so we decided it would be better to split the meetings between the teams in the device modeling subteam. We also tentatively decided to focus on DNP3 for now, but we plan on getting some more direction from the instructors during class. Our reasoning is that Modbus is older, has less features, is less secure, feels less in the spirit of a research project (older technology), and the person who was working on it has graduated.
 
-Since our main focus seems to be on DNP3, I started looking at DNP3 implementations. I noticed the current DNP3 example in Adam's branch uses [pydnp3](https://github.com/ChargePoint/pydnp3), which provides Python bindings for [opendnp3](https://github.com/dnp3/opendnp3). However, opendnp3 reached its end-of-life in 2022, with the Python bindings being even worse (no commits for the past 5 years).
+Because of this, I started looking at DNP3 implementations. I noticed the current DNP3 example in Adam's branch uses [pydnp3](https://github.com/ChargePoint/pydnp3), which provides Python bindings for [opendnp3](https://github.com/dnp3/opendnp3). However, opendnp3 reached its end-of-life in 2022, with the Python bindings being even worse (no commits for the past 5 years).
 
-The developers of opendnp3 moved on to a new Rust based implementation, succinctly called [dnp3](https://github.com/stepfunc/dnp3). For this week, I tasked myself with looking into this repo.
+The developers of opendnp3 moved on to a new Rust based implementation, succinctly called [dnp3](https://github.com/stepfunc/dnp3). From here on, I will refer to the protocol in uppercase (DNP3) and the library in lowercase (dnp3). For this week, I tasked myself with looking into this repo.
 
 I found there are bindings for C, C++, C#, and Java, and support for TCP, TLS, and serial channels for the transport layer. The documentation is available [here](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/guide), and the examples for the C/C++ bindings are [here](https://github.com/stepfunc/dnp3/tree/main/ffi/bindings/c).
 
