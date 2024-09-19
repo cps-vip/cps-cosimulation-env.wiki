@@ -1,6 +1,14 @@
+**9/15/2024-9/21/2024*
+Currently, the NIX installation is having issues...We will deal with that. It has been a VERY busy week for me. 
+
+Specifically too, we also want to identify a specific communication path to model and I am hopping on the train to do initial research on the Rust-based DNP3 implementation. Also, I hope to figure out how to prototype C/C++ bindings in Python.
+
+
 **9/8/2024-9/14/2024**
 
 It completely slipped my mind that we had our meeting....Luckily, Adam put the summary. Essentially, it was what he told me last meeting. I should go through the installation steps in the README on the Github repo. 
+
+We made a Trello board where we are making general tasks to figure out what we want to do. Some of the senior members helped us get back up to speed. We determined that we had to research the substation networking structure to figure out exactly what we wanted to simulate with our networking. I learned that DNP3 is the more advanced networking protocol compared to MODBUS, where MODBUS was/is used in simple machines. Since DNP3 has more capabilities, that does mean there are more things to keep track and more things that could go wrong. 
 
 
 
