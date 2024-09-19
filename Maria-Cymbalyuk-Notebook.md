@@ -1,7 +1,9 @@
-**9/15/2024-9/21/2024*
+**9/15/2024-9/21/2024**
+
 Currently, the NIX installation is having issues...We will deal with that. It has been a VERY busy week for me. 
 
 Specifically too, we also want to identify a specific communication path to model and I am hopping on the train to do initial research on the Rust-based DNP3 implementation. Also, I hope to figure out how to prototype C/C++ bindings in Python.
+
 
 
 **9/8/2024-9/14/2024**
