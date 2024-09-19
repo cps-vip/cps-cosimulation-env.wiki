@@ -31,6 +31,24 @@ https://nix.dev/manual/nix/2.18/installation/uninstall
 
 Other issue I faced: I ran `make all-install` after running `nix develop` and my laptop effectively exploded. You have to open the Makefile in the repository (I ran `nano Makefile`), and remove the `-js` and the following command (the thing that starts with ` $(...)`).
 
+# 9/19/24
+
+Figured how to actually run the example, will list steps in order:
+1. `cd cps-cosimulation-env` (Get into the actual repository)
+2. `nix develop`
+3. `make all-develop` 
+The next steps are for running the example.
+4. `cd simple_gridlab_example`
+5. `sh run_example.sh` (`sh` is to run the shell script, which is what `.sh` stands for).
+https://www.cyberciti.biz/faq/run-execute-sh-shell-script/
+
+## I ran the Example and after CTRL Z, it doesn't run anymore?
+
+1. Check the currently running process statuses (`ps -ef | grep python`)
+2. Kill the parents that are occupying "Transmission_simulator.py" and "Replay_simulator.py" (`kill -9 (insert number here)`)
+![image](https://github.com/user-attachments/assets/631e2852-d0c6-4724-bf80-c8be67663398)
+![image](https://github.com/user-attachments/assets/ef12e26f-0edb-412d-a949-663c0432a7c5)
+
 ***
 
 # 1/28:
