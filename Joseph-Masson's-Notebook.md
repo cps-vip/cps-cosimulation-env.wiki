@@ -278,6 +278,10 @@ I created a repo in our organization (https://github.com/cps-vip/gazebo-physical
 
 **9/17/2024** I built a quick setup dictionary for my team members. It is a very wordy guide, so I am putting it at the bottom of this notebook in an Appendix section. I'm sharing it via Discord to the ROS/HELICS team as well.
 
+**9/19/2024** 
+
+ROS Jazzy Release notes: https://docs.ros.org/en/rolling/Releases/Release-Jazzy-Jalisco.html#changes-to-how-ros-2-and-gazebo-integrate
+
 ## Week 6 (9/26)
 
 ## Week 7 (10/3)
