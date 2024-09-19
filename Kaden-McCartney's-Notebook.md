@@ -1,49 +1,5 @@
 # Fall 2024
-## September
-### 09/01 - 09/07
-This week was mostly logistics (getting a meeting schedule for the subteams, kickoff presentation, etc.).
-
-### 09/08 - 09/14
-- [x] Get simple_gridlabd_example running
-- [x] Familiarize with existing networking work
-- [x] Get tasking
-
-I followed the main instructions on the GitHub page to setup Nix and build the project. Everything went smoothly, and I was able to get simple_gridlabd_example working, along with Neovim LSP through `source .venv/bin/activate.fish`
-
-![image](https://github.com/user-attachments/assets/631223cb-4c44-45c0-9349-842f7461f319)
-
-I found some issues with the example, but since it's an example, I'm guessing it's not too big of an issue. For example, destroy_federate references `broker`, a variable that doesn't exist in it's scope.
-
-```
-def destroy_federate(fed):
-    h.helicsFederateDisconnect(fed)
-
-    #    status, state = h.helicsFederateGetState(fed)
-    #    assert state == 3
-
-    while h.helicsBrokerIsConnected(broker):
-        time.sleep(1)
-
-    h.helicsFederateFree(fed)
-    h.helicsCloseLibrary()
-```
-
-So, I decided to look at what the actual simulation in device_modeling/simulations/run_simulation.py, and indeed it doesn't have this issue.
-
-```
-def destroy_federate(fed):
-    h.helicsFederateDisconnect(fed)
-    h.helicsFederateFree(fed)
-    h.helicsCloseLibrary()
-```
-
-However, the rest of this file seems unfinished, so I wasn't able to run this simulation.
-
-I also took a look Filippo's and Adam's notebook/branch to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
-
-During our meetings, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeling) set up for assigning tasks, and created two initial task. I took the task for looking at a DNP3 library that I identified, while the other task was for researching how substation networking usually looks like. 
-
-### 09/15 - 09/21
+## 09/15 - 09/21
 - [x] Look at DNP3 library; get example running
 - [ ] Get tasking for everyone in the networking team
 
@@ -93,4 +49,45 @@ To be a bit more clear on how the binding will work:
 
 At the in-class meeting, I showed my findings to the group and explained what my plans are. Everyone seemed satisfied that this was a good path forward, so I'll be continuing by finalizing an API. We also decided to create a test project instead of working out of cps-cosimulation-env since the device modeling work isn't ready for networking yet. Class finished before we could properly assign people to tasks, so we will probably have to do that during the Sunday meeting.
 
+## 09/08 - 09/14
+- [x] Get simple_gridlabd_example running
+- [x] Familiarize with existing networking work
+- [x] Get tasking
 
+I followed the main instructions on the GitHub page to setup Nix and build the project. Everything went smoothly, and I was able to get simple_gridlabd_example working, along with Neovim LSP through `source .venv/bin/activate.fish`
+
+![image](https://github.com/user-attachments/assets/631223cb-4c44-45c0-9349-842f7461f319)
+
+I found some issues with the example, but since it's an example, I'm guessing it's not too big of an issue. For example, destroy_federate references `broker`, a variable that doesn't exist in it's scope.
+
+```
+def destroy_federate(fed):
+    h.helicsFederateDisconnect(fed)
+
+    #    status, state = h.helicsFederateGetState(fed)
+    #    assert state == 3
+
+    while h.helicsBrokerIsConnected(broker):
+        time.sleep(1)
+
+    h.helicsFederateFree(fed)
+    h.helicsCloseLibrary()
+```
+
+So, I decided to look at what the actual simulation in device_modeling/simulations/run_simulation.py, and indeed it doesn't have this issue.
+
+```
+def destroy_federate(fed):
+    h.helicsFederateDisconnect(fed)
+    h.helicsFederateFree(fed)
+    h.helicsCloseLibrary()
+```
+
+However, the rest of this file seems unfinished, so I wasn't able to run this simulation.
+
+I also took a look Filippo's and Adam's notebook/branch to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
+
+During our meetings, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeling) set up for assigning tasks, and created two initial task. I took the task for looking at a DNP3 library that I identified, while the other task was for researching how substation networking usually looks like. 
+
+## 09/01 - 09/07
+This week and the weeks before were mostly logistics (learning about the VIP, joining subteams, getting a meeting schedule for the subteams, kickoff presentation, etc.)
