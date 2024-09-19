@@ -45,7 +45,7 @@ During our meetings, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeli
 
 ### 09/15 - 09/21
 - [x] Look at DNP3 library; get example running
-- [] Get tasking for everyone in the networking team
+- [ ] Get tasking for everyone in the networking team
 
 On our Sunday meeting, we didn't have many people, so we decided it would be better to split the meetings between the teams in the device modeling subteam. We also tentatively decided to focus on DNP3 for now, but we plan on getting some more direction from the instructors during class.
 
@@ -83,7 +83,13 @@ cmake --build .
 
 There are also options for serial, tls-self-signed, and tls-ca, but those require some extra config.
 
-If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python. I'm fairly confident I know how to do this now, but it will be a while before I can get a working example. I'm thinking it would be easiest to write most of the logic in C/C++, then have a few bindings for the devices to call from Python. 
+If we are going to integrate this into cps-cosimulation-env, it would need to interface with Python, so I also looked into calling C from Python using [ctypes](https://realpython.com/python-bindings-overview/#ctypes). It doesn't seem too bad, but it will be a while before I can get a working example since there is a lot of API considerations. I'm thinking it would be easiest to write most of the logic in C/C++, then have a few bindings for the devices to call from Python.
+
+To be a bit more clear on how the binding will work:
+1. The dnp3 repo contains a CMake file that automatically brings in the shared library needed to call dnp3 functionality from C/C++, located [here](https://github.com/stepfunc/dnp3/blob/1.6.0/ffi/bindings/c/CMakeLists.txt)
+2. We will write C code that uses this shared library to implement DNP3 initialization and handlers
+3. Then, we compile the C code as a shared library
+4. That shared library will be what we are using with ctypes in Python
 
 At the in-class meeting, I showed my findings to the group and explained what my plans are. Everyone seemed satisfied that this was a good path forward, so I'll be continuing by finalizing an API. We also decided to create a test project instead of working out of cps-cosimulation-env since the device modeling work isn't ready for networking yet. Class finished before we could properly assign people to tasks, so we will probably have to do that during the Sunday meeting.
 
