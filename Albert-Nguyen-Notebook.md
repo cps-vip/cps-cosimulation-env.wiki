@@ -42,12 +42,22 @@ The next steps are for running the example.
 5. `sh run_example.sh` (`sh` is to run the shell script, which is what `.sh` stands for).
 https://www.cyberciti.biz/faq/run-execute-sh-shell-script/
 
+Going to start reading through the following tutorials:
+
+https://docs.helics.org/
+https://wiki.ros.org/ROS/Tutorials
+https://www.csimn.com/CSI_pages/Modbus101.html
+https://www.dpstele.com/dnp3/index.php
+https://pypower.readthedocs.io/en/latest
+
 ## I ran the Example and after CTRL Z, it doesn't run anymore?
 
 1. Check the currently running process statuses (`ps -ef | grep python`)
 2. Kill the parents that are occupying "Transmission_simulator.py" and "Replay_simulator.py" (`kill -9 (insert number here)`)
 ![image](https://github.com/user-attachments/assets/631e2852-d0c6-4724-bf80-c8be67663398)
 ![image](https://github.com/user-attachments/assets/ef12e26f-0edb-412d-a949-663c0432a7c5)
+
+
 
 ***
 
