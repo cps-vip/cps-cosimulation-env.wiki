@@ -10,6 +10,8 @@ Attempted to run `nix develop` but was getting an error that send the command di
 
 This was found through the source: [https://www.reddit.com/r/Nix/comments/11ynxa5/every_macos_update_needs_me_to_rerun_the_nix/](https://www.reddit.com/r/Nix/comments/11ynxa5/every_macos_update_needs_me_to_rerun_the_nix/)
 
+After running again, I realized another issue was the my terminal was in bash so we changed to z shell to properly run `nix develop`.
+
 # Spring 2024
 # Week 1
 ## 1/11/24
