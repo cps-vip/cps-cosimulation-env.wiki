@@ -1,3 +1,10 @@
+# Fall 2024
+## 9/5/24
+Attempted to run `nix develop` but was getting an error that send the command did not exist. \\
+Realized that after a macOS update, some nix files got erased.
+
+
+# Spring 2024
 # Week 1
 ## 1/11/24
 * Discussed CPS basis concepts
