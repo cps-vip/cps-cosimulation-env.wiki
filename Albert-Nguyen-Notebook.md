@@ -45,9 +45,13 @@ https://www.cyberciti.biz/faq/run-execute-sh-shell-script/
 Going to start reading through the following tutorials:
 
 https://docs.helics.org/
+
 https://wiki.ros.org/ROS/Tutorials
+
 https://www.csimn.com/CSI_pages/Modbus101.html
+
 https://www.dpstele.com/dnp3/index.php
+
 https://pypower.readthedocs.io/en/latest
 
 ## I ran the Example and after CTRL Z, it doesn't run anymore?
