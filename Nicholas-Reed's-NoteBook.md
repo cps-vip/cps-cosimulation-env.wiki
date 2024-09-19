@@ -11,3 +11,9 @@
 * Attempted to build HELIX and Gridlab-D; however, ran into an issue while attempting `make all-install`
 
 ![Screenshot (167)](https://github.com/user-attachments/assets/8c466e5c-9658-4c46-a753-d14901c07d1b)
+
+### Week of 9/15/2024
+
+* Resolved issue with building HELICS and Gridlab-D.
+* If you are using wsl2, make sure you have enough memory. 
+* Change the configuration settings so that only 1 core is building HELICS and Gridlab-D
