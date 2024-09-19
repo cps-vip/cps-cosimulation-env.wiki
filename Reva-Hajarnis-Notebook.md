@@ -1,4 +1,10 @@
 # Fall 2024
+# Week 1
+## 9/1/24
+Planned out the kickoff presentation and assigned slides to each team member. I was in charge of the monitoring sub team slides, specifically the goals, tasks, and resources we need to get the new members caught up.
+## 9/5/24
+We presented our kickoff presentation. Some key takeaways are that the monitoring sub team might combine with the ROS/HELICS monitoring sub team to work on similar goals, as well as finding a starting point for the monitoring sub team since this is a new focus/task this semester.
+
 # Week 2
 ## 9/8/24
 Attempted to run `nix develop` but was getting an error that send the command did not exist. I tried to find a quick fix for this by checking my existing files that I used last semester.
