@@ -278,7 +278,10 @@ I created a repo in our organization (https://github.com/cps-vip/gazebo-physical
 
 **9/17/2024** I built a quick setup dictionary for my team members. It is a very wordy guide, so I am putting it at the bottom of this notebook in an Appendix section. I'm sharing it via Discord to the ROS/HELICS team as well.
 
-**9/19/2024** 
+**9/19/2024** I've started making a Gazebo plugin. I've built a C++ file that should add a force to models and a CMakeLists.txt that allows it to compile on my local machine. I'm having issues getting it to run on the VM, which I blame on Git issues inside the VSCodium app. I am going to try again later, maybe by recloning/PRing the code in the repo. The VM might also be missing cmake for some reason.
+
+Here's a link to the code inside my Magnetic branch, I did my best to comment the plugin itself!
+https://github.com/cps-vip/gazebo-physical-env/blob/magnetic/my_local_models/MagneticField.cpp
 
 ROS Jazzy Release notes: https://docs.ros.org/en/rolling/Releases/Release-Jazzy-Jalisco.html#changes-to-how-ros-2-and-gazebo-integrate
 
