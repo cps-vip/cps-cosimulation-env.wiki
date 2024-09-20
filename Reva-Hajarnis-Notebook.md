@@ -21,6 +21,10 @@ This was found through the source: [https://www.reddit.com/r/Nix/comments/11ynxa
 
 After running again, I realized another issue was the my terminal was in bash so we changed to z shell to properly run `nix develop`.
 
+# Week 3
+## 9/15/24
+After a team meeting, we created a task board to organize our goals better. The monitoring sub team is going to start with researching basic substation features and details to get a better sense of what we need to simulate. Began looking through the different substation components such as the circuit breakers, voltage regulators, transformers, and capacitors, and what factors they each rely on to get a greater understanding of what the monitoring technical work will look like. I used: [https://epe.pnnl.gov/pdfs/Distribution_system_infographic.pdf](https://epe.pnnl.gov/pdfs/Distribution_system_infographic.pdf)
+
 # Spring 2024
 # Week 1
 ## 1/11/24
