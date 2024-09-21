@@ -123,3 +123,26 @@ We started working on some of the process level python files like the relay_hous
 
 Focused on preparing the final presentation and completing the final research paper for the project.
 
+
+
+# Fall 2024
+
+# August
+
+## Week of 8/26. Team Reintroduction and Progress Overview
+
+I had an introduction session where I met new teammates and got reacquainted with the team after skipping the spring semester. I spent time learning about the progress made so far, understanding the key developments and changes that occurred during the semester I missed. It was a good opportunity to catch up, get back into the workflow, and adapt to the team's current direction.
+
+## Week of 9/2
+
+Nothing much just prepped on the presentation 
+
+## Week of 9/9
+
+worked on setting up Nix in class
+
+I was having Issues with nix, another permission error and worked on fixing it with albert and, reinstalled it using the
+
+https://nix.dev/manual/nix/2.18/installation/uninstall
+
+
