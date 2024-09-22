@@ -1,6 +1,7 @@
-# 9/1/24
+# 8/25/24
 * Looked over week 1 presentation in order to pick which subgroup I wanted to be included in.
 * Looked over the Fall 2024 co-simulation lecture to better understand the goal of Cyber Physical Systems.
+# 9/1/24
 * Discussed meeting times for device modeling team (3:30 pm, Sunday EST).
 * In our weekly meet up, I chose to be apart of the monitoring sub team for device modeling.
 * As a group, we divided the slides up for our kickoff presentation.
@@ -13,4 +14,5 @@
 * Specifically, transformer errors, ensuring switch gears and their voltages and maintained correctly.
 * Tried to run the example on my device, however, there is an error for M2-M3 chips that does not allow gridlabd to run.
 * Looking into installing an image of arm64.
+* Read over MODBUS and DNP3 documents to gain a better understand of the underlying systems.
 
