@@ -1,9 +1,9 @@
 # Fall 2024
-## 09/15 - 09/21
-- [x] Look at DNP3 libraries; get an example running
-- [ ] Get tasking for everyone in the networking team
+## 09/23 - 09/29
 
-On our Sunday meeting, we didn't have many people, so we decided it would be better to split the meetings between the teams in the device modeling subteam. We also tentatively decided to focus on DNP3 for now, but we plan on getting some more direction from the instructors during class. Our reasoning is that Modbus is older, has less features, is less secure, feels less in the spirit of a research project (older technology), and the person who was working on it has graduated.
+## 09/16 - 09/22
+- [x] Look at DNP3 libraries; get an example running
+- [x] Get tasking for everyone in the networking team
 
 Because of this, I started looking at DNP3 implementations. I noticed the current DNP3 example in Adam's branch uses [pydnp3](https://github.com/ChargePoint/pydnp3), which provides Python bindings for [opendnp3](https://github.com/dnp3/opendnp3). However, opendnp3 reached its end-of-life in 2022, with the Python bindings being even worse (no commits for the past 5 years).
 
@@ -47,9 +47,12 @@ To be a bit more clear on how the binding will work:
 3. Then, we compile the C code as a shared library
 4. That shared library will be what we are using with ctypes in Python
 
-At the in-class meeting, I showed my findings to the group and explained what my plans are. Everyone seemed satisfied that this was a good path forward, so I'll be continuing by finalizing an API. We also decided to create a test project instead of working out of cps-cosimulation-env since the device modeling work isn't ready for networking yet. Class finished before we could properly assign people to tasks, so we will probably have to do that during the Sunday meeting.
+At the in-class meeting, I showed my findings to the group and explained what my plans are. Everyone seemed satisfied that this was a good path forward, so I'll be continuing by finalizing an API. We also decided to create a test project instead of working out of cps-cosimulation-env since the device modeling work isn't ready for networking yet.
 
-## 09/08 - 09/14
+On the Sunday meeting, we got some tasking for everyone on the networking team other than Kyle who didn't show up. Adam and I will be tackling the technical details, while Maria, Chungman, and Alex will be handling design decisions. Adam and I will be prototyping on [this repo](https://github.com/cps-vip/dnp3-example).
+
+
+## 09/09 - 09/15
 - [x] Get simple_gridlabd_example running
 - [x] Familiarize with existing networking work
 - [x] Get tasking
@@ -87,7 +90,9 @@ However, the rest of this file seems unfinished, so I wasn't able to run this si
 
 I also took a look Adam's [notebook](https://github.com/cps-vip/cps-cosimulation-env/wiki/Adam-McAndrews-Notebook)/[branch](https://github.com/cps-vip/cps-cosimulation-env/tree/AdamMcAndrews/dnp3) to get an idea of what the we (the networking sub-subteam) will be working on. To get some more context, I also looked into the difference between Modbus and DNP3.
 
-During our meetings, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeling) set up for assigning tasks, and created two initial task. I took the task for looking at a DNP3 library that I identified, while the other task was for researching how substation networking usually looks like. 
+During our Thursday meeting, we got [Trello](https://trello.com/b/nvEFUFbn/device-modeling) set up for assigning tasks, and created two initial task. I took the task for looking at a DNP3 library that I identified, while the other task was for researching how substation networking usually looks like. 
 
-## 09/01 - 09/07
+On our Sunday meeting, we didn't have many people, so we decided it would be better to split the meetings between the teams in the device modeling subteam. We also tentatively decided to focus on DNP3 for now, but we plan on getting some more direction from the instructors during class. Our reasoning is that Modbus is older, has less features, is less secure, feels less in the spirit of a research project (older technology), and the person who was working on it has graduated.
+
+## 09/02 - 09/08
 This week and the weeks before were mostly logistics (learning about the VIP, joining subteams, getting a meeting schedule for the subteams, kickoff presentation, etc.). I joined the device modeling subteam and specifically the networking sub-subteam.
