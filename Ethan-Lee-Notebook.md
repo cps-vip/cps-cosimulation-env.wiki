@@ -8,4 +8,9 @@
 # 9/8/24
 * As a group, we discussed that our goals for this week were to complete the necessary installations for nix.
 * Another goal we had was to start our own notebooks and place them in the github wiki.
+# 9/15/24
+* Brainstormed and researched about scenarios that could go wrong in substations.
+* Specifically, transformer errors, ensuring switch gears and their voltages and maintained correctly.
+* Tried to run the example on my device, however, there is an error for M2-M3 chips that does not allow gridlabd to run.
+* Looking into installing an image of arm64.
 
