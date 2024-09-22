@@ -1,5 +1,6 @@
 # Fall 2024
 ## 09/23 - 09/29
+- [ ] Structure example repo; get something very basic working
 
 ## 09/16 - 09/22
 - [x] Look at DNP3 libraries; get an example running
