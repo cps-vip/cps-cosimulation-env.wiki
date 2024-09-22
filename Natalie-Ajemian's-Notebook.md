@@ -32,10 +32,10 @@
 ## Week 4 (9/9 - 9/13)
 * 1st sub-team meeting on Monday, 9/9
     * Node/Sensors TODO:\
-        [x] Highlight sensors of relevance\
+        * [x] Highlight sensors of relevance\
         &nbsp;&nbsp;&nbsp;&nbsp;- Research current sensors that substations use\
         &nbsp;&nbsp;&nbsp;&nbsp;- Find available data on these\
-        [x] Check if these sensors are offered as ROS packages
+        * [x] Check if these sensors are offered as ROS packages
 * Individual time
     * Researched with Isabella what sensors could be added to ROS2
     * [This specifically looked promising](https://github.com/NMBURobotics/ros2_full_sensor_suite?tab=readme-ov-file)
@@ -43,7 +43,7 @@
 ## Week 5 (9/16-9/20)
 * 2nd sub-team meeting on Monday, 9/16
     * Updated team on what packages could be added
-    * [ ] TODO: Pick sensors to focus on this semester
+    * [x] TODO: Pick sensors to focus on this semester
 * 5th meeting on Thursday, 9/19
     * Received feedback on sensors; will focus on LIDAR and IMU
     * Learned how to access the Virtual Machine via web browser
