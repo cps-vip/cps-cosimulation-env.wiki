@@ -49,8 +49,7 @@
     * Learned how to access the Virtual Machine via web browser
 * Individual time
     * Worked through getting set up with the VM
-
-
+    * ![Virtual Machine is set up! (Humble)](https://drive.google.com/file/d/1v1St4iLnet9l2bMwdRoNPFnx3eQyNeo8/preview)
 
 
 
