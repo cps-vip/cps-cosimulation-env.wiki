@@ -44,13 +44,10 @@
 * 2nd sub-team meeting on Monday, 9/16
     * Updated team on what packages could be added
     * [x] TODO: Pick sensors to focus on this semester
-* 5th meeting on Thursday, 9/19
+* 5th meeting on Thursday, 9/19!
     * Received feedback on sensors; will focus on LIDAR and IMU
     * Learned how to access the Virtual Machine via web browser
 * Individual time
-    * Worked through getting set up with the VM
-    * ![Virtual Machine is set up! (Humble)](https://drive.google.com/file/d/1v1St4iLnet9l2bMwdRoNPFnx3eQyNeo8/preview)
-
-
-
+    * Worked through getting set up with the VM\
+    ![](https://drive.google.com/uc?export=view&id=1oVwuBifsmHGxn5b8QGz-frfhm2otf2ok)
 
