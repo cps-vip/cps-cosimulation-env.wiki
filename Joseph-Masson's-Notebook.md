@@ -287,6 +287,14 @@ ROS Jazzy Release notes: https://docs.ros.org/en/rolling/Releases/Release-Jazzy-
 
 ## Week 6 (9/26)
 
+**9/24/2024** Had to miss this week's standup for a conflicting meeting. I believe we are just coordinating within sub-sub-teams, so hopefully my teammate is getting everything installed and is maybe starting ROS2 tutorials. We can touch base during meetings Thursday.
+
+I spent some time today looking at example GZ/ROS plugins in this repository (https://github.com/ros-simulation/gazebo_ros_pkgs/tree/noetic-devel/gazebo_plugins/include/gazebo_plugins) to make sure my Magnetic Field plugin was doing everything right. I'm interested in why they use a ```.h``` file type, and I had some confusion in what to use before I decided on ```.cpp``` for C++. I might look into this issue more, but my next step is to spend time in the VM compiling everything.
+
+**9/26/2024**
+
+**9/27/2024**
+
 ## Week 7 (10/3)
 
 ## Week 8 (10/10)
