@@ -497,4 +497,18 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 * Created and tested simple bash script to help clear all helics and gridlabd threads after killing a simulation
 ![image](https://github.com/user-attachments/assets/a05d4a7c-79d0-4e01-a1a4-de60d3eb2796)
 
+## 9/19/24 - Class Meeting
+* Had an in-depth conversation with Safiy about next steps for the project. I felt that we should focus on building out a control center federate that all gridlabd data is funneled through because that's how information flows and faults are detected in the real world. He felt that we should focus on device-robot communication, which is valid but not necessarily as important to the project as a whole right now given that the device modeling team hasn't fleshed out their devices yet. We involved Sam and Will as well to get their perspectives on fault detection in the real world, and Sam pointed me towards a module in gridlabd that does fault injection.
+* To-Do: investigate gridlabd fault injection; build simple python "command and control" federate to subscribe to gridlabd data
+
+# Week 6
+## 9/23/24 - Team Meeting
+* Reviewed subteam tasking and encouraged subteams to work with their partners to coordinate tasking to avoid redundancies in work
+* Obtained link for "reliability" module in gridlabd for fault inejection: https://gridlab-d.shoutwiki.com/wiki/Reliability_User_Guide#:~:text=7%20See%20Also-,Reliability%20Overview,log%20file%20for%20user%20evaluation. Adam wasn't able get this running so he's been just disconnected devices to simulate shorts, so that could be another approach. It looks like it only works with the powerflow module: https://gridlab-d.shoutwiki.com/wiki/Power_Flow_User_Guide#Powerflow_Overview.
+
+## 9/24/24 - Individual
+* Continued investigating reliability module and am unclear about where the eventgen is supposed to go. I understand that you can trigger a random event on objects in the GLM file, but I don't understand where that code actually goes. The gridlabd repo was a little more helpful because it has a reliability use case that seems to be pretty recent: https://github.com/gridlab-d/gridlab-d/tree/master/reliability. I will explore this in more detail once I have my base gridlabd --> helics --> python federate --> helics --> ros2 pipeline working.
+* I looked through the publications of Distribution (gridlabd federate) and Transmission (python federate) to see what my control center federate should subscribe to. However, when I ran my example again before changing my helics runner file to include my new federate, I experienced the following error:
+![image](https://github.com/user-attachments/assets/7d7ac4de-7f75-4858-814c-cdb740da63fd)
+I researched this is saw something on stack overflow about how this could be a docker issue and that I need to run my container with privileged access, which is odd because I haven't had to do that before. I tried running my container with the --privileged flag and received saying I needed to log in to docker, even though I was successfully logged in before. I'm not sure what's going on, so I'll raise the issue during the class meeting on Thursday to see if Sam or Will knows what's wrong. 
 
