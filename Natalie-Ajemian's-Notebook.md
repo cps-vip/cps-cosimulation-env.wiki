@@ -21,7 +21,7 @@
 
 ## Week 3 (9/2 - 9/6)
 * 3rd meeting on Thursday, 9/5
-    * Presented introduction and conclusion slides during Kickoff Presentation
+    * Presented introduction and conclusion slides during [Kickoff Presentation](https://docs.google.com/presentation/d/1ZTrLjB1diTXKCm7CsQpv6eVqFbjgd2f4FLk3aZiQjiE/edit?usp=sharing)
     * Watched Device Modeling Sub-team Kickoff presentation
 * Individual time
     * Joined team's GitHub
@@ -61,7 +61,7 @@
 * 3rd sub-team meeting on Monday, 9/23
     * Updated team that we'll be focusing on adding LIDAR and IMU sensors this semester
     * [ ] TODO: Download Gazebo
-    * [ ] TODO: Learn how to use ROS2, Gazebo, etc.
+    * [ ] TODO: Learn how to use ROS2, Gazebo, and how to add sensors.
 * 6th meeting on Thursday, 9/26
     * Meeting was virtual due to Hurricane Helene.
     * [ ] TODO: Read last semester's midterm paper to understand what it should look like
