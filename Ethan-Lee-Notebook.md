@@ -15,7 +15,7 @@
 * Tried to run the example on my device, however, there is an error for M2-M3 chips that does not allow gridlabd to run.
 * Looking into installing an image of arm64.
 * Read over MODBUS and DNP3 documents to gain a better understand of the underlying systems.
-# 9/2/24
+# 9/22/24
 * Working on installing ARM64 image qemu, using https://theboreddev.com/run-ubuntu-on-mac-using-qemu/ (Don't have flash drive or UBUNTU DVD at the moment)
 * Also since there is not a lot of actual coding that the monitoring team can do, I am looking over more scenarios that can go wrong in substations.
 * Possibility of helping the modeling sub team
