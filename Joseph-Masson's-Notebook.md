@@ -291,7 +291,9 @@ ROS Jazzy Release notes: https://docs.ros.org/en/rolling/Releases/Release-Jazzy-
 
 I spent some time today looking at example GZ/ROS plugins in this repository (https://github.com/ros-simulation/gazebo_ros_pkgs/tree/noetic-devel/gazebo_plugins/include/gazebo_plugins) to make sure my Magnetic Field plugin was doing everything right. I'm interested in why they use a ```.h``` file type, and I had some confusion in what to use before I decided on ```.cpp``` for C++. I might look into this issue more, but my next step is to spend time in the VM compiling everything.
 
-**9/26/2024**
+**9/26/2024** Today is a virtual meeting for the VIP due to the hurricane. I continued looking at my MagneticField and made a PR for what I've done so far. It should be functional so I'll spend time testing it after the paper draft is done, as well as get started building a proprietary SDF file.
+
+Here's the PR with changes: [Magnetic Field PR](https://github.com/cps-vip/gazebo-physical-env/pull/1)
 
 **9/27/2024**
 
