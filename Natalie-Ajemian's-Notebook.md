@@ -48,6 +48,8 @@
 * 5th meeting on Thursday, 9/19!
     * Received feedback from instructors on which sensors to use; will focus on LIDAR and IMU this semester
     * Learned how to access the Virtual Machine via web browser by following Joseph's Notebook Appendix
+        * Installed ROS2 Desktop VM (humble) with [this tutorial](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc)
+        
 * Individual time
     * Worked through getting set up with the VM\
     ![](https://drive.google.com/uc?export=view&id=1oVwuBifsmHGxn5b8QGz-frfhm2otf2ok)
