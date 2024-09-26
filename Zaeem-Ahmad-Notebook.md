@@ -125,9 +125,9 @@ Focused on preparing the final presentation and completing the final research pa
 
 
 
-### Fall 2024
+# Fall 2024
 
-## August
+# August
 
 ## Week of 8/26. Team Reintroduction and Progress Overview
 
