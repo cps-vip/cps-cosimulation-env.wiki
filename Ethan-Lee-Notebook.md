@@ -16,5 +16,6 @@
 * Looking into installing an image of arm64.
 * Read over MODBUS and DNP3 documents to gain a better understand of the underlying systems.
 # 9/2/24
-*
+* Working on installing ARM64 image qemu, using https://theboreddev.com/run-ubuntu-on-mac-using-qemu/ (Don't have flash drive at the moment)
+
 
