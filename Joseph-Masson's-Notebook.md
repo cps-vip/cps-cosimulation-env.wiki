@@ -295,7 +295,7 @@ I spent some time today looking at example GZ/ROS plugins in this repository (ht
 
 Here's the PR with changes: [Magnetic Field PR](https://github.com/cps-vip/gazebo-physical-env/pull/1)
 
-**9/27/2024**
+**9/27/2024** I'm spending time today working on our Paper draft. My contributions will be the ...
 
 ## Week 7 (10/3)
 
