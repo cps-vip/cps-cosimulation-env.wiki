@@ -319,3 +319,5 @@ if (__name__ == "__main__"):
 With the new year starting, we split into groups again with simulation and ROS, and got an influx of new members. Since this was our largest VIP subgroup yet, we had some trouble scheduling an outside meeting time. We also divided up work for the kickoff slides, but I was not able to attend the meeting.
 ## 9/1-9/7
 After breaking up into subteams, we got to work on the kickoff presentation. I was unable to attend the first subteam meeting because my family had come over. I got my slides done and presented the task and goals slides for the device modeling subteam as well as the monitoring goal slide. I presented the goal slide because Dhruv had a conflict with the meeting time.
+## 9/15-9/21
+I started working on powerflow-ml for this semester, and started looking at different potential sources for data that I could train/test the current models I have on. I have not found a suitable dataset yet, but I will continue looking.
