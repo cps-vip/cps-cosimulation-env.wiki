@@ -16,7 +16,7 @@
 * Looking into installing an image of arm64.
 * Read over MODBUS and DNP3 documents to gain a better understand of the underlying systems.
 # 9/2/24
-* Working on installing ARM64 image qemu, using https://theboreddev.com/run-ubuntu-on-mac-using-qemu/ (Don't have flash drive at the moment)
+* Working on installing ARM64 image qemu, using https://theboreddev.com/run-ubuntu-on-mac-using-qemu/ (Don't have flash drive or UBUNTU DVD at the moment)
 * Also since there is not a lot of actual coding that the monitoring team can do, I am looking over more scenarios that can go wrong in substations.
 * Possibility of helping the modeling sub team
 
