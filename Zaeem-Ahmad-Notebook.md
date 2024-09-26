@@ -125,9 +125,9 @@ Focused on preparing the final presentation and completing the final research pa
 
 
 
-# Fall 2024
+### Fall 2024
 
-# August
+## August
 
 ## Week of 8/26. Team Reintroduction and Progress Overview
 
@@ -137,6 +137,7 @@ I had an introduction session where I met new teammates and got reacquainted wit
 
 Nothing much just prepped on the presentation 
 
+
 ## Week of 9/9
 
 worked on setting up Nix in class
@@ -144,5 +145,22 @@ worked on setting up Nix in class
 I was having Issues with nix, another permission error and worked on fixing it with albert and, reinstalled it using the
 
 https://nix.dev/manual/nix/2.18/installation/uninstall
+
+
+## Week of 9/16
+
+Finished setting up Nix. Spent most of the time doing research readings and catching up on tasks.
+
+https://docs.google.com/document/d/1SetasjCpVjC5Hmb5hCy3NKJc6rthLcOuz_2VJcRoEoE/edit
+
+https://ieeexplore.ieee.org/document/8765874
+
+A digital substation replaces analog systems with digitized data over Ethernet networks using the IEC 61850 standard. Effective network design with VLANs, QoS, and redundancy protocols (RSTP, PRP, HSR) ensures reliable, efficient operations. Factory Acceptance Testing (FAT) helps identify issues early and reduces commissioning time.
+
+
+## Week of 9/23
+
+Class was switched to virtual. We reviewed research findings and questions during the session, and discussed subteam tasks.
+
 
 
