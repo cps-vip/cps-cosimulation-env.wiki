@@ -38,6 +38,7 @@
         * [x] Check if these sensors are offered as ROS packages
 * Individual time
     * Researched with Isabella what sensors could be added to ROS2
+        * [Placed our notes here](https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit)
     * [This specifically looked promising](https://github.com/NMBURobotics/ros2_full_sensor_suite?tab=readme-ov-file)
 
 ## Week 5 (9/16-9/20)
@@ -45,8 +46,8 @@
     * Updated team on what packages could be added (mostly the full sensor suite)
     * [x] TODO: Pick sensors to focus on this semester
 * 5th meeting on Thursday, 9/19!
-    * Received feedback on sensors; will focus on LIDAR and IMU
-    * Learned how to access the Virtual Machine via web browser
+    * Received feedback from instructors on which sensors to use; will focus on LIDAR and IMU this semester
+    * Learned how to access the Virtual Machine via web browser by following Joseph's Notebook Appendix
 * Individual time
     * Worked through getting set up with the VM\
     ![](https://drive.google.com/uc?export=view&id=1oVwuBifsmHGxn5b8QGz-frfhm2otf2ok)
