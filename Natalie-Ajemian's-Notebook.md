@@ -42,7 +42,7 @@
 
 ## Week 5 (9/16-9/20)
 * 2nd sub-team meeting on Monday, 9/16
-    * Updated team on what packages could be added
+    * Updated team on what packages could be added (mostly the full sensor suite)
     * [x] TODO: Pick sensors to focus on this semester
 * 5th meeting on Thursday, 9/19!
     * Received feedback on sensors; will focus on LIDAR and IMU
@@ -50,4 +50,9 @@
 * Individual time
     * Worked through getting set up with the VM\
     ![](https://drive.google.com/uc?export=view&id=1oVwuBifsmHGxn5b8QGz-frfhm2otf2ok)
+
+## Week 6 (9/23-9/27)
+* 3rd sub-team meeting on Monday, 9/23
+    * Updated team that we'll be focusing on adding LIDAR and IMU sensors this semester
+    * [ ] TODO: Continue learning how to use ROS2, Gazebo, etc.
 
