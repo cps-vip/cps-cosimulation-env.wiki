@@ -17,3 +17,8 @@
 * Resolved issue with building HELICS and Gridlab-D.
 * If you are using wsl2, make sure you have enough memory. 
 * Change the configuration settings so that only 1 core is building HELICS and Gridlab-D
+
+### Week of 9/22/2024
+
+* Did some research on substation devices, focusing on fault tolerance.
+* Took a look at the repository to understand the code. Noticed that there is no implementation for circuit breakers.
