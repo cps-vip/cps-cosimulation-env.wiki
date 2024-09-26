@@ -15,4 +15,6 @@
 * Tried to run the example on my device, however, there is an error for M2-M3 chips that does not allow gridlabd to run.
 * Looking into installing an image of arm64.
 * Read over MODBUS and DNP3 documents to gain a better understand of the underlying systems.
+# 9/2/24
+*
 
