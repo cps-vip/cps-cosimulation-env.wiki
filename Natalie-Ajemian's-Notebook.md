@@ -49,14 +49,20 @@
     * Received feedback from instructors on which sensors to use; will focus on LIDAR and IMU this semester
     * Learned how to access the Virtual Machine via web browser by following Joseph Masson's Notebook Appendix
         * Installed ROS2 Desktop VM (humble) with [this tutorial](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc)
+        * Note: It turns out that I downloaded the wrong VM because I used the command `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:foxy`. Instead, I should've been using `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:humble`.
+
 * Individual time
     * Worked through getting set up with the VM\
     ![](https://drive.google.com/uc?export=view&id=1oVwuBifsmHGxn5b8QGz-frfhm2otf2ok)
         * Installed ROS2 Humble with [this tutorial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
+        * Note: Originally had an issue when doing the desktop install of humble with `sudo apt install ros-humble-desktop`. It turns out that I was using the incorrect VM. This was fixed by downloading the correct VM (I did `docker pull tiryoh/ros2-desktop-vnc:humble`) and running that.
 
 ## Week 6 (9/23-9/27)
 * 3rd sub-team meeting on Monday, 9/23
     * Updated team that we'll be focusing on adding LIDAR and IMU sensors this semester
     * [ ] TODO: Download Gazebo
     * [ ] TODO: Learn how to use ROS2, Gazebo, etc.
+* 6th meeting on Thursday, 9/26
+    * Meeting was virtual due to Hurricane Helene.
+    * [ ] TODO: Read last semester's midterm paper to understand what it should look like
 
