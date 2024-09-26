@@ -47,15 +47,16 @@
     * [x] TODO: Pick sensors to focus on this semester
 * 5th meeting on Thursday, 9/19!
     * Received feedback from instructors on which sensors to use; will focus on LIDAR and IMU this semester
-    * Learned how to access the Virtual Machine via web browser by following Joseph's Notebook Appendix
+    * Learned how to access the Virtual Machine via web browser by following Joseph Masson's Notebook Appendix
         * Installed ROS2 Desktop VM (humble) with [this tutorial](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc)
-        
 * Individual time
     * Worked through getting set up with the VM\
     ![](https://drive.google.com/uc?export=view&id=1oVwuBifsmHGxn5b8QGz-frfhm2otf2ok)
+        * Installed ROS2 Humble with [this tutorial](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
 
 ## Week 6 (9/23-9/27)
 * 3rd sub-team meeting on Monday, 9/23
     * Updated team that we'll be focusing on adding LIDAR and IMU sensors this semester
-    * [ ] TODO: Continue learning how to use ROS2, Gazebo, etc.
+    * [ ] TODO: Download Gazebo
+    * [ ] TODO: Learn how to use ROS2, Gazebo, etc.
 
