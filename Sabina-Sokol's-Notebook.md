@@ -520,11 +520,18 @@ I researched this is saw something on stack overflow about how this could be a d
 * Continued debugging time request issue I was experiencing earlier in the week
 * Looking at the helics request time documentation, I pondered the impact of setting "uninterruptable" to false such that the ROS2 federate didn't need to wait for the other federates to publish more data to continue running, but my error persisted
 ![image](https://github.com/user-attachments/assets/07f3db74-416e-4617-a95e-b0ac878a5694)
-![image](https://github.com/user-attachments/assets/12042029-434e-4fcd-8a68-08b89b9f0cc9)
 * Then looking at my helics broker and gridlabd federate log files, I realized it would be more useful to have the log level set to debug for all my federates so that I can better understand where my time request issue is coming from:
 ![image](https://github.com/user-attachments/assets/008d5e94-c407-44ec-899d-fc96ac72fcf1)
 ![image](https://github.com/user-attachments/assets/4b259d5e-5753-4652-b8b8-0703872af138)
 * With the log level set to debug, I saw that the ROS2 federate was being initialized but granted time looked a bit odd:
 ![image](https://github.com/user-attachments/assets/2b629a5b-f995-4149-8a2e-29ab5c747319)
+* I decided to dig into the log files for my other federates to understand what the time granted should look like:
+![image](https://github.com/user-attachments/assets/d5803b54-d745-4776-a3d1-44bb390628a6)
+I realized that the standard time request is small positive integer (logically makes sense - as simulation continues, time step increases linearly), whereas my ROS2 federate is receiving some large negative floating point value, which is very odd considering my time requesting is identical to what I have in my Relay federate:
+![image](https://github.com/user-attachments/assets/20e8ff29-be21-4bcd-b2d1-37a59a5ad798)
+* Using the helics documentation as a reference, I decided to play around with my offset, period, and time delta defined in the config json file:
+![image](https://github.com/user-attachments/assets/05b1ea3e-f1d0-4e75-8033-f7a91406098b)
+* It appears that did not affect the simulation because I received the same error. I will bring this up in class next Thursday to see if Will or Sam have any ideas.
+
 
 
