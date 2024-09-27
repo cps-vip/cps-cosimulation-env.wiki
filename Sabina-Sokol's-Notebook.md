@@ -512,3 +512,19 @@ I decided to run the command again with `sudo` in front, which worked! PyHELICS 
 ![image](https://github.com/user-attachments/assets/7d7ac4de-7f75-4858-814c-cdb740da63fd)
 I researched this is saw something on stack overflow about how this could be a docker issue and that I need to run my container with privileged access, which is odd because I haven't had to do that before. I tried running my container with the --privileged flag and received saying I needed to log in to docker, even though I was successfully logged in before. I'm not sure what's going on, so I'll raise the issue during the class meeting on Thursday to see if Sam or Will knows what's wrong. 
 
+## 9/26/24 - Class Meeting
+* Began discussing midterm paper due next Wednesday 
+* Will provided resources to the Nodes & Sensors subteams to help them get started on exploring LiDAR
+
+## 9/27/24 - Individual
+* Continued debugging time request issue I was experiencing earlier in the week
+* Looking at the helics request time documentation, I pondered the impact of setting "uninterruptable" to false such that the ROS2 federate didn't need to wait for the other federates to publish more data to continue running, but my error persisted
+![image](https://github.com/user-attachments/assets/07f3db74-416e-4617-a95e-b0ac878a5694)
+![image](https://github.com/user-attachments/assets/12042029-434e-4fcd-8a68-08b89b9f0cc9)
+* Then looking at my helics broker and gridlabd federate log files, I realized it would be more useful to have the log level set to debug for all my federates so that I can better understand where my time request issue is coming from:
+![image](https://github.com/user-attachments/assets/008d5e94-c407-44ec-899d-fc96ac72fcf1)
+![image](https://github.com/user-attachments/assets/4b259d5e-5753-4652-b8b8-0703872af138)
+* With the log level set to debug, I saw that the ROS2 federate was being initialized but granted time looked a bit odd:
+![image](https://github.com/user-attachments/assets/2b629a5b-f995-4149-8a2e-29ab5c747319)
+
+
