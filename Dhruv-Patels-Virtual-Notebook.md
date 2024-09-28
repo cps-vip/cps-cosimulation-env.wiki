@@ -357,10 +357,19 @@ To do:
 
 ## September 8 2024
 - Met with team to discuss the process moving forward.
-Key takeaways:
+### Key takeaways:
 - Review the installation steps in the README on the GitHub repository. Aim to complete this before class on Thursday so we can address any issues together during class.
 
 - If you haven’t done so yet, start your notebook in the GitHub wiki. The rubric is available in Canvas, and you should refer to old notebooks for examples.
+### Personal Notes:
+- Try to run example
+- Log changes done on presentation to github wiki
+- Read some wikis if you have time to get familiar with topics
+- Meeting started around 3:30 PM
+- Discussed if new members began the installation process for the required materials/software.
+
+To Do:
+- relearn concepts that were forgotten over time such as the functionality of DNP3.
 
 ## September 12 2024
 - Didn't physically meet in class. Worked on trying to get my nix installed again (I believe it didn't install last semester due to minimal errors, and it froze). Read through the README to see if I could find anything relevant in troubleshooting.
@@ -374,7 +383,29 @@ To Do:
 - Meet with team on Sunday to discuss progression of Monitoring sub team.
 
 ## September 15 2024
-- 
+- Met with team and discussed the splitting of class meeting between the three different sub teams to specialize on relevant tasks.
+### Key Notes:
+- Networking: 
+- The Trello board currently has three tasks. 
+- Add yourself to one of the three tasks and aim to research it by Thursday. 
+- Develop plan for most essential communications within a substation (that we want to model first).
+
+- Device Modeling:
+- Review existing models in repo.
+- Check if models are complete or if they need additional work done.
+- Document and investigate devices that exist in substations but aren't within our current repo.
+
+- Monitoring (My sub team):
+- Programming challenging at this time (since it's new)
+- Brainstorm ideas about the potential issues that could occur in substations.
+- Consider how to detect these problems and identify their important factors.
+
+- Divide class meetings into three distinct sessions (1 for each team).
+- Division allows us to target tasks specifically designated for our team.
+
+To Do:
+- Research potential issues that could occur in substations. How to detect them and their identifying factors.
+
 ## September 19 2024
 ## September 22 2024
 ## September 26 2024
