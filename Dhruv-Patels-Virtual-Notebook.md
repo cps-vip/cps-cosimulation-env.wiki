@@ -336,4 +336,26 @@ To do list:
 - Wish peers and professors/Vip leaders a happy summer break, and we will hopefully meet in the Fall.
 
 
+## September 1 2024
+- Organized the kickoff presentation and assigned slides to each team member. I was responsible for the slides related to the monitoring sub-team. Specifically, I was tasked to fabricate our goals.
+## September 5 2024
+I completed my goals section before the presentation day but couldn't attend class in person due to a scheduling conflict. The team likely presented the kickoff presentation. Some key takeaways include that the monitoring sub-team will collaborate with ROS/HELICS, and work on similar tasks. Additionally, we need to establish a starting point for the monitoring sub-team, as it is a relatively new focus for this semester.
+
+Goals:
+1. Log co-simulation environment changes: Continuously monitor and record the evolving state of the co-simulation environment to ensure system stability and any changes that will impact overall performance.
+
+2. Python scripts for incident resolution: Develop Python scripts to support monitoring efforts by analyzing and resolving unexpected incidents and faults, enhancing the system’s resilience.
+
+3. Alerts for anomaly detection: Develop an automated alert system to detect and notify members of and potential anomalies or irregularities in the environment to maintain system reliability by resolving issues before they escalate. 
+
+## September 8 2024
+## September 12 2024
+## September 15 2024
+## September 19 2024
+## September 22 2024
+## September 26 2024
+
+
+
+
 
