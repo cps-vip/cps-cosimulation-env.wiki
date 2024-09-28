@@ -338,6 +338,10 @@ To do list:
 
 ## September 1 2024
 - Organized the kickoff presentation and assigned slides to each team member. I was responsible for the slides related to the monitoring sub-team. Specifically, I was tasked to fabricate our goals.
+
+To Do List:
+- Complete my portion of the kickoff presentation and confine it to the bounds of the criteria/rubric. 
+
 ## September 5 2024
 I completed my goals section before the presentation day but couldn't attend class in person due to a scheduling conflict. The team likely presented the kickoff presentation. Some key takeaways include that the monitoring sub-team will collaborate with ROS/HELICS, and work on similar tasks. Additionally, we need to establish a starting point for the monitoring sub-team, as it is a relatively new focus for this semester.
 
@@ -348,9 +352,29 @@ Goals:
 
 3. Alerts for anomaly detection: Develop an automated alert system to detect and notify members of and potential anomalies or irregularities in the environment to maintain system reliability by resolving issues before they escalate. 
 
+To do:
+- Meet with team virtually on Sunday (September 8th 2024) to discuss the process moving forward.
+
 ## September 8 2024
+- Met with team to discuss the process moving forward.
+Key takeaways:
+- Review the installation steps in the README on the GitHub repository. Aim to complete this before class on Thursday so we can address any issues together during class.
+
+- If you haven’t done so yet, start your notebook in the GitHub wiki. The rubric is available in Canvas, and you should refer to old notebooks for examples.
+
 ## September 12 2024
+- Didn't physically meet in class. Worked on trying to get my nix installed again (I believe it didn't install last semester due to minimal errors, and it froze). Read through the README to see if I could find anything relevant in troubleshooting.
+- I skimmed through the DNP3 documentation and protocol primer to refresh my understanding of its functionality and usage.
+- Monitoring sub team made a Trello Workspace; however, we didn't assign tasks yet as it is relatively new. 
+Link:
+- https://www.dnp.org/About/Overview-of-DNP3-Protocol
+- https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf
+
+To Do:
+- Meet with team on Sunday to discuss progression of Monitoring sub team.
+
 ## September 15 2024
+- 
 ## September 19 2024
 ## September 22 2024
 ## September 26 2024
