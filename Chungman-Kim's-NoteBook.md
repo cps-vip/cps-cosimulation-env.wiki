@@ -1,7 +1,22 @@
+# Week 06
+_SEPTEMBER 19 - SEPTEMBER 25_
+
+***
+
+
 # Week 05
 _SEPTEMBER 19 - SEPTEMBER 25_
 
-I haven't made much progress on the project due to academic overload, but I will get back to working on it after this wee's tests and assignments are done.
+* I haven't made much progress on the project due to academic overload, but I will get back to working on it after this wee's tests and assignments are done.
+* My development environment isn't running properly after installing macOS Sequoia. I'll bring up the issue with the TA during Thursday's meeting
+* The Ta discovered that the new macOS update caused a crash when trying to find nix develop in zsh. The TA also suggested I use Docker due to potential memory issues on my M2 MacBook. I'll follow up on the issue and address it later.
+
+
+**Upcoming Task**
+- Midterm paper due on October 10
+
+***
+
 
 # Week 04
 _SEPTEMBER 12 - SEPTEMBER 18_
