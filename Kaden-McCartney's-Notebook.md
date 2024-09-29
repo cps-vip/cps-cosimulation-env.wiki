@@ -1,6 +1,14 @@
 # Fall 2024
 ## 09/23 - 09/29
-- [ ] Structure example repo; get something very basic working
+- [x] Structure example repo
+- [ ] Get the DNP3 example running
+- [x] Get the midterm paper started
+
+I made some progress on structuring the example repo (just a very basic split between Master, TCP Server, and Outstation). I also added some documentation for getting the existing C example working. However, due to a large project in another class, I didn't have time to work on the Python bindings.
+
+The Thursday meeting was online due to the hurricane. We were able to ask some good clarifying questions about the project. For me, the biggest takeaway is that we should be establishing a baseline simulation for a substation so we can test cybersecurity in the future. Knowing this, we are focusing solely on DNP3, since we also got some feedback that IEC 61850 would be difficult to implement.
+
+On the Sunday meeting, we started on [the midterm paper](https://www.overleaf.com/2193842455wqqznyzgkrwh#2b77bf). There were only 5 people who showed up, so we spent most of the time assigning other people certain sections of the paper to work on. I will be working on the research section for DNP3 integration.
 
 ## 09/16 - 09/22
 - [x] Look at DNP3 libraries; get an example running
