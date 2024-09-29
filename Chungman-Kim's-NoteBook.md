@@ -1,6 +1,12 @@
 # Week 06
 _SEPTEMBER 19 - SEPTEMBER 25_
 
+* Found git repo for DNP3 modeling
+> https://github.com/VOLTTRON/dnp3-python/blob/main/examples/master.py
+
+
+
+
 ***
 
 
