@@ -7,28 +7,19 @@ DNP3 Network model
 
 
 1. Master (SCADA)
-
-Issue commands and receiving data from outstation
+- Issue commands and receiving data from outstation
 
 1-1. Data Polling and Event Handling Model
-
-master stations can poll outstations for data or respond to event-driven messages
+- master stations can poll outstations for data or respond to event-driven messages
 
 2. Outstation
-
-Outstation devices - send data back to the master
-
+- Outstation devices - send data back to the master
 2-1. RTU (remote Terminal Unit)
-
-a type of outstation that interfaces with sensors and transmits data such as voltage or temperature measurements to the master station.
-
+- a type of outstation that interfaces with sensors and transmits data such as voltage or temperature measurements to the master station.
 2-1. IED (inteligent Electronic Device)
-
-IEDs are specialized devices that both control and monitor equipment like circuit breakers, offering more complex functionalities than typical outstations.
-
+- IEDs are specialized devices that both control and monitor equipment like circuit breakers, offering more complex functionalities than typical outstations.
 3. Communitcation Model
-
-communication between the master station and outstations (RTUs, IEDs)
+- communication between the master station and outstations (RTUs, IEDs)
 
 
 https://github.com/VOLTTRON/dnp3-python/blob/main/examples/master.py
