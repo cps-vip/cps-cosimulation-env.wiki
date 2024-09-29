@@ -24,9 +24,6 @@ DNP3 Network model
 - communication between the master station and outstations (RTUs, IEDs)
 
 
-https://github.com/VOLTTRON/dnp3-python/blob/main/examples/master.py
-
-
 * Found git repo for DNP3 modeling
 > https://github.com/VOLTTRON/dnp3-python/blob/main/examples/master.py
 
