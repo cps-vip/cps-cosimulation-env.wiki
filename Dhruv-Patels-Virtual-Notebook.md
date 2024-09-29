@@ -385,17 +385,17 @@ To Do:
 ## September 15 2024
 - Met with team and discussed the splitting of class meeting between the three different sub teams to specialize on relevant tasks.
 ### Key Notes:
-- Networking: 
+**- Networking: **
 - The Trello board currently has three tasks. 
 - Add yourself to one of the three tasks and aim to research it by Thursday. 
 - Develop plan for most essential communications within a substation (that we want to model first).
 
-- Device Modeling:
+**- Device Modeling:**
 - Review existing models in repo.
 - Check if models are complete or if they need additional work done.
 - Document and investigate devices that exist in substations but aren't within our current repo.
 
-- Monitoring (My sub team):
+**- Monitoring (My sub team):**
 - Programming challenging at this time (since it's new)
 - Brainstorm ideas about the potential issues that could occur in substations.
 - Consider how to detect these problems and identify their important factors.
@@ -407,6 +407,14 @@ To Do:
 - Research potential issues that could occur in substations. How to detect them and their identifying factors.
 
 ## September 19 2024
+**- Potential issues with substations:**
+- Some common issues with substations relate to equipment failure. Their identifying factors mainly relate to overheating, insulation breakdown, and mechanical wear. 
+- The methods we can use to detect them would be to monitor fluctuating temperature, voltage, and current levels. We can use devices like circuit breakers to identify abnormal conditions (circuit breakers interrupt the current of overloaded electrical circuits, ground faults, and short circuits).
+- The identifying factors for these issues are the drops in power output, unpredictable power interruptions, and irregular operation of the equipment.
+
+- **Link to papers:**
+- https://ieeexplore.ieee.org/document/10318666
+- https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html
 ## September 22 2024
 ## September 26 2024
 
