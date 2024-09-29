@@ -385,7 +385,7 @@ To Do:
 ## September 15 2024
 - Met with team and discussed the splitting of class meeting between the three different sub teams to specialize on relevant tasks.
 ### Key Notes:
-**- Networking: **
+**- Networking:**
 - The Trello board currently has three tasks. 
 - Add yourself to one of the three tasks and aim to research it by Thursday. 
 - Develop plan for most essential communications within a substation (that we want to model first).
@@ -409,16 +409,41 @@ To Do:
 ## September 19 2024
 **- Potential issues with substations:**
 - Some common issues with substations relate to equipment failure. Their identifying factors mainly relate to overheating, insulation breakdown, and mechanical wear. 
+**- Methods:**
 - The methods we can use to detect them would be to monitor fluctuating temperature, voltage, and current levels. We can use devices like circuit breakers to identify abnormal conditions (circuit breakers interrupt the current of overloaded electrical circuits, ground faults, and short circuits).
+**- Identifying Factors:**
 - The identifying factors for these issues are the drops in power output, unpredictable power interruptions, and irregular operation of the equipment.
 
 - **Link to papers:**
 - https://ieeexplore.ieee.org/document/10318666
 - https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html
+
+- To Do:
+- Continue research about issues within substations and their identifying factors.
+- Weekly meeting with team on Sunday at 3:30 PM to discuss progress within individual sub teams.
+
 ## September 22 2024
+- Conducted weekly team meeting.
+- Updated team members on the progress made within the monitoring sub team and our plan moving forward.
+- Discussed option of joining another sub team since monitoring is relatively new and a substantial amount of progress (technical) can't be made.
+
+- To Do:
+- Continue research about issues within substations and their identifying factors.
+- Discuss and assign portions of the research paper to individual members.
+
 ## September 26 2024
+**- Potential Issues with Substations:** Excessive demand on power systems (transformer overloading).
+**- Methods:** Methods to detect them would be to load monitoring systems such as the Supervisory Control and Data Acquisition (SCADA) to detect high power flow.
+**- Identifying Factors:** An identifying factor for this issue is overheating of transformers and other devices, system alarms triggered by SCADA, and voltage instability. 
 
 
+- **Link to papers:**
+- https://ieeexplore.ieee.org/document/10318666
+- https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html
+
+- To Do:
+- Continue research about issues within substations and their identifying factors.
+- Weekly meeting with team on Sunday at 3:30 PM to discuss progress within individual sub teams.
 
 
 
