@@ -1,8 +1,30 @@
+**9/24/2024-9/29/2024**
+
+We are gearing up for our first paper together as a team. A bit of a check-in. 
+I looked into IEC61850 vs DNP3 in terms of what protocol we should use when modeling our networks. 
+I specifically looked into https://ieeexplore.ieee.org/document/10318666. IEC61850 is a protocol that has been used in Europe for a long time and DNP3 is more recent in terms of protocols. Towards the end of the paper in the conclusion, it highlights how IEC61850 has "better standardization and organization", "reduced configuration time", and "less physical reconfiguration" (in terms of how the substation is set up in the hardware sense and when something changes, how the network would have to change). However, DNP3 allows simple data values to be routed with a "high degree of integrity".
+
+We discussed this with our instructor and he revealed to us that IEC61850 is complicated and very work intensive. Possibly in the future we can look into implementing this protocol but for now, it seems a bit over our heads. DNP3 may be less secure but it will be less painful fighting the protocol. It seems for now, we are sticking with DNP3. 
+
+We then discussed the idea of having a master station per substation or one central master station when we get to the point of expansion. The usual is one central master station and we are going to do this model. It seems the most applicable and simplest. Also, it easily expands into multiple substations being branched from the master station. 
+
+In terms of the C bindings, our instructor offered the idea that HELICS actually has C/C++ federates we can use if it gets too finnicky or too tough to debug. 
+
+Overall, we want to simulate an individual substation and by extension, the individual devices within the substation and how they talk to each other.
+
+Currently, I am looking into what individual devices we can model. 
+
+
 **9/15/2024-9/21/2024**
 
 Currently, the NIX installation is having issues...We will deal with that. It has been a VERY busy week for me. 
 
 Specifically too, we also want to identify a specific communication path to model and I am hopping on the train to do initial research on the Rust-based DNP3 implementation. Also, I hope to figure out how to prototype C/C++ bindings in Python.
+
+I was able to successfully install NIX and copy over the repositories. However, at some point, I ran out of memory and I had to change a couple of flags. 
+![shellRemovingFlags](https://github.com/user-attachments/assets/24ad03c8-2f56-40f3-a7d9-6b8d400664ea)
+
+I removed each -j$(nproc) flag because it defaults to 1 if removed. I used VIM to edit it and to edit it. 
 
 
 
