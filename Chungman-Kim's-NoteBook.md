@@ -2,21 +2,32 @@
 _SEPTEMBER 19 - SEPTEMBER 25_
 
 
-
+Here is DNP3 network model we need to design
 DNP3 Network model
 
 
-Master (SCADA)
+1. Master (SCADA)
+
 Issue commands and receiving data from outstation
+
 1-1. Data Polling and Event Handling Model
+
 master stations can poll outstations for data or respond to event-driven messages
-Outstation
+
+2. Outstation
+
 Outstation devices - send data back to the master
+
 2-1. RTU (remote Terminal Unit)
+
 a type of outstation that interfaces with sensors and transmits data such as voltage or temperature measurements to the master station.
+
 2-1. IED (inteligent Electronic Device)
+
 IEDs are specialized devices that both control and monitor equipment like circuit breakers, offering more complex functionalities than typical outstations.
-Communitcation Model
+
+3. Communitcation Model
+
 communication between the master station and outstations (RTUs, IEDs)
 
 
