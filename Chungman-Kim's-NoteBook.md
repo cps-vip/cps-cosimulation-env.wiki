@@ -61,7 +61,7 @@ _SEPTEMBER 12 - SEPTEMBER 18_
 - [x] Research Substation Networking Structure
 - [x] Study Python
 
-## **Task Note**
+**Task Note**
 * Studied Python
 
 Since the primary programming language I learned was Java, I spent time learning Python. 
