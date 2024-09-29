@@ -1,5 +1,6 @@
 # Week 05
 _SEPTEMBER 19 - SEPTEMBER 25_
+
 Not have much progress on the project due to academic overloads. 
 
 I will continue to work on projects after this week's tests and HWs. 
