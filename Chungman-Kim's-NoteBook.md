@@ -14,8 +14,10 @@ DNP3 Network model
 
 2. Outstation
 - Outstation devices - send data back to the master
+
 2-1. RTU (remote Terminal Unit)
 - a type of outstation that interfaces with sensors and transmits data such as voltage or temperature measurements to the master station.
+
 2-1. IED (inteligent Electronic Device)
 - IEDs are specialized devices that both control and monitor equipment like circuit breakers, offering more complex functionalities than typical outstations.
 3. Communitcation Model
