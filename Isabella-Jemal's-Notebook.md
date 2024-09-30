@@ -258,7 +258,46 @@ Some Goals For Next Semester:
 
 Link to Final Presentation: https://docs.google.com/presentation/d/1aM4M4pZJlwo5GOHF-WE0dNjA1v5fH6Mi2wvGKIGDnaM/edit?usp=sharing
 
-## Week 14 (4/22 - 4/28) 
+
+#Fall Semester 
+
+## Week 1- (8/22)
+This was the first week of the semester, so we just went over introductory material and how to find relevant information and run examples in the VIP github.
+
+## Week 2 - (8/26)
+Spoke with subteam members to agree on in-person/virtual meeting time for weekly subteam meetings to discuss subteam goals/progress for each individual subteam within the ROS/HELICS team. We also started planning for our KickOff Presentation which was due the following week. 
+We shared the links to our final presentation from last spring sem, and our kickoff from last sem to educate new team members on past progress and research.
+
+New topics to work on this semester:
+* Different subteam topics
+* New roadmap for subteam goals
+* Present individual research at weekly stand-up meetings
+
+
+## Week 3 - (9/3) 
+Presented our KickOff Presentation for this semester in class Thursday. We didn't have a weekly standup meeting, due to the Labor Day holiday but I completed some individual research for my Nodes and Sensors team. Me and my other teammate primarily researched what ROS libraries and packages that are available for public use: full_sensor_suite, gazebo_ros_pkgs
+
+Some of the feedback from our presentation was to focus on NAV2 and Lidar sensors, as those are necessary for the robot to navigate its environment and multiple subteams can work on them simultaneously.
+
+## Week 4- (9/9)
+Had our first weekly standup meeting for our individual subteams during which I presented the Nodes and Sensor Data research. After further discussion with team members, we discovered we could not use the Arduino libraries as they were not compatible with Gazebo. Going forward, we are going to focus on developing the LIDAR and NAV2 sensors and work closely with the Gazebo team to ensure our sensors are helping the robot navigate the physical environment correctly. 
+
+ROS/HELICS Weekly Stand-up: https://docs.google.com/document/d/16z8E3lgY4y1_99YX9pLbLqHl7imkujwJSMb1hpl8GM8/edit#heading=h.8hdatv66ng3d
+
+
+## Week 5- (9/16)
+During this week, after discussing with the fellow teammate on my Nodes/Sensors team, we decided to research more on the different sensors on substations, specifically the ROS2 navigation stack and Lidar sensors. After research online, we presented some gazebo_ros_pkgs: (https://github.com/ros-simulation/gazebo_ros_pkgs) and [sensor_msgs, radar_msgs and vision_msgs packages] for NAV2 sensors that we could possible utilize to incorporate for our robot. We compiled this research into a doc to present to the rest of our members during the next standup. 
+
+https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit
+## Week 6 - (9/23)
+
+
+
+
+
+
+## Week 3 - (9/3)
+Presented our Kick
 
 
 
