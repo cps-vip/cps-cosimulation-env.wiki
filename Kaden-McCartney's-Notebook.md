@@ -8,7 +8,7 @@ I made some progress on structuring the example repo (just a very basic split be
 
 The Thursday meeting was online due to the hurricane. We were able to ask some good clarifying questions about the project. For me, the biggest takeaway is that we should be establishing a baseline simulation for a substation so we can test cybersecurity in the future. Knowing this, we are focusing solely on DNP3, since we also got some feedback that IEC 61850 would be difficult to implement.
 
-On the Sunday meeting, we started on [the midterm paper](https://www.overleaf.com/2193842455wqqznyzgkrwh#2b77bf). There were only 5 people who showed up, so we spent most of the time assigning other people certain sections of the paper to work on. I will be working on the research section for DNP3 integration.
+On the Sunday meeting, we started on [the midterm paper](https://www.overleaf.com/2193842455wqqznyzgkrwh#2b77bf). There were only 5 people who showed up, so we spent most of the time assigning other people certain sections of the paper to work on. Adam and I will be working on the research section for DNP3 integration. We also decided to meet on Wednesday night in case we have any last minute changes we want to make to the paper. Additionally, Adam and I will be meeting on Monday to discuss out part of the paper.
 
 ## 09/16 - 09/22
 - [x] Look at DNP3 libraries; get an example running
