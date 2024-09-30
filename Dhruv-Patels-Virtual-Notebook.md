@@ -441,7 +441,7 @@ To Do:
 - https://ieeexplore.ieee.org/document/10318666
 - https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html
 
-- To Do:
+**- To Do:**
 - Continue research about issues within substations and their identifying factors.
 - Weekly meeting with team on Sunday at 3:30 PM to discuss progress within individual sub teams.
 
