@@ -269,7 +269,7 @@ Spoke with subteam members to agree on in-person/virtual meeting time for weekly
 We shared the links to our final presentation from last spring sem, and our kickoff from last sem to educate new team members on past progress and research.
 
 New topics to work on this semester:
-* Different subteam topics
+* Different subteam topics and structure
 * New roadmap for subteam goals
 * Present individual research at weekly stand-up meetings
 
@@ -288,16 +288,13 @@ ROS/HELICS Weekly Stand-up: https://docs.google.com/document/d/16z8E3lgY4y1_99YX
 ## Week 5- (9/16)
 During this week, after discussing with the fellow teammate on my Nodes/Sensors team, we decided to research more on the different sensors on substations, specifically the ROS2 navigation stack and Lidar sensors. After research online, we presented some gazebo_ros_pkgs: (https://github.com/ros-simulation/gazebo_ros_pkgs) and [sensor_msgs, radar_msgs and vision_msgs packages] for NAV2 sensors that we could possible utilize to incorporate for our robot. We compiled this research into a doc to present to the rest of our members during the next standup. 
 
-https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit
+Nodes and Sensor Data: https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit
 ## Week 6 - (9/23)
+Began discussing potential edits and improvements for our midterm paper. 
 
 
 
 
-
-
-## Week 3 - (9/3)
-Presented our Kick
 
 
 
