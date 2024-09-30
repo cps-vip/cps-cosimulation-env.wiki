@@ -295,9 +295,13 @@ I spent some time today looking at example GZ/ROS plugins in this repository (ht
 
 Here's the PR with changes: [Magnetic Field PR](https://github.com/cps-vip/gazebo-physical-env/pull/1)
 
-**9/27/2024** I'm spending time today working on our Paper draft. My contributions will be the ...
+**9/27/2024** I'm spending time today working on our Paper draft. My contributions will be to the Physical Environment section, of course. Since our research is much more iterative and is a little more established compared to some other subsubteams, I'll work off of the old paper drafts and add the progress and goals we've developed this Fall.
 
 ## Week 7 (10/3)
+
+**9/30/2024** Completed work on my section of the paper today. Discussed the new progress made - opening the substation SDF, creating a new GitHub repo, and building Gazebo plugins from scratch for sensing. I've included older details like the Docker issues and the switch to Ignition. Waiting for it to get reviewed by the team and I can see what else to write for the conclusion.
+
+**10/2/2024** Completed the paper today......
 
 ## Week 8 (10/10)
 
