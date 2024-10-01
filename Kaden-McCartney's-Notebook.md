@@ -1,4 +1,9 @@
 # Fall 2024
+## 09/30 - 10/06
+- [ ] Finish midterm paper
+
+The main goal of this week is the paper.
+
 ## 09/23 - 09/29
 - [x] Structure example repo
 - [ ] Get the DNP3 example running
