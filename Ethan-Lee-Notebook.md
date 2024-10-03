@@ -19,4 +19,7 @@
 * Working on installing ARM64 image qemu, using https://theboreddev.com/run-ubuntu-on-mac-using-qemu/ (Don't have flash drive or UBUNTU DVD at the moment)
 * Also since there is not a lot of actual coding that the monitoring team can do, I am looking over more scenarios that can go wrong in substations.
 * Possibility of helping the modeling sub team
-
+# 9/29/24
+* Installing ROS docker to fix issues with Mac chip not working on example.sh
+* Researched case study on 2012 India Blackout for research paper
+* Wrote part of the previous work section about case study and its alignment with our research.
