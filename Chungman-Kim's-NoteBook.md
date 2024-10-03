@@ -2,10 +2,15 @@
 _SEPTEMBER 26 - OCTORBER 02_
 
 This week I mainly focus on the midterm research paper. 
+
 <img width="472" alt="Screenshot 2024-10-03 at 3 42 07 PM" src="https://github.com/user-attachments/assets/55583960-adde-44d8-95b6-e66d4fb7069a">
+
 <img width="470" alt="Screenshot 2024-10-03 at 3 42 12 PM" src="https://github.com/user-attachments/assets/b7bf5554-d23e-466a-ba88-636606e16b31">
+
 <img width="482" alt="Screenshot 2024-10-03 at 3 41 47 PM" src="https://github.com/user-attachments/assets/eb8efe0e-2825-4427-b7b2-5bb0dea6e29a">
+
 <img width="467" alt="Screenshot 2024-10-03 at 3 42 20 PM" src="https://github.com/user-attachments/assets/0d2ddba0-bd9e-4e36-b6ab-2648888ec4a
+
 <img width="479" alt="Screenshot 2024-10-03 at 3 42 25 PM" src="https://github.com/user-attachments/assets/becc252c-bb1d-4cea-a145-fa65a587fba7">
 f">
 
