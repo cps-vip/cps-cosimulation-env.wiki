@@ -1,4 +1,4 @@
-#Week 07
+# Week 07
 _SEPTEMBER 26 - OCTORBER 02_
 
 This week I mainly focus on the midterm research paper. 
