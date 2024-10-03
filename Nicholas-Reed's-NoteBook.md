@@ -27,4 +27,4 @@
 ## October
 ### Week of 9/29/2024
 
-* 
+* Worked on the Research paper this week. Mostly focused on research for device models.
