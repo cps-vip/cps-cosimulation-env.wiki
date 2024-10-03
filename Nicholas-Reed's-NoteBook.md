@@ -24,6 +24,7 @@
 * Took a look at the repository to understand the code. Noticed that there is no implementation for circuit breakers.
 * Refreshed some of my Python Knowledge.
 
+## October
 ### Week of 9/29/2024
 
 * 
