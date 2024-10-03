@@ -165,6 +165,7 @@ Class was switched to virtual. We reviewed research findings and questions durin
 ## Week of 10/01
 
 Worked on the research paper draft
+
 Research paper draft Project Focus: Substation Device Modeling and Co-Simulation
 
 Tasks:
