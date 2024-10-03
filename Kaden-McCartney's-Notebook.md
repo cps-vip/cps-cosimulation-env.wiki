@@ -2,7 +2,7 @@
 ## 09/30 - 10/06
 - [ ] Finish midterm paper
 
-The main goal of this week is the paper.
+I completed my part of the midterm paper on DNP3 integration. I included information on the architecture of the code, not on the actual substation architecture we will be emulating.
 
 ## 09/23 - 09/29
 - [x] Structure example repo
