@@ -533,5 +533,17 @@ I realized that the standard time request is small positive integer (logically m
 ![image](https://github.com/user-attachments/assets/05b1ea3e-f1d0-4e75-8033-f7a91406098b)
 * It appears that did not affect the simulation because I received the same error. I will bring this up in class next Thursday to see if Will or Sam have any ideas.
 
+# Week 7
+## 9/30/24 - Team Meeting
+* Discussed outline of midterm paper
+* Agreed to use last semester's final paper and modify section III to this semester's progress and goals
+* Agreed to finish up as much as possible tomorrow night because a lot of people have an exam on Wednesday night
+* Modified section IIIc to include my work on fault detection
+
+## 10/1/24 - Individual
+* Checked in with team via Discord to see what progress everyone's made
+* Agreed that Safiy will turn in the paper tomorrow now
+* Continued looking around the web for more resources on my timing issue, but having found anything else useful
+* To-Do: contact Phillip Top from LLNL (same contact from last semester) about setting up time in HELICS office hours to troubleshoot issue
 
 
