@@ -162,5 +162,15 @@ A digital substation replaces analog systems with digitized data over Ethernet n
 
 Class was switched to virtual. We reviewed research findings and questions during the session, and discussed subteam tasks.
 
+## Week of 10/01
+
+Research paper draft Project Focus: Substation Device Modeling and Co-Simulation
+
+Tasks:
+* Worked on updating the device modeling section of the research paper.
+* Focused on Python class improvements for substation devices, including transformers, circuit breakers, and bay controllers.
+* Reviewed the accuracy of device behavior simulations and considered potential improvements to class structures.
+* Discussed future implementations and enhancements to expand the range of substation devices modeled.
+
 
 
