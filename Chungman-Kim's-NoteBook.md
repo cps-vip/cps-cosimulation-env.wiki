@@ -13,7 +13,7 @@ This week I mainly focus on the midterm research paper.
 <img width="467" alt="Screenshot 2024-10-03 at 3 42 20 PM" src="https://github.com/user-attachments/assets/c2bfb26f-a71b-475c-8344-9931244d763b">
 
 <img width="479" alt="Screenshot 2024-10-03 at 3 42 25 PM" src="https://github.com/user-attachments/assets/becc252c-bb1d-4cea-a145-fa65a587fba7">
-f">
+
 
 ***
 
