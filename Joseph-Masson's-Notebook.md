@@ -301,7 +301,7 @@ Here's the PR with changes: [Magnetic Field PR](https://github.com/cps-vip/gazeb
 
 **9/30/2024** Completed work on my section of the paper today. Discussed the new progress made - opening the substation SDF, creating a new GitHub repo, and building Gazebo plugins from scratch for sensing. I've included older details like the Docker issues and the switch to Ignition. Waiting for it to get reviewed by the team and I can see what else to write for the conclusion.
 
-**10/2/2024** Completed the paper today......
+**10/2/2024** Completed the paper today. Did some revisions and reviewed the later sections about the team's future steps as whole. I think the goal for the midterm presentation next week is to have a quick demo of a personalized SDF and be able to show the plugins I've been building. I'll plan on working on the SDF tomorrow.
 
 ## Week 8 (10/10)
 
