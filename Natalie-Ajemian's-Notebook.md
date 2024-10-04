@@ -60,9 +60,32 @@
 ## Week 6 (9/23-9/27)
 * 3rd sub-team meeting on Monday, 9/23
     * Updated team that we'll be focusing on adding LIDAR and IMU sensors this semester
-    * [ ] TODO: Download Gazebo
+    * [x] TODO: Download Gazebo
     * [ ] TODO: Learn how to use ROS2, Gazebo, and how to add sensors.
 * 6th meeting on Thursday, 9/26
-    * Meeting was virtual due to Hurricane Helene.
-    * [ ] TODO: Read last semester's midterm paper to understand what it should look like
+    * Meeting was virtual due to Hurricane Helene. Updated that we're focusing on LIDAR and IMU.
+    * [x] TODO: Read last semester's midterm paper to understand what it should look like
+* Individual Time
+    * Downloaded Gazebo Harmonic! Followed [these steps](https://gazebosim.org/docs/harmonic/install_ubuntu/) with the following instructions:\
+        `sudo apt-get update`\
+        `sudo apt-get install curl lsb-release gnupg`\
+        `sudo curl https://packages.osrfoundation.org/gazebo.gpg --output /usr/share/keyrings/pkgs-osrf-archive-keyring.gpg`\
+        `echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg]http://packages.osrfoundation.org/gazebo/ubuntu-stable $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/gazebo-stable.list> /dev/null`\
+        `sudo apt-get update`\
+        `sudo apt-get install gz-harmonic`\
+    * Also successfully tried opening Gazebo Sim by following [this tutorial](https://gazebosim.org/docs/all/getstarted/)\
+        ![](https://drive.google.com/uc?export=view&id=1MWrzowZBV5l2CiQDWD1f7yiFTjJWDzoa)
+    * Read over [last semester's final paper](https://drive.google.com/file/d/1HZZ-Z2mRZ87d2_UxpidC1kdKRwZlJEnT/view?usp=sharing) as well to get a sense for the draft submission
 
+## Week 7 (9/30-10/4)
+* 4th sub-team meeting on Monday, 9/30
+    * Looked over the [paper outline](https://docs.google.com/document/d/16Wf9zvkviNqPBV_t4vWsUqmOijhvdlS0SKcHijH576k/edit) that Safiy drafted
+    * [x] TODO: Update the Nodes and Sensors team portion of the paper with Isabella 
+* Individual Time
+    * Added sections about LIDAR and IMU sensors to the paper draft on [Overleaf](https://www.overleaf.com/) (a LaTeX Editor)\
+    ![](https://drive.google.com/uc?export=view&id=1hEGR_-_44IHLBBDqohYwrhFzi5bo15y9)
+    * Note: Overleaf has told me that my rights to edit the paper file will probably lapse soon since there are too many editors and the owner's plan doesn't account for that.
+* 7th meeting on Thursday, 10/3
+    * Updated on progress
+    * Introduced the midterm presentation
+    * [ ] TODO: Update slides in the midterm presentation to reflect progress
