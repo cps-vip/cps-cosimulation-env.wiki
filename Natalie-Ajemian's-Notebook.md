@@ -83,8 +83,11 @@
     * [x] TODO: Update the Nodes and Sensors team portion of the paper with Isabella 
 * Individual Time
     * Added sections about LIDAR and IMU sensors to the paper draft on [Overleaf](https://www.overleaf.com/) (a LaTeX Editor)\
-    ![](https://drive.google.com/uc?export=view&id=1hEGR_-_44IHLBBDqohYwrhFzi5bo15y9)
-    * Note: Overleaf has told me that my rights to edit the paper file will probably lapse soon since there are too many editors and the owner's plan doesn't account for that.
+    ![](https://drive.google.com/uc?export=view&id=1hEGR_-_44IHLBBDqohYwrhFzi5bo15y9)\
+        _Note: Overleaf has told me that my rights to edit the paper file will probably lapse soon since there are too many editors and the owner's plan doesn't account for that._
+    * I started working through some [ROS2 tutorials](https://docs.ros.org/en/humble/Tutorials.html) that previous students have also completed
+        * I completed about half of the **_Beginner: CLI tools_** module\
+        ![](https://drive.google.com/uc?export=view&id=1o4elVKDgPiqb7NyGDVGmtwcDwrUax4L9)\
 * 7th meeting on Thursday, 10/3
     * Updated on progress
     * Introduced the midterm presentation
