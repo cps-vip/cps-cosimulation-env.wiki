@@ -303,6 +303,12 @@ Here's the PR with changes: [Magnetic Field PR](https://github.com/cps-vip/gazeb
 
 **10/2/2024** Completed the paper today. Did some revisions and reviewed the later sections about the team's future steps as whole. I think the goal for the midterm presentation next week is to have a quick demo of a personalized SDF and be able to show the plugins I've been building. I'll plan on working on the SDF tomorrow.
 
+**10/4/2024** Working on a few tasks for the midterm presentation. I'm sending the slide deck to the sub team later today, and I started looking at individual models in the V3 Substation SDF to start building my own SDF. I copied a few wires and array pieces over and messed around with them.
+
+<img width="1455" alt="cps mock sdf" src="https://github.com/user-attachments/assets/f21effb4-07e0-4776-af95-8426c1ab3d65">
+
+I didn't really realize how strict those wires are, you can see they are designed to fit in the V3 configuration entirely. Solutions I can think of are using thin cylinders to model as wires or just cutting extra stuff out of V3 to use a trimmed version that is less performance-intensive.
+
 ## Week 8 (10/10)
 
 ## Week 9 (10/17)
