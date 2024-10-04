@@ -546,4 +546,15 @@ I realized that the standard time request is small positive integer (logically m
 * Continued looking around the web for more resources on my timing issue, but having found anything else useful
 * To-Do: contact Phillip Top from LLNL (same contact from last semester) about setting up time in HELICS office hours to troubleshoot issue
 
+## 10/3/24 - Class Meeting
+* Sat down with Will to look at the helics source code in order to find why the "cannot call time" exception is being thrown
+* Realized that I was not putting my ros2 federate into execution mode after initializing it, which meant it was illegally requesting time
+* Simulation from end of last semester now runs!
+![image](https://github.com/user-attachments/assets/2f3e2d46-a826-48ee-8333-64192fa40888)
+![image](https://github.com/user-attachments/assets/74840999-2cbc-4de4-84fc-3db98cdd75b4)
 
+## 10/4/24 - Individual
+* I am now modifying my code such that the ros2 federate subscribes to the CC federate, which for now is just printing "fault not detected" --> the idea is the CC federate will monitor current and total load and determine whether there is a fault in the distribution (GLD federate) system
+* I sometimes receive the following error when I try to rerun my cosimulation, and ./kill_all.sh doesn't help
+![image](https://github.com/user-attachments/assets/d86165ce-0975-4b31-a743-dc298e2f07a8)
+* Will continue debugging to see where the issue with coming from
