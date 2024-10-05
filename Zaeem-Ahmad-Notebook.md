@@ -170,9 +170,9 @@ Research paper draft Project Focus: Substation Device Modeling and Co-Simulation
 
 Tasks:
 * Worked on updating the device modeling section of the research paper.
-* Focused on Python class improvements for substation devices, including transformers, circuit breakers, and bay controllers.
-* Reviewed the accuracy of device behavior simulations and considered potential improvements to class structures.
-* Discussed future implementations and enhancements to expand the range of substation devices modeled.
+* Focused on Python class improvements for substation devices such as transformers, circuit breakers, and bay controllers.
+* Reviewed the accuracy of the current simulations of device behaviors and discussed potential class structure improvements.
+* Engaged in discussions about future implementations and enhancements to expand the range of devices modeled in the simulation.
 
 
 
