@@ -311,6 +311,13 @@ I didn't really realize how strict those wires are, you can see they are designe
 
 ## Week 8 (10/10)
 
+**10/7/2024** Today was the standup meeting - not a lot of people came and there wasn't that much to discuss. We just confirmed the direction our midterm presentation would follow from our paper draft, and I set up the slideshow and shared it with everyone.
+
+**10/8/2024** Small workday today - I updated the Physical Simulation slides to better reflect the progress made this semester. Less bullet points, more technical findings!
+
+<img width="645" alt="Screenshot 2024-10-08 at 9 39 42 AM" src="https://github.com/user-attachments/assets/3f2c8af0-7e61-4ae1-bdb1-43defca84b9d">
+
+
 ## Week 9 (10/17)
 
 ## Week 10 (10/24)
