@@ -23,3 +23,5 @@
 * Installing ROS docker to fix issues with Mac chip not working on example.sh
 * Researched case study on 2012 India Blackout for research paper
 * Wrote part of the previous work section about case study and its alignment with our research.
+# 10/6/24
+
