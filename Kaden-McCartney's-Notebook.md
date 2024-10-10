@@ -24,7 +24,7 @@ make
 readelf -d libhello.so | head -5
 ```
 
-Taking a look at the readelf output, we can see the dependency on libc, and also a soname. For whatever reason, libdnp3_ffi.so doesn't have a soname. This can happen when manually compiling a shared library, like through `gcc -shared -o hello.so -fPIC hello.c`. I'm not sure if that's what happened in this case. However, not having an soname is an issue when importing a shared library.
+Taking a look at the readelf output, we can see the dependency on libc, and also a soname of "libhello.so". For whatever reason, libdnp3_ffi.so doesn't have a soname. This can happen when manually compiling a shared library, like through `gcc -shared -o hello.so -fPIC hello.c`. I'm not sure if that's what happened in this case. However, not having an soname is an issue when importing a shared library.
 
 For whatever reason, when importing a shared library with no soname, we have to set the IMPORTED_NO_SONAME property in CMake. Otherwise, what happens is the rpath is set correctly (the path that the linker looks for the shared library at), but the name for the shared library in the ELF is put as a relative path to the file (instead of just the soname). This leads to the error when an executable (or another library) depending on the shared library is moved to a different directory.
 
