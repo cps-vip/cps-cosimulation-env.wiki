@@ -11,7 +11,7 @@ Note that this figure is high level and incomplete - there's some more coupling 
 
 As for actual implementation, I completed the code for the outstations and TCP server. However, when it came to getting the code to run, I encountered some issues. One of the more tricky parts of the project is building, since the goal is using Python to call a shared library written in C wrapping a shared library written in Rust. The default DNP3 C example comes with a CMake file, but I discovered an issue with it. If you move the executables that it creates (master_example and outstation_example), they stop working! This is because the executables are linked incorrectly to libdnp3_ffi.so (the FFI generated from Rust). This issue also happens for our use case, which is creating a shared library that depends on libdnp3_ffi.so.
 
-When using CMake to create a shared library, it automatically adds a SONAME to the ELF. Let's see an example:
+When using CMake to create a shared library, it automatically adds a soname (shared object name) to the ELF. Let's see an example:
 ```bash
 mkdir test
 cd test
@@ -24,7 +24,7 @@ make
 readelf -d libhello.so | head -5
 ```
 
-Taking a look at the readelf output, we can see the dependency on libc, and also a soname (shared object name). For whatever reason, libdnp3_ffi.so doesn't have a soname. This can happen when manually compiling a shared library, like through `gcc -shared -o hello.so -fPIC hello.c`. I'm not sure if that's what happened in this case. However, not having an soname is an issue when importing a shared library.
+Taking a look at the readelf output, we can see the dependency on libc, and also a soname. For whatever reason, libdnp3_ffi.so doesn't have a soname. This can happen when manually compiling a shared library, like through `gcc -shared -o hello.so -fPIC hello.c`. I'm not sure if that's what happened in this case. However, not having an soname is an issue when importing a shared library.
 
 For whatever reason, when importing a shared library with no soname, we have to set the IMPORTED_NO_SONAME property in CMake. Otherwise, what happens is the rpath is set correctly (the path that the linker looks for the shared library at), but the name for the shared library in the ELF is put as a relative path to the file (instead of just the soname). This leads to the error when an executable (or another library) depending on the shared library is moved to a different directory.
 
