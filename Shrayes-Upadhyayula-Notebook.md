@@ -1,3 +1,9 @@
+# 10/3-10/10
+
+# 9/27-10/2
+
+
+
 # 9/19-9/26
 
 I began by installing ROS2 Docker Image at  https://hub.docker.com/r/tiryoh/ros2-desktop-vnc since I'm using an M3 Macbook. 
