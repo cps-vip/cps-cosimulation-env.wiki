@@ -1,4 +1,7 @@
 # 10/3-10/10
+I completed all of the ROS CLI tutorials and am planning on moving to the intermediate tutorials/working more closley with Joeseph on ROS/Gazebo integrations. 
+<img width="470" alt="Screenshot 2024-10-10 at 10 26 24 AM" src="https://github.com/user-attachments/assets/40cade24-473d-42c5-8b68-a08520c1bdad">
+
 
 # 9/27-10/2
 
