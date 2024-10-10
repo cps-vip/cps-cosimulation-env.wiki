@@ -317,6 +317,8 @@ I didn't really realize how strict those wires are, you can see they are designe
 
 <img width="645" alt="Screenshot 2024-10-08 at 9 39 42 AM" src="https://github.com/user-attachments/assets/3f2c8af0-7e61-4ae1-bdb1-43defca84b9d">
 
+**10/10/2024** Today was the midterm presentation.
+
 
 ## Week 9 (10/17)
 
