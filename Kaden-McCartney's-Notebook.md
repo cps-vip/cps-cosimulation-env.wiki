@@ -36,6 +36,8 @@ Here's what it looks like with IMPORTED_NO_SONAME set:
 ![image](https://github.com/user-attachments/assets/badc0fc0-803c-4533-8a12-a11ee3f4031e)
 Notice the shared library name is now correct, and the shared library will work.
 
+Outside of that issue, development went fairly smoothly, and I was able to get the TCP server and outstation bindings working. I won't go into too much detail this notebook entry because it's very possible I make some changes, and I'm still figuring out how the core functionality actually works.
+
 ## 09/30 - 10/06
 - [x] Finish midterm paper
 
