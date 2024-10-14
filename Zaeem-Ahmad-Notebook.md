@@ -175,4 +175,9 @@ Tasks:
 * Engaged in discussions about future implementations and enhancements to expand the range of devices modeled in the simulation.
 
 
+## Week of 10/07
+
+I mostly worked on the midterm presentation and met with my teammates on Sunday and Wednesday night to finalize the presentation, as well as the device modeling goals and tasks. We also discussed what we plan to achieve by the end of the semester.
+
+
 
