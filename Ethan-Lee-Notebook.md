@@ -25,3 +25,4 @@
 * Wrote part of the previous work section about case study and its alignment with our research.
 # 10/6/24
 * Contributed to the monitoring team tasks on the midpoint presentation for device modeling.
+# 10/13/24
