@@ -24,4 +24,4 @@
 * Researched case study on 2012 India Blackout for research paper
 * Wrote part of the previous work section about case study and its alignment with our research.
 # 10/6/24
-
+* Contributed to the monitoring team tasks on the midpoint presentation for device modeling.
