@@ -325,3 +325,6 @@ I started working on powerflow-ml for this semester, and started looking at diff
 We started working on our midterm papers with the rest of our subteam. Due to the hurricane, our meeting was online. During the meeting, some concerns about attendance of the Sunday meetings was raised. I have missed one without notice this semester, so I will try to do my best with attending them for the rest of the semester. During this subteam meeting less than half of the VIP attended, so we were unable to split up the paper sections effectively. Also, there are unknowns like who has dropped the VIP etc. We have to follow up with Sam to figure out how to divide the labor further.
 
 During our Wednesday meeting for the paper, a lot of members were absent, but we were able to get a good bit of work on the paper done. Since the deadline got moved to Friday, I was able to add more of what I wanted to the paper, but there was some confusion on what should go in which section.
+
+## 9/30-10/5
+Most of this week was spent working on the presentation. I didn't make much progress on the technical side of things because I had a couple of interviews and tests this week.
