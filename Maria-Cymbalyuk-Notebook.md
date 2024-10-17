@@ -1,3 +1,12 @@
+**10/8/2024-10/13/2024**
+We worked on the presentation. I personally worked on the reasoning behind choosing DNP3 as our protocol over IEC61580 (wrote the slide for it).
+I then got some help with next steps since I still feel fairly behind in terms of knowledge when it comes to the others. I determined I need to have a foundation in terms of networking. 
+So, I plan on looking into the DNP3 protocol primer, TCP/IP networking basics/wireshark, and "awesome networking".
+
+**10/1/2024-10/6/2024**
+
+We worked on the paper and the organized it for submission.
+
 **9/24/2024-9/29/2024**
 
 We are gearing up for our first paper together as a team. A bit of a check-in. 
