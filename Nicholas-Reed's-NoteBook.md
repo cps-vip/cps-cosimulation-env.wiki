@@ -28,3 +28,18 @@
 ### Week of 9/29/2024
 
 * Worked on the Research paper this week. Mostly focused on research for device models.
+* Was super busy and could not contribute much to the project, so I looked over some of the source code in the repo.
+* Did a little more research on circuit breakers.
+
+### Week of 10/06/2024
+
+* Did some work on the midterm presentation.
+* Briefly reviewed some python, HELICS, and Gridlab-D.
+* Here are the resources I used:
+[Python](https://docs.python.org/3/)
+[HELICS](https://docs.helics.org/en/latest/)
+[Gridlab-D](https://www.gridlabd.org/started.stm)
+
+### Week of 10/13/2024
+
+* 
