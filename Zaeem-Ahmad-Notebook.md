@@ -179,5 +179,18 @@ Tasks:
 
 I mostly worked on the midterm presentation and met with my teammates on Sunday and Wednesday night to finalize the presentation, as well as the device modeling goals and tasks. We also discussed what we plan to achieve by the end of the semester.
 
+## Week of 10/14
+
+divided tasks from these 
+
+Task 1 - GLM Object Implementation
+Task 2 - DNP3 server commands
+Task 3: Fault Tolerance and Recovery
+Task 4: Powerflow-ML
+
+currently working on task 1 and 2 almost done with research and learning will start trying to implement within the next few weeks.
+
+
+
 
 
