@@ -559,4 +559,63 @@ I realized that the standard time request is small positive integer (logically m
 ![image](https://github.com/user-attachments/assets/d86165ce-0975-4b31-a743-dc298e2f07a8)
 * Will continue debugging to see where the issue with coming from
 
+# Week 8
+## 10/7/24 - Team Meeting
+* Met with team to discuss updates to presentation
+* Added a new slide for fault detection progress
+
+## 10/10/24 - Class Meeting
+* Had midterm presentation - spoke about past semester's accomplishments and this semester's fault detection accomplishments
+
+# Week 9
+## 10/17/24 - Class Meeting
+* Met virtually as a class
+* Discussed our first proof-of-concept mission:
+Mission Planning
+We (ROS / HELICS) insert a fault
+Command and control processes GLD data from HELICS
+Detects fault
+Sends command to ROS subscriber, ROS will move in Gazebo
+
+Questions
+
+Where do we inject a fault?
+Artificially send a value above nominal voltage.
+In what component?
+Distribution federate, Transmission federate, Relay
+Pick one and inject a fault
+Send out erroneous data
+How do we detect it?
+CC gets it
+IF ELSE
+Where do we send the robot?
+Trigger a movement to a point X in substation
+
+Inject a high voltage
+
+IF voltage > threshold THEN command robot
+
+Robot moves to point X (arbitrary)
+
+Modularization
+
+CC Python interacts with HELICS (ros/helics subteam)
+Fault injection in GLD (ros/helics subteam)
+Robot logic
+Figure out navigation in the substation (Sensors subteam)
+ROS node that moves the robot based on external commands (gazebo subteam)
+CC acts as both HELICS federate and ROS node
+Mission and Trajectory
+
+Prepare questionnaire for Device Modeling
+What is the device?
+Outputs of the device (voltage, current)
+Data type (complex, value, string, floating)
+Simulation configuration
+Potential faults and how we can produce them
+Communication protocols
+Physical structure and location ( a rough idea)
+Send out to discord channel, communicate with instructors if no response from DM within one week
+Target to prepare this questionnaire - Monday 21st Oct
+
 [Back to Top](#Spring-2024)
