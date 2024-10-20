@@ -42,4 +42,12 @@
 
 ### Week of 10/13/2024
 
-* 
+* Took a look through the repository and did research on substation devices.
+* Here is the website I used for introducing myself to substation devices [Quick Overview](https://electrical-engineering-portal.com/equipment-distribution-substation)
+* I noticed that many of the devices in the repository have not been completed. For example, the switchgear at bay level is completely empty.
+* Additionally, I was also a little confused about the organization of the models. There are two files named circuit_breakers.py in the bay level and process level.
+* It might be worth it to consider re-organizing the src directory. 
+
+### Week of 10/20/2024
+
+* attended this week's meeting. The device modeling work in the repo was mostly done by someone named Xin Zhao. I will look over his notebook this week.  
