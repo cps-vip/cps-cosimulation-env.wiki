@@ -2,13 +2,19 @@
 ## 10/14 - 10/20
 - [ ] Get DNP3 example running
 
-The first half of this week was fall break, and the second half I had a large project due, so I wasn't able to get much done. On the Thursday meeting, I pushed for us to get some actual progress made by ensuring everyone had proper tasking. It seemed to work a bit, since on our Sunday meeting, we had some actual progress in terms of the device modeling. Maria and Chungman did more research on substations and found which devices we should be modeling. However, the overall turnout at the meeting was very low, with only Maria, Adam, Chungman, Nicholas, and I present.
+The first half of this week was fall break, and the second half I had a large project due, so I wasn't able to get much done.
+
+On the Thursday meeting, I pushed for us to get some actual progress made by ensuring everyone had proper tasking. Namely, Maria and Chungman were assigned to figure out what devices we want to model. This really should've been done by the device modeling sub-subteam, but they don't show up to many meetings, so it's hard to communicate this with them.
+
+Since Adam and I are working on the DNP3 example, I gave him an issue I found. You seemingly can't add multiple outstations to the same TCP server if the outstations connect to the same master. I thought the purpose of the TCP server was to have multiple outstations communicate through it, but my assumption seems to be wrong. I gave Adam the task of figuring out how this is supposed to work, specifically by trying to get multiple outstations working with the default example.
+
+On our Sunday meeting, we had some actual progress. The turnout was quite low though - only Maria, Adam, Chungman, Nicholas, and I were present. Maria and Chungman did good research on substations and created some documents describing the devices we should be modeling. Adam broke a finger, so he understandably wasn't able to make much progress.
 
 I proposed the next two tasks for Chungman and Maria:
 1. Look at the existing device models. Create any that you found that aren't already there.
 2. Figure out how we want the communication architecture to look like.
 
-Talking a bit more about #2, the current communication is non-existent. There are a few files in the communication directory for DNP3, Modbus, and IEC 61850 interfaces, and each device has a field for communication protocol. However, none of the communicate() functions are filled out, and the protocol interface files are completely empty. Since we aren't sure what the original author had in mind, we will just redo the existing work (which is almost nothing). The question then becomes how we want to implement the communication interface instead. I talked about a few possible ideas with the group, but we didn't decide on anything concrete, since I'm leaving that as a task to complete over next week.
+Talking a bit more about #2, the current device communication is non-existent. There are a few files in the communication directory for DNP3, Modbus, and IEC 61850 interfaces, and each device has a field for communication protocol. However, none of the communicate() functions are filled out, and the protocol interface files are completely empty. Since we aren't totally sure what the original author had in mind, we will just redo the small amount of existing work. We discussed a few possible implementations, but we didn't decide on anything concrete.
 
 ## 10/07 - 10/13
 - [ ] Get DNP3 example running
