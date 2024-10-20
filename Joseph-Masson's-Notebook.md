@@ -319,8 +319,18 @@ I didn't really realize how strict those wires are, you can see they are designe
 
 **10/10/2024** Today was the midterm presentation.
 
-
 ## Week 9 (10/17)
+
+**10/17/2024** Limited work this week thanks to Fall Break. We met virtually for class today and discussed our mission trajectories. This was the biggest feedback we got from the midterm presentation and it will help us create a Proof-of-concept and tie all of our work together. I'm attaching the rough outline from our Standup notes below.
+
+![Screenshot 2024-10-20 at 9 27 55 AM](https://github.com/user-attachments/assets/30721138-e079-4031-816b-270e1d2cd42f)
+
+This means I am probably pausing my existing work on forces/SDFs to support this task for the team. No problem!
+
+The physical sub team will be focusing on creating the physical simulation (TurtleBot and electrical part/cube) and probably handling the movement of the robot with ```ros_gz_bridge```.
+
+**10/20/2024** I've started using the guide in the below link to connect a ROS2 publisher to Gazebo. The first step is to get ROS keystrokes to be shown in Gazebo, but we will need to mock that command for the command-control to publish is my guess. Sabina probably already has that figured out.
+https://gazebosim.org/docs/latest/ros2_integration/
 
 ## Week 10 (10/24)
 
