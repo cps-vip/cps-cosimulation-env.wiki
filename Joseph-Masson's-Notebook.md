@@ -334,6 +334,8 @@ https://gazebosim.org/docs/latest/ros2_integration/
 
 ## Week 10 (10/24)
 
+**10/21/2024** During the Standup meeting today, we onboarded into a subteam Jira for task and story management to help us focus on our mission and understand where we each are at in progress. I also continued working on teleops for ROS2 and hope to have the sim working after class Thursday.
+
 ## Week 11 (10/31)
 
 ## Week 12 (11/07)
