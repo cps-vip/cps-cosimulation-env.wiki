@@ -290,7 +290,28 @@ During this week, after discussing with the fellow teammate on my Nodes/Sensors 
 
 Nodes and Sensor Data: https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit
 ## Week 6 - (9/23)
-Began discussing potential edits and improvements for our midterm paper. 
+Began discussing potential edits and improvements for our midterm paper. Worked with my subteam member for Nodes and Sensor data, Natalie, on what nodes and current research to include.
+Will shared resources on how to set up the ROS 2 Navigation stack, and how to implement it with ROS2. The substation modeling team could also work on making sure obstacles are not easily seen to provide some trajectory challenges for the robot. 
+
+Nodes and Sensors to research and implement:
+-NAV2 Stack
+-Lidar, IMU
+
+[Research Paper Outline](https://docs.google.com/document/d/16Wf9zvkviNqPBV_t4vWsUqmOijhvdlS0SKcHijH576k/edit?tab=t.0)
+
+[ROS/HELICS Midterm Paper:](https://www.overleaf.com/project/66fada0e226552c83cea8f22)
+
+
+## Week 7 (9/30)
+
+## Week 8 (10/7) 
+
+
+## Week 9 (10/14)
+
+## Week 10 (10/21)
+
+3# Week 11 (10/28)
 
 
 
