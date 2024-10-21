@@ -432,9 +432,9 @@ To Do:
 - Discuss and assign portions of the research paper to individual members.
 
 ## September 26 2024
-**- Potential Issues with Substations:** Excessive demand on power systems (transformer overloading).
-**- Methods:** Methods to detect them would be to load monitoring systems such as the Supervisory Control and Data Acquisition (SCADA) to detect high power flow.
-**- Identifying Factors:** An identifying factor for this issue is overheating of transformers and other devices, system alarms triggered by SCADA, and voltage instability. 
+- Potential Issues with Substations: Excessive demand on power systems (transformer overloading).
+- Methods: Methods to detect them would be to load monitoring systems such as the Supervisory Control and Data Acquisition (SCADA) to detect high power flow.
+- Identifying Factors: An identifying factor for this issue is overheating of transformers and other devices, system alarms triggered by SCADA, and voltage instability. 
 
 
 - **Link to papers:**
@@ -446,4 +446,49 @@ To Do:
 - Weekly meeting with team on Sunday at 3:30 PM to discuss progress within individual sub teams.
 
 
+## September 29 - October 3 2024
+- Worked on midterm papers with rest of monitoring subteam. Split up the portions of the paper effectively (for monitoring). I focused on writing the potential faults within a substation. 
+
+My work:
+- Potential Faults within Substation:
+- In our previous study, we highlighted several potential faults that can occur within substations. One common issue relates to the excessive demand on power, specifically transformer overloading. There are multiple methods to detect this fault including the utilization of load monitoring systems like Supervisory Control and Data Acquisition (SCADA). SCADA
+enables us to identify high power flow, voltage instability, and triggers system alarms when transformers begin overheating.
+- Another frequent fault within our substation relates to equipment failure. Equipment failure is identifiable by overheating, mechanical wear, and insulation breakdowns. These issues are detectable via monitoring fluctuations in temperature, voltage, and current levels. Devices such as circuit breakers effectively ease the identification process by allowing us to pinpoint abnormal conditions by interrupting the current of overloaded electrical circuits. Lastly, we can identify this fault by monitoring drops in power output, unpredictable power interruptions, and irregular operation of the equipment
+
+To Do List:
+- Meet with Team on Sunday during our 3:30 PM meeting .
+- Currently, monitoring subteam isn't gaining traction in our research. We need to discuss the plan moving forward and split up tasks.
+
+Notes from meeting (I wasn't able to attend since I had a time conflict with another class):
+- Add your name next to the content you contributed in the comments.
+- Cite at least one peer-reviewed paper in your work.
+- If you're using content from the previous semester's paper, ensure that all information is still accurate and up-to-date by reviewing and bullet-pointing it.
+
+## October 6 - October 10 2024
+- Wasn't able to attend the meeting on October 6th due to an external class going over time.
+- Discussed how to tackle the midterm presentation. I wasn't able to generate a video as I received a response too late.
+
+To Do List:
+- Fall break is coming so we're taking the time to spend it with family.
+
+## October 13 2024
+- Fall break so we didn't meet virtually.
+
+To Do List:
+- Continue to receive updates on monitoring progress and tasks.
+
+# October 17 2024
+- Wasn't physically present in class since I have a time conflict and some exams.
+
+To Do List:
+- Meet with team on Sunday.
+ 
+# October 20 2024
+- Wasn't able to meet with peers during this virtual session due to an external class going over time.
+- Read over some documents posted on Discord relating to the devices we want to model alongside their functionality specifics.
+- No updates from monitoring subteam as no member joined the virtual meeting.
+- Google docs: https://docs.google.com/document/d/1ZtMHdJov7VZr7buOC4va_Zk-f20rds6Tm4KKx0wQjzo/edit?usp=sharing
+To Do List:
+- View and understand the parts within the device modeling repository.
+- Link: [Github Repo - Device modeling](https://github.com/cps-vip/cps-cosimulation-env/wiki/Xin-Zhao-Notebook#dnp3-distributed-network-protocol)
 
