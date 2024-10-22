@@ -2,7 +2,7 @@
 _OCTORBER 17_ - _OCTORBER 23_
 
 
-[] Main focus and Task: 3-5 devices within a substation that we want to model. Include API for functionality we want each device to perform
+- [x] Main focus and Task: 3-5 devices within a substation that we want to model. Include API for functionality we want each device to perform
 [NOTE FOR DEVICE MOEDEL](https://docs.google.com/document/d/1F-XDZCsXktj_jr7KyYqICD4wD1_gaZnHSRVTQO5T8dg/edit?tab=t.0)
 
 # Week 09
