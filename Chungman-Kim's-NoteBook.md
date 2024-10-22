@@ -1,3 +1,25 @@
+# Week 10
+_OCTORBER 17_ - _OCTORBER 23_
+Task: 
+
+# Week 09
+_OCTORBER 10_ - _OCTORBER 16_
+Fall Break
+
+# Week 08
+_OCTORBER 02_ - _OCTORBER 09_
+
+This week we have Mid-Term Progress Report
+<img width="973" alt="image" src="https://github.com/user-attachments/assets/9b00c730-bbc4-425b-aa9b-faedee7790a9">
+<img width="961" alt="image" src="https://github.com/user-attachments/assets/64a6126d-dba4-46b3-98fb-0f8c25c63360">
+<img width="855" alt="image" src="https://github.com/user-attachments/assets/14bfd43e-0b5e-4567-8c1b-12f3c8ba9624">
+<img width="977" alt="image" src="https://github.com/user-attachments/assets/f1ef4871-c8a5-4d2e-8d98-9ea594c38daf">
+
+
+***
+
+
+
 # Week 07
 
 _SEPTEMBER 26 - OCTORBER 02_
