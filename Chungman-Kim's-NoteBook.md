@@ -3,7 +3,19 @@ _OCTORBER 17_ - _OCTORBER 23_
 
 
 - [x] Main focus and Task: 3-5 devices within a substation that we want to model. Include API for functionality we want each device to perform
+
 [NOTE FOR DEVICE MOEDEL](https://docs.google.com/document/d/1F-XDZCsXktj_jr7KyYqICD4wD1_gaZnHSRVTQO5T8dg/edit?tab=t.0)
+
+- Since we do not have concrete models for substation. We start developing device models. We need to narrow down further in Thursday meeting however now we have
+1. Transformers
+2. Circuit breakers
+3. Busbars
+4. Disconnectors
+5. Protective Relays
+6. Capacitor banks and reactors
+7. Transmission Lines
+8. CTs and Pts
+9. SCADA
 
 # Week 09
 _OCTORBER 10_ - _OCTORBER 16_
