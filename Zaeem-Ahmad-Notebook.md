@@ -193,7 +193,7 @@ currently working on task 1 and 2 almost done with research and learning will st
 
 ## Week of 10/21
 
-No one from device modeling attended the Sunday meeting, so there were no updates from that end. I primarily focused on research related to GLM implementation and had discussions about the research findings.
+No one from device modeling attended the Sunday meeting, so there were no updates from that end. I primarily focused on research related to GLM implementation and had discussions about the research findings. I didn't accomplish much this past week as I currently have a lot of midterms.
 
 
 
