@@ -340,6 +340,7 @@ https://gazebosim.org/docs/latest/ros2_integration/
 
 https://planformteach.atlassian.net/jira/core/projects/PM/board?selectedIssue=PM-3 (maybe visible?)
 
+Here's the subtasks for this activity for me and Shrayes to complete.
 - [ ] Use ros-gz-bridge to teleoperate a robot in Gazebo
 - [ ] Connect the key publisher to the command-control structure
 - [ ] Add a fault object and publish an SDF to the team
