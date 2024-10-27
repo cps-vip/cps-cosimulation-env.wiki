@@ -52,7 +52,7 @@
 
 * Attended this week's meeting. The device modeling work in the repo was mostly done by someone named Xin Zhao. I will look over his notebook this week.
 * Ended up not doing that much this week. I got super busy with my other courses.
-To-Do:
+* To-Do:
 - [ ] Look through Xin Zhao's notebook.
 - [ ] Start refactoring the src directory
 - [ ] Begin drafting the new device models 
