@@ -1,4 +1,14 @@
 # Fall 2024
+## 10/21 - 10/27
+- [x] Figure out the multiple outstation issue
+- [ ] Finish wrapping the master functionality
+
+I also wasn't able to do much this week because of the same large project. On our Thursday meeting, we had the lecture on DNP3, so there wasn't too much time to discuss afterwards. Adam, Alex, and I were able to talk a bit about the DNP3 implementation challenge with multiple outstations. We are fairly confident that each outstation needs its own TCP server, so Adam and I will be working on changing that up in the example. Adam is also working on wrapping the master now.
+
+We also talked about timing with HELICS and DNP3, which was a task that Alex had. We are hoping this shouldn't be bad, since we are able to provide a function to the Rust backend that determines the current time. Our hope is we can just return the HELICS time in that function, and everything will work fine.
+
+On the Sunday meeting, there wasn't too much progress to discuss. The main topic was the questionnaire that the ROS-HELICS team gave us, so we divvied out responsibilities for that. Other than that, everyone is still working on the same topics.
+
 ## 10/14 - 10/20
 - [ ] Get DNP3 example running
 
