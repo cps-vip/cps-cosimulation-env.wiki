@@ -345,6 +345,8 @@ Here's the subtasks for this activity for me and Shrayes to complete.
 - [ ] Connect the key publisher to the command-control structure
 - [ ] Add a fault object and publish an SDF to the team
 
+**10/27/2024** No big updates, Shrayes is replacing his laptop and redoing all of the installations, so I'm going to wait until Monday to touch base and finish the teleops.
+
 ## Week 11 (10/31)
 
 ## Week 12 (11/07)
