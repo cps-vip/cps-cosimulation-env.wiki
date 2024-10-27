@@ -50,4 +50,14 @@
 
 ### Week of 10/20/2024
 
-* attended this week's meeting. The device modeling work in the repo was mostly done by someone named Xin Zhao. I will look over his notebook this week.  
+* Attended this week's meeting. The device modeling work in the repo was mostly done by someone named Xin Zhao. I will look over his notebook this week.
+* Ended up not doing that much this week. I got super busy with my other courses.
+To-Do:
+- [] Look through Xin Zhao's notebook.
+- [] Start refactoring the src directory
+- [] Begin drafting the new device models 
+
+### Week of 10/27/2024
+
+* Attended this week's meeting. 
+  
