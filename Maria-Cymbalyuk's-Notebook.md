@@ -1,4 +1,5 @@
 **10/22/2024-10/27/2024**
+
 In class, we learned about the different network layers and the make up of DNP3 within said network layers. 
 Chungman and I also determined to make a transformer object, based on Xin Zhao's work since I do not know much about making objects.
 I asked the instructor and we were informed we need a control element of some sort (something that measures physical elements). Some transformers do this through taps, so we need to implement functions for that. Like changeTap function, changeVoltage function. 
