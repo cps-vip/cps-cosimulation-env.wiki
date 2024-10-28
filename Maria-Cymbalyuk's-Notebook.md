@@ -1,3 +1,21 @@
+**10/22/2024-10/27/2024**
+In class, we learned about the different network layers and the make up of DNP3 within said network layers. 
+Chungman and I also determined to make a transformer object, based on Xin Zhao's work since I do not know much about making objects.
+I asked the instructor and we were informed we need a control element of some sort (something that measures physical elements). Some transformers do this through taps, so we need to implement functions for that. Like changeTap function, changeVoltage function. 
+
+At our weekly meeting, Adam, Alex, Chungman, Kaden, and Nicholas attended. We are continuing work on the bindings, the transformer object, and Alex on the circuit breaker. 
+Alex, Chungman, and I were assigned to fill out the ROS team's document concerning our devices. Some questions definitely can't be answered now but we will try our best!
+
+**10/15/2024-10/20/2024**
+
+We were each assigned tasks of what to complete by our 10/20/2024 meeting. Kaden and Adam were going to continue working on the bindings. Alex was going to figure out how to get the timing intervals right with a circuit breaker I believe. Chungman and I were supposed to write up the devices within a substation and write some sort of API. Within that period, I looked at videos, as well as websites highlighting the characteristics of some devices within substations. Using https://www.csqelectric.com/what-are-the-main-components-of-a-distribution-substation, I was able to write up some notes on the devices. 
+
+https://docs.google.com/document/d/1ZtMHdJov7VZr7buOC4va_Zk-f20rds6Tm4KKx0wQjzo/edit?usp=sharing
+
+At the meeting, Adam, Chungman, Kaden, and Nicholas joined (as well as myself). We determined that we need to look at the current devices that have been made (by a previous student: Xin Zhao) and see what doesn't already exist. From there, we should then make an object for it. I will probably use Xin Zhao's model. 
+
+We determined we had two options when it came to the network. We could go w/ DNP3 or make it more flexible in the future by generalizing it. We decided to make it more flexible for the future. The question arises though of how to architect all of that. Adam and Kaden are continuing their work on the bindings. There was also talk of possibly changing the meeting time because not everyone has been attending. 
+
 **10/8/2024-10/13/2024**
 
 We worked on the presentation. I personally worked on the reasoning behind choosing DNP3 as our protocol over IEC61580 (wrote the slide for it).
