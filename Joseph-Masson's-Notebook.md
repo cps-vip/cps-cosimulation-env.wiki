@@ -347,6 +347,8 @@ Here's the subtasks for this activity for me and Shrayes to complete.
 
 **10/27/2024** No big updates, Shrayes is replacing his laptop and redoing all of the installations, so I'm going to wait until Monday to touch base and finish the teleops.
 
+**10/29/2024** I'm struggling a little with the tutorial - I can set up the three terminals and Gazebo but no data comes through the window, and the video explanation is out of date. I've found another guide: https://gazebosim.org/docs/latest/moving_robot/ that is closer when you use the ```ackerman_steering``` SDF from ```gz sim``` menu. Bridge might not be the best option and I might need to switch to teleop package: https://answers.ros.org/question/315020/how-to-get-turtlebot-to-move-in-gazebo/
+
 ## Week 11 (10/31)
 
 ## Week 12 (11/07)
