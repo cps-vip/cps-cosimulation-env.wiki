@@ -618,4 +618,41 @@ Physical structure and location ( a rough idea)
 Send out to discord channel, communicate with instructors if no response from DM within one week
 Target to prepare this questionnaire - Monday 21st Oct
 
+# Week 10
+## 10/21/24 - Team Meeting
+* Reviewed questions Hussein compiled for device modeling team
+* Hussein sent out Google Doc
+
+## 10/22/24 - Individual
+* Researched into correct data type handling in C++ for the publications and subscriptions I am using for the Control Center <--> ROS2 federate communication
+* Reviewed previous code from last semester because I haven't been able to resolve my issue
+
+## 10/24/24 - Class Meeting
+* Briefly introduced ourselves and our questionnaire to device modeling team
+* Confirmed that they would put some people on finishing it and sending it back to us with a device model (glm files, etc.)
+* Discussed everyone's technical progress and future plans to have robot design team
+> * Not a priority right now, that's a task for 6 people alone with our current work on communications and navigation
+
+# Week 11
+## 10/28/24 - Team Meeting
+* Was not able to fully attend because of my interview later that day, but updated my team on my continued struggles with getting the Control Center federate to run
+* Joseph said he should have a demo of the ROS2/GAZEBO ready for the class meeting
+
+## 10/31/24 - Class Meeting
+* Debriefed Will on current progress
+> * Issues with importing/building GridLAB-D reliability module
+* Continued debugging control center federate
+* Experiencing new error with CC publishing the right message but erroring out immediately after because it's somehow publishing after exiting executing state
+![image](https://github.com/user-attachments/assets/d73c79d8-6592-42cf-8fc7-01499d456a1e)
+![image](https://github.com/user-attachments/assets/0c6025ba-2e47-4e36-82a1-13fb951c7ef5)
+![image](https://github.com/user-attachments/assets/3235ed17-ef2a-489f-9817-1e4086119d91)
+
+* Looking at the CCFederate.log, I realize it was trying to register a publication of the name "CC/CC/faultDetection" instead of "CC/faultDetection" because I was defining the publication in my CC_config.json file.
+![image](https://github.com/user-attachments/assets/f5cd9db2-0b6d-47ec-bb89-fd76c313ad92)
+
+* After fixing that, I got the right message exchange!
+![image](https://github.com/user-attachments/assets/b9936a92-6caa-4bbc-872c-76eb02d2bbc1)
+
+* My next step is to define the actual parameters I should be checking based on Safiy's reliability module work.
+
 [Back to Top](#Spring-2024)
