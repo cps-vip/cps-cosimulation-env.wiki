@@ -60,4 +60,6 @@
 ### Week of 10/27/2024
 
 * Attended this week's meeting. 
+* Looked through Xin Zhao's notebook during class, specifically the section labeled "Substation System Layers"
+* 
   
