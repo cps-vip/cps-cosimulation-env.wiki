@@ -351,6 +351,11 @@ Here's the subtasks for this activity for me and Shrayes to complete.
 
 ## Week 11 (10/31)
 
+**10/31/2024** I was able to crack it today, and get data from keypresses made in gazebo to publish to the /keyboard/keypress topic. I'm not sure what fixed it - I ran the sim using ```ros_gz_sim``` command: ```ros2 launch ros_gz_sim gz_sim.launch.py gz_args:=empty.sdf```. I also pressed different keys than the arrows that normally work, it looks like ```w-a-s-d``` might be the teleoperation keys here.
+
+<img width="1031" alt="Screenshot 2024-10-31 at 3 59 52 PM" src="https://github.com/user-attachments/assets/89c44237-9d21-4000-92bd-815e5f55207e">
+
+
 ## Week 12 (11/07)
 
 ## Week 13 (11/14)
