@@ -335,9 +335,13 @@ This week, I focused on searching for datasets that could enhance my models by i
 ## 10/13-10/19
 After a closer look at the GridSTAGE dataset, I began a deeper assessment to see if adapting my models to accept this data would be feasible. I documented the primary challenges, particularly the need for substantial transformations in the data format. Given these challenges, I’ve started exploring alternative datasets that may have structures more compatible with my models, aiming to avoid extensive reworking of existing code. This week’s focus remains on identifying a data source that could align more directly with my models' current configurations.
 
+I also looked at the other models that I had researched earlier in the semester in the hopes that they may be able to work better. I think by combing through the cited works section I should be able to find some datasets to test on.
+
 ## 10/20-10/26
-This week, I set up a preliminary data preparation pipeline that could handle a variety of datasets without significant changes. I’m creating a flexible framework that will allow me to process incoming data with minimal adjustments, which will be useful in the future if I decide to incorporate GridSTAGE or other, similarly structured datasets. I continue to evaluate options and document key findings for each dataset under consideration. My goal is to establish a standardized preprocessing approach that can accommodate a range of data types without major model adjustments.
+This week, I set up a preliminary data preparation pipeline that could handle a variety of datasets without significant changes. I’m creating a flexible framework that will allow me to process incoming data with minimal adjustments, which will be useful in the future if I decide to incorporate GridSTAGE or other, similarly structured datasets. GridSTAGE presents a little bit of a challenge as its a simulation tool. Hopefully I can find more simplified datasets out there or investigate various cleaning techniques. 
+
+My best bet for finding a dataset is through the HELF paper I looked at earlier. I'll take more time when looking at the datasets.
 
 ## 10/27-11/2
-With a flexible preprocessing framework in place, I returned to my models to make minor refinements that will enhance their compatibility with diverse data inputs. As I continue to evaluate datasets, including GridSTAGE, I am leaning toward testing the models with smaller, simpler datasets that require fewer preprocessing steps. This week, I’m focusing on adjusting my models to handle these simpler datasets effectively, which will provide a solid foundation for future data expansions. I’m also wrapping up documentation on the datasets reviewed so far, noting which ones may be revisited in the future if further model modifications are pursued.
+I was unable to do too much work this week as I had to catch up on work from other classes, hopefully I can get back on track.
 
