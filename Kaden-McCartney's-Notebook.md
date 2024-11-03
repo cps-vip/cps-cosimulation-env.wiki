@@ -1,4 +1,21 @@
 # Fall 2024
+## 10/28 - 11/03
+- [x] Figure out master implementation of multiple outstations
+
+A master station communicates over a master channel. A master channel can be created from any underlying transport, but we will be using TCP. To establish a connection to an outstation, you add an association to the master channel. An association is defined as "'a representation of a logical connection between a master and an outstation'" ([DNP3 Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/master/terminology)).
+
+Initially, I thought we could easily add multiple associations per channel through passing in multiple TCP server addresses to the endpoints list that gets passed into dnp3_master_channel_create_tcp. This is even backed up by the documentation with this image:
+
+![image](https://github.com/user-attachments/assets/26a3b601-b761-45ce-b1b5-1006d35e46d9)
+
+However, if you try adding multiple addresses to the endpoints list, what happens is "the channel will round-robin through this list until it establishes a connection" ([DNP3 Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/master/tcp_client)).
+
+There is also a method to add an association to a master channel, named dnp3_master_channel_add_association. It takes in a DNP3 address through, and since the endpoint list only contains the IP/port of one TCP server, there is no way for the master channel to figure out the IP/port of the other TCP server.
+
+So, I think the only solution is each master channel only having one association. This means that each outstation has its own TCP server, its own association, and its own master channel. I'm not sure why this is the design that the library/DNP3 took, but I'm guessing its related to DNP3 starting out as its own serial protocol, independent of the TCP/IP stack.
+
+This is most of what we discussed at the Thursday and Sunday meeting.
+
 ## 10/21 - 10/27
 - [x] Figure out the multiple outstation issue
 - [ ] Finish wrapping the master functionality
