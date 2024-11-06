@@ -342,6 +342,7 @@ https://planformteach.atlassian.net/jira/core/projects/PM/board?selectedIssue=PM
 
 Here's the subtasks for this activity for me and Shrayes to complete.
 - [ ] Use ros-gz-bridge to teleoperate a robot in Gazebo
+    - [x] Confirm ros-gz-bridge will connect on the VM (Done 11/6)
 - [ ] Connect the key publisher to the command-control structure
 - [ ] Add a fault object and publish an SDF to the team
 
@@ -351,12 +352,19 @@ Here's the subtasks for this activity for me and Shrayes to complete.
 
 ## Week 11 (10/31)
 
+**10/28/2024** Had a brief standup today to check in on progress.
+
 **10/31/2024** I was able to crack it today, and get data from keypresses made in gazebo to publish to the /keyboard/keypress topic. I'm not sure what fixed it - I ran the sim using ```ros_gz_sim``` command: ```ros2 launch ros_gz_sim gz_sim.launch.py gz_args:=empty.sdf```. I also pressed different keys than the arrows that normally work, it looks like ```w-a-s-d``` might be the teleoperation keys here.
 
 <img width="1031" alt="Screenshot 2024-10-31 at 3 59 52 PM" src="https://github.com/user-attachments/assets/89c44237-9d21-4000-92bd-815e5f55207e">
 
-
 ## Week 12 (11/07)
+
+**11/4/2024** Starting to look into inputting a robot and connecting it to teleoperation in Gazebo. The tutorial I've been using has some instructions, but I also want to look into using Fuel to pick a robot. Reported in to our stand up meeting.
+
+**11/6/2024** Kept experimenting with adding a vehicle into Gazebo - that's the easy part with the Fuel capabilities of Harmonic. Connecting it is the difficult part, and may involve manipulating the SDF to include the bridge. I've been incredibly busy and focused on other things, so planning on resetting and putting a lot of time into cracking this soon to make sure I'm ready for our mission.
+
+**11/7/2024** 
 
 ## Week 13 (11/14)
 
