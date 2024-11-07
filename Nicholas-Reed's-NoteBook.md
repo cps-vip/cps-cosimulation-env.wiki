@@ -2,7 +2,7 @@
 ***
 
 ## September
-### Week of 9/8/2024
+### Week of 9/08/2024
 
 * Set up WSL2 on my machine so that I can contribute to the project. 
 * Installed Nix using the instructions on the README.
@@ -61,5 +61,12 @@
 
 * Attended this week's meeting. 
 * Looked through Xin Zhao's notebook during class, specifically the section labeled "Substation System Layers"
+* To-Do:
+- [X] Look through Xin Zhao's notebook.
+- [ ] Start refactoring the src directory
+- [ ] Begin drafting the new device models 
+
+### Week of 11/03/2024
+
+* Could not attend this week's meeting. 
 * 
-  
