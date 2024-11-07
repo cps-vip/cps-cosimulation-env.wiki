@@ -655,4 +655,23 @@ Target to prepare this questionnaire - Monday 21st Oct
 
 * My next step is to define the actual parameters I should be checking based on Safiy's reliability module work.
 
+## 11/1/24 - Individual
+* Investigated industry standard thresholds for current/total load: https://www.nerc.com/pa/stand/project%20201017%20proposed%20definition%20of%20bulk%20electri/bes_phase2_pc_report_final_20130306.pdf
+![image](https://github.com/user-attachments/assets/fd6e4f75-1e2d-40a1-a556-dba63240213a)
+
+# Week 12
+## 11/4/24 - Team Meeting
+* A few people had time conflicts, so we agreed to share updates in the discord channel
+* We agreed we would review the google document returned by the device modeling team on Thursday
+* To-Do: check in with Safiy on his status with the reliability module in GridLAB-D
+
+# 11/7/24 - Class Meeting
+* Followed up with Safiy and clarified that he is injecting a fault in an overhead line in the Distribution system
+* Nominal voltage: 138000 V
+* Nodes are taking: 2400 V
+* Transmission publishes voltage -> subscribe with CC federate
+* Distribution can publish voltage values if necessary
+* Helped Safiy troubleshoot pyhelics installation in Nix environment
+* Refer to GLD documentation for units of values in the future: https://gridlab-d.shoutwiki.com/wiki/Power_Flow_User_Guide
+
 [Back to Top](#Spring-2024)
