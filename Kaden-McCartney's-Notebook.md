@@ -1,4 +1,29 @@
 # Fall 2024
+## 11/04 - 11/10
+- [ ] Determine architecture of DNP3 integration with the cps-cosimulation-env repo
+
+Adam wasn't able to make it to the Thursday meeting, so we weren't able to discuss more about the master implementation. Instead, I chose to pivot focus on how DNP3 will fit into the actual cosimulation.
+
+The repo currently has a very bare-bones layout of how communication would work between devices. Since none of the communication is implemented (for example, the [communications directory](https://github.com/cps-vip/cps-cosimulation-env/tree/d2dd58aefc2a5e77571affd2e4456c879626f1ed/device_modeling/src/communications) contains empty files), we decided to completely redo any existing progress (almost nothing). However, the infrastructure for devices themselves is there; notably, there is a Device base class that all devices inherit from.
+
+As such, the first step is determining the new architecture. Here are some design decisions:
+1. Do we want the communication interface to be abstract enough to allow integration of other protocols (Modbus, IEC 61850) in the future?
+2. Should the Device class inherit from an Outstation, or should it hold an Outstation object? (Composition vs Inheritance)
+3. Are there any methods that a device should have to implement for communicating?
+4. Do we expose an interface for individual devices to modify the default DNP3 settings?
+5. How do we handle the lifecycle of DNP3 outstations/TCP servers?
+6. What methods should the Device class expose to children? (This is the big one)
+
+I asked Chungman to move away from his current task of normal device modeling (that should be handled by the device modeling sub-subteam anyways) and to help with this task, specifically for creating diagrams of the architecture we land on.
+
+Here's my takes on these questions:
+1. We should stick with just DNP3 for now. Other protocols can come in the future, and if necessary, we can use the idea of a concentrator to facilitate inter-protocol communication.
+2. Since we are tightly coupling to DNP3, it's fine for our class hierarchy to be tightly coupled. Inheritance makes things marginally simpler here.
+3. I think there should be an abstract method for initializing the values in the Outstation database.
+4. Not until there is a need to. Obviously, a few options must be exposed, like the DNP3 address, but besides those, I don't see an immediate need for more flexibility. Adding methods for this in the future should be fairly trivial.
+5. The Device class will expose methods to start and stop communication. It is on the creator of the device to ensure the stop method is called before the object is destroyed; otherwise, memory will leak. I think the easiest way to achieve this is with Python's context manager.
+6. At the very least, there needs to be the aforementioned start and stop methods, as well as method(s) for making outstation database transactions.
+
 ## 10/28 - 11/03
 - [x] Figure out master implementation of multiple outstations
 
