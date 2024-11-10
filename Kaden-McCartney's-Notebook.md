@@ -24,6 +24,9 @@ Here's my takes on these questions:
 5. The Device class will expose methods to start and stop communication. It is on the creator of the device to ensure the stop method is called before the object is destroyed; otherwise, memory will leak. I think the easiest way to achieve this is with Python's context manager.
 6. At the very least, there needs to be the aforementioned start and stop methods, as well as method(s) for making outstation database transactions.
 
+The Sunday meeting was very short. Chungman and I will continue working on this next week. Adam didn't show up, so I'm not sure what the status is on the master station implementation
+
+
 ## 10/28 - 11/03
 - [x] Figure out master implementation of multiple outstations
 
