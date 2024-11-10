@@ -368,7 +368,12 @@ Here's the subtasks for this activity for me and Shrayes to complete.
 
 ## Week 13 (11/14)
 
-**11/10/2024**
+**11/10/2024** I'm finishing the Gazebo integration for command and control. Now that I have the correct ```ros-gz-bridge``` setup, it looks like I need to start the dedicated SDF and write a plugin for movement. Using this tutorial SDF file - 
+https://github.com/gazebosim/docs/blob/master/ionic/tutorials/moving_robot/moving_robot.sdf
+I have the code for this tutorial: 
+https://gazebosim.org/docs/latest/moving_robot/
+
+This gives us keyboard and topic subscription for a robot in Gazebo, so hopefully the CnC can publish the topics necessary. I'll test this later this week.
 
 ## Week 14 (11/21)
 
