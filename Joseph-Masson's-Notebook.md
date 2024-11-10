@@ -364,9 +364,11 @@ Here's the subtasks for this activity for me and Shrayes to complete.
 
 **11/6/2024** Kept experimenting with adding a vehicle into Gazebo - that's the easy part with the Fuel capabilities of Harmonic. Connecting it is the difficult part, and may involve manipulating the SDF to include the bridge. I've been incredibly busy and focused on other things, so planning on resetting and putting a lot of time into cracking this soon to make sure I'm ready for our mission.
 
-**11/7/2024** 
+**11/7/2024** Met today in class, shared out my progress. I helped my teammate initialize the bridge based off of my notes. Working on adding the robot to keystrokes.
 
 ## Week 13 (11/14)
+
+**11/10/2024**
 
 ## Week 14 (11/21)
 
