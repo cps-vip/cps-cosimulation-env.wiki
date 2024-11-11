@@ -375,6 +375,8 @@ https://gazebosim.org/docs/latest/moving_robot/
 
 This gives us keyboard and topic subscription for a robot in Gazebo, so hopefully the CnC can publish the topics necessary. I'll test this later this week.
 
+**11/11/2024** Brief standup meeting today. Helped Natalie debug her Gazebo issues and shared my progress with the topics. Planning to have a result for lecture on Thursday, still need to finish testing on the VM.
+
 ## Week 14 (11/21)
 
 ## Week 15 (11/28 - Thanksgiving)
