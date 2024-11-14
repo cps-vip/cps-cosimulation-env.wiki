@@ -70,3 +70,7 @@
 
 * Could not attend this week's meeting. 
 * 
+
+### Week of 11/10/2024
+
+*
