@@ -1,4 +1,21 @@
 # Fall 2024
+## 11/11 - 11/17
+- [x] Determine architecture of DNP3 integration with the cps-cosimulation-env repo
+- [ ] Start integration of DNP3 in cps-cosimulation-env
+
+Chungman and I made good progress on the class diagram for the DNP3 integration. Chungman did the diagramming while I helped with the specification. This is mostly a formalization of my thoughts from the last entry.
+
+[INSERT DIAGRAM ONCE COMPLETE]
+
+The following is a brief explanation of the different hierarchy levels:
+
+1. There is a Device base class that all substation devices will inherit from. The purpose of this is fairly obvious.
+2. All of the currently existing devices will inherit from a DNP3 Outstation class. If in the future we want other protocols, the devices will inherit from a Modbus/IEC Outstation class. This is because abstracting away the underlying protocol is very difficult.
+3. Devices within a substation are broken down into three types: station, process, and bay level. Station level devices are the top level devices involved in substation-wide tasks, like the master station and the substation gateway that facilitates external communication. Bay level devices monitor and control devices at the process level. Process level devices are those performing traditional substation functions (e.g., a transformer).
+4. Within the process level are various devices which may communicate with each other through direct serial connections, which we will be modeling using inter-process communication (IPC), likely using pipes.
+
+At the Thursday meeting, Chungman and I worked together on this. Adam was also there. He hopes to finish up the master part of the DNP3 example.
+
 ## 11/04 - 11/10
 - [ ] Determine architecture of DNP3 integration with the cps-cosimulation-env repo
 
