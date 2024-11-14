@@ -665,7 +665,7 @@ Target to prepare this questionnaire - Monday 21st Oct
 * We agreed we would review the google document returned by the device modeling team on Thursday
 * To-Do: check in with Safiy on his status with the reliability module in GridLAB-D
 
-# 11/7/24 - Class Meeting
+## 11/7/24 - Class Meeting
 * Followed up with Safiy and clarified that he is injecting a fault in an overhead line in the Distribution system
 * Nominal voltage: 138000 V
 * Nodes are taking: 2400 V
@@ -673,5 +673,21 @@ Target to prepare this questionnaire - Monday 21st Oct
 * Distribution can publish voltage values if necessary
 * Helped Safiy troubleshoot pyhelics installation in Nix environment
 * Refer to GLD documentation for units of values in the future: https://gridlab-d.shoutwiki.com/wiki/Power_Flow_User_Guide
+
+# Week 13
+## 11/11/24 - Team Meeting
+* Agreed to finish integration by next week's final presentation
+* Things to integrate: Joseph's GAZEBO/ROS plugin, my Control Center federate, Safiy's fault injection
+
+## 11/14/24 - Class Meeting
+* We started integrated mine and Safiy's work. I copied the new glm file that he posted on his github: https://github.com/cps-vip/cosim-fault-injection/commit/e100be786d308614e37de6dc46977cbfb9941473 and tried to run it, but I got a segmentation fault. We realized that I am running 5.2.0 and he's running 5.1.0 for gridlab-d, so that could be causing the issue. Also, I'm on a Mac (AMD architecture) and he's on Windows (x86)
+* We instead decided to try and run the simulation on his computer, so I followed the following steps to create an image from my container: https://www.dataset.com/blog/create-docker-image/
+* Then I followed the following steps to login in to the container registry and push my new image (sabina_ros_helics_gld) on there: https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry
+![image](https://github.com/user-attachments/assets/7a6dfc3e-0ccf-470a-abb5-e9af063af73a)
+* It is now available for anyone to download and run!
+![image](https://github.com/user-attachments/assets/4ca64fbb-c768-444a-a378-dd5605428703)
+This solves the issue of everyone having to set up gridlab-d and helics on the base image from scratch using my previous instruction set.
+* Safiy will pull and integrate his fault injection module on my image, and then we will work on getting gazebo on there.
+* Joseph said that the ROS internal node just has to send integer values representing key movements on a topic to the ROS subscriber node, and that will tell the robot where to move in gazebo: https://gazebosim.org/docs/latest/moving_robot/
 
 [Back to Top](#Spring-2024)
