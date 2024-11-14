@@ -399,7 +399,7 @@ Right ➞ 16777236 ➞ linear: {x: 0.0}, angular: {z: -0.5}
 Down ➞ 16777237 ➞ linear: {x: -0.5}, angular: {z: 0.0}
 
 
-**11/14/2024**
+**11/14/2024** Shared out my findings with the team today. Sabina is going to work on building a topic that publishes the up integer variable to the robot, I hope we can just reconfigure its plugin to receive from this topic and it will publish to the Gazebo sim.
 
 
 ## Week 14 (11/21)
