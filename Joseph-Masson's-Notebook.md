@@ -341,7 +341,7 @@ https://gazebosim.org/docs/latest/ros2_integration/
 https://planformteach.atlassian.net/jira/core/projects/PM/board?selectedIssue=PM-3 (maybe visible?)
 
 Here's the subtasks for this activity for me and Shrayes to complete.
-- [ ] Use ros-gz-bridge to teleoperate a robot in Gazebo
+- [x] Use ros-gz-bridge to teleoperate a robot in Gazebo (Done 11/14)
     - [x] Confirm ros-gz-bridge will connect on the VM (Done 11/6)
 - [ ] Connect the key publisher to the command-control structure
 - [ ] Add a fault object and publish an SDF to the team
@@ -376,6 +376,31 @@ https://gazebosim.org/docs/latest/moving_robot/
 This gives us keyboard and topic subscription for a robot in Gazebo, so hopefully the CnC can publish the topics necessary. I'll test this later this week.
 
 **11/11/2024** Brief standup meeting today. Helped Natalie debug her Gazebo issues and shared my progress with the topics. Planning to have a result for lecture on Thursday, still need to finish testing on the VM.
+
+**11/13/2024** Finishing testing moving the robot today. Using ```moving_robot.sdf```, and running ```gz sim moving_robot.sdf``` in the directory, I get the basic robot into Gazebo.
+
+<img width="1314" alt="Screenshot 2024-11-14 at 12 00 19 PM" src="https://github.com/user-attachments/assets/beb844ec-3afe-4278-9c7e-69a1d0cae008">
+
+In another terminal, running ```gz topic -e -t /keyboard/keypress``` gets a listener to keyboard presses within Gazebo (also make sure to open Key Publisher in Gazebo UI). Below, you can see the data outputted by pressing the arrow keys.
+
+<img width="1327" alt="Screenshot 2024-11-14 at 12 02 50 PM" src="https://github.com/user-attachments/assets/e3a203c0-542e-470d-bd1c-5fe1ec4ee7ad">
+
+Now, after starting the simulation (press Play!), we can alter the velocity of the robot and move it omnidirectionally on the x and z axis!
+
+A video of the simulation should be visible here: https://drive.google.com/file/d/1YpJUVqCwUDatwyrVkCry_w8lNM7nrZCU/view?usp=sharing
+
+With this, we can move the robot with keystrokes. What I think is most relevant is Gazebo interprets a keystroke and publishes out an integer - so if our CnC publishes out the same integers, we should be able to move the robot?
+
+Here is the current movement:
+
+Left ➞ 16777234 ➞ linear: {x: 0.0}, angular: {z: 0.5}
+Up ➞ 16777235 ➞ linear: {x: 0.5}, angular: {z: 0.0}
+Right ➞ 16777236 ➞ linear: {x: 0.0}, angular: {z: -0.5}
+Down ➞ 16777237 ➞ linear: {x: -0.5}, angular: {z: 0.0}
+
+
+**11/14/2024**
+
 
 ## Week 14 (11/21)
 
