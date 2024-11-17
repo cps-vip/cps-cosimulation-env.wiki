@@ -69,8 +69,15 @@
 ### Week of 11/03/2024
 
 * Could not attend this week's meeting. 
-* 
+* Did a little bit of research on switch gears since that is the device we decided on.
+* Read through the Wikipedia: [SwitchGear Wiki](https://en.wikipedia.org/wiki/Switchgear) 
 
 ### Week of 11/10/2024
 
-*
+* Could not attend the meeting this week.
+* 
+
+### Week of 11/17/2024
+
+* Briefly discussed the final presentation at this week's meeting.
+* 
