@@ -1,7 +1,7 @@
 # Fall 2024
 ## 11/11 - 11/17
 - [x] Determine architecture of DNP3 integration with the cps-cosimulation-env repo
-- [ ] Start integration of DNP3 in cps-cosimulation-env
+- [x] Start integration of DNP3 in cps-cosimulation-env
 
 Chungman and I made good progress on the class diagram for the DNP3 integration. Chungman did the diagramming while I helped with the specification. This is mostly a formalization of my thoughts from the last entry.
 
@@ -15,6 +15,12 @@ The following is a brief explanation of the different hierarchy levels:
 4. Within the process level are various devices which may communicate with each other through direct serial connections, which we will be modeling using inter-process communication (IPC), likely using pipes.
 
 At the Thursday meeting, Chungman and I worked together on this. Adam was also there. He hopes to finish up the master part of the DNP3 example.
+
+For our Sunday meeting, we discussed upcoming plans for the next week. The final presentation is next week, but we still decided to try to get a simple example of DNP3 working in the cps-cosimulation-env repo. Since the Thursday meeting, Adam mostly finished getting the Master working in the DNP3 example repo.
+
+After the meeting, I had to fix up a few things in the example repo (I never actually called the run_outstation input loop). The example repo should be finished for the time being. After that, I worked on implementing the class diagram Chungman and I worked on into the cps-cosimulation-env repo. I created a DNP3Outstation class in cps-cosimulation-env/device_modeling/src/dnp3/dnp3_outstation.py, and modified how the Device base class lifetime works. Now, instead of just active or inactive, there are states for INITIALIZED, ACTIVE, INACTIVE, and DESTROYED. This allows for more flexibility and better integration with DNP3.
+
+I assigned Chungman to update documentation related to these changes, and Adam to finishing the integration (specifically getting the Master added to the repo and changing all the existing devices to inherit from the DNP3Outstation class).
 
 ## 11/04 - 11/10
 - [ ] Determine architecture of DNP3 integration with the cps-cosimulation-env repo
