@@ -1,3 +1,23 @@
+**11/12/2024-11/17/2024**
+I completed the switchgear object! By referencing Xin Zhao's work, I realized it does not need to be that complicated. I determined it needed a turn_on function, a turn_off, a trip, and a reset function (just in case it gets tripped in the simulation). I showed it to the instructor and it seemed to be good. I had to add else statements just in case something goes horribly wrong but other than that, it seemed okay. I talked to the others of how this would fit in so I can determine what other devices I need to build. The problem is, I couldn't push my changes to the repo. Something is up with my GitHub, which is unfortunate. It was recommended that I move everything to my local machine, instead of OneDrive. I think I understand what that means...I will look into it.
+
+At our Sunday meeting, Adam, Chungman, Alex, Kaden, and I discussed the final presentation. We are going to work on that. I sent the switchgear to Chungman so he can fit it into the diagram since I am still figuring out my github. Kaden and Adam seem to be making great progress with DNP3. Alex plans on cleaning up code. I plan on continuing with the remaining devices/github/the presentation.
+
+**11/05/2024-11/10/2024**
+I was still working on the switchgear object. Frankly, I am at a loss of how to do it. It is a new challenge and I am not sure how to go about it. How complicated is it supposed to be? What do I need to account for? What should I include? How detailed should it be? Kaden requested that Chungman work on the map for how the architecture of the devices would work, so I was assigned the task of completing the remaining devices (the unfilled parts, switchgear, etc).
+
+At the meeting, we continued to work on our respective parts.
+
+**10/29/2024-11/03/2024**
+The ROS document was completed. Not fully, since we didn't know the answer to certain questions but we filled it out the best we could. As I looked through the repo and did some investigating, it turns out that we actually already have some transformer objects. It is not built from Xin Zhao's device class, rather, it is clearly created by someone else. I didn't know if this was a bad thing and so I asked our instructor and he said it was fine. It was fine since the device class didn't have too much being passed down anyway. Also, the transformer object would be able to work anyway in the simulation.
+As I did some more digging, it seems that some devices haven't been filled in yet and some didn't exist. I asked our instructor if I should get to work on switchgear (since it is a device). He said I could definitely do that and I didn't know where to start. He recommended I look at manuals of switchgear and try to replicate that as a Python object. Chungman and I got to work on it.
+
+This is one example of a website I referenced: 
+[Switchgear Reference](https://www.eaton.com/content/dam/eaton/products/low-voltage-power-distribution-controls-systems/switchgear/low-voltage-switchgear-documents/low-voltage-switchgear-instruction-manual-ib01901001e.pdf)
+
+The meeting on Sunday didn't have many new developments. We determined we would keep working on our respective parts. 
+
+
 **10/22/2024-10/27/2024**
 
 In class, we learned about the different network layers and the make up of DNP3 within said network layers. 
