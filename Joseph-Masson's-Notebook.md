@@ -404,6 +404,10 @@ Down ➞ 16777237 ➞ linear: {x: -0.5}, angular: {z: 0.0}
 
 ## Week 14 (11/21)
 
+**11/18/2024** The sub team met on Discord for standup. I created a new set of slides for our final presentation this week and shared them with the group. I'll be working on my slides tomorrow.
+
+**11/19/2024** Not much to report. Completed my slides for review tonight.
+
 ## Week 15 (11/28 - Thanksgiving)
 
 ## Week 16 (12/04)
