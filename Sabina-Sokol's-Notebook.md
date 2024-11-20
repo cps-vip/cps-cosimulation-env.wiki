@@ -690,4 +690,20 @@ This solves the issue of everyone having to set up gridlab-d and helics on the b
 * Safiy will pull and integrate his fault injection module on my image, and then we will work on getting gazebo on there.
 * Joseph said that the ROS internal node just has to send integer values representing key movements on a topic to the ROS subscriber node, and that will tell the robot where to move in gazebo: https://gazebosim.org/docs/latest/moving_robot/
 
+## 11/15/24 - Individual
+* Safiy wasn't able to access my image on the registry because the organization permissions automatically set it to private, so I had to go into the registry settings and deselect organizational permission inheritance to make it accessible internally
+* My image is still arm64 instead of amd64, so Safiy couldn't build it on his Windows machine, so he decided to write his own dockerfile
+
+# Week 14
+## 11/18/24 - Team Meeting & Individual
+* Joseph made a copy of our previous presentation to start working on our final presentation
+* Recorded a demo video of the integration with the CC server sending a "fault detected" signal to the ROS federate
+* Updated and rearranged my slides to include new demo video and update on progress towards original fault detection goals
+![image](https://github.com/user-attachments/assets/b2e4ffd0-90e0-4cb7-bc52-ce717726a7eb)
+
+## 11/20/24 - Individual
+* Checked in with group to make sure everyone has updated their slides before the final presentation deadline
+* Used `docker cp` to copy the minimal_publisher and simple_gridlabd_example directories to my ros-helics github so that Safiy can pull them down and set them up on his machine to try and run my example
+https://github.com/fizzyforever101/ros2-helics
+
 [Back to Top](#Spring-2024)
