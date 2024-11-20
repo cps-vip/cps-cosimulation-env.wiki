@@ -1,11 +1,13 @@
 # Week 14
 _NOVEMBER 14_ - _NOVEMBER 20_
+
 Working on Final presentation
 
 
 ***
 # Week 13
 _NOVEMBER 07_ - _NOVEMBER 13_
+
 Made Class diagram
 ![Screenshot 2024-11-20 at 9 39 08 AM](https://github.com/user-attachments/assets/b70a9257-cdb7-4845-81f6-8e9d02d7920f)
 -We have made minor changes to the communication networking implementation. Instead of implementing for DNP3, Modbus, and IEC protocols, we will now hardcode DNP3 as the hierarchical outstation protocol.
@@ -13,11 +15,13 @@ Made Class diagram
 ***
 # Week 12
 _OCTORBER 31_ - _NOVEMBER 06_
+
 -nothing much done due to midterms.
 
 ***
 # Week 11
 _OCTORBER 24_ - _OCTORBER 30_
+
 Implemented tap's turning ratio in transformer_device.
 The tap regulate the secondary voltage depending on Tap position/ which is turning ratio
 ![Screenshot 2024-11-20 at 9 25 56 AM](https://github.com/user-attachments/assets/ae2e0902-9138-4282-8d75-d61f829cf872)
