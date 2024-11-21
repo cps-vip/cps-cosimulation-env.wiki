@@ -706,4 +706,9 @@ This solves the issue of everyone having to set up gridlab-d and helics on the b
 * Used `docker cp` to copy the minimal_publisher and simple_gridlabd_example directories to my ros-helics github so that Safiy can pull them down and set them up on his machine to try and run my example
 https://github.com/fizzyforever101/ros2-helics
 
+## 11/21/24 - Class Meeting
+* Did our final presentation
+* Got a note to make a high level diagram that demonstrates how everything works together and what is already integrated/working
+![image](https://github.com/user-attachments/assets/9d303753-3a90-4bf0-9266-385cb1045b67)
+
 [Back to Top](#Spring-2024)
