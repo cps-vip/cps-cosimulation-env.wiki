@@ -1,11 +1,34 @@
 # Fall 2024
+## 11/18 - 11/24
+- [x] Finish final presentation slides
+
+This week, my only real focus was on the final presentation. I updated my slides on DNP3 integration from the midterm presentation, which is mostly the same material, but with a few more technical details about the implementation in the cps-cosimulation-env repo. Here's the diagram I added:
+
+![image](https://github.com/user-attachments/assets/43487f50-a064-4d76-beda-d0a8422378e2)
+
+This is just a more compact overview of the flow of code than the class diagram. I've explained this exact design in previous notebook entries.
+
+Adam was able to finish a DNP3 example in the cps-cosimulation-env repo, and I was able to get it working also. Here are the steps (these may change since this work is still in an unfinished/unmerged branch):
+
+```bash
+cd device_modeling
+mkdir build
+cd build
+cmake ..
+make
+cd ..
+cd src
+./run_dnp3_demo.sh
+# Logs are stored in the results directory
+```
+
 ## 11/11 - 11/17
 - [x] Determine architecture of DNP3 integration with the cps-cosimulation-env repo
 - [x] Start integration of DNP3 in cps-cosimulation-env
 
 Chungman and I made good progress on the class diagram for the DNP3 integration. Chungman did the diagramming while I helped with the specification. This is mostly a formalization of my thoughts from the last entry.
 
-[INSERT DIAGRAM ONCE COMPLETE]
+![image](https://github.com/user-attachments/assets/8641d9de-209c-4b98-a10d-5aff4e0987a1)
 
 The following is a brief explanation of the different hierarchy levels:
 
