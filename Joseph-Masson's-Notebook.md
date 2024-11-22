@@ -408,6 +408,8 @@ Down ➞ 16777237 ➞ linear: {x: -0.5}, angular: {z: 0.0}
 
 **11/19/2024** Not much to report. Completed my slides for review tonight.
 
+**11/21/2024** We presented today. Future presentations will definitely need some revision and be less bloated. Think we shared our technical progress really well though! Need to work on the paper and see if we will get everything connected before the end of the semester.
+
 ## Week 15 (11/28 - Thanksgiving)
 
 ## Week 16 (12/04)
