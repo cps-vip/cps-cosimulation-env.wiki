@@ -81,3 +81,7 @@
 
 * Briefly discussed the final presentation at this week's meeting.
 * 
+
+### Week of 11/24/2024
+
+* We did not meet this week for any meetings since the only thing left is the final paper.
