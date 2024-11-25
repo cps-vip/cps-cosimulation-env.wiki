@@ -412,6 +412,8 @@ Down ➞ 16777237 ➞ linear: {x: -0.5}, angular: {z: 0.0}
 
 ## Week 15 (11/28 - Thanksgiving)
 
+**11/25/2024** No standup for break week. I posted my code and tutorial to my physical environment repo: https://github.com/cps-vip/gazebo-physical-env/commit/860bc05a293c9fc1b79ec7666eeb5096e015f02f
+
 ## Week 16 (12/04)
 
 # Appendix
