@@ -80,8 +80,10 @@
 ### Week of 11/17/2024
 
 * Briefly discussed the final presentation at this week's meeting.
+* Worked on some of the Device slides for the final presentation.
 * 
 
 ### Week of 11/24/2024
 
 * We did not meet this week for any meetings since the only thing left is the final paper.
+* Not really any work done this week. We will most likely begin work on the final paper next week before it is due. 
