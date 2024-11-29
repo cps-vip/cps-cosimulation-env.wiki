@@ -416,6 +416,10 @@ Down ➞ 16777237 ➞ linear: {x: -0.5}, angular: {z: 0.0}
 
 ## Week 16 (12/04)
 
+Spending this week working on finalizing the paper. As always, Shrayes and I will complete the section about physical environments. We can write a big update about our research to keybindings and add it in. We should also edit our section to be more concise and flow better since we switched focus since the midterm paper was submitted. 
+
+After it's submitted, we're done for this semester and we'll be really close to a huge breakthrough in January!
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
