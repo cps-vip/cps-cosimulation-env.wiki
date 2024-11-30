@@ -358,14 +358,15 @@ Our feedback showed that we are close to integrating with the Device Modeling Te
 
 After running the proper commands, I was able to get NAV2 running on our VM and opened up the navigation map.
 
-![image](https://github.com/user-attachments/assets/e19383a5-f6b9-4205-a4b4-b8ac2cc5a162)
-
 
 ROS/HELICS Fall 2024 Final Presentation: https://docs.google.com/presentation/d/1S6kFMu4j1A9ZMgK4pYb2RuN8A9Jm4q3GL5uzXhCnuro/edit?usp=sharing
 
 <img width="1440" alt="Screenshot 2024-11-21 at 6 10 13 PM" src="https://github.com/user-attachments/assets/1ed6037f-95cb-495c-96f2-4711723a6fc3">
 
 <img width="1440" alt="Screenshot 2024-11-21 at 6 10 13 PM" src="https://github.com/user-attachments/assets/5085417c-3d30-44af-9c49-9d497cb6b0ab">
+
+![image](https://github.com/user-attachments/assets/e19383a5-f6b9-4205-a4b4-b8ac2cc5a162)
+
 
 
 
