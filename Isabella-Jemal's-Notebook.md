@@ -303,11 +303,24 @@ Nodes and Sensors to research and implement:
 
 
 ## Week 7 (9/30)
+I spoke with Natalie about how to approach implementing the NAV2 stack with ROS2 and she relayed advice from Will about which tutorials to use and possibly implementing a SLAM algorithm for our robot simulation in the future. I started following this tutorial: https://automaticaddison.com/how-to-create-a-simulated-mobile-robot-in-ros-2-using-urdf/ using our VM and ran into some issues with running the scripts as our subteam uses the humble version of ROS2, not foxy. I brought this up to Natalie and Will, and I continued to search for different NAV2 tutorials for humble ROS 2.
+
+New SLAM algorithm resources:
+- https://wiki.ros.org/slam_constructor
+- https://husarion.com/tutorials/ros2-tutorials/8-slam/
+
+
+Also, this week our midterm paper was due on Thursday so we worked on updating our paper with our new research from this semester including fault detection and the ROS2 navigation stack. Natalie and I updated the Nodes/Sensors section of the paper with the navigation stack information and what sensors (Lidar, camera, IMU) we're continuing to research and implement on our robot.
+
+Midterm Fall 2024 Paper: https://drive.google.com/file/d/1sUfqW2Pq7EzE2q3GrQ_-sRDcYVBI0rdV/view?usp=sharing
 
 ## Week 8 (10/7) 
+On Monday, we had our weekly subteam meeting and spoke about what to add from our previous ROS/HELICS presentations and how to format the Midterm Presentation on Thursday. Me and Natalie worked on adding the new research information from this semester about the Lidar and IMU sensors and the ROS2 navigation stack we're currently trying to implement.
 
+ROS/HELICS Fall 2024 Midterm Presentation: https://docs.google.com/presentation/d/1HzaKoEoGk5fbkBq3Z_HTk_cs3tCTaY8InMzzSzCB6DA/edit#slide=id.g2bdc21486d8_0_7457
 
 ## Week 9 (10/14)
+Our team created a Jira board to track our progress in our different subtask assignments: fault detection, nodes/sensors, 
 
 ## Week 10 (10/21)
 
