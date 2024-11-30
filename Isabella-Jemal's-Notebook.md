@@ -320,11 +320,25 @@ On Monday, we had our weekly subteam meeting and spoke about what to add from ou
 ROS/HELICS Fall 2024 Midterm Presentation: https://docs.google.com/presentation/d/1HzaKoEoGk5fbkBq3Z_HTk_cs3tCTaY8InMzzSzCB6DA/edit#slide=id.g2bdc21486d8_0_7457
 
 ## Week 9 (10/14)
-Our team created a Jira board to track our progress in our different subtask assignments: fault detection, nodes/sensors, 
+Our team created a Jira board to track our progress in our different subtask assignments: fault detection, nodes/sensors, physical environment, and mission/trajectory planning. Natalie and I self assigned ourselves multiple tickets regarding the implementation of navigation in the substation and researching Lidar and IMU sensors.
+
+Since all areas of our subteam are currently working on the technical side of their subtasks, we decided it would be an appropriate time to reach out to the Device Modeling Team and ask where we connect technically for a broader goal for our robot. 
+
+Device Modeling Questionnaire for Power Grid Simulation: https://docs.google.com/document/d/1GQU9f-kgPzDouTkN42snB0Jx5wAlGQ6k/edit?usp=sharing&ouid=112834483530694821967&rtpof=true&sd=true
 
 ## Week 10 (10/21)
+Our team primarily worked on improving our research goals and working on implementing the technical side of our subtasks based on the instructors' feedback from the Midterm Presentation and Paper. Primarily, we need to create and assign concrete missions, which we are now tracking our progress on for different subteams using our ROS/HELICS Jira board. Natalie and I also discussed trying to install the appropriate libraries and run the scripts to run the ROS2 navigation stack using our VM. Hussein also offered to help us with navigation as the mission and trajectory planning team are also involved with researching how the robot navigates its physical environment.  
 
-3# Week 11 (10/28)
+## Week 11 (10/28)
+
+## Week 12 (11/4)
+
+## Week 13 (11/11)
+I started working on preparing the new Nodes/Sensors 
+
+## Week 14 (11/18)
+
+## Week 15 (11/25) - Thanksgiving Break 
 
 
 
