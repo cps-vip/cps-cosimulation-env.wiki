@@ -332,13 +332,42 @@ Our team primarily worked on improving our research goals and working on impleme
 ## Week 11 (10/28)
 
 ## Week 12 (11/4)
+Editing the bash script-
+
+<img width="1440" alt="Screenshot 2024-11-21 at 1 26 52 PM" src="https://github.com/user-attachments/assets/e8d3254b-29c5-46a4-b54c-1e08b250a7e2">
 
 ## Week 13 (11/11)
-I started working on preparing the new Nodes/Sensors 
+I continued working on preparing the new Nodes/Sensors data and research for the final presentation next week. When working through the ROS2 Nav Stack tutorial, I tried to edit the commands given to work with our humble version of ROS2 installed, not foxy. 
+
+<img width="1440" alt="Screenshot 2024-11-21 at 1 28 59 PM" src="https://github.com/user-attachments/assets/801d5a24-ae7c-4219-a605-4260aade16ab">
+
+<img width="1440" alt="Screenshot 2024-11-21 at 1 31 14 PM" src="https://github.com/user-attachments/assets/f9a38ae3-79b8-4f6b-b3a5-2b0277ac5868">
+
+<img width="1440" alt="Screenshot 2024-11-21 at 1 29 18 PM" src="https://github.com/user-attachments/assets/ec53fca3-b025-4fcf-89ad-eaae5820359a">
+
+
+
+However, when I was editing and running the bash scripts and sudo commands to install the proper packages, they did not work and wouldn't download properly. I told Natalie and we planned to ask Will for alternate solutions to fix this issue, or find another NAV tutorial that doesn't use the foxy distro.
 
 ## Week 14 (11/18)
+On Thursday, our team presented our final ROS/HELICS presentation to the class. Overall, it went really well and we did a good job of showing off all of our technical work and progress towards our subteam goals.
 
-## Week 15 (11/25) - Thanksgiving Break 
+ROS/HELICS Fall 2024 Final Presentation: https://docs.google.com/presentation/d/1S6kFMu4j1A9ZMgK4pYb2RuN8A9Jm4q3GL5uzXhCnuro/edit?usp=sharing
+
+Our feedback showed that we are close to integrating with the Device Modeling Team to make a final simulation of our robot in the future. After our presentation, Natalie and I asked Will how to solve our issues with running NAV2, and he searched for an alternate tutorial and found one that we could run that didn't use foxy: https://roboticsbackend.com/ros2-nav2-tutorial/.
+
+After running the proper commands, I was able to get NAV2 running on our VM and opened up the navigation map.
+
+![image](https://github.com/user-attachments/assets/e19383a5-f6b9-4205-a4b4-b8ac2cc5a162)
+
+
+ROS/HELICS Fall 2024 Final Presentation: https://docs.google.com/presentation/d/1S6kFMu4j1A9ZMgK4pYb2RuN8A9Jm4q3GL5uzXhCnuro/edit?usp=sharing
+
+<img width="1440" alt="Screenshot 2024-11-21 at 6 10 13 PM" src="https://github.com/user-attachments/assets/1ed6037f-95cb-495c-96f2-4711723a6fc3">
+
+<img width="1440" alt="Screenshot 2024-11-21 at 6 10 13 PM" src="https://github.com/user-attachments/assets/5085417c-3d30-44af-9c49-9d497cb6b0ab">
+
+
 
 
 
