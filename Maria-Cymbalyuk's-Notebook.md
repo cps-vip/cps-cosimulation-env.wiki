@@ -1,14 +1,17 @@
 **11/26/2024-12/1/2024**
-
+[] Final Paper
 Thanksgiving break! We met briefly to discuss how to write the final paper.
 
 **11/19/2024-11/24/2024**
-
-We worked on the final presentation. I focused on discussing what we accomplished this semester as a subteam and how I created the switchgear. I was told I should look into logging systems when it comes to python since my switchgear object has print statements and it is better to log them.
+[X] Final Presentation
+[] Final Paper
+We worked on the final presentation and presented it. I focused on discussing what we accomplished this semester as a subteam and how I created the switchgear. I was told I should look into logging systems when it comes to python since my switchgear object has print statements and it is better to log them.
 
 
 **11/12/2024-11/17/2024**
-
+[X] Switchgear Object
+[] Github Issues
+[] Final Presentation
 I completed the switchgear object! By referencing Xin Zhao's work, I realized it does not need to be that complicated. I determined it needed a turn_on function, a turn_off, a trip, and a reset function (just in case it gets tripped in the simulation). I showed it to the instructor and it seemed to be good. I had to add else statements just in case something goes horribly wrong but other than that, it seemed okay. I talked to the others of how this would fit in so I can determine what other devices I need to build. The problem is, I couldn't push my changes to the repo. Something is up with my GitHub, which is unfortunate. It was recommended that I move everything to my local machine, instead of OneDrive. I think I understand what that means...I will look into it.
 ![image](https://github.com/user-attachments/assets/0256eb5e-8bf7-4e0b-825d-39d49640337b)
 
@@ -16,13 +19,14 @@ I completed the switchgear object! By referencing Xin Zhao's work, I realized it
 At our Sunday meeting, Adam, Chungman, Alex, Kaden, and I discussed the final presentation. We are going to work on that. I sent the switchgear to Chungman so he can fit it into the diagram since I am still figuring out my github. Kaden and Adam seem to be making great progress with DNP3. Alex plans on cleaning up code. I plan on continuing with the remaining devices/github/the presentation.
 
 **11/05/2024-11/10/2024**
-
+[] Switchgear Object
 I was still working on the switchgear object. Frankly, I am at a loss of how to do it. It is a new challenge and I am not sure how to go about it. How complicated is it supposed to be? What do I need to account for? What should I include? How detailed should it be? Kaden requested that Chungman work on the map for how the architecture of the devices would work, so I was assigned the task of completing the remaining devices (the unfilled parts, switchgear, etc).
 
 At the meeting, we continued to work on our respective parts.
 
 **10/29/2024-11/03/2024**
-
+[X] ROS Document
+[] Switchgear Object
 The ROS document was completed. Not fully, since we didn't know the answer to certain questions but we filled it out the best we could. As I looked through the repo and did some investigating, it turns out that we actually already have some transformer objects. It is not built from Xin Zhao's device class, rather, it is clearly created by someone else. I didn't know if this was a bad thing and so I asked our instructor and he said it was fine. It was fine since the device class didn't have too much being passed down anyway. Also, the transformer object would be able to work anyway in the simulation.
 As I did some more digging, it seems that some devices haven't been filled in yet and some didn't exist. I asked our instructor if I should get to work on switchgear (since it is a device). He said I could definitely do that and I didn't know where to start. He recommended I look at manuals of switchgear and try to replicate that as a Python object. Chungman and I got to work on it.
 
@@ -33,7 +37,8 @@ The meeting on Sunday didn't have many new developments. We determined we would 
 
 
 **10/22/2024-10/27/2024**
-
+[] ROS Document
+[] Transformer Object
 In class, we learned about the different network layers and the make up of DNP3 within said network layers. 
 Chungman and I also determined to make a transformer object, based on Xin Zhao's work since I do not know much about making objects.
 I asked the instructor and we were informed we need a control element of some sort (something that measures physical elements). Some transformers do this through taps, so we need to implement functions for that. Like changeTap function, changeVoltage function. 
@@ -42,7 +47,7 @@ At our weekly meeting, Adam, Alex, Chungman, Kaden, and Nicholas attended. We ar
 Alex, Chungman, and I were assigned to fill out the ROS team's document concerning our devices. Some questions definitely can't be answered now but we will try our best!
 
 **10/15/2024-10/20/2024**
-
+[X] Devices Notes
 We were each assigned tasks of what to complete by our 10/20/2024 meeting. Kaden and Adam were going to continue working on the bindings. Alex was going to figure out how to get the timing intervals right with a circuit breaker I believe. Chungman and I were supposed to write up the devices within a substation and write some sort of API. Within that period, I looked at videos, as well as websites highlighting the characteristics of some devices within substations. Using https://www.csqelectric.com/what-are-the-main-components-of-a-distribution-substation, I was able to write up some notes on the devices. 
 
 https://docs.google.com/document/d/1ZtMHdJov7VZr7buOC4va_Zk-f20rds6Tm4KKx0wQjzo/edit?usp=sharing
@@ -52,16 +57,20 @@ At the meeting, Adam, Chungman, Kaden, and Nicholas joined (as well as myself). 
 We determined we had two options when it came to the network. We could go w/ DNP3 or make it more flexible in the future by generalizing it. We decided to make it more flexible for the future. The question arises though of how to architect all of that. Adam and Kaden are continuing their work on the bindings. There was also talk of possibly changing the meeting time because not everyone has been attending. 
 
 **10/8/2024-10/13/2024**
-
+[X] Midterm Presentation
+[] Devices Notes
 We worked on the presentation. I personally worked on the reasoning behind choosing DNP3 as our protocol over IEC61580 (wrote the slide for it).
 I then got some help with next steps since I still feel fairly behind in terms of knowledge when it comes to the others. I determined I need to have a foundation in terms of networking. 
 So, I plan on looking into the DNP3 protocol primer, TCP/IP networking basics/wireshark, and "awesome networking".
 
 **10/1/2024-10/6/2024**
-
+[X] Midterm Paper
+[] Midterm Presentation
 We worked on the paper and the organized it for submission.
 
 **9/24/2024-9/29/2024**
+[] Midterm Paper
+[] Midterm Presentation
 
 We are gearing up for our first paper together as a team. A bit of a check-in. 
 I looked into IEC61850 vs DNP3 in terms of what protocol we should use when modeling our networks. 
