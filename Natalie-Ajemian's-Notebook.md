@@ -98,7 +98,8 @@
     * Began working on Nodes & Sensors slides for [midterm presentation](https://docs.google.com/presentation/d/1HzaKoEoGk5fbkBq3Z_HTk_cs3tCTaY8InMzzSzCB6DA/edit)
     * Planning to work on installing Nav2 stack and adding a LIDAR and IMU sensor
 * Individual Time
-    * Finished working on Nodes & Sensors slides
+    * Finished working on Nodes & Sensors updates slide\
+    ![](https://drive.google.com/uc?export=view&id=1cUr7dAmmdIQWi18BotTWNAV_9P1bvn07)
 * 7th meeting on Thursday, 10/10
     * Presented introduction and Nodes & Sensors updates during midterm presentation
     * Feedback: we need to come up with some "missions" for the bot...so some goals for what the robot can accomplish
@@ -135,7 +136,8 @@
     * Updated on progress with NAV2 and plans to go through the [tutorial](https://automaticaddison.com/the-ultimate-guide-to-the-ros-2-navigation-stack/) that Will found to implement wayfinding
 * Individual time
     * Kept working on the set up of NAV2 with the tutorial, but ran into the following error during `sudo apt install ros-humble-turtlebot3-gazebo`\
-        `gz-tools2 : conflicts: gazebo (>= 11.0.0) but 11.10.2+dfsg-1 is to be installed conflicts: gazebo (<= 11.14.0) but 11.10.2+dfsg-1 is to be installed e: error, pkgproblemresolver::resolve generated breaks, this may be caused by held packages.`
+        `gz-tools2 : conflicts: gazebo (>= 11.0.0) but 11.10.2+dfsg-1 is to be installed conflicts: gazebo (<= 11.14.0) but 11.10.2+dfsg-1 is to be installed e: error, pkgproblemresolver::resolve generated breaks, this may be caused by held packages.`\
+        ![](https://drive.google.com/uc?export=view&id=1ThmKv0hVg-77zkBtdPq8_LB96Ru1Kr6d)
 * 10th meeting on Thursday, 10/31
     * Managed to fix the error with Will...it seems that the package `ros-humble-turtlebot3-gazebo` conflicts with another package `gz-tools2`
         * We ran `sudo apt remove gz-tools2` to remove the conflicting package `gz-tools2` and the rest of the tutorial worked!
@@ -147,13 +149,13 @@
         `source /opt/ros/humble/setup.bash`\
         `export TURTLEBOT3_MODEL=waffle #imports waffle-shaped map`\
         `export GAZEBO_MODEL_PATH=$GAZEBO_MODEL_PATH:/opt/ros/humble/share/turtlebot3_gazebo/models`\
-        `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`
-   
+        `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`\
 
 ## Week 12 (11/4-11/8)
 * 8th sub-team meeting on Monday, 11/4
     * We did not meet due to several team conflicts, and updated in Discord channel
     * Currently working on trying out the NAV4 example and increasing resources for docker
+    * Here is a run of the example: [video link](https://drive.google.com/file/d/1y4tOvo0uFrVcr9SL6b3i3-dUsgU9fJlR/view?usp=sharing)
 * Individual time
     * Bumped up resources by creating a .wslconfig file and setting resources for WSL2
          * _Need to do this since I use a WSL 2 backend on Windows_
@@ -165,8 +167,10 @@
          `processors=20`
 * 11th meeting on Thursday, 11/7
     * Team reviewed answers to survey
-    * New error cropped up on my end: the `gz sim` command doesn't work when I try to open SDF files
-    * Troubleshooting: tried `gazebo [sdf file]` and it did not work :(
+    * New error cropped up on my end: the `gz sim` command doesn't work when I try to open SDF files...seems like the terminal doesn't believe it exists?
+        ![](https://drive.google.com/uc?export=view&id=10ZwzWA1GfD49YRdnudDE11xCJtX29Zct)
+    * Troubleshooting: tried `gazebo [sdf file]` and it did not work :(\
+        ![](https://drive.google.com/uc?export=view&id=1aARNrBcarhJ9uuBvrbTzLLLidr89vU_a)
     * [x] TODO: Reinstall Gazebo Harmonic, since I think removing `gz-tools2` might've broken it
 
 ## Week 13 (11/11-11/15)
@@ -193,14 +197,20 @@
     * There doesn't seem to be a way to have both the Turtle-bot 3 and Gazebo Harmonic, which makes doing the NAV2 [set-up tutorial](https://docs.nav2.org/getting_started/index.html) difficult
     * The other option is to use Turtlebot 3 & 4 according to the tutorial, but that requires using ROS2 Jazzy or newer.
         * Unfortunately, Jazzy is the 10th iteration of ROS2, while Humble (which we use) is only the 8th
-    * On a separate note, worked on my slides for the final presentation
+    * On a separate note, worked on my slides for the final presentation:\
+    ![](https://drive.google.com/uc?export=view&id=12LGfVRpyZ4aCQgHI4vWfague0JT0k36a)
+    ![](https://drive.google.com/uc?export=view&id=1zW1kELaUWs2Gwh3CCARKAsjrqWfaRStg)
 * 13th meeting on Thursday, 11/21
     * Presented the introduction, as well as the Nodes and Sensors slides during final presentation
+    * Feedback: We should have a high-level diagram explaining how all of the moving parts connect (there are many moving parts)
+        * Created such document [here](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view)
+        * Since NAV2 hasn't been integrated yet, it is floating around ROS2 and Gazebo
     * Separately, discussed with Isabella, Will and Sam about how the Nav2 tutorials generally prefer ROS2 Jazzy or newer, creating issues with Humble 
 * Talking with Isabella
     * We haven't been able to speak a whole lot this semester since she has a class conflict, but we were able to gather resources together for next semester. Currently, they are in the Nodes/Sensors thread under the `#subteam-ros-helics` channel in Discord
 
 ## Week 15 (11/25-11/29)
 * Slow week due to Thanksgiving break - no meetings.
+* Updated notebook!
 
 ## Week 16 (12/2-12/6)
