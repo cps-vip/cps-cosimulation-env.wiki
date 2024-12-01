@@ -1,5 +1,5 @@
 **11/26/2024-12/1/2024**
-[] Final Paper
+- [] Final Paper
 Thanksgiving break! We met briefly to discuss how to write the final paper.
 
 **11/19/2024-11/24/2024**
