@@ -91,4 +91,88 @@
 * 7th meeting on Thursday, 10/3
     * Updated on progress
     * Introduced the midterm presentation
-    * [ ] TODO: Update slides in the midterm presentation to reflect progress
+    * [x] TODO: Update slides in the midterm presentation to reflect progress
+
+## Week 8 (10/7-10/11)
+* 5th sub-team meeting on Monday, 10/7
+    * Began working on Nodes & Sensors slides for [midterm presentation](https://docs.google.com/presentation/d/1HzaKoEoGk5fbkBq3Z_HTk_cs3tCTaY8InMzzSzCB6DA/edit)
+    * Planning to work on installing Nav2 stack and adding a LIDAR and IMU sensor
+* Individual Time
+    * Finished working on Nodes & Sensors slides
+* 7th meeting on Thursday, 10/10
+    * Presented introduction and Nodes & Sensors updates during midterm presentation
+    * Feedback: we need to come up with some "missions" for the bot...so some goals for what the robot can accomplish
+
+## Week 9 (10/14-10/18)
+* No sub-team meeting on Monday due to Fall break at Georgia Tech
+* Slow week in general, due to fall break
+* Individual Time
+    * Skimmed through **_Beginner: CLI tools_** module (suggested by Joseph)
+* 8th meeting on Thursday, 10/17
+    * Planned to send a survey to the device modeling sub-team to get a gauge on which devices might be ready for a "mission'
+    * Slow weeks all around
+
+## Week 10 (10/21-10/25)
+* Had a bit of a hell week this week, and wasn't able to finish much
+* 6th sub-team meeting on Monday, 10/21
+    * Talked over survey and reviewed Hussein's questions
+* Individual Time
+    * Looked for how to set up NAV2...there were several tutorials that linked to other tutorials that linked to more...felt like a rabbit hole
+    * Finally ended up on [set up guide](https://docs.nav2.org/getting_started/index.html) for NAV2
+    * Started working through installing, though my Docker is running a bit slowly and taking a while.
+        * [x] TODO: Ask how to increase Docker resources
+* 9th meeting on Thursday, 10/24
+    * We asked the device modeling sub-team to answer our survey
+        * They seem to have files with device models to send over!
+    * Asked about increasing Docker resources - apparently it's something about WSL2 file? I need to research this more
+        * I also dislike that Docker Desktop will not open unless I close it in Task Manager, and then run as administrator
+* Individual Time 
+    * Researched WSL 2 files in order to bump my resources up in Docker, since it's running quite slowly
+        * [] TODO: I found [this answer](https://stackoverflow.com/a/78781915) on StackOverflow, need to try it
+
+## Week 11 (10/28-11/1)
+* 7th sub-team meeting on Monday, 10/28
+    * Updated on progress with NAV2 and plans to go through the [tutorial](https://automaticaddison.com/the-ultimate-guide-to-the-ros-2-navigation-stack/) that Will found to implement wayfinding
+* Individual time
+    * Kept working on the set up of NAV2 with the tutorial, but ran into the following error during `sudo apt install ros-humble-turtlebot3-gazebo`\
+        `gz-tools2 : conflicts: gazebo (>= 11.0.0) but 11.10.2+dfsg-1 is to be installed conflicts: gazebo (<= 11.14.0) but 11.10.2+dfsg-1 is to be installed e: error, pkgproblemresolver::resolve generated breaks, this may be caused by held packages.`
+* 10th meeting on Thursday, 10/31
+    * Managed to fix the error with Will...it seems that the package `ros-humble-turtlebot3-gazebo` conflicts with another package `gz-tools2`
+        * We ran `sudo apt remove gz-tools2` to remove the conflicting package `gz-tools2` and the rest of the tutorial worked!
+        * Full set of commands:\
+        `sudo apt install ros-humble-navigation2`\
+        `sudo apt install ros-humble-nav2-bringup`\
+        `sudo apt remove gz-tools2`\
+        `sudo apt install ros-humble-turtlebot3-gazebo # this is for Iron and older`\
+        `source /opt/ros/humble/setup.bash`\
+        `export TURTLEBOT3_MODEL=waffle #imports waffle-shaped map`\
+        `export GAZEBO_MODEL_PATH=$GAZEBO_MODEL_PATH:/opt/ros/humble/share/turtlebot3_gazebo/models`
+        `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`
+   
+
+## Week 12 (11/4-11/8)
+*  8th sub-team meeting on Monday, 11/4
+    * We did not meet due to several team conflicts, and updated in Discord channel
+    * Currently working on trying out the NAV4 example and increasing resources for docker
+* Individual time
+    * Bumped up resources by creating a .wslconfig file and setting resources for WSL2
+         * _Need to do this since I use a WSL 2 backend on Windows_
+         * First, I navigated to `C:\Users\[myusername]` on my computer
+         * Next, I created a new text file in `C:\Users\[myusername]` and named it `.wslconfig` (no extension like ".txt")
+         * Finally, I added the following three lines to the new file:\
+         `[wsl2]`\
+         `memory=250GB`\
+         `processors=20`
+* 11th meeting on Thursday, 11/7
+    * 
+
+## Week 13 (11/11-11/15)
+* presentation week
+
+## Week 14 (11/18-11/22)
+* presentation week
+
+## Week 15 (11/25-11/29)
+* We're here!
+
+## Week 16 (12/2-12/6)
