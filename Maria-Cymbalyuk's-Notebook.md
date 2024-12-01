@@ -2,6 +2,9 @@
 - [ ] Final Paper
 
 Thanksgiving break! We met briefly to discuss how to write the final paper.
+Less pressing:
+- [ ] Github Issues
+- [ ] Rest of Devices
 
 **11/19/2024-11/24/2024**
 - [X] Final Presentation
