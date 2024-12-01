@@ -72,8 +72,8 @@ I then got some help with next steps since I still feel fairly behind in terms o
 So, I plan on looking into the DNP3 protocol primer, TCP/IP networking basics/wireshark, and "awesome networking".
 
 **10/1/2024-10/6/2024**
--[X] Midterm Paper
--[ ] Midterm Presentation
+- [X] Midterm Paper
+- [ ] Midterm Presentation
 
 We worked on the paper and the organized it for submission.
 
