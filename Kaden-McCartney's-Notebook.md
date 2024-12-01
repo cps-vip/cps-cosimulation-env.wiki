@@ -1,6 +1,6 @@
 # Fall 2024
 ## 11/25 - 12/01
-Thanksgiving Break
+Most of the week was Thanksgiving Break. We briefly met on Sunday (Chungman, Maria, Alex, and I) to talk about the final paper. We are mostly just updating and extending what we wrote for the midterm paper. [Here](https://www.overleaf.com/project/66f9aa4bb4ca2d9938df889d) is the final paper.
 
 ## 11/18 - 11/24
 - [x] Finish final presentation slides
