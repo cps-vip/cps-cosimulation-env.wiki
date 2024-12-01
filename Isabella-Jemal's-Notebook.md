@@ -330,10 +330,12 @@ Device Modeling Questionnaire for Power Grid Simulation: https://docs.google.com
 Our team primarily worked on improving our research goals and working on implementing the technical side of our subtasks based on the instructors' feedback from the Midterm Presentation and Paper. Primarily, we need to create and assign concrete missions, which we are now tracking our progress on for different subteams using our ROS/HELICS Jira board. Natalie and I also discussed trying to install the appropriate libraries and run the scripts to run the ROS2 navigation stack using our VM. Hussein also offered to help us with navigation as the mission and trajectory planning team are also involved with researching how the robot navigates its physical environment.  
 
 ## Week 11 (10/28)
-Since we are currently all working on 
+Since we are currently all working on different concrete missions,
+
+https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view?usp=sharing
 
 ## Week 12 (11/4)
-This week I primarily worked on working through the Editing the bash script-
+This week I primarily worked on working through editing the bash script-
 
 <img width="1440" alt="Screenshot 2024-11-21 at 1 26 52 PM" src="https://github.com/user-attachments/assets/e8d3254b-29c5-46a4-b54c-1e08b250a7e2">
 
@@ -348,10 +350,10 @@ I continued working on preparing the new Nodes/Sensors data and research for the
 
 
 
-However, when I was editing and running the bash scripts and sudo commands to install the proper packages, they did not work and wouldn't download properly. I told Natalie and we planned to ask Will for alternate solutions to fix this issue, or find another NAV tutorial that doesn't use the foxy distro.
+However, editing and running the bash scripts and sudo commands to install the proper packages did not work and wouldn't download properly. I told Natalie and we planned to ask Will for alternate solutions to fix this issue or find another NAV tutorial that doesn't use the foxy distro.
 
 ## Week 14 (11/18)
-On Thursday, our team presented our final ROS/HELICS presentation to the class. Overall, it went really well and we did a good job of showing off all of our technical work and progress towards our subteam goals.
+On Thursday, our team presented our final ROS/HELICS presentation to the class. Overall, it went well and we did a good job of showing off all of our technical work and progress towards our subteam goals.
 
 ROS/HELICS Fall 2024 Final Presentation: https://docs.google.com/presentation/d/1S6kFMu4j1A9ZMgK4pYb2RuN8A9Jm4q3GL5uzXhCnuro/edit?usp=sharing
 
