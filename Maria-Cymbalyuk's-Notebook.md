@@ -2,6 +2,7 @@
 - [ ] Final Paper
 
 Thanksgiving break! We met briefly to discuss how to write the final paper.
+
 Less pressing:
 - [ ] Github Issues
 - [ ] Rest of Devices
