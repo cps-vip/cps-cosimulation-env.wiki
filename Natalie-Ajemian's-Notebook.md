@@ -128,7 +128,7 @@
         * I also dislike that Docker Desktop will not open unless I close it in Task Manager, and then run as administrator
 * Individual Time 
     * Researched WSL 2 files in order to bump my resources up in Docker, since it's running quite slowly
-        * [] TODO: I found [this answer](https://stackoverflow.com/a/78781915) on StackOverflow, need to try it
+        * [x] TODO: I found [this answer](https://stackoverflow.com/a/78781915) on StackOverflow, need to try it
 
 ## Week 11 (10/28-11/1)
 * 7th sub-team meeting on Monday, 10/28
@@ -146,12 +146,12 @@
         `sudo apt install ros-humble-turtlebot3-gazebo # this is for Iron and older`\
         `source /opt/ros/humble/setup.bash`\
         `export TURTLEBOT3_MODEL=waffle #imports waffle-shaped map`\
-        `export GAZEBO_MODEL_PATH=$GAZEBO_MODEL_PATH:/opt/ros/humble/share/turtlebot3_gazebo/models`
+        `export GAZEBO_MODEL_PATH=$GAZEBO_MODEL_PATH:/opt/ros/humble/share/turtlebot3_gazebo/models`\
         `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`
    
 
 ## Week 12 (11/4-11/8)
-*  8th sub-team meeting on Monday, 11/4
+* 8th sub-team meeting on Monday, 11/4
     * We did not meet due to several team conflicts, and updated in Discord channel
     * Currently working on trying out the NAV4 example and increasing resources for docker
 * Individual time
@@ -164,15 +164,43 @@
          `memory=250GB`\
          `processors=20`
 * 11th meeting on Thursday, 11/7
-    * 
+    * Team reviewed answers to survey
+    * New error cropped up on my end: the `gz sim` command doesn't work when I try to open SDF files
+    * Troubleshooting: tried `gazebo [sdf file]` and it did not work :(
+    * [x] TODO: Reinstall Gazebo Harmonic, since I think removing `gz-tools2` might've broken it
 
 ## Week 13 (11/11-11/15)
-* presentation week
+* Hectic week with exams and job review. 
+* 9th sub-team meeting on Monday, 11/11
+    * Team is working towards integration by presentation next week
+    * I need to fix my `gz sim` by next week's presentation hopefully so that at the very least I have something working to show
+* Individual time
+    * Redownloaded Gazebo Harmonic as I did in Week 6 by running: 
+        `sudo apt get update`\
+        `sudo apt-get install gz-harmonic`
+        * Thank goodness this worked...I can now use `gz sim [sdf file]` to open SDF models
+    * Annoyingly, Gazebo is still very slow, even though I increased my resources. Unsure what to do.
+* 12th meeting on Thursday, 11/14
+    * Discussed presentation next week - I need to update slides for Nodes & Sensors to include NAV2 progress
+    * Left a bit early to make it on time to presentation for another class, but was informed that the rest of the meeting involved integrating Sabina and Safiy's work
 
 ## Week 14 (11/18-11/22)
-* presentation week
+* Visited UGA on Sunday and Monday - luckily made it to the sub-team meeting 
+* 10th sub-team meeting on Monday, 11/18
+    * [x] TODO: Update the new copy of the midterm presentation to be our [final presentation deck](https://docs.google.com/presentation/d/1S6kFMu4j1A9ZMgK4pYb2RuN8A9Jm4q3GL5uzXhCnuro/edit?usp=sharing)
+    * Need to add updates with the NAV2 example and fixing my Gazebo
+* Individual time
+    * There doesn't seem to be a way to have both the Turtle-bot 3 and Gazebo Harmonic, which makes doing the NAV2 [set-up tutorial](https://docs.nav2.org/getting_started/index.html) difficult
+    * The other option is to use Turtlebot 3 & 4 according to the tutorial, but that requires using ROS2 Jazzy or newer.
+        * Unfortunately, Jazzy is the 10th iteration of ROS2, while Humble (which we use) is only the 8th
+    * On a separate note, worked on my slides for the final presentation
+* 13th meeting on Thursday, 11/21
+    * Presented the introduction, as well as the Nodes and Sensors slides during final presentation
+    * Separately, discussed with Isabella, Will and Sam about how the Nav2 tutorials generally prefer ROS2 Jazzy or newer, creating issues with Humble 
+* Talking with Isabella
+    * We haven't been able to speak a whole lot this semester since she has a class conflict, but we were able to gather resources together for next semester. Currently, they are in the Nodes/Sensors thread under the `#subteam-ros-helics` channel in Discord
 
 ## Week 15 (11/25-11/29)
-* We're here!
+* Slow week due to Thanksgiving break - no meetings.
 
 ## Week 16 (12/2-12/6)
