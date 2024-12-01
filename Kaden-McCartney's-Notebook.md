@@ -1,4 +1,7 @@
 # Fall 2024
+## 11/25 - 12/01
+Thanksgiving Break
+
 ## 11/18 - 11/24
 - [x] Finish final presentation slides
 
@@ -21,6 +24,10 @@ cd src
 ./run_dnp3_demo.sh
 # Logs are stored in the results directory
 ```
+
+Our final presentation was on Thursday. [Here](https://docs.google.com/presentation/d/140uego5DFvsZ82MKrvosD9AhDKdNxRHm/edit#slide=id.p1) are the slides.
+
+After our final presentation, we decided to not have a meeting on Sunday since there wasn't much to be discussed.
 
 ## 11/11 - 11/17
 - [x] Determine architecture of DNP3 integration with the cps-cosimulation-env repo
