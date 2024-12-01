@@ -1,3 +1,10 @@
+**11/26/2024-12/1/2024**
+Thanksgiving break! We met briefly to discuss how to write the final paper.
+
+**11/19/2024-11/24/2024**
+We worked on the final presentation. I focused on discussing what we accomplished this semester as a subteam and how I created the switchgear. I was told I should look into logging systems when it comes to python since my switchgear object has print statements and it is better to log them.
+
+
 **11/12/2024-11/17/2024**
 
 I completed the switchgear object! By referencing Xin Zhao's work, I realized it does not need to be that complicated. I determined it needed a turn_on function, a turn_off, a trip, and a reset function (just in case it gets tripped in the simulation). I showed it to the instructor and it seemed to be good. I had to add else statements just in case something goes horribly wrong but other than that, it seemed okay. I talked to the others of how this would fit in so I can determine what other devices I need to build. The problem is, I couldn't push my changes to the repo. Something is up with my GitHub, which is unfortunate. It was recommended that I move everything to my local machine, instead of OneDrive. I think I understand what that means...I will look into it.
