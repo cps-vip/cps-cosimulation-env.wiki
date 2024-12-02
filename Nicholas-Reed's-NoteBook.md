@@ -79,7 +79,44 @@
 * Could not attend the meeting this week.
 * Worked on drafting a python class for the switchgear.
 * Here is what I drafted:
-`if `
+```
+class Switchgear:
+    def __init__(self, name, max_voltage, max_current):
+        self.name = name
+        self.max_voltage = max_voltage
+        self.max_current = max_current
+        self.isolated = False
+        self.circuit_status = "CLOSED" 
+        self.fault_detected = False
+
+    def control_circuit(self, action):
+
+        # action refers to opening or closing the circuit 
+
+        if action.upper() in ["OPEN", "CLOSE"]:
+            self.circuit_status = action.upper()
+        else:
+            print("Invalid action. Use 'OPEN' or 'CLOSE'.")
+
+    def protect(self, voltage, current):
+        
+        # A fault is detected in two situations:
+        # - The current exceeds the max current
+        # - The voltage exceeds the max voltage
+
+        if voltage > self.max_voltage or current > self.max_current:
+            self.fault_detected = True
+            self.control_circuit("OPEN")
+        else:
+            self.fault_detected = False
+
+    def isolate(self, status):
+        
+        # status is a boolean value: 1 = isolated, 0 = not isolated
+
+        self.isolated = status
+
+```
 
 ### Week of 11/17/2024
 
