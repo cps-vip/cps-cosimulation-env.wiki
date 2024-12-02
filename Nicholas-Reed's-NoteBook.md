@@ -79,7 +79,8 @@
 * Could not attend the meeting this week.
 * Worked on drafting a python class for the switchgear.
 * Here is what I drafted:
-`class Switchgear:
+`
+class Switchgear:
     def __init__(self, name, max_voltage, max_current):
         """
         Initialize the switchgear with essential attributes.
