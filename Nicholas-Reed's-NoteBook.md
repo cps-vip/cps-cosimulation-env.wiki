@@ -61,11 +61,14 @@
 
 * Attended this week's meeting. 
 * Looked through Xin Zhao's notebook during class, specifically the section labeled "Substation System Layers"
+* I think the base classes for every device should be in the device_base directory. 
+* Some 
 * To-Do:
 - [X] Look through Xin Zhao's notebook.
 - [ ] Start refactoring the src directory
 - [ ] Begin drafting the new device models 
 
+## November
 ### Week of 11/03/2024
 
 * Could not attend this week's meeting. 
@@ -80,10 +83,20 @@
 ### Week of 11/17/2024
 
 * Briefly discussed the final presentation at this week's meeting.
-* Worked on some of the Device slides for the final presentation.
-* 
+* Edited some of the Device slides for the final presentation.
+* For the most part, the device modeling slides for the final presentation are the same as the midterm presentation.
+* The only difference is the addition of the transformer and switchgear devices. 
 
 ### Week of 11/24/2024
 
 * We did not meet this week for any meetings since the only thing left is the final paper.
-* Not really any work done this week. We will most likely begin work on the final paper next week before it is due. 
+* Not really any work done this week. We will most likely begin work on the final paper next week before it is due.
+* To-Do:
+- [X] Begin drafting the new device models
+- [ ] Finish the final paper before 12/04/2024 
+
+## December
+### Week of 12/02/2024
+
+* 
+
