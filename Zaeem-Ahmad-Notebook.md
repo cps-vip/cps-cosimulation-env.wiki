@@ -195,6 +195,18 @@ currently working on task 1 and 2 almost done with research and learning will st
 
 No one from device modeling attended the Sunday meeting, so there were no updates from that end. I primarily focused on research related to GLM implementation and had discussions about the research findings. I didn't accomplish much this past week as I currently have a lot of midterms.
 
+## 10/28 - 11/11
 
+Mostly worked on Task 1 and 2 completed most of the research and started working on the implementation phase. Had 3 midterms during this time so didn't get much done.
+
+## 11/18
+
+Started working on the final presentation slides meet on sunday to divide up work and spend the week finishing up the slides.
+
+## 11/23 - 12/04
+
+Started working on the final research paper due on Dec 4th
+
+##
 
 
