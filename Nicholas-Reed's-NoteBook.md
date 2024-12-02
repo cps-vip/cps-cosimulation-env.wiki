@@ -77,7 +77,91 @@
 ### Week of 11/10/2024
 
 * Could not attend the meeting this week.
-* 
+* Worked on drafting a python class for the switchgear.
+* Here is what I drafted:
+`class Switchgear:
+    def __init__(self, name, max_voltage, max_current):
+        """
+        Initialize the switchgear with essential attributes.
+        :param name: Name or identifier for the switchgear.
+        :param max_voltage: Maximum voltage rating (in volts).
+        :param max_current: Maximum current rating (in amperes).
+        """
+        self.name = name
+        self.max_voltage = max_voltage
+        self.max_current = max_current
+        self.isolated = False
+        self.circuit_status = "CLOSED"  # "CLOSED" or "OPEN"
+        self.fault_detected = False
+        self.monitored_parameters = {"voltage": 0, "current": 0}
+        self.logs = []
+
+    def control_circuit(self, action):
+        """
+        Control the circuit by opening or closing it.
+        :param action: 'OPEN' or 'CLOSE'
+        """
+        if action.upper() in ["OPEN", "CLOSE"]:
+            self.circuit_status = action.upper()
+            self.logs.append(f"Circuit {self.circuit_status} at {self.name}.")
+            print(f"Circuit {self.circuit_status}.")
+        else:
+            print("Invalid action. Use 'OPEN' or 'CLOSE'.")
+
+    def protect(self, voltage, current):
+        """
+        Protect the system by detecting faults like overcurrent or overvoltage.
+        :param voltage: Current voltage in the system.
+        :param current: Current flowing through the system.
+        """
+        self.monitored_parameters["voltage"] = voltage
+        self.monitored_parameters["current"] = current
+
+        if voltage > self.max_voltage or current > self.max_current:
+            self.fault_detected = True
+            self.control_circuit("OPEN")
+            self.logs.append("Fault detected. Circuit opened for protection.")
+            print("Fault detected! Circuit opened.")
+        else:
+            self.fault_detected = False
+            print("System operating within safe parameters.")
+
+    def isolate(self, status):
+        """
+        Isolate the system for maintenance or safety.
+        :param status: Boolean to isolate (True) or reconnect (False).
+        """
+        self.isolated = status
+        action = "Isolated" if status else "Reconnected"
+        self.logs.append(f"System {action} at {self.name}.")
+        print(f"System {action}.")
+
+    def distribute_power(self, load):
+        """
+        Simulate power distribution to a specific load.
+        :param load: The load (in kW) to distribute power to.
+        """
+        if self.circuit_status == "CLOSED" and not self.isolated:
+            self.logs.append(f"Power distributed to load: {load} kW.")
+            print(f"Distributing {load} kW to the load.")
+        else:
+            print("Cannot distribute power. Check if circuit is open or system is isolated.")
+
+    def monitor_parameters(self):
+        """
+        Display the current voltage and current readings.
+        """
+        print(f"Voltage: {self.monitored_parameters['voltage']} V")
+        print(f"Current: {self.monitored_parameters['current']} A")
+
+    def view_logs(self):
+        """
+        View the activity logs for the switchgear.
+        """
+        print("\nActivity Logs:")
+        for log in self.logs:
+            print(log)
+`
 
 ### Week of 11/17/2024
 
