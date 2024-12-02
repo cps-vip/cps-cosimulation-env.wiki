@@ -61,8 +61,7 @@
 
 * Attended this week's meeting. 
 * Looked through Xin Zhao's notebook during class, specifically the section labeled "Substation System Layers"
-* I think the base classes for every device should be in the device_base directory. 
-* Some 
+* I think the base classes for every device should be in the device_base directory. Some of the system layers have contradicting information, such as the duplicate circuit_breaker.py in the bay level and process level. 
 * To-Do:
 - [X] Look through Xin Zhao's notebook.
 - [ ] Start refactoring the src directory
