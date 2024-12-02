@@ -711,4 +711,10 @@ https://github.com/fizzyforever101/ros2-helics
 * Got a note to make a high level diagram that demonstrates how everything works together and what is already integrated/working
 ![image](https://github.com/user-attachments/assets/9d303753-3a90-4bf0-9266-385cb1045b67)
 
+# Week 15
+## 11/25/24 - Team Meeting
+* Discussed goals for next semester and completed diagram of moving pieces
+* Next semester will be focused on integrating robot movement in gazebo with current simulation of fault via reliability in gridlabd
+<img width="856" alt="Screenshot 2024-12-02 at 12 53 47 PM" src="https://github.com/user-attachments/assets/d8cd8600-3a03-425f-9945-08d2ad94e0fc">
+
 [Back to Top](#Spring-2024)
