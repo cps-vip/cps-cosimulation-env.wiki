@@ -345,8 +345,6 @@ My best bet for finding a dataset is through the HELF paper I looked at earlier.
 ## 10/27-11/2
 I was unable to do too much work this week as I had to catch up on work from other classes, hopefully I can get back on track.
 
-# Fall 2024
-
 ## 11/3-11/9
 This week, I focused on working with the Holomorphic Embedding Load Flow (HELF) method for simulating power flow. I implemented some initial steps for the holomorphic voltage expansion by iterating over the holomorphic coefficients of the voltage. During this process, I encountered some NaN values in the computation, which seemed to stem from improper initialization of coefficients. After adjusting the initialization and adding some checks for zero-division errors, I was able to proceed with refining the computation steps. I also explored implementing the holomorphic embedding technique in PyTorch, using complex-valued tensors for voltage and power values. The goal is to use this method to simulate and analyze power flow more accurately.
 
