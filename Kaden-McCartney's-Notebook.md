@@ -1,4 +1,26 @@
 # Fall 2024
+## 12/02 - 12/08
+- [ ] Finish final paper
+
+The only goal for this week is finishing the final paper, due on 12/03. I'll leave some notes here for our current state of progress to pick up on next semester.
+
+Currently, all the work on DNP3 integration is in the [Networking_team branch](https://github.com/cps-vip/cps-cosimulation-env/tree/Networking_team). So far, this includes:
+- Initial implementation of DNP3Outstation
+- All devices now inheriting from DNP3Outstation
+- Initial implementation of DNP3Master
+- A working dnp3 demo
+
+Future work:
+- Bring in all relevant database transaction methods to the DNP3Outstation class
+- Get rid of the run() methods in DNP3Outstation and DNP3Master (these exist only for the demo)
+- Implement proper logging (I have made some progress on a local branch for this, but not enough to push)
+- Start integrating DNP3 communication into more devices
+- Create some methods in DNP3Outstation and DNP3Master for changing the default config
+- Figure out how the DNP3Master should fit in with the StationGateway and HumanMachineInterface
+- Create a demo of the master receiving some data from a device, then acting on that data to send a command to a different device
+- Integrating DNP3 with HELICS (e.g., timing, what devices should be exposed to HELICS, etc.)
+- Long term: multiple substations, security, Modbus/IEC 61850 devices
+
 ## 11/25 - 12/01
 Most of the week was Thanksgiving Break. We briefly met on Sunday (Chungman, Maria, Alex, and I) to talk about the final paper. We are mostly just updating and extending what we wrote for the midterm paper. [Here](https://www.overleaf.com/project/66f9aa4bb4ca2d9938df889d) is the final paper.
 
