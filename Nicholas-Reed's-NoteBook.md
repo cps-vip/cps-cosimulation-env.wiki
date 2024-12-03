@@ -136,5 +136,6 @@ class Switchgear:
 ## December
 ### Week of 12/02/2024
 
+* This week's focus was on getting the final paper done.
 * 
 
