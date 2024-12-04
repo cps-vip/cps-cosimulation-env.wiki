@@ -70,12 +70,6 @@ Modbus
         * https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/the-modbus-protocol-in-depth.html
         * https://pymodbus.readthedocs.io/en/latest/
 
-    DNP3
-
-        Mostly in station industries.
-        * https://pypi.org/project/dnp3-python/
-        * https://volttron.readthedocs.io/en/releases-5.x/specifications/dnp3_agent.html
-
 # 10/3
 Looked through the following PDF on substation components.
 
@@ -88,6 +82,26 @@ Defined the following components:
 2. Transformers are devices that transfer power between circuits with electromagnetic induction. They're used to change voltage levels without changing the frequency of the currents.
 3. Capacitors are components that stores and release energy in a circuit, like a battery (or a bank). 
 4. Voltage Regulators are devices in a circuit which creates a consistent voltage level regardless of any loads and conditions. There are linear voltage regulators or switching voltage regulators which are used for high-power circuits.
+
+# 10/17
+
+Not too much was done due to exams.
+
+# 11/7
+Fell into a significant funk, but vaguely out of it now. Looked through these articles for a bit more learning to ease back into it.
+
+    DNP3
+
+        Mostly in station industries.
+        * https://pypi.org/project/dnp3-python/
+        * https://volttron.readthedocs.io/en/releases-5.x/specifications/dnp3_agent.html
+
+# 11/14
+Exams again, sadly
+
+# 11/28
+Break
+
 ***
 
 # 1/28:
