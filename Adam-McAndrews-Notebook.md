@@ -1,23 +1,36 @@
 # Fall 2024
 ## September
 ### 9/1-9/7
+divided subteams, kickoff pres, networking overview
 ### 9/8-9/14
+go over issues with DNP3 and discuss paths forward
 ### 9/15-9-21
+Rust->C->Python
 ### 9/22-9/28
+research into binding process/shared libraries/kaden test repo
 ### 9/29-10/5
+Midterm paper
 ## October
 ### 10/6-10/12
+Midterm pres
 ### 10/13-10/19
+research into bindings etc
 ### 10/20-10/26
+master.py work and more
 ### 10/27-11/2
+Main.py until segfaults
 ## November
 ### 11/3-11/9
+Main.py works with master and outstation
 ### 11/10-11/16
+Move example files into main repo
 ### 11/17-11/23
+circuitbreaker example in main repo showing outstation and master communication
 ### 11/24-11-30
+Thanksgiving
 ## December
 ### 12/1-12/7
-
+final paper, current limitations, next steps
 # Spring 2024
 ## January
 ### 1/21-1/27
