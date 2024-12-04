@@ -497,6 +497,116 @@ The graphic is how it is designed in the cosimulation context.
 
 ![IMG_0556](https://github.com/cps-vip/cps-cosimulation-env/assets/26594058/8b29625f-d8c3-471b-b653-58fe16e08b48)
 
+# Fall 2024
+
+# Entry 34 - 9/2/2024
+Had our first meeting of the semester where we prepared for the kickoff presentation. I took time to ask each member their skills and assess their placements in subteams for the rest of the semester. Here was the final assignments I came up with:
+
+![image](https://github.com/user-attachments/assets/c44f4097-9457-4db1-8bf1-04e036e975d4)
+
+Additionally I evaluated key areas to work on and improve in for our coming semester.
+
+
+# Entry 35 - 9/5/2024
+
+We presented successfully. Additionally I began looking into ways to parse Gridlab-D data into a format that would support our magnetometer concept in the slides we presented:
+
+![image](https://github.com/user-attachments/assets/d198b17d-c0a2-4d75-8453-e17395d389b0)
+
+# Entry 36 - 9/9/2024
+
+Our first online weekly where I came up with the idea of recording minutes to help with notebooks and tracking the team progress. We would address topics for each subteam in this format:
+
+![image](https://github.com/user-attachments/assets/9d1fe64d-214a-40c3-8261-b1d8151cecab)
+
+As a member of the ROS/HELICS subteam with Sabina, our main concern was addressing how to retrieve data from Gridlab-D into ROS via HELICS and apply some sort of preprocessing within the ROS node in order to calculate a magnetic field.
+
+Additionally we debated whether to make changes to the ROS source code itself or to HELICS and make a pull request to either repository to contribute to these open source projects. Of course, it was a stage we would have to consider after we had a PoC. Additionally, we would have to convert our code into some sort of ROS package or make significant changes to HELICS. For reference, Gridlab-D uses HELICS headers when building with HELICS support.
+
+# Entry 37 - 9/12/2024
+
+Debated on how to create an interface for ROS-HELICS. The two viable options I saw were to either broadcast all federates from HELICS to ROS by converting them to ROS topics or to have each ROS node act as its own federate and subscribe to HELICS federates accordingly. The former option is good to plug and play into ROS where all other nodes would simply need to subscribe to the HELICS federates converted to ROS topics. However, it is computationally wasteful and expensive. The other option was to have each ROS node be a HELICS federate and subscribe to the relevant data. It would have more overhead every time we need a node that has to interface with HELICS but would be less wasteful. Here is the idea for the broadcast method:
+
+![image](https://github.com/user-attachments/assets/c8719bd1-e437-4eff-aab3-0dd90f2dbf57)
+
+
+# Entry 38 - 9/16/2024
+
+We had another team meeting where I realized an inefficiency with Missionary and Trajectory and Nodes/Sensors. Both teams were working on sensors as they were essential to their goals. But I realized that Mission and Trajectory should be more concerned with the Mission part. Hence I directed them to focus on what was essential to our mission: identifying points of failure in the substation and how to reach them. And then how the components can be fixed by a robot.
+
+![image](https://github.com/user-attachments/assets/6f3ba6cf-7a4f-4a24-9f66-4d95025f799a)
+
+For ROS/HELICS we finally resolved the open source contribution dilemma and came up with the idea to serve our integration as a standalone ROS package. We debated between lifting the header files and link libraries only but it seemed wiser to include HELICS as a submodule in the package source and then use CMake to include them and build HELICS first.
+
+Furthermore, we discussed a Docker build environment to make it easy for other developers to ramp up and quickly contribute to the HELICS/ROS integration. We would build HELICS and Gridlab-D with appropriate flags in that image and include a ROS Humble installation. The image would be hosted on our Github container registry for cps-vip. How to: https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry 
+
+We also discussed bugs from last semester. Sabina was tasked with a better cleanup script. Additionally, in her docker image files were not copied with correct permissions. I recommended using CHMOD in Docker to set permissions while copying.
+
+![image](https://github.com/user-attachments/assets/79d8fab7-e09a-4a3f-8cb2-561b0e8574aa)
+
+
+# Entry 39 - 9/19/2024
+
+
+
+
+# Entry 40 - 9/23/2024
+- Meeting  
+- Discussing  
+
+# Entry 41 - 9/26/2024
+- Meeting  
+- Discussing  
+
+# Entry 42 - 9/30/2024
+- (No details provided)  
+
+# Entry 43 - 10/3/2024
+- (No details provided)  
+
+# Entry 44 - 10/7/2024
+- (No details provided)  
+
+# Entry 45 - 10/10/2024
+- (No details provided)  
+
+# Entry 46 - 10/14/2024
+- (No details provided)  
+
+# Entry 47 - 10/17/2024
+- (No details provided)  
+
+# Entry 48 - 10/21/2024
+- (No details provided)  
+
+# Entry 49 - 10/24/2024
+- (No details provided)  
+
+# Entry 50 - 10/28/2024
+- (No details provided)  
+
+# Entry 51 - 10/31/2024
+- (No details provided)  
+
+# Entry 52 - 11/4/2024
+- (No details provided)  
+
+# Entry 53 - 11/7/2024
+- (No details provided)  
+
+# Entry 54 - 11/11/2024
+- (No details provided)  
+
+# Entry 55 - 11/14/2024
+- (No details provided)  
+
+# Entry 56 - 11/18/2024
+- (No details provided)  
+
+# Entry 57 - 11/21/2024
+- (No details provided)  
+
+
 
 
 
