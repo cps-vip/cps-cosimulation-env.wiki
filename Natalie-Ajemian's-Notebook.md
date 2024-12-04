@@ -214,3 +214,8 @@
 * Updated notebook!
 
 ## Week 16 (12/2-12/6)
+* 11th sub-team meeting on Monday, 12/2
+    * Decided to finish initial revisions to final paper by Tuesday night; will use Wednesday to review and submit
+* Individual time
+    * Added language to Nodes & Sensors section explaining difficulties with installing NAV2 (since most documentation is for newer ROS2 systems than Humble) and a graphic with the NAV2 pathfinding example demonstration
+    *  Fixed the labelling of some figures to be more accurate
