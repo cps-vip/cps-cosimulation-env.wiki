@@ -67,6 +67,66 @@ Also researched another potential issue with the substation which is transformer
 2. Potentially coordinate with the ROS/Helics sub team on fault implementation.
 3. Divide the midterm paper section and work on writing it.
 
+# Week 5
+## 9/29/24
+Mainly worked on the midterm paper and changing the sections around to include the monitoring sub team and our future goals and current research that we are doing on potential faults.
+
+## 10/3/24
+Researched further on protection system faults and failures. Identified that key failures were relay malfunctions, communication failures, and CT/PT issues.
+
+Also discussed with the monitoring sub team that we need to get started on technical progress and utilize the research we have done so far.
+
+## Weekly To Do List:
+1. Brainstorm ways to begin technical progress.
+2. Continue researching further in depth on the protection system failures since we have already implement relay scripts in the past.
+
+# Week 6
+## 10/6/24
+Discussed how to break up the midterm presentation and presented any progress made per sub team. Not much work was done since this week was fall break.
+
+## 10/10/24
+Fall break so no progress during this week.
+
+## Weekly To Do List:
+1. Work on assigned slides for the midterm presentation as a whole team.
+2. My personal goal was to check in with the entire monitoring subteam and make sure everyone's progress was reflected in the tasks slide which is what I was responsible for.
+3. Continue trying to make some technical progress.
+
+# Week 7
+## 10/13/24
+Fall break so we did not have our usual Sunday meeting. Everyone just worked on the midterm presentation on their own.
+
+## 10/17/24
+Presented the midterm presentation (I presented the goals and tasks slides) and received feedback:
+1. The monitoring sub team should work with the ROS/Helics team at some point because we have very similar goals for this semester.
+2. The next best step to make technical progress for monitoring is to try and create a new python Helics federate to set up the rest of the code.
+
+# Week 8
+## 10/20/24
+Continued to research more on the protection system failures:
+* Relay Failure: This usually occurs when the a relay component fails which leads to misoperation and a power system breakdown.
+* Communication Failure: This system includes the power line carrier and fiber optic systems. Potential problems can range from channel delays, buffers, channel switching, or interruptions due to equipment problems. This can cause data transmission errors or data loss.
+Source: [https://ieeexplore.ieee.org/document/9375616](https://ieeexplore.ieee.org/document/9375616)
+
+The devices sub team also shared a helpful document which compiles some of the research and work they have done on each substation device that we could then use to help us with the monitoring code because we need to determine which parameters are useful to us.
+[ https://docs.google.com/document/d/1ZtMHdJov7VZr7buOC4va_Zk-f20rds6Tm4KKx0wQjzo/edit?usp=sharing]( https://docs.google.com/document/d/1ZtMHdJov7VZr7buOC4va_Zk-f20rds6Tm4KKx0wQjzo/edit?usp=sharing)
+
+## 10/24/24
+We discussed the best way to start the Helics python federate or the JSON files for monitoring and where to get ideas on how to start. These are some of our combined ideas:
+* compare and contrast any errors
+* monitoring physical parameters from other device models that we are receiving from grid lab d
+* look to see if they make sense in a larger context
+* research potential physical parameters: energy, electricity conservation
+* transmission lines and distribution lines: if current and power on transmission, then distribution should have current and power
+* randomly inject faults using grid lab d
+* reach out to ROS HELICS subteam for the faults
+
+## Weekly To Do List:
+1. Get started on writing code
+2. Reach out to ROS/Helics
+3. Continue researching if necessary
+
+
 # Spring 2024
 # Week 1
 ## 1/11/24
