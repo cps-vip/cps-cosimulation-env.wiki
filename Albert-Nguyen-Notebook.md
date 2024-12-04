@@ -65,20 +65,29 @@ https://pypower.readthedocs.io/en/latest
 Looked through some other people's notebooks and found some helpful links. Will review as best as I can.
 Modbus
     Master Slave relation protocol
+
         Use pip install pymodbus
-        https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/the-modbus-protocol-in-depth.html
-        https://pymodbus.readthedocs.io/en/latest/
+        * https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/the-modbus-protocol-in-depth.html
+        * https://pymodbus.readthedocs.io/en/latest/
+
     DNP3
+
         Mostly in station industries.
-        https://pypi.org/project/dnp3-python/
-        https://volttron.readthedocs.io/en/releases-5.x/specifications/dnp3_agent.html
+        * https://pypi.org/project/dnp3-python/
+        * https://volttron.readthedocs.io/en/releases-5.x/specifications/dnp3_agent.html
 
 # 10/3
 Looked through the following PDF on substation components.
+
 https://epe.pnnl.gov/pdfs/Distribution_system_infographic.pdf
 
+# 10/10
 
-
+Defined the following components:
+1. Circuit breaker are a device created to protect circuits from overcurrent, overload, or short circuits. Their main job is to monitor the current in the circuit and prevent damages. There is a system in place designed to determine if the current exceeds a threshold which could damage the circuit.
+2. Transformers are devices that transfer power between circuits with electromagnetic induction. They're used to change voltage levels without changing the frequency of the currents.
+3. Capacitors are components that stores and release energy in a circuit, like a battery (or a bank). 
+4. Voltage Regulators are devices in a circuit which creates a consistent voltage level regardless of any loads and conditions. There are linear voltage regulators or switching voltage regulators which are used for high-power circuits.
 ***
 
 # 1/28:
