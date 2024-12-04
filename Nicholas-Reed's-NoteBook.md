@@ -137,5 +137,9 @@ class Switchgear:
 ### Week of 12/02/2024
 
 * This week's focus was on getting the final paper done.
-* 
+* For my contribution, I worked on the subsection "Substation Device Modeling" in the Research Sections. I mostly focused on the future plans of the Device Modeling team. 
+* In the future, we want to continue developing more device models and complete the currently unfinished ones.
+* To-Do:
+- [ ] Finish building the incomplete device models.
+- [ ] Continue building more devices. 
 
