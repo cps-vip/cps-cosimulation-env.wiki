@@ -61,7 +61,7 @@ https://pypower.readthedocs.io/en/latest
 ![image](https://github.com/user-attachments/assets/631e2852-d0c6-4724-bf80-c8be67663398)
 ![image](https://github.com/user-attachments/assets/ef12e26f-0edb-412d-a949-663c0432a7c5)
 
-#9/26
+# 9/26
 Looked through some other people's notebooks and found some helpful links. Will review as best as I can.
 Modbus
     Master Slave relation protocol
@@ -73,7 +73,7 @@ Modbus
         https://pypi.org/project/dnp3-python/
         https://volttron.readthedocs.io/en/releases-5.x/specifications/dnp3_agent.html
 
-#10/3
+# 10/3
 Looked through the following PDF on substation components.
 https://epe.pnnl.gov/pdfs/Distribution_system_infographic.pdf
 
