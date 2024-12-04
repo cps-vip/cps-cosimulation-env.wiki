@@ -330,12 +330,12 @@ Device Modeling Questionnaire for Power Grid Simulation: https://docs.google.com
 Our team primarily worked on improving our research goals and working on implementing the technical side of our subtasks based on the instructors' feedback from the Midterm Presentation and Paper. Primarily, we need to create and assign concrete missions, which we are now tracking our progress on for different subteams using our ROS/HELICS Jira board. Natalie and I also discussed trying to install the appropriate libraries and run the scripts to run the ROS2 navigation stack using our VM. Hussein also offered to help us with navigation as the mission and trajectory planning team are also involved with researching how the robot navigates its physical environment.  
 
 ## Week 11 (10/28)
-Since we are currently all working on different concrete missions,
+Since we are currently all working on different concrete missions, we decided to diagram each subteam's tasks on a high-level map to show how all of our tasks are connected. This will help us to plan for future integration within the ROS/HELICS Subteam as well as with the Device Modeling Team. Me and Natalie added our current research with navigation on the chart, so other team members could connect it with their subtasks.
 
-https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view?usp=sharing
+ROS/HELICS High-Level Overview: https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view?usp=sharing
 
 ## Week 12 (11/4)
-This week I primarily worked on working through editing the bash script-
+This week I primarily worked on working through editing the bash script that I'm running for the NAV2 tutorial.
 
 <img width="1440" alt="Screenshot 2024-11-21 at 1 26 52 PM" src="https://github.com/user-attachments/assets/e8d3254b-29c5-46a4-b54c-1e08b250a7e2">
 
