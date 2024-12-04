@@ -42,6 +42,31 @@ The monitoring sub team is going to start with researching basic substation feat
 ## 9/19/24
 Began looking through the different substation components such as the circuit breakers, voltage regulators, transformers, and capacitors, and what factors they each rely on to get a greater understanding of what the monitoring technical work will look like. I used: [https://epe.pnnl.gov/pdfs/Distribution_system_infographic.pdf](https://epe.pnnl.gov/pdfs/Distribution_system_infographic.pdf)
 
+* Circuit breakers: an electrical safety device designed to protect circuits from damage that could be caused from overcurrent, overload, or short circuits. The main job is to continuously monitor the current flowing through the circuit. There is a trip mechanism designed to determine if the current exceeds a threshold that could damage the circuit.
+* Voltage Regulator: a device in a circuit that maintains a constant output voltage level regardless of load conditions. There are linear voltage regulators or switching voltage regulators which are more efficient and better for high-power circuits.
+* Transformer: a device that transfers energy between circuits using electromagnetic induction. It is used to change voltage levels while maintaining the same frequency.
+* Capacitor: a component that stores and releases energy in a circuit. The key properties are capacitance and voltage rating which is the maximum voltage it can handle without breaking.
+
+## Weekly To Do List:
+1. Continue research on substation device factors and potential faults or issues that could arise due to equipment, etc.
+2. Meet with sub team on Sundays to report progress and set new goals.
+
+# Week 4
+## 9/22/24
+Researched more with the sub team on the common problems that arise within substations specifically due to equipment. The main factors that played into this were insulation breaking down, overheating, and mechanical wear. We also identified some methods that could be used to detect these issues.
+1. Monitor fluctuating temperature, current, or voltage levels.
+2. Use circuit breakers to try and distinguish abnormal conditions from normal conditions. The circuit breaker would accomplish this by interrupting the current of any overloaded circuits, short circuits, or ground faults. This could be detected by recognizing drops in power output, any interruptions in the power supply, or abnormal use of the equipment.
+
+## 9/26/24
+We considered merging the monitoring subteam or atleast combining our work and progress with the ROS/Helics sub team because they were mainly focusing on fault detection and implementing this as one of their main goals for this semester. Since this is one of our sub team's tasks we thought it would make sense to collaborate at some point.
+
+Also researched another potential issue with the substation which is transformer overloading. This can be described as high demand on power supply systems. The way to detect this issue when writing our code would be to implement a method that would load monitoring systems to then detect any signs of high power flow. A way to identify that there is an issue would be to detect transformers that are overheating based on the temperature parameter, check for any system alarms triggered, or detect any unstable voltage levels.
+
+## Weekly To Do List:
+1. Continue research on potential faults for the substation to help write the code.
+2. Potentially coordinate with the ROS/Helics sub team on fault implementation.
+3. Divide the midterm paper section and work on writing it.
+
 # Spring 2024
 # Week 1
 ## 1/11/24
