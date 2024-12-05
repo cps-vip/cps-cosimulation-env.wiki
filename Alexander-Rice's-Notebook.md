@@ -1,3 +1,130 @@
+# Week 15:
+_11/28/24-12/4/24_
+Happy Thanksgiving
+## Class Meeting
+* None
+## Team Meeting
+* Divided up work for the paper
+* Decided to let whoever was not at the meeting add whatever they need to add to the paper on their own
+This was my section of the final paper:
+We are using HELICS to model our substation and each device is simulated with a python script. The devices will use publishers and subscriptions to pass values between devices with the networking being simulated by inter-process communication (IPC) as a serial networking solution and DNP3 as the main communication method within the substation. Each device in the substation is simulated as a federate where it can pass signals within HELICS. The process level communication will utilize the IPC and a library like asyncio within python will be used. Some considerations for this approach is that scalability may eventually call for the device simulation to be done mainly in python and the setup and configuration of devices is tedious and error prone.
+
+# Week 14:
+_11/21/24-11/27/24_
+## Class Meeting
+* Final Presentation
+## Team Meeting
+* None
+
+```
+import asyncio
+async def handle_fetch(reader, writer):
+   addr = writer.get_extra_info('peername')
+   data = 200
+   print(f' Send: {data!r}')
+   writer.write(bytes([data]))
+   await writer.drain()
+   print("Close the connection")
+   writer.close()
+   await writer.wait_closed()
+async def main():
+   server = await asyncio.start_server(
+      handle_fetch, '127.0.0.1', 8888)
+   addrs = ',
+   .join(str(sock.getsockname()) for sock in server.sockets)
+   print (f' Serving on (addrs}')
+   async with server:
+      await server.serve_forever()
+asyncio.run(main())
+```
+
+```
+import asyncio
+async def tcp_fetch_client():
+   reader, writer = await asyncio.open_connection(
+      '127.0.0.1', 8888)
+   data = await reader.read(100)
+   message = int.from_bytes (data, "big")
+   addr = writer.get_extra_info('peername')
+   print (f"Received {message!r} from {addr!r}")
+   print('Close the connection')
+   writer.close()
+   await writer.wait_closed()
+asyncio.run(tcp_fetch_client())
+```
+
+# Week 13:
+_11/14/24-11/20/24_
+## Class Meeting
+* I worked on the IPC using [asyncio](https://docs.python.org/3/library/asyncio.html) and got a simple client server request and response working.
+## Team Meeting
+* Discussed final presentation
+
+[HELICS Integration](cps-vip/cps-cosimulation-env/tree/helics-integration)
+I worked on integrating HELICS into the simulation and getting a working simulation. I am using the simple_gridlabd_example as a starting point. Each device is simulated as a federate within HELICS. The setup uses a shell script that creates all the result files and runs each section and script accordingly. The heavy lifting gets done in the python scripts where the inputs and outputs are passed and processed.
+
+# Week 12:
+_11/7/24-11/13/24_
+## Class Meeting
+* Worked on fixing a bug with the federate not being created correctly
+## Team Meeting
+* Continue ongoing work 
+
+# Week 11:
+_10/31/24-11/6/24_
+Happy Halloween
+## Class Meeting
+* Discussed which devices need to be worked on: Transformer, Switchgear, and Circuit Breaker
+* I am working on the circuit breaker and trying to integrate it with HELICS
+## Team Meeting
+* Worked on device document and filled out a few sections that were left blank
+## Tasks
+- [x] Begin HELICS integration with circuit breaker device
+# Week 10:
+_10/24/24-10/30/24_
+## Class Meeting
+* Looked into where DNP3 rust gets the time from
+   * It gets time from the system time
+   * The system time call come from a function in rust that would have to be changed
+   * There is not a direct way to input the time from HELICS
+## Team Meeting
+* Continue work on the bindings
+## Tasks
+- [x] Fill out ROS team document for our devices
+
+# Week 9:
+_10/17/24-10/23/24_
+## Class Meeting
+* Looked into DNP3 bindings and implementation in python
+* Went through [DNP3 rust headers](https://docs.stepfunc.io/dnp3/1.6.0/c/dnp3_8h.html) to see what was available
+## Team Meeting
+* Assigned tasks for next meeting. I am looking into timing intervals in the DNP3 rust and HELICS integration
+## Tasks
+- [] Time in rust DNP3 and HELICS
+
+# Week 8:
+_10/10/24-10/16/24_
+## Class Meeting
+* Midterm Presentation
+## Team Meeting
+* Looked at previous devious model made by Xin Zhao to see what needs to be added.
+* For the network there are two options: go w/ DNP3 and hardcode it fully or generalize everything and make it more flexible for the future. Adam and Kaden are working on the bindings and getting a python script working.
+
+# Week 7:
+_10/3/24-10/9/24_
+## Class Meeting
+* Worked on paper section
+* Gathered research on networking architecture and the data concentrator architecture for DNP3
+![59e30c5a80e1be2cec46c78a6f66a6d7abda72aa](https://github.com/user-attachments/assets/614b3d02-7c2e-40c5-85d6-271af12f1903)
+My section:
+As DNP3 is easier to work with while maintaining efficiency and integrity and it is highly prevalent in North America, it is the main protocol used in our co-simulation. DNP3 is based around master stations and outstations that can be configured into different architectures depending on the needs of the SCADA system. These architectures include one-on-one, multi-drop, hierarchal, and data concentrator. The one-on-one architecture is a simple connection between one master station and one out station, multi-drop uses multiple outstation communicating with a single master, hierarchal integrates a sub master station (sub-master) between the main master and the outstation, and the data concentrator is a hierarchal model with multiple outstations connected to the sub-master. The best architecture for our purposes is be the data concentrator as it provides the flexibility of the hierarchical structure while allowing for multiple outstations.
+## Team Meeting
+* Discussed paper
+* Using past paper
+* Adding onto networking section by taking out Modbus and expanding on DNP3
+## Tasks
+- [x] Midterm Paper
+
 # Week 6:
 _9/26/24-10/2/24_
 ## Class Meeting
