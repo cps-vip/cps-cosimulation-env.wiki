@@ -516,8 +516,9 @@ To Do List:
 # November 24 2024 - November 30 2024
 - Thanksgiving holiday
 - To do list:
-- Enjoy time with family and friends
-- Split up final paper
+    - Enjoy time with family and friends
+    - Split up final paper
+    - Prepare for final exams
 
 # December 1 2024 - December 7 2024
 My contribution/addition to final paper:
