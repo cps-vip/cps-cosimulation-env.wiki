@@ -735,8 +735,7 @@ Helics Source
 
 # 9/2
 
-* first subteam meeting of the semester
-* prepared for kickoff presentation
+* prepared for kickoff presentation over discord chat
 * revisited my semester plan i created in spring to decide where to add new subteam members and what to focus on this semester
 
 ![fall 2024 semester plan](https://github.com/user-attachments/assets/2e1c62db-f1dd-4a5a-abf5-5b7fa0b9387a)
@@ -765,14 +764,68 @@ Helics Source
 * Also said our technical descriptions of everything were improving
 
 # Week 4
-#
-#
+
+# 9/9
+
+* first online subteam meeting
+* assigned first tasks for each subteam to work on
+![392589451-9d1fe64d-214a-40c3-8261-b1d8151cecab](https://github.com/user-attachments/assets/f02a5339-6f7f-45e8-bf53-da7ce417d505)
+* I need to come up with things to physically model, as well as possible weather conditions and other issues that may be location specific
+
+# 9/10
+
+* did some individual research for my task of looking into what we may have to physically model, as well as weather conditions/other possible issues
+* after checking some resources (mainly wikipedia but also a few others https://en.wikipedia.org/wiki/Substation) I think these are the most important things to consider for our model
+  * Core Components
+    * Transformers (power and instrument): For voltage/current adjustment and 
+      protection
+    * Switchgear: Circuit breakers and disconnectors for fault response
+    * Transmission Lines and Busbars: Power distribution nodes
+  * Fault and Electrical Modeling
+    * Simulate faults (short circuits, overheating, voltage surges) for testing.
+    * Power flow and impedance behavior integrated with HELICS and GridLAB-D.
+  * Monitoring and Sensors
+    * Protection relays and sensors (magnetometer, voltage, current) for fault detection
+    * Real-time data integration with ROS/HELICS and the station gateway using DNP3
+  * Environmental Factors
+    * Include weather impacts and obstacles (vegetation, nests, ice) for dynamic fault 
+      scenarios
+
+* some of this goes more into device modeling subteam territory, but it gives a good idea of what we need to work on as we start to try to integrate our progress with the device modeling subteam
+
+* also looked into possible alternative sensors, but megnetometer and LiDar still seem to be the best, most versatile options currently
+
+# 9/12
+
+* work day. checked in with team members on how they were progressing with their tasks, everybody seemed to be on pace. My semester plans tend to be a bit packed, so I'm trying to gauge whether we are on pace or not so I can consider it while making next semesters plan.
+
+* Safiy was debating on how to create an interface for ROS-HELICS
+  * option 1 involves broadcasting all HELICS federates to ROS by converting them into ROS topics. This method is simple to implement, as other ROS nodes can subscribe directly to the converted topics, making it easy to integrate. However, it is computationally inefficient and could become costly in terms of performance. 
+  * option 2 was to treat each ROS node as its own HELICS federate, subscribing to the necessary data from other HELICS federates. While this approach adds some overhead whenever a ROS node needs to interface with HELICS, it is far more efficient and avoids unnecessary computational waste.
+* This is what I understood from his discussion, basically there's an easy way and there's an efficient way. We likely will start with the easy way at first, and switch to the efficient way down the line while cleaning up our sim/refactoring.
+
 # Week 5
-#
-#
+
+# 9/16
+* weekly team meeting [full semester weekly standup notes](https://docs.google.com/document/d/16z8E3lgY4y1_99YX9pLbLqHl7imkujwJSMb1hpl8GM8/edit?tab=t.0)
+![image](https://github.com/user-attachments/assets/be2329fb-c4cd-4071-a047-370cada29283)
+![image](https://github.com/user-attachments/assets/8f633ca2-bdf1-4174-a69a-012e2039d2d3)
+![image](https://github.com/user-attachments/assets/8c117569-bb8f-46b6-915d-a353b98bdb2b)
+* my subteam (mission trajectory planning) and the nodes sensors subteam were overlapping a bit, because I was also doing some research on the sensors since it affects what missions we can create. It was decided that I should focus just on the stuff that can be modeled in substations so that the two subteams tasks are more clearly differentiated
+* other than that no issues, my research into what could be modeled for a substation was well received and taken into consideration for how we could create a connection point with the device modeling team
+
+# 9/19
+
+* while running Sabina's new scripts for the docker image, I listened in to her debate with Safiy about how all the ros/helics federates should be structured, since the code was building most of the time so I couldn't actively do anything.
+  * [Sabina's scripts](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57)
+* Sabina's idea emphasized a centralized control model, where data from GridLAB-D is funneled through a command and control federate, mirroring how faults are typically detected and managed in real-world systems. This approach involves parsing data from GridLAB-D to identify faults and then relaying commands to the ROS system, either via HELICS or directly through ROS topics. It aligns with the real-world flow of fault detection, where centralized systems aggregate information and issue commands based on detected anomalies, so personally I thought this made more sense to model.
+* Safiy's approach focused on direct device-robot communication using sensors such as the magnetometer. He thought this would make more sense to implement, as he saw the maintenace robots more as individual entities than as a hivemind. However, this doesn't quite make sense, as while they are individual entities, for them to be most efficiently distributing work among each other and spaced out best for quickest response times, a higher entity must be communicating with all of them to coordinate their efforts.
+* Sam and Will got in on the discussion too, and agreed that device fault detection mechanisms are often designed to send data to a central control system. This led to the decision to integrate fault injection into GridLAB-D using an existing module. By injecting faults and routing the data through a centralized federate, the plan now emphasizes creating a system that identifies faults in GridLAB-D and communicates them effectively to ROS, maintaining alignment with the hierarchical structure of real-world fault detection processes.
+* I think this is a big step in the right direction for their subteam, and I'm glad I was able to listen to their discussion as this greatly affects the mission trajectory planning subteam's (my subteam) tasks in the future.
+
 # Week 6
-#
-#
+# 9/23
+# 9/26
 # Week 7
 #
 #
