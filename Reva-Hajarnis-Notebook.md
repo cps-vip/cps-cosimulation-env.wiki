@@ -168,17 +168,17 @@ The next thing I worked on adding to the JSON file was the publications. After d
 ## 11/7/24
 I added the publication code to `Monitoring.json`:
 
-        `"publications": [
+    `"publications": [
 
-        {
+            {
 
-        "key": "Monitoring/transmission_voltage",
+            "key": "Monitoring/transmission_voltage",
 
-        "type": "complex",
+            "type": "complex",
 
-        "global": true
+            "global": true
 
-         }
+            }
 
     ]`
 
@@ -190,6 +190,21 @@ I added the publication code to `Monitoring.json`:
 ## 11/10/24
 
 ## 11/14/24
+I worked on adding the subscription code to `Monitoring.json`:
+
+    `"subscriptions": [
+
+        {
+
+        "key": "IEEE_123_feeder_0/totalLoad",
+
+        "type": "complex",
+
+        "required": true
+
+        }
+
+    ]
 
 ## Weekly To Do List:
 1. Divide slides for next week's final presentation.
