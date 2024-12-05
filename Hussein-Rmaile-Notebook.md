@@ -901,7 +901,7 @@ this week was pretty busy for me with midterms and projects due in other classes
 # 10/17
 
 * class meeting
-* decided to pivot more towards fault injection, as that subteam has been making good progress and the nodes/sensors subteam needs a bit more time (new member and a member with a time conflict, so it makes sense)
+* decided to pivot more towards fault injection after discussion with Safiy and the fault injection subteam, as that subteam has been making good progress and the nodes/sensors subteam needs a bit more time (new member and a member with a time conflict, so it makes sense)
 * planned to send a survey to the device modeling subteam to better understand what devices they have that might be ready for use in our missions and where we might be able to inject potential faults (this task is for my subteam, agreed that I would have it done by monday for our online subteam meeting)
 
 # 10/18
@@ -920,19 +920,20 @@ this week was pretty busy for me with midterms and projects due in other classes
 * shared the device modeling questionnaire and explained how I purposefully made it more in depth then might be necessary just to be safe, but won't require the device modeling team to answer all the questions if they can't/deem it irrelevant
 * everyone liked the questionnaire so i put it in the device modeling subteams discord channel with an explanation
 ![image](https://github.com/user-attachments/assets/a8a83c7c-24a6-461a-af15-638ef826f1b2)
+* Safiy also proposed the idea to use Jira to track tasks. It looks kind of confusing/convoluted to me, especially for a team that is only 7 people, but it is industry standard so we all joined and added our current tasks.
 
 # 10/24
 
 * we went over to the device modeling subteam and asked them if they could review our questionnaire and send back a response soon
 * they said yes they will get to it asap, and they also have some device .glm files they can send over to supplement our understanding of how they implemented their devices
+* I will also try to work with the nodes/sensors subteam on navigation, as it has overlap with my subteam (mission trajectory planning) and I also don't really have any subteam specific tasks to complete currently while I wait for the device modeling team's response to the questionnaire i sent them.
 
 # 10 /25
 
-* Since I don't really have anything subteam specific to do until the questionnaire response comes back, I decided to try running the Gazebo sim
+* Since I still don't really have anything subteam specific to do until the questionnaire response comes back, I decided to try running the Gazebo sim
 * Using this [tutorial](https://gazebosim.org/docs/all/getstarted/) that Natalie told me about in class yesterday, I was able to get it running in the docker container:
 
 ![image](https://github.com/user-attachments/assets/1fa84744-12ee-4bbd-a6b3-02b18646f614)
-
 
 # Week 11
 #
