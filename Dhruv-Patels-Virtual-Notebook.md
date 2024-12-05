@@ -521,16 +521,16 @@ To Do List:
 
 # December 1 2024 - December 7 2024
 My contribution/addition to final paper:
-`The analysis of potential faults provides a stable foundation for enhancing our framework. To further build on the research derived on potential faults, we are attempting to integrate a fault detection and response system within our environment. This system will provide a realistic representation of substation faults by incorporating physical device models alongside network communication protocols. The focus of our implementation will be fault detection integration, communication protocol resilience, and real-time monitoring.
 
-\begin{itemize}
-    \item \textbf{Fault Detection Integration}:  We aim to incorporate identifiable fault patterns into our model to simulate how particular components respond to stressful conditions. Specifically, we plan to implement detection mechanisms to monitor temperature variations, mechanical wear indicators via sensor data, and voltage instability abnormalities.
+- The analysis of potential faults provides a stable foundation for enhancing our framework. To further build on the research derived on potential faults, we are attempting to integrate a fault detection and response system within our environment. This system will provide a realistic representation of substation faults by incorporating physical device models alongside network communication protocols. The focus of our implementation will be fault detection integration, communication protocol resilience, and real-time monitoring.
+
+- Fault Detection Integration:  We aim to incorporate identifiable fault patterns into our model to simulate how particular components respond to stressful conditions. Specifically, we plan to implement detection mechanisms to monitor temperature variations, mechanical wear indicators via sensor data, and voltage instability abnormalities.
     
-    \item \textbf{Communication Protocol Resilience}: We aim to develop robust communication channels to maintain data integrity during fault conditions and facilitate secure data exchange during critical periods. Specifically, we plan to represent how fault information transmits throughout the hierarchy. Additionally, this step is crucial for us to understand how effectively fault information can be transmitted and used.
+- Communication Protocol Resilience: We aim to develop robust communication channels to maintain data integrity during fault conditions and facilitate secure data exchange during critical periods. Specifically, we plan to represent how fault information transmits throughout the hierarchy. Additionally, this step is crucial for us to understand how effectively fault information can be transmitted and used.
     
-    \item \textbf{Real-Time Monitoring}: Building on the lessons from the 2012 India Blackout, we aim to focus on monitoring voltage levels and power flow throughout our grid in real time. Moreover, we plan on including the ability to seamlessly track power exchanges, load balancing mechanisms, and control systems for voltage supervision.
-\end{itemize}
-This approach to fault detection aligns with our framework using HELICS and GridLAB-D. As a result, it allows us to test and validate various fault scenarios while ensuring system reliability and security.`
+- Real-Time Monitoring: Building on the lessons from the 2012 India Blackout, we aim to focus on monitoring voltage levels and power flow throughout our grid in real time. Moreover, we plan on including the ability to seamlessly track power exchanges, load balancing mechanisms, and control systems for voltage supervision.
+
+- This approach to fault detection aligns with our framework using HELICS and GridLAB-D. As a result, it allows us to test and validate various fault scenarios while ensuring system reliability and security.
 
 - To do list:
 - Finish final paper and note book for feedback and continue preparing for finals.
