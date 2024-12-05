@@ -101,6 +101,10 @@ Presented the midterm presentation (I presented the goals and tasks slides) and 
 1. The monitoring sub team should work with the ROS/Helics team at some point because we have very similar goals for this semester.
 2. The next best step to make technical progress for monitoring is to try and create a new python Helics federate to set up the rest of the code.
 
+## Weekly To Do List:
+1. Plan steps to write code
+2. Delegate research tasks
+
 # Week 8
 ## 10/20/24
 Continued to research more on the protection system failures:
@@ -125,6 +129,38 @@ We discussed the best way to start the Helics python federate or the JSON files 
 1. Get started on writing code
 2. Reach out to ROS/Helics
 3. Continue researching if necessary
+
+# Week 9
+## 10/27/24
+
+## 10/31/24
+
+## Weekly To Do List:
+
+# Week 10
+## 11/3/24
+
+## 11/7/24
+
+## Weekly To Do List:
+
+# Week 11
+## 11/10/24
+
+## 11/14/24
+
+## Weekly To Do List:
+
+# Week 12
+## 11/17/24
+
+## 11/21/24
+We presented our final presentations for the semester. I presented the tasks slide and showed the tasks we completed this semester as well as the tasks we aim to work on next semester. I showed a snippet of the JSON file rough draft I started working on for monitoring. I also proposed combining this sub team into the ROS/Helics team for next semester to avoid duplicate work.
+
+## Weekly To Do List:
+1. Divide work for the final paper and submit the paper by Dec 4
+2. Complete peer evaluation
+3. No more meetings for the semester
 
 
 # Spring 2024
