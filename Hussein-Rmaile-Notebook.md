@@ -713,15 +713,57 @@ Helics Source
   * This will create the basis of the robot that future semesters can more easily build upon, with the basis of the robot already set up and the ROS/HELICS integration mostly set up too (there will likely be changes made later to specify it's implementation more to the sensors being used)
 
 ## Fall 2024
+
 # Week 1
-#
-#
+
+# 8/22
+
+* syllabus week, first class VIP meeting
+* completed welcome quiz
+
 # Week 2
-#
-#
+
+# 8/29
+
+* new subteams for this semester were decided based on interest quiz, so we met the new subteam members
+
+* chose our sub-team meeting days (Mondays at 1pm)
+
+* discussed kick-off presentation requirements
+
 # Week 3
-#
-#
+
+# 9/2
+
+* first subteam meeting of the semester
+* prepared for kickoff presentation
+* revisited my semester plan i created in spring to decide where to add new subteam members and what to focus on this semester
+
+![fall 2024 semester plan](https://github.com/user-attachments/assets/2e1c62db-f1dd-4a5a-abf5-5b7fa0b9387a)
+
+* decided as a team to have Sabina and Safiy on fault detection, Joseph and Shrayes on physical environment, Isabella and Natalie on Nodes and Sensors, and me and Quentin on Mission and Trajectory planning.
+
+# 9/3
+
+* worked on my slides for the kick-off presentation
+* fall 2024 semester plan
+![fall 2024 semester plan](https://github.com/user-attachments/assets/c0b3f5c4-fdc9-4607-91a4-5de7829b9891)
+* simulation starters/foundational items to add to the simulation
+![simulation starters slide](https://github.com/user-attachments/assets/dab70ff7-b8e8-4e42-9e79-082408ba1cc8)
+* why magnetic fields are our first choice for sensing
+![why magnetic fields slide](https://github.com/user-attachments/assets/7eaac5e3-6bda-4274-adb7-beb7d7736e7b)
+* how we will measure progress
+![measuring progress slide](https://github.com/user-attachments/assets/6065f480-ca70-419f-9c48-6bf1fcf5a43d)
+* the slides were pretty similar to last semester, as they all still applied, so the main work I did was writing a semester plan justification that I spoke about during the presentation, to better explain the reasoning behind the decisions made. Here is the document:
+[fall 2024 plan justification.docx](https://github.com/user-attachments/files/18019297/fall.2024.plan.justification.docx)
+
+
+# 9/5
+
+* presented in class our [kickoff presentation](https://docs.google.com/presentation/d/1ZTrLjB1diTXKCm7CsQpv6eVqFbjgd2f4FLk3aZiQjiE/edit#slide=id.g2fbc7a79f1b_0_0)
+* Sam and Will shared as part of our feedback that they liked the semester plan, and were happy to see how far we progress by the end of the semester
+* Also said our technical descriptions of everything were improving
+
 # Week 4
 #
 #
