@@ -537,14 +537,26 @@ To Do List:
         - Tag communication: updates the HMI with the latest data and it's pretty efficient buy also lossy. Should only be suitable for display.
         - Stream communication: transfers data from FPGA to CPU using buffers and its optimized for high-speed tasks which balances CPU load and avoids buffer overflow.
         - FTP: mainly connection-oriented protocol that is used to send binary files to the NAS, and it's preferred for its low latency in requests that are successive.
-        - 
+        - Publish-Subscribe Pattern: practically simplifies data distribution by decoupling the senders and receivers. Also, it ensures that only relevant data is shared (which in turn enhances scalability and security).
 
 - To do list:
     - Wrap up reading the paper and notes on key portions to deepen understanding.
+    - Review cybersecurity portion of system.
 
 
 
 # November 10 2024 - November 16 2024
+- So for the cybersecurity of the system some core measures are taken. One is to replace the NTP with GPS synchronization for accurate time and enhanced security. Moreover, write access to controllers is denied (mainly from display-only computers).
+<img width="637" alt="Screenshot 2024-12-04 at 11 07 25 PM" src="https://github.com/user-attachments/assets/e85720a4-f2dc-4d2a-99a2-ae121a2c0352">
+- The firewall is installed to protect the FPGA controllers and NAS. Moreover, the host or the control computers are placed in a DMZ. This is done to isolate them from our trusted network. Additionally, to prevent tampering of any kind, the source code is removed from the host computers.
+
+- Main things I took away from the paper:
+    - Time Synchronization: we should attempt to use GPS synchronization for precision and to avoid any NTP vulnerabilities, this also helps to ensure timestamps for HELICS events remain accurate.
+    - Cybersecurity aspect: we need to employ firewalls for federate interactions and to secure sensitive components. Also, we should attempt to implement user authentication to minimize any exposure of our code (to limit tampering).
+    - We should design the HELICS federate with a modular design that we can reprogram if necessary (just like the FPGA framework).
+    - We should also enable flexible event-triggered mechanisms for diverse applications (fault analysis).
+    - We should attempt to use predefined triggers to log events efficiently for federate simulations.
+
 
 - To do list:
     - Divide the slides up for the final presentation and or develop new ones to display the research conducted throughout the semester.
