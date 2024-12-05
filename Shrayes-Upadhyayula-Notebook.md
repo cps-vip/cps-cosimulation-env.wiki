@@ -1,4 +1,8 @@
 # 11/10-11/16
+I'm still having my error persist when I try and launch one of the ros-gazebo packages due to weird placement of the CMAKE directly. Lots of debuging and unix nudging hasn't yielded anything valuable. Will continue to look at. 
+
+![Screenshot 2024-12-04 at 11 06 15 PM](https://github.com/user-attachments/assets/164f2054-3167-49a8-b62c-e07949363358)
+
 # 11/3-11/9
 Successfully got the ros gz bridge to work and let the robot begin to move by having them speak with one another. 
 ![rosgz](https://github.com/user-attachments/assets/c30c1b0e-7604-4141-a00a-0d6049b58a7f)
