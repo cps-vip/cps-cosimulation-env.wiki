@@ -26,3 +26,14 @@
 # 10/6/24
 * Contributed to the monitoring team tasks on the midpoint presentation for device modeling.
 # 10/13/24
+# 10/20/24
+# 10/27/24
+# 11/3/24
+# 11/3/24
+# 11/10/24
+# 11/17/24
+# 11/24/24
+# 12/1/24
+
+
+
