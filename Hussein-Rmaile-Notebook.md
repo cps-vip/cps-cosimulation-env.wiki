@@ -753,9 +753,6 @@ Helics Source
 ![why magnetic fields slide](https://github.com/user-attachments/assets/7eaac5e3-6bda-4274-adb7-beb7d7736e7b)
 * how we will measure progress
 ![measuring progress slide](https://github.com/user-attachments/assets/6065f480-ca70-419f-9c48-6bf1fcf5a43d)
-* the slides were pretty similar to last semester, as they all still applied, so the main work I did was writing a semester plan justification that I spoke about during the presentation, to better explain the reasoning behind the decisions made. Here is the document:
-[fall 2024 plan justification.docx](https://github.com/user-attachments/files/18019297/fall.2024.plan.justification.docx)
-
 
 # 9/5
 
@@ -823,21 +820,120 @@ Helics Source
 * Sam and Will got in on the discussion too, and agreed that device fault detection mechanisms are often designed to send data to a central control system. This led to the decision to integrate fault injection into GridLAB-D using an existing module. By injecting faults and routing the data through a centralized federate, the plan now emphasizes creating a system that identifies faults in GridLAB-D and communicates them effectively to ROS, maintaining alignment with the hierarchical structure of real-world fault detection processes.
 * I think this is a big step in the right direction for their subteam, and I'm glad I was able to listen to their discussion as this greatly affects the mission trajectory planning subteam's (my subteam) tasks in the future.
 
+# 9/20
+
+* I continued with [Sabina's scripts](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57) to try and install the new version of the docker image, but I got stuck. I figured it could be an issue with me not doing it all in one sitting, so I restarted from the beginning and still got stuck at the same part. I will discuss this with her next subteam meeting.
+![image](https://github.com/user-attachments/assets/69852bbb-09ad-4355-b428-e819b12ed3a9)
+![image](https://github.com/user-attachments/assets/512c2a4f-cf19-4021-86ae-20e76b5138ea)
+![image](https://github.com/user-attachments/assets/262b293c-7e14-4c52-9e57-10e9be8d352b)
+![image](https://github.com/user-attachments/assets/fc151d3e-309a-4f8a-9941-4f566b946bd9)
+* all of these steps worked up until the gridlab d installation below, which wouldn't install properly. there was no error message, but it would kind of freeze for a bit before finishing, and when chceking the gridlab-d version nothing would be returned.
+![image](https://github.com/user-attachments/assets/89b910c5-41e9-4c0e-8b17-069dd75be3ea)
+
 # Week 6
+
 # 9/23
+
+* brought the installation issue with Sabina's scripts to her attention. As it was an online meeting, we decided to try and resolve it thursday in class.
+* Discussed the midterm paper
+* meeting ended a bit early as we mostly were just working with our subteams to continue our tasks.
+* Quentin hasn't really been active for our subteam, I sent him a message to check up on what he's done so far but he hasn't responded yet.
+
 # 9/26
+
+* due to the hurricane, our class meeting was moved to online.
+* Sam and Will helped share resources for the Nodes/Sensors subteam, as well as showed all of us some tools that can be used for diagramming instead of draw.io
+
+this week was pretty busy for me with midterms and projects due in other classes, so my progress was a bit lighter than usual
+
 # Week 7
-#
-#
+# 9/30
+
+* Safiy made a [midterm paper outline](https://docs.google.com/document/d/16Wf9zvkviNqPBV_t4vWsUqmOijhvdlS0SKcHijH576k/edit?tab=t.0)
+  * We didn't really use it, as the existing paper had a better structure, but it was useful in discussing what new info each of us would add or update to the paper
+  * I worked on the progress and future plans section as always
+  * Safiy said he ran into the same issue with Sabina's scripts while trying to install the new container, she's been looking into it and will hopefully have a solution soon.
+
+# 10/2
+
+* finished my section of our [midterm paper](https://drive.google.com/file/d/1sUfqW2Pq7EzE2q3GrQ_-sRDcYVBI0rdV/view) in the morning
+  * the gantt chart is the same, as we have been keeping up with the plan currently and are progressing at a proper pace, so no changes needed to be made
+![fall 2024 semester plan](https://github.com/user-attachments/assets/ea464995-9ae7-4c20-ad1a-c863711627cf)
+  * I rewrote the section to discuss our current progress and how we were keeping pace with the chart, and I also fully wrote the conclusion section to reiterate our progress and explain how it fits into our more longterm goals with the VIP, and possible future directions we can take as we progress.
+[midterm paper section.docx](https://github.com/user-attachments/files/18020948/midterm.paper.section.docx)
+
+# 10/3
+
+* Sabina figured out that the issue with the docker installation had to do with the C-make file locations, and once that was resolved I was able to fully install the new container according to the rest of the [instructions](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57)
+* the full example was able to run now:
+![image](https://github.com/user-attachments/assets/72b58bcd-37d5-4aab-8348-3d228e3e346f)
+
 # Week 8
-#
-#
+
+# 10/7
+
+* discussed how our midterm presentation slides would be split up
+
+# 10/8
+
+* worked on the [midterm presentation](https://docs.google.com/presentation/d/1HzaKoEoGk5fbkBq3Z_HTk_cs3tCTaY8InMzzSzCB6DA/edit#slide=id.g2bdc21486d8_0_7457)
+* simulations starters/foundations of the sim
+![simulation starters slide](https://github.com/user-attachments/assets/ae7c4d8c-4519-4c32-b0b6-9d8498f0f9b2)
+* why magnetic fields
+![why magnetic fields slide](https://github.com/user-attachments/assets/128e9c9a-b764-4be3-bbd6-9f8c7b00d67e)
+* semester plan
+![fall 2024 semester plan](https://github.com/user-attachments/assets/0993298d-9f2b-4ddb-9287-b12980b913df)
+* measuring progress
+![measuring progress slide](https://github.com/user-attachments/assets/16f0934e-db98-4706-819f-d96d7b7363b8)
+[fall 2024 plan justification.docx](https://github.com/user-attachments/files/18021496/fall.2024.plan.justification.docx)
+* my slides didn't really change much, as we were progressing at the correct pace to keep up with our semester plan, so I wrote up talking points/ what I would say during the presentation to give a clearer picture of our overall progress and what our next steps/direction might be afterwards. Here is the document: [fall 2024 plan justification.docx](https://github.com/user-attachments/files/18019297/fall.2024.plan.justification.docx)
+
+# 10/10
+
+* we presented in class today
+* feedback was that we need to come up with more specific "missions" for the bot, goals for what it can accomplish. this is my subteams task, so I need to communicate with the device modeling team to see what devices they have that we can interact with for missions
+
 # Week 9
-#
-#
+
+# 10/14
+
+* no subteam meeting because of Fall break at Georgia Tech
+
+# 10/17
+
+* class meeting
+* decided to pivot more towards fault injection, as that subteam has been making good progress and the nodes/sensors subteam needs a bit more time (new member and a member with a time conflict, so it makes sense)
+* planned to send a survey to the device modeling subteam to better understand what devices they have that might be ready for use in our missions and where we might be able to inject potential faults (this task is for my subteam, agreed that I would have it done by monday for our online subteam meeting)
+
+# 10/18
+
+* created the device modeling questionnaire in a word doc
+  * [Device Modeling Questionnaire for Power Grid Simulation.docx](https://github.com/user-attachments/files/18021674/Device.Modeling.Questionnaire.for.Power.Grid.Simulation.docx)
+* made sure it could get a comprehensive understanding of any models, and wrote it in a way where it almost asks too many questions, but will make it clear to the device modeling team that if they don't know the answer yet/a question doesn't apply they don't need to respond to it, just answer as best as they could
+
 # Week 10
-#
-#
+
+# 10/21
+
+* checked up on the progress on tasks assigned last thursday in class (shown below)
+![image](https://github.com/user-attachments/assets/a9be9e47-7cb9-4b16-9c3c-6024307cbbd5)
+![image](https://github.com/user-attachments/assets/584e562f-7801-4a52-b780-a80e73759d91)
+* shared the device modeling questionnaire and explained how I purposefully made it more in depth then might be necessary just to be safe, but won't require the device modeling team to answer all the questions if they can't/deem it irrelevant
+* everyone liked the questionnaire so i put it in the device modeling subteams discord channel with an explanation
+![image](https://github.com/user-attachments/assets/a8a83c7c-24a6-461a-af15-638ef826f1b2)
+
+# 10/24
+
+* we went over to the device modeling subteam and asked them if they could review our questionnaire and send back a response soon
+* they said yes they will get to it asap, and they also have some device .glm files they can send over to supplement our understanding of how they implemented their devices
+
+# 10 /25
+
+* Since I don't really have anything subteam specific to do until the questionnaire response comes back, I decided to try running the Gazebo sim
+* Using this [tutorial](https://gazebosim.org/docs/all/getstarted/) that Natalie told me about in class yesterday, I was able to get it running in the docker container:
+![image](https://github.com/user-attachments/assets/1fa84744-12ee-4bbd-a6b3-02b18646f614)
+
+
 # Week 11
 #
 #
