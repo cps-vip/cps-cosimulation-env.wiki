@@ -132,10 +132,24 @@ We discussed the best way to start the Helics python federate or the JSON files 
 
 # Week 9
 ## 10/27/24
+Mainly checked in with other group members on their progress and seeing how I could build from there. We combined our research to see what everyone had collectively compiled. I also created a new JSON filed in the `simple_gridlabd_example` folder called `Monitoring.json`.
 
 ## 10/31/24
+I begin working on the JSON file by first looking at the previous files that already exist within the folder and then adding to `Monitoring.json`:
+`"coreInit": "--federates=1",
+    "coreName": "Monitoring Federate",
+    "coreType": "zmq",
+    "name": "Monitoring",
+    "offset": 0,
+    "period": 60,
+    "timeDelta": 1,
+    "logfile": "output.log",
+    "log_level": "warning",
+    "uninterruptible": true,`
 
 ## Weekly To Do List:
+1. Continue working on code files and potentially add more.
+2. Share progress with new members on the monitoring sub team.
 
 # Week 10
 ## 11/3/24
@@ -143,6 +157,8 @@ We discussed the best way to start the Helics python federate or the JSON files 
 ## 11/7/24
 
 ## Weekly To Do List:
+1. Continue working on code files and potentially create a new federate.
+2. Add to background research on faults.
 
 # Week 11
 ## 11/10/24
@@ -150,9 +166,12 @@ We discussed the best way to start the Helics python federate or the JSON files 
 ## 11/14/24
 
 ## Weekly To Do List:
+1. Divide slides for next week's final presentation.
+2. Take pictures of code progress for the slides.
 
 # Week 12
 ## 11/17/24
+Divided up slides for the final presentation and created new slides to add our new progress from this semester. Mainly worked on completing my slides and checking over the rest of the sub team's to make sure everything aligns.
 
 ## 11/21/24
 We presented our final presentations for the semester. I presented the tasks slide and showed the tasks we completed this semester as well as the tasks we aim to work on next semester. I showed a snippet of the JSON file rough draft I started working on for monitoring. I also proposed combining this sub team into the ROS/Helics team for next semester to avoid duplicate work.
