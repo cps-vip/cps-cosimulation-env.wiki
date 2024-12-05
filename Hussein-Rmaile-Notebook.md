@@ -823,11 +823,17 @@ Helics Source
 # 9/20
 
 * I continued with [Sabina's scripts](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57) to try and install the new version of the docker image, but I got stuck. I figured it could be an issue with me not doing it all in one sitting, so I restarted from the beginning and still got stuck at the same part. I will discuss this with her next subteam meeting.
+
 ![image](https://github.com/user-attachments/assets/69852bbb-09ad-4355-b428-e819b12ed3a9)
+
 ![image](https://github.com/user-attachments/assets/512c2a4f-cf19-4021-86ae-20e76b5138ea)
+
 ![image](https://github.com/user-attachments/assets/262b293c-7e14-4c52-9e57-10e9be8d352b)
+
 ![image](https://github.com/user-attachments/assets/fc151d3e-309a-4f8a-9941-4f566b946bd9)
+
 * all of these steps worked up until the gridlab d installation below, which wouldn't install properly. there was no error message, but it would kind of freeze for a bit before finishing, and when chceking the gridlab-d version nothing would be returned.
+
 ![image](https://github.com/user-attachments/assets/89b910c5-41e9-4c0e-8b17-069dd75be3ea)
 
 # Week 6
