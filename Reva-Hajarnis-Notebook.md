@@ -162,8 +162,23 @@ I begin working on the JSON file by first looking at the previous files that alr
 
 # Week 10
 ## 11/3/24
+The next thing I worked on adding to the JSON file was the publications. After discussing with the sub team and then looking back through the background research I did, we decided that one of the most important parameters to include is the voltage level. I continued to look more into how this could be used to monitor the substation since fault detection is mainly done through the voltage changes.
 
 ## 11/7/24
+I added the publication code to `Monitoring.json`:
+`"publications": [
+
+        {
+
+        "key": "Monitoring/transmission_voltage",
+
+        "type": "complex",
+
+        "global": true
+
+         }
+
+    ]`
 
 ## Weekly To Do List:
 1. Continue working on code files and potentially create a new federate.
