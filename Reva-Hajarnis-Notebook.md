@@ -136,6 +136,7 @@ Mainly checked in with other group members on their progress and seeing how I co
 
 ## 10/31/24
 I begin working on the JSON file by first looking at the previous files that already exist within the folder and then adding to `Monitoring.json`:
+
 `"coreInit": "--federates=1",
 
     "coreName": "Monitoring Federate",
@@ -166,6 +167,7 @@ The next thing I worked on adding to the JSON file was the publications. After d
 
 ## 11/7/24
 I added the publication code to `Monitoring.json`:
+
 `"publications": [
 
         {
