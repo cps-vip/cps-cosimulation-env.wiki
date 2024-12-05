@@ -1,3 +1,9 @@
+# 11/10-11/16
+# 11/3-11/9
+# 10/27-11/2
+# 10/19-10/26
+-No Updates, Backpack stolen, reinstalled all software
+# 10/11-10/18
 # 10/3-10/10
 I completed all of the ROS CLI tutorials and am planning on moving to the intermediate tutorials/working more closley with Joeseph on ROS/Gazebo integrations. 
 
