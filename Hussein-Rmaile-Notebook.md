@@ -936,16 +936,44 @@ this week was pretty busy for me with midterms and projects due in other classes
 ![image](https://github.com/user-attachments/assets/1fa84744-12ee-4bbd-a6b3-02b18646f614)
 
 # Week 11
+
 # 10/28
+
+* met and updated each other on progress towards our respective tasks
+* the device modeling team also shared their response to the questionnaire i sent them, so i took a look at it independently after our meeting ended
+  * [device modeling team questionnaire response](https://docs.google.com/document/d/1xzfZmhtCdf0YB943b_FGawpy3qdw3OqQ/edit)
+* we also made this high level overview of how all the different federates and programs will connect with each other: [integration diagram](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view)
+
 # 10/31
 
+* I couldn't make it to class today due to a family emergency. I looked over the [device modeling subteam's response](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view) to our questionnaire though later in the night.
+* I summarized their response into a more high level format to further discuss next meeting: [Summary of Device Modeling Questionnaire Response.docx](https://github.com/user-attachments/files/18025034/Summary.of.Device.Modeling.Questionnaire.Response.docx)
+
 # Week 12
+
 # 11/4
+
+* we didn't meet today due to several other members having time conflicts, and instead just updated each other in the discord channel
+* agreed to discuss the device modeling team's response to the questionnaire on Thursday
+
 # 11/7
 
+* reviewed the device modeling subteam's [survey response](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view) as a team and also shared my [high level summary](https://github.com/user-attachments/files/18025034/Summary.of.Device.Modeling.Questionnaire.Response.docx) with the team and discussed next steps based on this
+* moving further into fault injection as it is a good entry point for integration with the device modeling team
+
 # Week 13
+
 # 11/11
+
+  * I was unable to make it to our weekly meeting as my registration time was right before it started, so I couldn't join as I was still registering for classes
+  * the team met briefly to discuss their progress. we are working towards integration by the presentation next week.
+
 # 11/14
+
+  * I was unable to make it to class today because I had a conflicting job interview to attend
+  * informed by team that the final presentation was discussed for a bit, and the rest of the time was about integrating Sabina and Safiy's work
+
+* this was another very slow week for me, as with class registration, job interview prep, and a midterm, I had very little time for VIP. I did check others notebooks and ask them about their progress on their tasks though, just to stay updated. It seems like we are making good progress, it's not quite matching the semester plan because we shifted focus a bit, but it is good progress and at a similar pace as planned. we also should be integrated sufficiently by our presentation next week.
 
 # Week 14
 # 11/18
