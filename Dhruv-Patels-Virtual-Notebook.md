@@ -478,7 +478,7 @@ To Do List:
 - Continue to receive updates on monitoring progress and tasks.
 
 # October 17 2024
-- Wasn't physically present in class since I have a time conflict and some exams.
+- Wasn't physically present in class since I have a time conflict and some exams (due to this -> wasn't able to work on much).
 
 To Do List:
 - Meet with team on Sunday.
@@ -492,26 +492,72 @@ To Do List:
 - View and understand the parts within the device modeling repository.
 - Link: [Github Repo - Device modeling](https://github.com/cps-vip/cps-cosimulation-env/wiki/Xin-Zhao-Notebook#dnp3-distributed-network-protocol)
 
+To Do List:
+- Meet with team on Sunday.
+
 
 # October 27 2024 - November 2 2024
-- Began reading paper on 
+- Began reading paper "Design of an Industrial IoT-Based Monitoring System for Power Substations" as it directly relates to what the monitoring subteam is attempting to implement.
+- Key Notes from paper:
+    - Focus is on Industrial IoT (branch of IoT focused on real-time (RT) monitoring and control in industrial environments, supports tasks related to monitoring equipment, identifying faults, and enhancing grid reliability and stability) for real-time substation monitoring.
+    - Data Acquisition: Sampling critical parameters at varying rates.
+    - Synchronization: GPS ensures precise timestamps to avoid insecure protocols
+    - Data Processing: Combines FPGA and CPU processing to ensure optimal RT performance.
+    - IIoT in relation to power substation relevance ensures optimal resource utilization and reduces downtime.
+    - Field-Programmable Gate Arrays (FPGA-Based System): offers high-speed hardware suited for real-time applications.
+    - High-Speed Data Acquisitions: collect real-time parameters (voltage, current, temp, and breaker status).
+        - sampling rates: there are adjustable rates for steady-states (normal condition/operation), and transient conditions (rapid changes).
+    - GPS Synchronization:
+        - Helps ensure precise timing for all data. As a result, it enables accurate analysis and cross-device coordination.
+        - provides timestamping which is crucial for detecting and analyzing transient conditions.
+
+
 - To do list:
+    - Continue reading and understanding "Design of an Industrial IoT-Based Monitoring System for Power Substations" paper and concepts
+    - Continue reading papers relating to real life implementations of Monitoring Systems for power substations to deepen understanding of IIot-based systems components and application in real substations. Moreover, identify key points to include IIoT features into our personal substation model.
 
 
 # November 3 2024 - November 9 2024
+- Continued reading paper "Design of an Industrial IoT-Based Monitoring System for Power Substations"
+- Key Notes from paper P2:
+    - Data Processing and Storage: So the FPGA processing practically handles low-latency tasks like signal filtering computations, and condition monitoring.
+    - CPU Processing: practically complements FPGA by running advanced algorithms and longer analyses.
+    - Network-Attached Storage (NAS): practically offers centralized and secure storage for long-term data archiving.
+        - This also supports distributed access for analytics and visualizations.
+    - Steady-State conditions:
+        - practically covers normal operations where parameters remain intact or in predefined ranges.
+        - Moreover, it helps in assessing the performance, energy efficiency, and signs of degradation.
+    - Now for Transient Conditions:
+        - Transient conditions require immediate detection and resolution because if that doesn't occur -> cascading failures do.
+        - I believe this includes faults, surges, and other means of changes that occur rapidly.
+    - We need to include secure protocols and encrypted communication safeguards to sensitive substation data as IoT and IIoT systems are vulnerable to cyberattacks (because they are interconnected).
+    - It also discussed an improved means for fault detection (real-time systems are able to detect and isolate faults faster than SCADA systems). Also, predictive maintenance allows us to monitor equipment and predict failures before they occur. As a result, it reduces overall costs and enhances stability and reliability.
+    - So in the paper, the system generated large data volumes as proven in this quote "produces a large amount of data during operation. Three phases of voltages on two 138-kV lines are measured simultaneously with a sampling rate of 2000 samples per second for each phase, which produces 12 000 input data every second". Static IP is used as a solution to ensure reliable communication across each device and protocols such as TCP/IP is are for secure data transfer.
+    - Types of communication methods:
+        - Tag communication: updates the HMI with the latest data and it's pretty efficient buy also lossy. Should only be suitable for display.
+        - Stream communication: transfers data from FPGA to CPU using buffers and its optimized for high-speed tasks which balances CPU load and avoids buffer overflow.
+        - FTP: mainly connection-oriented protocol that is used to send binary files to the NAS, and it's preferred for its low latency in requests that are successive.
+        - 
 
 - To do list:
+    - Wrap up reading the paper and notes on key portions to deepen understanding.
+
 
 
 # November 10 2024 - November 16 2024
 
 - To do list:
+    - Divide the slides up for the final presentation and or develop new ones to display the research conducted throughout the semester.
+    - Make video on my portion of the final presentation as I have a time conflict.
+
 
 
 # November 17 2024 - November 23 2024
-
+- Divided the slides up for the final presentation and developed new slides to include the progress we made this semester. So far, Device Modeling hasn't made much visible progress. As a result, the goals remain the consistent from the previous presentation.
+- For this week, I delivered my portion of the presentation via a video. Specifically, I targeted the goals section of Device Modeling since I was the one to develop and research the tasks our team wishes to accomplish in the near future. Development of a HELICS federate has begun and that was mentioned in the video (I believe).
 - To do list:
-
+    - Fall break so we won't have a meeting next week
+    - wrap up classes
 
 # November 24 2024 - November 30 2024
 - Thanksgiving holiday
@@ -519,6 +565,7 @@ To Do List:
     - Enjoy time with family and friends
     - Split up final paper
     - Prepare for final exams
+    - Complete Peer Evaluations
 
 # December 1 2024 - December 7 2024
 My contribution/addition to final paper:
