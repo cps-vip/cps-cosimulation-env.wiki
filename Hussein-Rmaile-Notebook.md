@@ -936,20 +936,24 @@ this week was pretty busy for me with midterms and projects due in other classes
 ![image](https://github.com/user-attachments/assets/1fa84744-12ee-4bbd-a6b3-02b18646f614)
 
 # Week 11
-#
-#
+# 10/28
+# 10/31
+
 # Week 12
-#
-#
+# 11/4
+# 11/7
+
 # Week 13
-#
-#
+# 11/11
+# 11/14
+
 # Week 14
-#
-#
+# 11/18
+# 11/21
+
 # Week 15
-#
-#
+# 11/25
+# 11/28
+
 # Week 16
-#
-#
+# 12/2
