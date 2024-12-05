@@ -188,6 +188,7 @@ I added the publication code to `Monitoring.json`:
 
 # Week 11
 ## 11/10/24
+I then researched and looked through already existing files to learn how to add the subscriptions section for the file. We realized the current is also an important parameter to include as a baseline so we used total load for the subscription.
 
 ## 11/14/24
 I worked on adding the subscription code to `Monitoring.json`:
