@@ -27,15 +27,21 @@
 * Contributed to the monitoring team tasks on the midpoint presentation for device modeling.
 * UPDATE: Due to conflict with work schedule I was not able to make meetings on Sunday, however, I am checking in with my team members for updates and goals that I can work on.
 # 10/13/24
-* 
+* After our in person class, we came up with some goals for the monitoring team to help out device modeling.
+* 1) Work on a new helics federate component that represents a simple example.
 # 10/20/24
-* 
+* To start the goal from last week I looked through the simple gridlabd example :  https://github.com/cps-vip/cps-cosimulation-env/tree/main/simple_gridlabd_example.
+* Also looked through the .json and .py files to better understand what needs to be done.
 # 10/27/24
-*
+* Because I did not know a lot about helics before, I decided to read the helics document : https://docs.helics.org/en/latest/user-guide/index.html
+* Read through from the orientation -> examples
 # 11/3/24
-*
+* Learned more about federates, timing variables, publishers and subscribers, and types of data to send and receive.
+* I had a fairly busy week, so I did not have much time to work on my VIP goals.
 # 11/10/24
-* 
+* Instead of working on the simple helics example, I talked with Alex from networking to see what would be the most beneficial to help them as they were creating their models. 
+* We decided that we would start implementing the .py and .json files in either the bay-level, station-level, or process-level of the simulation.
+* Since most of the process-level files had not been worked on, the monitoring team took up the goal to work on understanding and implementing these files.
 # 11/17/24
 * Reading through incomplete process level files, as well as implementing some .json files in the GitHub repository.
 # 11/24/24
