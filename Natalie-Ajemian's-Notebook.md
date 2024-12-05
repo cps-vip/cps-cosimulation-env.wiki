@@ -207,7 +207,12 @@
         * Since NAV2 hasn't been integrated yet, it is floating around ROS2 and Gazebo
     * Separately, discussed with Isabella, Will and Sam about how the Nav2 tutorials generally prefer ROS2 Jazzy or newer, creating issues with Humble 
 * Talking with Isabella
-    * We haven't been able to speak a whole lot this semester since she has a class conflict, but we were able to gather resources together for next semester. Currently, they are in the Nodes/Sensors thread under the `#subteam-ros-helics` channel in Discord
+    * We haven't been able to speak a whole lot this semester since she has a class conflict, but we were able to gather resources together for next semester. Currently, they are in the Nodes/Sensors thread under the `#subteam-ros-helics` channel in Discord.
+    * Resources:
+        * [Fall 2024 Nodes & Sensors Notes (Google Document)](https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit?usp=sharing)
+        * [High-Level Overview of the the ROS-HELICS Integration](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view)
+        * [ROS-HELICS Team Docker](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc)
+
 
 ## Week 15 (11/25-11/29)
 * Slow week due to Thanksgiving break - no meetings.
@@ -220,4 +225,5 @@
 * Individual time
     * Added language to Nodes & Sensors section explaining difficulties with installing NAV2 (since most documentation is for newer ROS2 systems than Humble) and a graphic with the NAV2 pathfinding example demonstration\
     ![](https://drive.google.com/uc?export=view&id=1hJKATe7fhMML4UqWUEaL9z97XqCJq70W)
-    *  Fixed the labelling of some figures to be more accurate
+    * Fixed the labelling of some figures to be more accurate
+    * Final Paper ([PDF](https://drive.google.com/file/d/1Zs1dTRos3MtTT8VfsPbDbSzi8gu8fXNk/view?usp=sharing))
