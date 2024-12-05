@@ -540,71 +540,252 @@ For ROS/HELICS we finally resolved the open source contribution dilemma and came
 
 Furthermore, we discussed a Docker build environment to make it easy for other developers to ramp up and quickly contribute to the HELICS/ROS integration. We would build HELICS and Gridlab-D with appropriate flags in that image and include a ROS Humble installation. The image would be hosted on our Github container registry for cps-vip. How to: https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry 
 
-We also discussed bugs from last semester. Sabina was tasked with a better cleanup script. Additionally, in her docker image files were not copied with correct permissions. I recommended using CHMOD in Docker to set permissions while copying.
-
-![image](https://github.com/user-attachments/assets/79d8fab7-e09a-4a3f-8cb2-561b0e8574aa)
-
 
 # Entry 39 - 9/19/2024
 
+We discussed bugs from last semester. Sabina was tasked with a better cleanup script. Additionally, in her docker image files were not copied with correct permissions. I recommended using CHMOD in Docker to set permissions while copying.
 
+![image](https://github.com/user-attachments/assets/79d8fab7-e09a-4a3f-8cb2-561b0e8574aa)
+
+I began work on the Dockerfile, following installation instructions from Sabina's Notion: https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57?pvs=4
+
+Additionally, Sabina and I decided to shift from our initial device-robot interaction model using the magnetometer. I decided to discuss with Sam how faults are detected in the real world. Turns out that usually a device has some fault detection mechanism and sends it to a centralized command and control model. Sam recommended injecting faults into Gridlab-D using a fault injection module that is already available. We finally came up with a plan to have a python command and control federate that will receive data from gridlab-D, parse it to detect faults and then send commands to a ROS federate either through a ROS topic itself or through HELICS again.
 
 
 # Entry 40 - 9/23/2024
-- Meeting  
-- Discussing  
+
+I was not able to make it to the meeting due to a high fever. However, we came to the consensus to move forward with last week's work. I began facing unresolvable issues with building Gridlab-D. Mainly that it was completely unable to find HELICS headers despite using the verbatim command 
+```
+cmake -DCMAKE_INSTALL_PREFIX=~/software/GridLAB-D -DCMAKE_BUILD_TYPE=Release -DGLD_USE_HELICS=ON -DGLD_HELICS_DIR=~/software/HELICS/build/lib -G "CodeBlocks - Unix Makefiles" ..
+```
+I checked paths and everything seemed correct. It was sourced from the official documentation: https://gridlab-d.shoutwiki.com/wiki/CMake_Build#Enable_building_with_HELICS
+
+![image](https://github.com/user-attachments/assets/26f83c9e-e45c-4b33-bc78-4e450e19fe55)
+
 
 # Entry 41 - 9/26/2024
-- Meeting  
-- Discussing  
+
+We met in class and discussed better diagramming with the paper draft coming up. I was introduced to mermaid.live, a tool to make such diagrams. I normally used draw.io so it was interesting to learn. Additionally, I shared the previous semester final paper with the team and instructed them to use it to ramp up before the paper draft deadline next week
 
 # Entry 42 - 9/30/2024
-- (No details provided)  
+
+I came up with the outline of our midterm paper.
+
+![image](https://github.com/user-attachments/assets/e397ed4a-fa89-4780-b1d5-47a4c2498b9f)
+
+I finalized the pseudocode for the two interface options we had to allow HELICS and ROS integration
+
+![image](https://github.com/user-attachments/assets/f4227993-a70f-4344-a276-2486c6c9e102)
+
 
 # Entry 43 - 10/3/2024
-- (No details provided)  
+
+Found another method to build Gridlab-D via Github. Ran into the same error of being unable to find HELICSConfig.cmake.
+
+![image](https://github.com/user-attachments/assets/e079a1df-e44c-4654-834d-05666efcce17)
+
 
 # Entry 44 - 10/7/2024
-- (No details provided)  
+
+Prepared slides for the midterm presentation. Proposed the container images and mentioned the challenge of getting permission to use Github packages and the Container registry.
+
+![image](https://github.com/user-attachments/assets/8d893aae-f932-42b9-82d7-83d7441c05ce)
+
 
 # Entry 45 - 10/10/2024
-- (No details provided)  
 
-# Entry 46 - 10/14/2024
-- (No details provided)  
+In the midterm presentation, I explained that we infact do have a container registry in Github although it is not very visible. Plans to get permission once we figure out how to push our images.
 
 # Entry 47 - 10/17/2024
-- (No details provided)  
+
+Addressed various areas of our command and control model. With mission planning we came up with the idea that the ROS/HELICS team will insert a fault into the Gridlab-D substation which will be processed by our command and control that will send a command to ROS. The ROS robot will then move in Gazebo. 
+
+We would use an IF ELSE statement to detect erroneous values from the Gridlab-D data within the command and control center. The command will trigger a movement to a point X in the substation. This will be our basic proof of concept. Additionally we had Mission and Trajectory Planning prepare a questionnaire for the Device Modelling team:
+
+What is the device?
+Outputs of the device (voltage, current)
+Data type (complex, value, string, floating)
+Simulation configuration
+Potential faults and how we can produce them
+Communication protocols
+Physical structure and location ( a rough idea)
+
 
 # Entry 48 - 10/21/2024
-- (No details provided)  
 
-# Entry 49 - 10/24/2024
-- (No details provided)  
+Proposed the idea of using JIRA to track our team's progress and use agile techniques to speed up our prototype development. Added all team members. Created a board akin to this:
+
+![image](https://github.com/user-attachments/assets/cf774054-83e2-40a0-bdbd-1e1c36495823)
+Example from official JIRA website.
+
+Reviewed questionnaire completed by Hussain and sent to Device Modelling.
+
+# Entry 49 - 10/24/2024 
+
+Met the Device Modelling team and introduced the questionnaire. They also mentioned they will be sending their progress in the form of glm files.
+Decided to have a robot design team in the future for the physical robot.
+
+Also picked up on Sabina's work with fault injection as she had limited bandwidth.
 
 # Entry 50 - 10/28/2024
-- (No details provided)  
 
-# Entry 51 - 10/31/2024
-- (No details provided)  
+Reviewed Gridlab-D reliability user guide: https://gridlab-d.shoutwiki.com/wiki/Reliability_User_Guide
+
+The main feature is being able to deterministically induce faults using an eventgen object. Faults can be induced in specific nodes in Gridlab-D and at specific times
+
+![image](https://github.com/user-attachments/assets/0b7ed8cb-69b1-4e4e-b9c0-4a42bc7309b2)
+
 
 # Entry 52 - 11/4/2024
-- (No details provided)  
+Worked on injecting faults but Gridlab-D kept crashing as it could not find the reliability module. I used code from this example (https://github.com/gridlab-d/gridlab-d/blob/master/reliability/autotest/test_fault_current_4_node.glm):
+
+```
+module powerflow{
+	solver_method NR;
+};
+module tape;
+module assert;
+module reliability {
+	maximum_event_length 1800;
+	report_event_log TRUE;
+};
+
+clock {
+	timezone PST+8PDT;
+	starttime '2001-01-01 00:00:00';
+	stoptime '2001-01-01 00:00:22';
+}
+
+//setup reliability
+object fault_check {				//Fault check object - required to make powerflow properly handle faults
+	name test_fault;
+	check_mode ONCHANGE;			//Fault check mode - should be in ONCHANGE - reliability will change it
+	eventgen_object SLG_A;		//Link to eventgen object - used to handle "unscheduled" events - fuses and switch openings
+	output_filename testout.txt;	//"unsupported node" dump file
+};
+
+object metrics {
+	name testmetrics;
+	report_file testmetrics.txt;						//Name of the output file
+	module_metrics_object pwrmetrics;					//Module-specific "metrics" object - a powerflow metrics object is specified here
+	metrics_of_interest "SAIFI,SAIDI,CAIDI,ASAI,MAIFI";	//Metrics to output into the report file
+	customer_group "groupid=METERTEST";					//Search criteria for determining "customers" of the system - similar to collectors - this group is both three-phase and triplex meters
+	//customer_group "class=meter";						//"Customers" are only 3-phase meters on the system
+	//customer_group "class=triplex_meter";				//"Customers" are only triplex meters on the system
+	metric_interval 5 h; 								//Interval to run metrics - (separate from "simulation-long" metrics) - set to 0 for no metric updates (defaults to no interval updates)
+	report_interval 5 h;								//Interval to dump metric updates to the output file.
+}
+
+object eventgen {				//Event generation object - induces actual faults on the system - this one is a manual object
+	name SLG_A;
+	parent testmetrics;			//Parent it to the reliability metrics object
+	fault_type "SLG-A";			//Type of fault for the object to induce
+	manual_outages "overhead_line_34,2001-01-01 0:00:01,2001-01-01 00:00:02";
+}
+```
+
+Modifying for my Gridlab-D example and using OC (open conductor) faults. The problem was that the reliability module could not be found.
 
 # Entry 53 - 11/7/2024
-- (No details provided)  
+In class I debugged this issue. The problem was that the powerflow module was being redeclared as it was already there. I fixed it but then realized that it was not working as we used a FBS solver which was not compatible. So I modified it to use the Newton Raphson solver which was compatible
+
+```
+module powerflow {
+    solver_method NR;
+    default_maximum_voltage_error 1e-4;
+    line_limits TRUE;
+}
+```
+
+Also created the eventgen object to induce the faults:
+
+```
+object eventgen {
+	name RandEvent;
+	parent testmetrics;
+	//target_group "class=overhead_line_conductor";
+	fault_type "OC-X";
+    manual_outages "linobj12, 2013-08-28 0:00:00,2013-08-28 01:00:00";
+}
+```
 
 # Entry 54 - 11/11/2024
-- (No details provided)  
+
+Analyzed the values produced by the fault injection module.
+![image](https://github.com/user-attachments/assets/dd54035b-51eb-41ce-b109-7f5f865b32c8)
+
+TotalLoad showed the most visible discrepancy. But it turned out I was interpreting the values incorrectly. TotalLoad was a power value and had to be in Watts. But due to the Relay script, it was being simply represented as Amperes. However, I noticed that the fault created very small values for TotalLoad compared to without the fault:
+
+![image](https://github.com/user-attachments/assets/b42fc402-2686-419c-9d58-a2dde6ee3133)
+
+So I decided to set the threshold for the real part to 10 in order to detect faults 
 
 # Entry 55 - 11/14/2024
-- (No details provided)  
+
+Finally figured out how to build the docker image. Had tried using Sabina's initially after she pushed to the container registry but it failed as it was of an unsupported architecture. Spent some time figuring out how to build the images and finally found the correct command:
+```
+RUN cmake -DCMAKE_INSTALL_PREFIX=/software/GridLAB-D -DCMAKE_BUILD_TYPE=Release -DGLD_USE_HELICS=ON -DGLD_HELICS_DIR=/software/HELICS/build -DCMAKE_CXX_FLAGS="-I/software/HELICS/include" -G "CodeBlocks - Unix Makefiles" .. && \
+cmake --build . -j8 --target install
+```
+
+Additionally, I built on top of `tiryoh/ros2-desktop-vnc:humble` as it allowed me to access the container via VNC:
+
+![image](https://github.com/user-attachments/assets/dc06e03d-d1dd-46a9-854a-a32d51bea08a)
+
+To run the command is ` docker run -p 6080:80 --security-opt seccomp=unconfined --shm-size=512m helics-image-ros`
 
 # Entry 56 - 11/18/2024
-- (No details provided)  
+
+Followed Sabina's instructions to build the HELICS-CC-ROS integration. I pushed my own branch that has a working control loop: https://github.com/fizzyforever101/ros2-helics/tree/SAFIY/fault_injection
+
+Here is the modifications to the command and control:
+
+```
+        fault_detected = False
+        for i in range(0, subkeys_count):
+            sub = subid["m{}".format(i)]
+            name = h.helicsInputGetTarget(sub) 
+            current = h.helicsInputGetComplex(sub)
+
+            if name == "IEEE_123_feeder_0/totalLoad":
+                vals.append(current.real)
+            if name == "IEEE_123_feeder_0/totalLoad" and current.real < 10:
+                logger.info("Fault detected {} A!".format(current))
+
+                fault_detected = True
+                #print("Fault detected {} A!\n".format(current))
+            logger.info("{}: Substation {} to Distribution System = {} A".format(federate_name, name, current))
+
+
+        for i in range(0, pubkeys_count):
+
+            if fault_detected:
+                pub = pubid["m{}".format(i)]
+                status = h.helicsPublicationPublishString(pub, "Fault detected!")
+
+            else:
+
+                pub = pubid["m{}".format(i)]
+                status = h.helicsPublicationPublishString(pub, "All clear!")
+```
+
+Also used matplotlib to save a plot of the totalLoad values throughout the execution of the cosimulation. Now the only item left is getting ROS to connect to Gazebo and move the robot there. Discussions with Joseph indicated that we would have to publish integers to the keyboard controller topic to move the robot in order to complete our proof of concept. Asked Joseph to push his code at his convenience so I can pick it up. 
 
 # Entry 57 - 11/21/2024
-- (No details provided)  
+
+Pushed the container image to Github:
+
+![image](https://github.com/user-attachments/assets/01754cb8-2479-47f8-903b-07ef3b7c89fa)
+
+Presented slides for the final presentation detailing our progress with fault detection and explaining it:
+
+![image](https://github.com/user-attachments/assets/05cde60f-d444-40de-8a69-e0a494e00b82)
+
+# Entry 58 12/3/2024
+
+Wrote sections of the final paper for fault injection and docker. Learned to use verbatim in Latex to display code and terminal output:
+![image](https://github.com/user-attachments/assets/5c1866cc-fd2a-468c-a81d-1f006326c762)
+
 
 
 
