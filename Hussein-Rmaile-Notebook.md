@@ -942,11 +942,10 @@ this week was pretty busy for me with midterms and projects due in other classes
 * met and updated each other on progress towards our respective tasks
 * the device modeling team also shared their response to the questionnaire i sent them, so i took a look at it independently after our meeting ended
   * [device modeling team questionnaire response](https://docs.google.com/document/d/1xzfZmhtCdf0YB943b_FGawpy3qdw3OqQ/edit)
-* we also made this high level overview of how all the different federates and programs will connect with each other: [integration diagram](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view)
 
 # 10/31
 
-* I couldn't make it to class today due to a family emergency. I looked over the [device modeling subteam's response](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view) to our questionnaire though later in the night.
+* I couldn't make it to class today due to a family emergency. I looked over the [device modeling subteam's response](https://docs.google.com/document/d/1xzfZmhtCdf0YB943b_FGawpy3qdw3OqQ/edit) to our questionnaire though later in the night.
 * I summarized their response into a more high level format to further discuss next meeting: [Summary of Device Modeling Questionnaire Response.docx](https://github.com/user-attachments/files/18025034/Summary.of.Device.Modeling.Questionnaire.Response.docx)
 
 # Week 12
@@ -958,7 +957,7 @@ this week was pretty busy for me with midterms and projects due in other classes
 
 # 11/7
 
-* reviewed the device modeling subteam's [survey response](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view) as a team and also shared my [high level summary](https://github.com/user-attachments/files/18025034/Summary.of.Device.Modeling.Questionnaire.Response.docx) with the team and discussed next steps based on this
+* reviewed the device modeling subteam's [survey response](https://docs.google.com/document/d/1xzfZmhtCdf0YB943b_FGawpy3qdw3OqQ/edit) as a team and also shared my [high level summary](https://github.com/user-attachments/files/18025034/Summary.of.Device.Modeling.Questionnaire.Response.docx) with the team and discussed next steps based on this
 * moving further into fault injection as it is a good entry point for integration with the device modeling team
 
 # Week 13
@@ -976,12 +975,78 @@ this week was pretty busy for me with midterms and projects due in other classes
 * this was another very slow week for me, as with class registration, job interview prep, and a midterm, I had very little time for VIP. I did check others notebooks and ask them about their progress on their tasks though, just to stay updated. It seems like we are making good progress, it's not quite matching the semester plan because we shifted focus a bit, but it is good progress and at a similar pace as planned. we also should be integrated sufficiently by our presentation next week.
 
 # Week 14
+
 # 11/18
+
+* quick meeting, we just reiterated what slides each of us would be working on
+* Sabina and Safiy also shared that after last meeting, they managed to create a new docker image that has everything integrated and set up already, so anybody can just download and run it without running into the issues with the previous method of building gridlab-d and helics on the base image using her previous instructions. This will be great for future members, as it will be much easier to onboard them and have them able to setup much faster.
+  * they still are having an issue with the permissions for it, so it can't be used by other team members yet, but once the permissions are resolved anyone can use it
+
+# 11/20
+
+* worked on my slides for the final presentation
+  * these slides were all the same
+
+![fall 2024 semester plan](https://github.com/user-attachments/assets/2abe7ec2-0577-45d1-bab0-a80c73a568fa)
+
+(left this one in just to show our original plan for comparison to the new one)
+
+![simulation starters slide](https://github.com/user-attachments/assets/fa25ff7a-3327-433c-8a0c-0bdc137974da)
+
+![why magnetic fields slide](https://github.com/user-attachments/assets/46e31ba5-68c7-4256-8940-35d7e7c5b3ba)
+
+![image](https://github.com/user-attachments/assets/7d2d6b46-c292-4432-ba2f-fbb6afbc5545)
+
+(this one is basically the same except JIRA was added to the bottom as another way to check)
+
+* these are the new slides I added:
+
+![device modeling summary slide](https://github.com/user-attachments/assets/872a4ae1-4141-41c9-a260-e5fd182d9fdf)
+
+![challenges in mission trajectory planning slide](https://github.com/user-attachments/assets/5592f6cd-3e52-4505-9e4a-8983f6426023)
+
+![possible scenarios for mission trajectory planning slide](https://github.com/user-attachments/assets/77ce393b-984f-491b-926b-648f6753941b)
+
+![2025 plan gantt chart](https://github.com/user-attachments/assets/8295030d-b6f9-4449-8ecb-e99ce57c200a)
+
+* the device modeling summary, challenges in mission trajectory planning, and possible scenarios in mission trajectory planning took a lot of the info from my 
+[summary of the device modeling team's response](https://github.com/user-attachments/files/18025797/Summary.of.Device.Modeling.Questionnaire.Response.docx), but I also looked back at the actual [response](https://docs.google.com/document/d/1xzfZmhtCdf0YB943b_FGawpy3qdw3OqQ/edit) and did some research/brainstorming  for the possible scenarios as well as the challenges slide.
+* the 2025 plan was created because I really felt as though this plan was too big for one semester, and needed to be spilt over 2. It involves finishing up our pending tasks of simulating the magnetic fields and the varying terrain heights, while also finishing our new task that we shifted focus to of fault injection/integration with the device modeling team
+* After the 2025 plan is completed, we will have come to a nice point in our progress where we are almost starting fresh again in a new chapter, as we will finally have a good foundation for the simulation in place with full integration between all different parts, as well as integration between the two team's work. We then have freedom to go in really any direction, but I think the next direction would be to start figuring out how the robot will actually perform maintenance. Currently, and up until next year, our main goal is just getting the robot to be able to sense things in the simulation (and also full integration of the simulation), without actual maintenance at this point. I think we've made great progress this semester though, and it's amazing to see how far we've come from the beginning of this VIP last year. Very excited to see how things continue to progress.
+
 # 11/21
 
+* presented our [final presentation](https://docs.google.com/presentation/d/1S6kFMu4j1A9ZMgK4pYb2RuN8A9Jm4q3GL5uzXhCnuro/edit#slide=id.g2bdc21486d8_0_16352) in class
+* got feedback that we should include a high level diagram illustrating how all the different parts of the simulation are interconnected
+  * created that diagram [here](https://drive.google.com/file/d/1GAK-vKg3EYosv0BZRGW_1TrCeVZH-o7n/view)
+* I got to class a bit late so I explained my reasoning behind the new 2025 plan to Will as well as went over my slides with him after we finished presenting incase my groupmates didn't explain it properly, so he could have a better picture of our progress and future direction
+  * He said he likes the plan and the direction, and didn't have any changes to recommend
+
 # Week 15
+
 # 11/25
+
+* we decided not to meet due to thanksgiving break, some people had already flown home as well and were spending time with family
+
 # 11/28
 
+* no class because of thanksgiving break
+
 # Week 16
+
 # 12/2
+
+* our last subteam meeting, we decided to finish our paper draft by Tuesday (tomorrow), and use Wednesday to review and submit it
+* we discussed what sections each of us would work on
+* wished each other luck with finals and end of the semester!
+
+# 12/3
+
+* worked on my sections of the [final paper](https://drive.google.com/file/d/1Zs1dTRos3MtTT8VfsPbDbSzi8gu8fXNk/view)
+  * IV. Applications and Roadmap: over half of this section is mine, starting from the third paragraph all the way down to the [2025 plan gantt chart](https://github.com/user-attachments/assets/7f2923c3-726f-466a-b167-e823c91d88f4), which was shown in the final presentation as well
+  * V. Conclusion: This whole section was also written by me, to reiterate our progress and how it fits in to our larger goal, as well as clearly define our next steps and the direction we are headed in
+  * here are my sections in a separate word document, to make it clearer exactly which part of the paper is mine (it's copied exactly from the paper) [final paper section.docx](https://github.com/user-attachments/files/18026120/final.paper.section.docx)
+
+# 12/4
+
+* updated my notebook to be comprehensive of everything this semester
