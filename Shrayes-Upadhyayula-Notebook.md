@@ -1,9 +1,15 @@
 # 11/10-11/16
 # 11/3-11/9
+Successfully got the ros gz bridge to work and let the robot begin to move by having them speak with one another. 
+
 # 10/27-11/2
+I began implementing the ros gz-bridge into my environment in order to have ros get the robot to move into the gazebo environment. Ran into some issues in terms of which software I was using. Talked w/ Joeseph and resorted it out for next week 
+![Screenshot 2024-12-04 at 10 04 50 PM](https://github.com/user-attachments/assets/35fb5980-b81b-463c-bc9c-44c8d99d4938)
+
 # 10/19-10/26
 -No Updates, Backpack stolen, reinstalled all software
 # 10/11-10/18
+I began messing around with the ROS robot in order to get more comfortable with moving it in any environment. Big midterm week so I wasn't able to get much done
 # 10/3-10/10
 I completed all of the ROS CLI tutorials and am planning on moving to the intermediate tutorials/working more closley with Joeseph on ROS/Gazebo integrations. 
 
