@@ -885,7 +885,7 @@ this week was pretty busy for me with midterms and projects due in other classes
 ![fall 2024 semester plan](https://github.com/user-attachments/assets/0993298d-9f2b-4ddb-9287-b12980b913df)
 * measuring progress
 ![measuring progress slide](https://github.com/user-attachments/assets/16f0934e-db98-4706-819f-d96d7b7363b8)
-* my slides didn't really change much, as we were progressing at the correct pace to keep up with our semester plan, so I wrote up talking points/ what I would say during the presentation to give a clearer picture of our overall progress and what our next steps/direction might be afterwards. Here is the document: [fall 2024 plan justification.docx](https://github.com/user-attachments/files/18019297/fall.2024.plan.justification.docx)
+* my slides didn't really change much, as we were progressing at the correct pace to keep up with our semester plan, so I wrote up talking points/ what I would say during the presentation to give a clearer picture of our overall progress and what our next steps/direction might be afterwards. Here is the document: [fall 2024 semester plan justification.docx](https://github.com/user-attachments/files/18021968/fall.2024.semester.plan.justification.docx)
 
 # 10/10
 
