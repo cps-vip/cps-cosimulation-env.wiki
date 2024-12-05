@@ -11,6 +11,9 @@ then run run gz sim empty.sdf to open an empty world in gazebo
 Step 2: In Terminal 2, run something like ros2 run ros_gz_bridge parameter_bridge /scan@sensor_msgs/msg/LaserScan@gz.msgs.LaserScan, but you can replace the topic type, ROS msg, and GZ message, for whatever is appropriate for your work
 ![test](https://github.com/user-attachments/assets/d138ce1b-9576-4340-ae26-dd5289e107ed)
 
+I attempted to build a robot from the gazebo tutorial here but had no dice.
+
+![Screenshot 2024-12-04 at 10 39 36 PM](https://github.com/user-attachments/assets/1fb06244-14a2-4c65-9f58-22a87da1e410)
 
 # 10/27-11/2
 I began implementing the ros gz-bridge into my environment in order to have ros get the robot to move into the gazebo environment. Ran into some issues in terms of which software I was using. Talked w/ Joeseph and resorted it out for next week 
