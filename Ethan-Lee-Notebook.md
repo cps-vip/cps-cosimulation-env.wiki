@@ -25,21 +25,25 @@
 * Wrote part of the previous work section about case study and its alignment with our research.
 # 10/6/24
 * Contributed to the monitoring team tasks on the midpoint presentation for device modeling.
+* UPDATE: Due to conflict with work schedule I was not able to make meetings on Sunday, however, I am checking in with my team members for updates and goals that I can work on.
 # 10/13/24
-
+* 
 # 10/20/24
-
+* 
 # 10/27/24
-
+*
 # 11/3/24
-
+*
 # 11/10/24
-
+* 
 # 11/17/24
-
+* Reading through incomplete process level files, as well as implementing some .json files in the GitHub repository.
 # 11/24/24
-
+* Worked on the goals section of the final presentation.
+* Added new sub-tasks on the presentation, such as implementing process level json files and python files.
+* A new goal discussed after class would be working in tangent with ROS-HELICS and adding more fault detection in files.
 # 12/1/24
-
+* Researched case study on the 2003 Northeast Blackout.
+* Added details about how monitoring substations and power grid and our work could be beneficial in cases such as the 2003 Northeast Blackout as well as recent events such as the Cuban blackout.
 
 
