@@ -46,6 +46,11 @@ This week we decided that the dnp3-python repo would not be sufficient for out p
 * The quantity of missing functionality
 * The complexity of DNP3
 * We only have a simple understanding of DNP3, not enough to realistically implement the protocol
+* dnp3-python reached end of life in 2022
+
+Kaden proposed that we could still use the [dnp3 library made by Step Function I/O](https://github.com/stepfunc/dnp3). Step Function I/O already provides [bindings from Rust -> C](https://docs.stepfunc.io/dnp3/1.6.0/c/dnp3_8h.html). Then we could make the bindings from C -> Rust.
+
+I was initially skeptical of the idea because I was unfamiliar with bindings and it seemed strange to chain the bindings like that. However, because the C bindings were already created, we only had to concern ourselves with the Python bindings. I found [this StackOverflow article](https://stackoverflow.com/questions/10202306/python-bindings-how-does-it-work) to be helpful understanding how to connect C to Python.
 Rust->C->Python
 ### 9/22-9/28
 research into binding process/shared libraries/kaden test repo
