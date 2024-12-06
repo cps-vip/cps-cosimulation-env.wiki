@@ -25,7 +25,22 @@ Following this, I recommended that the each person review past members notebooks
 We also made our kickoff presentation. This contained what we think will be our goals for the semester, although priorities are always shifting as we learn more about the problem.
 [Fall 2024 Kickoff Presentation](https://github.com/user-attachments/files/18041048/Fall_2024_Kickoff_presentation.pptx)
 ### 9/8-9/14
-go over issues with DNP3 and discuss paths forward
+This week I reiterated the problems with the existing DNP3 repo.
+
+<img src=https://github.com/user-attachments/assets/012d51d2-3289-485d-b22e-acce2e12052f width=800px>
+
+There are clearly many issues with the repo. The plan I had at the end of last semester was to fork the dnp3-python repo and attempt to complete and correct the missing functionality. The other option is to find a new, more complete repo for DNP3. Unfortunately this seems to be the most complete python library, although other repos like [dnp3 by Step Function I/O](https://github.com/stepfunc/dnp3) exist for alternative languages like Rust.
+
+This leads into the checklist of future plans we had at the last semester.
+- [ ] Select another DNP3 library or modify/fork the current library
+- [ ] Create a class that will handle the protocols automatically
+- [ ] Add this as a property of a device, in device_modeling project
+- [ ] Make a simple encryption to the values sent by these protocols
+- [ ] Add libraries to the Nix environment
+
+We decided to make the following our tasks for the semester. They represent a mix of the previous plans and new adjustments we decided on.
+<img src=https://github.com/user-attachments/assets/fb578420-1986-438f-9e27-3d52b17fcb96 width=800px>
+
 ### 9/15-9-21
 Rust->C->Python
 ### 9/22-9/28
