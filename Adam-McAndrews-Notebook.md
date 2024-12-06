@@ -1,7 +1,29 @@
 # Fall 2024
 ## September
 ### 9/1-9/7
-divided subteams, kickoff pres, networking overview
+To start this semester, I gave an overview of the device modeling teams progress to date. Some of those key points were as follows:
+* A tiered object oriented design for devices (ie having a base device class that is inherited for process, bay, and station level devices)
+* Functional models for some simple devices
+* Example scripts showcasing the above functionality
+* Research into powerflows utilizing machine learning
+* A working example of the Modbus protocol using pyModmus
+* A working example of the DNP3 protocol using dnp3-python
+
+I consulted the previous final presentations for this course to give this summary. You can find them here.
+1. [Fall 2023 Final Presentation](https://docs.google.com/presentation/d/18EQfdzNS98dQyru5PhgGRrBeokgJkaQHDELnoADlW3c/edit?usp=sharing)
+
+2. [Spring 2024 Final Presentation](https://docs.google.com/presentation/d/1jFYgEIl2zhB9vB_BdBo2UuIxr3AQON7C/edit?usp=sharing&ouid=105542262729514165259&rtpof=true&sd=true)
+
+After discussing our previous progress, the team self-selected themselves into our subteams within Device Modeling.
+
+1. Device Modeling Subteam: Vidur, Zaeem, Xander, Nicholas
+2. Network Protocol Integration Subteam: Adam, Maria, Kyle, Alex, Chungman, Kaden
+3. Monitoring Subteam: Dhruv, Albert, Ethan, Reva
+
+Following this, I recommended that the each person review past members notebooks, particularly notebooks from people previously in their subteam. That aimed to get them introduced to exactly what future plans their predecessors had. It would also introduce them to the problems we had already run into and how to solve them. Thus, we could prevent duplicated work
+
+We also made our kickoff presentation. This contained what we think will be our goals for the semester, although priorities are always shifting as we learn more about the problem.
+[Fall 2024 Kickoff Presentation](https://github.com/user-attachments/files/18041048/Fall_2024_Kickoff_presentation.pptx)
 ### 9/8-9/14
 go over issues with DNP3 and discuss paths forward
 ### 9/15-9-21
