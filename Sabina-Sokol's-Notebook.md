@@ -717,4 +717,19 @@ https://github.com/fizzyforever101/ros2-helics
 * Next semester will be focused on integrating robot movement in gazebo with current simulation of fault via reliability in gridlabd
 <img width="856" alt="Screenshot 2024-12-02 at 12 53 47 PM" src="https://github.com/user-attachments/assets/d8cd8600-3a03-425f-9945-08d2ad94e0fc">
 
+# Week 16
+## 11/2/24 - Team Meeting
+* Dicussed division of work for final paper
+> * Need to revise introduction and background research
+> * Remove excess detail of previous semester's work to narrow the scope of the paper and focus on current semester's progress
+> * Agreed to have initial edits done by tomorrow night 11:59 pm so we have a full day to revise
+
+## 11/3/24 - Individual
+* Modified ROS section to highlight current progress and new goals of integration
+* Updated fault detection section with progress and future plans
+* Reviewed structure of paper to ensure it flows well
+
+## 11/4/24 - Individual
+* Looked over everything one more time before Safiy submitted
+
 [Back to Top](#Spring-2024)
