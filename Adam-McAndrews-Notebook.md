@@ -42,6 +42,10 @@ We decided to make the following our tasks for the semester. They represent a mi
 <img src=https://github.com/user-attachments/assets/fb578420-1986-438f-9e27-3d52b17fcb96 width=800px>
 
 ### 9/15-9-21
+This week we decided that the dnp3-python repo would not be sufficient for out purposes. Although attempting to fill out the missing/incorrect functionality sounded like a great learning opportunity, we want to choose a new repo instead. Here are a few of our reasons:
+* The quantity of missing functionality
+* The complexity of DNP3
+* We only have a simple understanding of DNP3, not enough to realistically implement the protocol
 Rust->C->Python
 ### 9/22-9/28
 research into binding process/shared libraries/kaden test repo
