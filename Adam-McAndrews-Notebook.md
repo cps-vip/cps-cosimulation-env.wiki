@@ -53,7 +53,22 @@ Kaden proposed that we could still use the [dnp3 library made by Step Function I
 I was initially skeptical of the idea because I was unfamiliar with bindings and it seemed strange to chain the bindings like that. However, because the C bindings were already created, we only had to concern ourselves with the Python bindings. I found [this StackOverflow article](https://stackoverflow.com/questions/10202306/python-bindings-how-does-it-work) to be helpful understanding how to connect C to Python.
 Rust->C->Python
 ### 9/22-9/28
-research into binding process/shared libraries/kaden test repo
+This week I focused on learning about and understanding the C -> Python binding work utilizing ctypes and shared libraries. For ctypes specifically, I found reading through the [Python docs](https://docs.python.org/3/library/ctypes.html) to be the most helpful. Particularly for understanding how I would access the functions in the shared library when writing the python classes for the DNP3 outstation and master station. There is a LOT of content in that doc that could be overwhelming so don't feel the need to understand or read everything. The most important section to me were the following:
+* [Loading dynamic link libraries](https://docs.python.org/3/library/ctypes.html#loading-dynamic-link-libraries)
+* [Accessing functions from loaded dlls](https://docs.python.org/3/library/ctypes.html#accessing-functions-from-loaded-dlls)
+* [Calling functions](https://docs.python.org/3/library/ctypes.html#calling-functions)
+* [Fundamental data types](https://docs.python.org/3/library/ctypes.html#fundamental-data-types)
+
+If you are someone that just doesn't like trying to understand the docs, I found [this article](https://realpython.com/python-bindings-overview/#ctypes) gives a solid overview of what to do.
+
+Kaden and I set up an example dnp3 repository to mess around with ctypes and the shared library before adding it to the main cps-cosimulation-env repository later on. That can be found [here](https://github.com/cps-vip/dnp3-example/tree/10a61c54c5ba53fb1cbaa958c89be7f2fcb8cd86). The files in there are from Step Function I/O's C bindings. Then Step Function I/O also demonstrated an example of the master and outstation communicating via the command line. Our goal will be as follows.
+
+- [ ] Replicate the command line example within example repository using master.py and outstation.py instead of the C classes
+- [ ] Decouple the example from requiring input from the command line (class methods should control the communications)
+- [ ] Implement the outstation in the co-simulation repository
+- [ ] Implement the master in the co-simulation repository
+- [ ] Demonstrate an example of a modeled device with an outstation sending data to a master station in the co-simulation repository
+
 ### 9/29-10/5
 Midterm paper
 ## October
