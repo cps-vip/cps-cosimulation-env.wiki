@@ -70,15 +70,48 @@ Kaden and I set up an example dnp3 repository to mess around with ctypes and the
 - [ ] Demonstrate an example of a modeled device with an outstation sending data to a master station in the co-simulation repository
 
 ### 9/29-10/5
-Midterm paper
+This week we focused on the midterm paper. We started by using last year's final paper as a base. Although this was good to give the new members an idea of the kinds of content and formatting needed in the paper, I think there was probably more reused content than there should've been. The midterm paper is always difficult because by this point most people haven't or are just starting to make real progress. This was probably the most important cause of the reused content. With the final paper later this semester, we should have more original content to contribute as a sub-team. 
+
+I'll link our [submission for the midterm paper here](https://github.com/user-attachments/files/18050280/Device_Modeling_Team_Research_Paper_Fall_2024___Mid.pdf). My main contributions were in the executive summary, the DNP3 section, and some general editing across the paper.
+
 ## October
 ### 10/6-10/12
-Midterm pres
+Like last week, we didn't make much progress. Instead, our time was spent creating the midterm presentation. I'll link [the presentation here as well](https://github.com/user-attachments/files/18050284/Fall_2024_IPR1_presentation.1.pptx). My contributions were the project goals, roadmap, and some of the DNP3 content. As one of the few returning members, I also had a guiding hand over the entire presentations structure.
+
+Even though I've been with the VIP for a few semesters now, this was my first time making a project roadmap. I used [onlinegantt.com](https://www.onlinegantt.com/#/gantt) to create it. It was free and easy to use. I'm sure there are also many other free alternatives out there.
+
+![image](https://github.com/user-attachments/assets/19487039-f0cf-4a01-b72c-9e600e8190a0)
+
+I liked the ease to break down the tasks into subteams and color code it all. I think I could've improved the way that dates are displayed. It just seemed a little messy to me. Another site might also improve that.
+
 ### 10/13-10/19
-research into bindings etc
+Before the midterm presentation and paper, I had outlined the following goals.
+
+- [ ] Replicate the command line example within example repository using master.py and outstation.py instead of the C classes
+- [ ] Decouple the example from requiring input from the command line (class methods should control the communications)
+- [ ] Implement the outstation in the co-simulation repository
+- [ ] Implement the master in the co-simulation repository
+- [ ] Demonstrate an example of a modeled device with an outstation sending data to a master station in the co-simulation repository
+
+Before I could begin the work on these, I needed to read and understand how the c files in the [dnp3 example repository](https://github.com/cps-vip/dnp3-example/tree/10a61c54c5ba53fb1cbaa958c89be7f2fcb8cd86) worked.
+
+At first I wanted to read all of dnp3.h. This is essentially all of the Rust stuff that was deemed important enough to port to create the C API. Thus it is over 8000 lines long and WAY too much to just read. Instead I just kinda skimmed the functions that had master or outstation in the name. This introduced me to important functions like `dnp3_master_channel_create_tcp`. It conveniently has function documentation with it that explains the parameters and exactly what the function does (Important because you can't see the Rust implementation that is associated with it easily). 
+
+![image](https://github.com/user-attachments/assets/34c19a04-9528-417e-865f-3c93ad09ffaa)
+
+Then I read over /default_example/master_example.c. This was important to see how a lot of the stuff in dnp3.h actually gets used to create an implementation of the master station.
+
+Reading over all of this and trying to understand it took such a long time that I didn't actually get to code and make progress on that front.
 ### 10/20-10/26
-master.py work and more
+This week I was able to make some progress on coding master.py in the example repository. You can find my commit [here](https://github.com/cps-vip/dnp3-example/commit/53c5affa113164f9dd4bf3b2eafdb378d02e62c5).
+
+The main changes were in master.c and master.py. I removed most of the functionality from master.c that wouldn't be useful to this example. For example, we are only interested in tcp at the moment, so I got rid of the serial channel code. I also made some changes to make it more flexible. For example, `dnp3_master_channel_config_t get_master_channel_config` used to take no parameters and hard coded the master channel's dnp3 address to 1. This would make multiple masters impossible since they would share a dnp3 address. This won't be suitable for our architecture since we plan on having multiple master stations inside of the simulation.
+
+I also gave my first attempt at creating mater.py. This uses [ctypes](https://docs.python.org/3/library/ctypes.html) which I learned about a few weeks ago. It takes the shared library from compiling master.c and allows me to access functions like `create_master_channel_config(int master_address)` from Python. One interesting thing with this is that I can't just import a custom type/structure from that shared library. For example that function returns a MasterChannelConfig. In order to specify that, I needed to create a class with the header `class MasterChannelConfig(Structure):` in config_classes.py. Then I was able to specify the fields in that structure like the address and buffer size. There I am able to import the primitive data types like `c_uint16` for the equivalent to a python int (16 bits).
+
 ### 10/27-11/2
+This week I was able to make even more coding progress with the dnp3 example. I pushed [a commit](https://github.com/cps-vip/dnp3-example/commit/a01d78c33cae52a0287ceb6ccb1888940b6b7706) that had the base of a working solution, except I am encountering a segmentation fault when I try to run main.py using my Master class.
+
 Main.py until segfaults
 ## November
 ### 11/3-11/9
