@@ -1,6 +1,7 @@
 # Table of Contents
   * [Spring 2024](#Spring-2024)
   * [Fall 2024](#Fall-2024)
+  * [Spring 2025](#Spring-2025)
 
 ***
 
@@ -731,5 +732,7 @@ https://github.com/fizzyforever101/ros2-helics
 
 ## 11/4/24 - Individual
 * Looked over everything one more time before Safiy submitted
+
+# Spring-2025
 
 [Back to Top](#Spring-2024)
