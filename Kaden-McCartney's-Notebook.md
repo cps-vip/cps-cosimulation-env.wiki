@@ -1,6 +1,10 @@
+# Spring 2025
+## 01/06 - 01/12
+First week of the semester. Nothing to be done yet.
+
 # Fall 2024
 ## 12/02 - 12/08
-- [ ] Finish final paper
+- [x] Finish final paper
 
 The only goal for this week is finishing the final paper, due on 12/03. I'll leave some notes here for our current state of progress to pick up on next semester.
 
