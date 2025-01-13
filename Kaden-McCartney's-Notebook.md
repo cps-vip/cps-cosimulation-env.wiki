@@ -1,4 +1,7 @@
 # Spring 2025
+## 01/13 - 01/19
+- [ ] Set up subteam meeting time
+
 ## 01/06 - 01/12
 First week of the semester. Nothing to be done yet.
 
