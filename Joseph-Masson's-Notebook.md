@@ -2,6 +2,7 @@
 
 - [Spring 2024](#Spring-2024)
 - [Fall 2024](#Fall-2024)
+- [Spring 2025](#Spring-2025)
 - [Appendix](#Appendix)
 
 
@@ -420,8 +421,20 @@ Spending this week working on finalizing the paper. As always, Shrayes and I wil
 
 After it's submitted, we're done for this semester and we'll be really close to a huge breakthrough in January!
 
+# Spring-2025
+
+## Week 1 (1/9)
+
+## Week 2 (1/16)
+
+**1/16/2025** Filled out meeting times
+
+**1/17/2025** Subteam meeting, discussed our sub teams for new members, prepped for Kickoff
+
+
 Kickoff Notes: 
 Investigate new gazebo releases for longevity
+Mentioned a new NAV2 demo to share to Natalie
 New GZ documentation?
 https://community.gazebosim.org/t/gazebo-ionic-release/3088
 Highlight - improvements to ros_gz
