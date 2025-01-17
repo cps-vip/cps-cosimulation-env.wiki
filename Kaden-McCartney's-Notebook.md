@@ -21,10 +21,22 @@ TODO: where files are at
 ### Where to Start
 First, read up on the OSI model and TCP/IP basics if you aren’t already familiar.
 
-Second, learn the basics of DNP3. TODO
+Second, learn the basics of DNP3.
 
 
+### Implementation Details
+We 
 
+### Potential Areas of Work
+Understanding DNP3 better - I know only the very basics of how DNP3 works. Most of the stuff we’ve worked on so far hasn’t required knowing how you use DNP3 in practice since the Rust library handles all of that for us. Having someone proficient in DNP3 would be extremely useful, even if it’s just to explain details to the people who will be implementing it.
+
+Python API and Implementation - We need to determine how a substation device will interface with the Rust library. This involves creating more methods in the Outstation class (TODO: insert link) that individual devices can call.
+
+C work - Since we call the Rust library through the C FFI, we need to do some work in C. This mostly involves writing wrapping the existing C functions in a way that’s easier to call from Python. 
+
+HELICS integration - Somehow, the substation needs to communicate with the rest of the cosimulation through HELICS. We need to determine how to do this. For example, does every substation device publish to HELICS, or does everything go through the Master station? Another problem here is timing - we want DNP3 timestamps to be consistent with the rest of the cosimulation. 
+
+SCADA 
 
 ## 01/13 - 01/19
 - [x] Set up subteam meeting time
