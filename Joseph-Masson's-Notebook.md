@@ -420,6 +420,13 @@ Spending this week working on finalizing the paper. As always, Shrayes and I wil
 
 After it's submitted, we're done for this semester and we'll be really close to a huge breakthrough in January!
 
+Kickoff Notes: 
+Investigate new gazebo releases for longevity
+New GZ documentation?
+https://community.gazebosim.org/t/gazebo-ionic-release/3088
+Highlight - improvements to ros_gz
+
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
