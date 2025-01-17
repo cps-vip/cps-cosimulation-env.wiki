@@ -14,7 +14,16 @@ DNP3 is a specialized networking protocol made for communication within a substa
 When looking up other communication protocols, you will see references to Modbus and IEC 61850. We chose DNP3 over Modbus since DNP3 is more efficient, modern (although still outdated), and feature-rich. IEC 61850 is even more modern and feature-rich, but this comes with additional complexity that we didn't want to deal with. IEC 61850 is also used more in Europe, so it isn't as relevant.
 
 ### Current Progress
-TODO
+Last semester, we went from no networking at all to a very basic example in the main repository on the [Networking_team branch](https://github.com/cps-vip/cps-cosimulation-env/tree/Networking_team). Nothing about the example is finalized.
+
+TODO: where files are at
+
+### Where to Start
+First, read up on the OSI model and TCP/IP basics if you aren’t already familiar.
+
+Second, learn the basics of DNP3. TODO
+
+
 
 
 ## 01/13 - 01/19
