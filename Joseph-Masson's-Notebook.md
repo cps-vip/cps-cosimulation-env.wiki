@@ -433,12 +433,16 @@ Third semester with the VIP. I have a class conflict with my networking lecture 
 
 **1/17/2025** We had a virtual meeting this morning. We discussed our sub teams and any shifts they would be making, as well as got a feel for where the new members want to work. We also laid out a couple of tasks for our Kickoff presentation next week. I'll talk with Shrayes to get our next steps and work on trimming the presentation from last year's final. I'll also mention our new task of understanding Gazebo lifecycle and documentation changes.
 
+**1/19/2025** Some brief notes from my skimming of the Ionic release, which I am finally catching up on. I added some work to the kickoff presentation - combining the Gazebo slides for clarity and adding some rough next steps we could decide to work on this semester.
+
 Ionic Release Notes: 
 Investigate new gazebo releases for longevity
 Mentioned a new NAV2 demo to share to Natalie
 New GZ documentation?
 https://community.gazebosim.org/t/gazebo-ionic-release/3088
 Highlight - improvements to ros_gz
+
+
 
 
 # Appendix
