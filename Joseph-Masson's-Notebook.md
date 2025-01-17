@@ -425,14 +425,15 @@ After it's submitted, we're done for this semester and we'll be really close to 
 
 ## Week 1 (1/9)
 
+Third semester with the VIP. I have a class conflict with my networking lecture this semester, so I will be missing most of the in-person meetings at the lecture time. I do think I can get out of enough to make it to the presentations.
+
 ## Week 2 (1/16)
 
-**1/16/2025** Filled out meeting times
+**1/16/2025** When the team met in class, I filled out the meeting time survey. I also got pinged that a new Gazebo version has been released, which I would like to get a look through. I've had trouble organizing and understanding all of the Gazebo releases (because the community is insane and releases a new version every year somehow), and I want to get a better understanding of how it works for future team members.
 
-**1/17/2025** Subteam meeting, discussed our sub teams for new members, prepped for Kickoff
+**1/17/2025** We had a virtual meeting this morning. We discussed our sub teams and any shifts they would be making, as well as got a feel for where the new members want to work. We also laid out a couple of tasks for our Kickoff presentation next week. I'll talk with Shrayes to get our next steps and work on trimming the presentation from last year's final. I'll also mention our new task of understanding Gazebo lifecycle and documentation changes.
 
-
-Kickoff Notes: 
+Ionic Release Notes: 
 Investigate new gazebo releases for longevity
 Mentioned a new NAV2 demo to share to Natalie
 New GZ documentation?
