@@ -1,7 +1,26 @@
 # Spring 2025
+## New Member Guide (NOT FINISHED)
+### Goals
+Model how networking works in a substation (and potentially between multiple substations). The long term goal is to do security research on substation networking, but that will come after we've established an accurate simulation.
+
+### Prerequisites
+Python, C, basic networking concepts (OSI model). Please read up on the OSI model if you aren't familiar with it. The bulk of our work will be in Python.
+
+### Protocol - DNP3
+DNP3 is a specialized networking protocol made for communication within a substation. We use DNP3 over the TCP/IP stack, but DNP3 can also run independently of TCP/IP, using its own link layer and transport layer. DNP3 packets still contain this link and transport layer information as a historic relic. For example:
+
+![image](https://github.com/user-attachments/assets/204b69f2-385d-4640-a81e-fb7937e3a7d3)
+
+When looking up other communication protocols, you will see references to Modbus and IEC 61850. We chose DNP3 over Modbus since DNP3 is more efficient, modern (although still outdated), and feature-rich. IEC 61850 is even more modern and feature-rich, but this comes with additional complexity that we didn't want to deal with. IEC 61850 is also used more in Europe, so it isn't as relevant.
+
+### Current Progress
+TODO
+
+
 ## 01/13 - 01/19
 - [x] Set up subteam meeting time
 - [ ] Get started on kickoff presentation
+- [ ] Get new members of networking subteam up to speed
 
 Still getting started with finalizing subteams and the kickoff presentation.
 
