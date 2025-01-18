@@ -1,5 +1,5 @@
 # Spring 2025
-## New Member Guide (NOT FINISHED)
+## New Member Guide
 ### Goals
 Model how networking works in a substation (and potentially between multiple substations). The long term goal is to do security research on substation networking, but that will come after we've established an accurate simulation.
 
@@ -16,34 +16,48 @@ When looking up other communication protocols, you will see references to Modbus
 ### Current Progress
 Last semester, we went from no networking at all to a very basic example in the main repository on the [Networking_team branch](https://github.com/cps-vip/cps-cosimulation-env/tree/Networking_team). Nothing about the example is finalized.
 
-TODO: where files are at
-
-### Where to Start
-First, read up on the OSI model and TCP/IP basics if you aren’t already familiar.
-
-Second, learn the basics of DNP3.
-
+The main files to look at are the [Master](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/device_modeling/src/station_level/master.py) and [Outstation](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/device_modeling/src/dnp3/dnp3_outstation.py), as well as the C files in the [dnp3 directory](https://github.com/cps-vip/cps-cosimulation-env/tree/Networking_team/device_modeling/src/dnp3).
 
 ### Implementation Details
-We 
+I'll give a basic rundown of what we did last semester. Since our substation devices are written in Python, we need a way to use DNP3 from Python. There already exist libraries for this (e.g., [dnp3-python](https://github.com/VOLTTRON/dnp3-python) and [pydnp3](https://github.com/ChargePoint/pydnp3)), but these are both based on [opendnp3](https://github.com/dnp3/opendnp3). However, opendnp3 went end-of-life in 2022, so we had to find an alternative.
+
+Thankfully, the maintainers of opendnp3, Step Function I/O, created a new library in Rust just called [DNP3](https://github.com/stepfunc/dnp3). The work of our previous semester has been to create a Python wrapper around this Rust library, similar to what dnp3-python and pydnp3 did for opendnp3.
+
+There are two ways to call the Rust library from Python:
+1. Use a third-party library like PyO3 and Maturin to directly call Rust from Python, or
+2. Utilize one of the existing foreign function interfaces (FFI)
+
+Since I don't know Rust, I decided to go with the second option. The Rust library exposes functions that you can call from C, which we then call from Python. I created an [example repo](https://github.com/cps-vip/dnp3-example) to demonstrate this working. (Note that the C code is just a slightly modified version of the [example C code](https://github.com/stepfunc/dnp3/tree/1.6.0/ffi/bindings/c), so don't feel the need to understand all of it.) Feel free reach out to me if you have any questions on how to get the example running or how it works. More details are available earlier in my notebook.
+
+After getting the example running, we started integrating DNP3 into the cps-cosimulation-env repo. What currently exists is very work-in-progress, since it was quickly cobbled together for last semester's final presentation.
+
+### Where to Start
+1. While not necessary for what we are doing, get the simple_gridlabd_example working (see the instructions on the main README for this repo)
+2. Read up on the OSI model and TCP/IP basics if you aren’t already familiar
+3. Learn the basics of DNP3
+4. Take a look at the [Rust library's documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/dnp3/)
+5. Understand what's happening in the DNP3 [example repo](https://github.com/cps-vip/dnp3-example)
 
 ### Potential Areas of Work
+
 Understanding DNP3 better - I know only the very basics of how DNP3 works. Most of the stuff we’ve worked on so far hasn’t required knowing how you use DNP3 in practice since the Rust library handles all of that for us. Having someone proficient in DNP3 would be extremely useful, even if it’s just to explain details to the people who will be implementing it.
 
 Python API and Implementation - We need to determine how a substation device will interface with the Rust library. This involves creating more methods in the Outstation class (TODO: insert link) that individual devices can call.
 
-C work - Since we call the Rust library through the C FFI, we need to do some work in C. This mostly involves writing wrapping the existing C functions in a way that’s easier to call from Python. 
+C work - Since we call the Rust library through the C FFI, we need to do some work in C. This mostly involves wrapping the existing C functions in a way that’s easier to call from Python. 
 
 HELICS integration - Somehow, the substation needs to communicate with the rest of the cosimulation through HELICS. We need to determine how to do this. For example, does every substation device publish to HELICS, or does everything go through the Master station? Another problem here is timing - we want DNP3 timestamps to be consistent with the rest of the cosimulation. 
 
-SCADA 
+Human-Machine Interface - Real substations have GUIs to interact with the devices in the substation. Currently, we have no progress or even a starting point for this, but it will need to be done at some point.
+
+Inter-substation and inter-protocol communication - So far, we are building code around one substation and one communication protocol. In the future, we may want to be able to model multiple substations and other protocols. The current design accommodates inter-substation communication by having the Master inherit from the Substation class, and inter-protocol communication can be done through a data concentrator device. This is long-term and so lower priority, but if you are interested, you can still work on it.
 
 ## 01/13 - 01/19
 - [x] Set up subteam meeting time
-- [ ] Get started on kickoff presentation
-- [ ] Get new members of networking subteam up to speed
+- [x] Get started on kickoff presentation
+- [x] Get new members of networking subteam up to speed
 
-Still getting started with finalizing subteams and the kickoff presentation.
+This week was mostly finalizing subteams and starting the kickoff presentation. I also created the above guide for new team members.
 
 ## 01/06 - 01/12
 First week of the semester. Nothing to be done yet.
