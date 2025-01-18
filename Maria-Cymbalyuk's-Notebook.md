@@ -1,3 +1,8 @@
+**12/3/2024-12/8/2024**
+- [X] Final Paper
+
+Turned in the final paper :)
+
 **11/26/2024-12/1/2024**
 - [ ] Final Paper
 
