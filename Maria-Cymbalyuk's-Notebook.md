@@ -1,3 +1,13 @@
+**1/14/2025-1/19/2025**
+- [X] Setting up the subteam meeting time
+- [X] Introduce new members to what we are doing
+- [ ] Kickoff Presentation
+
+We went over more details about the VIP and finalized subteams. We are also starting to work on the kickoff presentation. It is due next Wednesday for the presentation Thursday. Chungman and I have finished our device modeling slides. We now need to check on the conclusion and make a final check over the presentation before the due date.
+ 
+**1/7/2025-1/12/2024**
+First week of the semester. Introduced what the team is about and some logistics.
+
 **12/3/2024-12/8/2024**
 - [X] Final Paper
 
