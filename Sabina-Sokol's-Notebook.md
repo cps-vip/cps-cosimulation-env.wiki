@@ -734,5 +734,28 @@ https://github.com/fizzyforever101/ros2-helics
 * Looked over everything one more time before Safiy submitted
 
 # Spring-2025
+# Week 1
+## 1/9/25 - Individual
+* Sent the new members in the ROS/HELICS team the previous papers and slides we have
+* Note: I am doing this on the PURA award, so not for credit. I am also remote this semester because I have a class conflict with my Computer Networking class.
+
+# Week 2 
+## 1/15/25 - Individual
+* Spoke with Will about robot requirements:
+> * LIDAR, IR camera, mount for some sort of mechanical arm
+> * should make mount with general mechanical and electrical specifications so that we don't have to worry about designing something specific while we're still figuring out the basic structure 
+> * Need bridge node to connect serial communication between the motor controllers and ROS
+> * can use onshape/solidworks/fushion360 for CAD design
+> * need to design drive train
+> * servo vs stepper vs dc motors
+
+# Week 3
+## 1/20/25 - Subteam Meeting
+* Worked with Elliot to create slides in Kickoff presentation about robot design and hardware requirements
+![image](https://github.com/user-attachments/assets/3cadedca-c0be-4ba6-911c-d1c24f76c784)
+![image](https://github.com/user-attachments/assets/d3744b9f-5892-48b2-8d67-d3ced90033c8)
+![image](https://github.com/user-attachments/assets/eeaa21fb-4aa4-4321-8711-d89dca90e1bc)
+![image](https://github.com/user-attachments/assets/25e7f6e8-7bc7-448e-b6da-a0099d2ff4cc)
+![image](https://github.com/user-attachments/assets/dc083b83-9639-4a70-87a0-0d6aa2099957)
 
 [Back to Top](#Spring-2024)
