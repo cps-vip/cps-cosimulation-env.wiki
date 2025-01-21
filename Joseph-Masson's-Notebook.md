@@ -442,6 +442,10 @@ New GZ documentation?
 https://community.gazebosim.org/t/gazebo-ionic-release/3088
 Highlight - improvements to ros_gz
 
+## Week 3 (1/23)
+
+**1/21/2025** Spent time today updating the Kick-off slides. Worked on updating team information and condensing down extra information that wasn't necessary. I want to trim the starting slides too - we've used the same 8 for a couple of presentations and people get what we are going for :)
+
 
 
 
