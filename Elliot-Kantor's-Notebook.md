@@ -35,3 +35,9 @@
 - January 19, 2025 ROS learning
     - Read ROS2 humble documentation and read through beginner tutorials
     - Installed ROS on PC using docker and a VNC server for GUI
+
+- January 21, 2025 Turtlebot and Calculations
+  - Set up turtlebot3 environment on PC at home and installed Ubuntu 22.04 on raspberry pi
+  - Still troubleshooting apt-install issues on pi but will run quickstart SLAM and Nav2 once operational
+  - Nearly finished with first-order calculations on motor sizing. Found suspiciously cheap $15 motors on Amazon and beefy 50A motor controllers, but still fine-tuning the assumptions
+  - Next task is beginning CAD work. Thinking of 3D printed pieces connected with aluminum extrusion and potentially plywood as prototype paneling material. Thinking of connecting motors to wheels with tensioned belts instead of directly driving the front/rear wheels as belts allow gear ratio adjustment and can preserve motors of a wheel becomes stuck etc.
