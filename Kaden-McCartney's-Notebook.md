@@ -1,4 +1,13 @@
 # Spring 2025
+## 01/20 - 01/26
+- [x] Finish kickoff presentation
+
+Only real goal for this week is finishing up the kickoff presentation. These are the four tasks I laid out in the presentation:
+1. Gain better understanding of DNP3 protocol, library, and usage. Outcome: Beginner-friendly document describing DNP3 internals and its typical use in substations
+2. Finalize Python Outstation and Master API and Implementation. Outcome: Create bindings for all relevant methods from the Rust library; integrate HELICS (for timestamps)
+3. Create demo of Master to Outstation communication. Outcome: Demonstrate Master station detecting change in a device and operating on updated info
+4. Start integration of DNP3 into device models. Outcome: Work with device modeling sub-subteam to start using DNP3 API in Python models
+
 ## New Member Guide
 ### Goals
 Model how networking works in a substation (and potentially between multiple substations). The long term goal is to do security research on substation networking, but that will come after we've established an accurate simulation.
