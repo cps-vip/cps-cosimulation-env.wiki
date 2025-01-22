@@ -31,11 +31,14 @@
 - January 17, 2025 First subteam meeting
     - Discussed team structure and introduced new members
     - Planned kickoff presentation and created slides. Copied old content
+    - Worked with Sabina to create Gantt chart, requirements, project overview, etc. Gantt chart shown here.
+     ![image](https://github.com/user-attachments/assets/34bf77ff-7e82-435c-bc34-d5d6cb72d590)
 
 - January 19, 2025 ROS learning
     - Read ROS2 humble documentation and read through beginner tutorials
     - Installed ROS on PC using docker and a VNC server for GUI
 
+## Week 3: Begin robot design
 - January 21, 2025 Turtlebot and Calculations
   - Set up turtlebot3 environment on PC at home and installed Ubuntu 22.04 on raspberry pi
   - Still troubleshooting apt-install issues on pi but will run quickstart SLAM and Nav2 once operational
