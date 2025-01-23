@@ -143,3 +143,13 @@ class Switchgear:
 - [ ] Finish building the incomplete device models.
 - [ ] Continue building more devices. 
 
+## January
+### Week of 01/19/2025
+
+* Focused on the Kickoff Presentation this week. The goals for the Device modeling team have remained the same: Build more Python classes, continue the ML work, and begin integrating DNP3 with the Networking Team. 
+* I have a new laptop, so sometime this week, I need to set up the Nix environment, build HELICS, and build Gridlab-D.
+* To-Do:
+- [ ] Set up Nix environment, HELICS, and Gridlab-D.
+- [ ] meet with the rest of the team to decide which devices we want to model.
+- [ ] Begin plans to integrate DNP3 with the current device models.  
+
