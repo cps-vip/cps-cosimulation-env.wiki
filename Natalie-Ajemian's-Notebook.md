@@ -3,11 +3,40 @@
 ## Week 1 (1/6 - 1/10)
 * 1st meeting on Thursday, 1/9
     * Intro slides, reviewing how everything comes together; these slides were much more comprehensible now that I've been here for a semester
-    * Split into teams and such - lots of new people! 
+    * Mingled with the new folks
+* Also featured: Snow in Georgia! ❄️☃️🧣
+
+* Individual time
+    * Reviewed my notebook and Isabella's notebook from last semester
+    * Reviewed syllabus to add important dates to my calendar
 
 ## Week 2 (1/13 - 1/17)
+* 2nd meeting on Thursday, 1/16
+    * Continued reviewing project teams and overall VIP goals (simulating power grid; testing security)
+    * Grouped into our subteams - our team is much larger this semester. I think there may be 9-10 of us?
+
+* 1st subteam meeting on Friday, 1/17
+    * We updated Safiy, Sabina, and Joseph on team happenings
+    * Set a goal to work on the Kick-off presentation for next week
+    * Determined sub-task groups for our team: Fault Detection, Robot Design, Physical Environment, and Mission & Navigation
+        * Mission Trajectory Planning and Nodes and Sensors were combined into Mission & Navigation, which is the task I am assigned to
+        * Gonna be working with Sam and Rick
+
+* Individual time
+    * Skimmed the final paper from last semester as a refresher
+    * Reviewed Hussein's notebook for Mission Trajectory Planning information (since he is now gone 😞)
+    * [ ] TODO: Work on updating slides for the Kickoff Presentation
 
 ## Week 3 (1/20 - 1/24)
+* 3rd meeting on Thursday, 1/23
+
+* 2nd subteam meeting on Friday, 1/24
+
+* Individual time
+    * Went over Sabina, Joseph, and Safiy's notebooks, to stay updated with what they're up to
+        * Joseph mentioned a new release of Gazebo with a NAV2 demo. Will need to look into that
+    * [ ] TODO: Download Gazebo Ionic, the 9th major release of Gazebo (directly after our Gazebo Harmonic, which was the 8th release)
+    * [ ] TODO: Run the NAV2 demo
 
 ## Week 4 (1/27 - 1/31)
 
