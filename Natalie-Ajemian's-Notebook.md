@@ -1,3 +1,32 @@
+# **Spring 2025 Notebook**
+
+## Week 1 (1/6 - 1/10)
+* 1st meeting on Thursday, 1/9
+    * Intro slides, reviewing how everything comes together; these slides were much more comprehensible now that I've been here for a semester
+    * Split into teams and such - lots of new people! 
+
+## Week 2 (1/13 - 1/17)
+
+## Week 3 (1/20 - 1/24)
+
+## Week 4 (1/27 - 1/31)
+
+## Week 5 (2/3 - 2/7)
+
+## Week 6 (2/10 - 2/14)
+
+## Week 7 (2/17 - 2/21)
+
+## Week 8 (2/24 - 2/28)
+
+## Week 9 (3/3 - 3/7)
+
+## Week 10 (3/10 - 3/14)
+
+## Week 11 (3/17 - 3/21)
+
+## Week 12 (3/24 - 3/28)
+
 # **Fall 2024 Notebook**
 
 ## Week 1 (8/19 - 8/23)
