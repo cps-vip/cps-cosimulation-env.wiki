@@ -446,6 +446,15 @@ Highlight - improvements to ros_gz
 
 **1/21/2025** Spent time today updating the Kick-off slides. Worked on updating team information and condensing down extra information that wasn't necessary. I want to trim the starting slides too - we've used the same 8 for a couple of presentations and people get what we are going for :)
 
+**1/22/2025** Finalized the presentation tonight before Safiy could record his parts. Feel good about the overall flow compared to previous presentations.
+
+**1/23/2025** Presentation day! Think we did a great job. Got some feedback for future presentations, and the instructors are excited to see the demos we will be executing this semester.
+
+**1/24/2025** Subteam meeting over Discord this morning. Below is the screenshot of our tasks for now.
+
+<img width="616" alt="Screenshot 2025-01-24 at 1 28 08 PM" src="https://github.com/user-attachments/assets/2b4a2f72-0962-432e-b0ef-cbadffa3ca87" />
+
+I'll be handling finishing off Mission 1's Gazebo integration with Safiy and Shrayes will handle the onboarding for now. Once we have a new Jira, we can digitize this as well. We also want to start switching over to our standard containers, so I think I'll take time next week to go ahead and start with that so I can test the NAV2 demo for Natalie.
 
 
 
