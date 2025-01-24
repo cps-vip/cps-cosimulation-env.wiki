@@ -1,3 +1,14 @@
+**1/20/2025-1/26/2025**
+- [X] Kickoff Presentation
+- [ ] Github issues
+- [ ] Research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+
+We presented the kickoff presentation! Seems that we have a good plan for the semester. We did not meet Friday at 4 because not much was said during the last class due to the presentation and so didn't have a foundation to build off of. 
+
+Chungman and I, however, did discuss next steps (since we knew what we wanted to get started with). I thought about how to log info but Kaden popped in and said he is working on something. Chungman is going to do research on the other transformers. I am going to do research on Sensor_device and its subclasses. From there, we will build them. 
+
+I also need to figure out my GitHub issues...Which I hope to figure out this weekend.
+
 **1/14/2025-1/19/2025**
 - [X] Setting up the subteam meeting time
 - [X] Introduce new members to what we are doing
