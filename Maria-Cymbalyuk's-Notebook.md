@@ -7,6 +7,8 @@ We presented the kickoff presentation! Seems that we have a good plan for the se
 
 Chungman and I, however, did discuss next steps (since we knew what we wanted to get started with). I thought about how to log info but Kaden popped in and said he is working on something. Chungman is going to do research on the other transformers. I am going to do research on Sensor_device and its subclasses. From there, we will build them. 
 
+![](https://media.discordapp.net/attachments/1288956432020017275/1332452374362718319/image.png?ex=67954e79&is=6793fcf9&hm=abf36d9a687574abc82d843e0b65401bca13f1a9c51fe176a4044c11c2bc085e&=&format=webp&quality=lossless&width=885&height=553)
+
 I also need to figure out my GitHub issues...Which I hope to figure out this weekend.
 
 **1/14/2025-1/19/2025**
