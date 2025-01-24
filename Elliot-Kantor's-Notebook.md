@@ -44,3 +44,15 @@
   - Still troubleshooting apt-install issues on pi but will run quickstart SLAM and Nav2 once operational
   - Nearly finished with first-order calculations on motor sizing. Found suspiciously cheap $15 motors on Amazon and beefy 50A motor controllers, but still fine-tuning the assumptions
   - Next task is beginning CAD work. Thinking of 3D printed pieces connected with aluminum extrusion and potentially plywood as prototype paneling material. Thinking of connecting motors to wheels with tensioned belts instead of directly driving the front/rear wheels as belts allow gear ratio adjustment and can preserve motors of a wheel becomes stuck etc.
+
+- January 23, 2025 Kickoff presentation
+  - Presented robot design slides
+  - Spoke to Will about robot design, general plan and timeline
+  - Started teaching Sabina some CAD
+  - Wrapped up motor calculations for now
+
+- January 24, 2025 Begin CAD
+  - Taught Sabina more CAD and gave resources for learning Onshape (tootalltoby youtube playlist)
+  - Creating rough blockout of robot, starting with wood(?) base to attach mounts onto
+  - Need to consider drivetrain and belt tensioning mechanisms
+  - Making mostly parametric but starting rough for now and refining soon
