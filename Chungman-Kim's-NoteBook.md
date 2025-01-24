@@ -1,3 +1,14 @@
+
+
+# Week 03
+
+_Jan 24 2025_
+
+This week, we concluded our kickoff presentation. Our goal for the device sub-team is to complete at least five substation devices by the end of this semester. I will continue with the transformer sub-devices, as I completed the transfer device last semester. We will initiate research on these devices and discuss them in our class meetings.
+
+
+***
+
 # Week 14
 _NOVEMBER 14_ - _NOVEMBER 20_
 
