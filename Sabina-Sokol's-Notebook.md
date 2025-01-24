@@ -758,4 +758,26 @@ https://github.com/fizzyforever101/ros2-helics
 ![image](https://github.com/user-attachments/assets/25e7f6e8-7bc7-448e-b6da-a0099d2ff4cc)
 ![image](https://github.com/user-attachments/assets/dc083b83-9639-4a70-87a0-0d6aa2099957)
 
+## 1/23/25 - Class Meeting & Subteam Meeting
+* Presented introduction slides during Kickoff Presention
+* Feedback from Will and Sam:
+> * Tie in tasking to end goal more explicitly
+> * Overall best presentation for team so far!
+* Elliot and I spoke with Will about timeline for robot design -> goal is to order parts by the end of the semester so they can all arrive over the summer
+> * check who's funding the project and whether we can already order parts to test as we start CADing
+> * design with encoders directly on wheels so we don't run into issues where motors seem to be working but there's no movement, etc.
+> * design so that it is easier to machine (but trade offs with designing for machining vs 3d printing)
+> * will need to schedule longer design reviews outside of VIP meeting time
+* Sketched out drive train with Elliot
+* Plan to learn CAD:
+> * Elliot will send me a few tutorials/exercises for some simple designs and then we'll work on something more relevant to our actual task
+> * Will meet tomorrow at 6 pm at PG1 to start CAD
+
+## 1/24/25 - Team Meeting
+* Reviewed each subteam's tasking:
+> * Mission and Trajectory planning: research on LIDAR/NAV2 and look into new GAZEBO package
+> * Physical Simulation: look into new GAZEBO package and bring new members up to speed
+> * Fault Detection: pick up where we left off last semester with sending keyboard commands from Command Center to HELICS broker to ROS2 Federate to ROS2 node to ROSGZ bridge to GAZEBO to trigger movement in GAZEBO simulation
+> * Robot design: already made Gantt chart and we're on track so far, starting CAD and finishing up calculations today
+
 [Back to Top](#Spring-2024)
