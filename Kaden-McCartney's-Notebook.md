@@ -1,12 +1,17 @@
 # Spring 2025
 ## 01/20 - 01/26
 - [x] Finish kickoff presentation
+- [x] Get logging to work in main repo 
 
 Only real goal for this week is finishing up the kickoff presentation. These are the four tasks I laid out in the presentation:
 1. Gain better understanding of DNP3 protocol, library, and usage. Outcome: Beginner-friendly document describing DNP3 internals and its typical use in substations
 2. Finalize Python Outstation and Master API and Implementation. Outcome: Create bindings for all relevant methods from the Rust library; integrate HELICS (for timestamps)
 3. Create demo of Master to Outstation communication. Outcome: Demonstrate Master station detecting change in a device and operating on updated info
 4. Start integration of DNP3 into device models. Outcome: Work with device modeling sub-subteam to start using DNP3 API in Python models
+
+I also remembered that last semester, I started some work on integrating logging. I made a few changes to the Networking_team branch to get run_simulation.py working, and have logging work across the different devices. I still have to figure out how to get DNP3 logs to go to the same log though, since that code is written in C. I looked at two solutions: [wurlitzer](https://github.com/minrk/wurlitzer), a way to redirect std out in C to a Python logger, and [Python extension modules](https://docs.python.org/3/extending/extending.html), which would allow me to get access to the Python logger directly in C.
+
+Each have some downsides. Wurlitzer works fine, but it makes all DNP3 logging messages appear as INFO logs, which is very undesirable. Creating an extension module is much more difficult - I tried for a few hours, but couldn't get it working.
 
 ## New Member Guide
 ### Goals
