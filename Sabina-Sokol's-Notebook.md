@@ -784,6 +784,7 @@ https://github.com/fizzyforever101/ros2-helics
 * Started by following a few basic Youtube tutorials to refresh my memory on Onshape controls and capabilities:
 > * https://www.youtube.com/watch?v=HCIiN3OgfYg&list=PLzMIhOgu1Y5dY8DD5vnOPJ0a3d8F2TWHe&index=2
 > * https://www.youtube.com/watch?v=mdauyI8Dc_0&list=PLzMIhOgu1Y5dY8DD5vnOPJ0a3d8F2TWHe&index=1
+
 ![image](https://github.com/user-attachments/assets/a509bdab-18ed-435f-b013-6e3de6ae223c)
 * Found a bunch of practice 2D -> 3D modeling exercises on Too Tall Toby's website (same guy I watched on Youtube to get reacquainted): https://tootalltoby.com/practice/
 * Elliot and I discussed different motor mount designs and agreed that I would try a few variations next week
