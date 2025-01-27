@@ -58,11 +58,10 @@ The Rust library exposes functions that you can call from C, which we then call 
 
 * Where to Start
 
-> While not necessary for what we are doing, get the simple_gridlabd_example working (see the instructions on the main README for this repo)
-> Read up on the OSI model and TCP/IP basics if you aren’t already familiar - DONE
-> Learn the basics of DNP3
-> Take a look at the [Rust library's documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/dnp3/) -
-> Understand what's happening in the DNP3 [example repo](https://github.com/cps-vip/dnp3-example) - 
+** While not necessary for what we are doing, get the simple_gridlabd_example working (see the instructions on the main README for this repo) - WORKING
+** Read up on the OSI model and TCP/IP basics if you aren’t already familiar - DONE
+** Learn the basics of DNP3 Take a look at the [Rust library's documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/dnp3/) - WORKING
+** Understand what's happening in the DNP3 [example repo](https://github.com/cps-vip/dnp3-example) - 
 
 
 **Potential Areas of Work**
