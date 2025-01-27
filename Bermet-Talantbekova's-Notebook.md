@@ -110,7 +110,19 @@ They used an FFI (Foreign Function Interface) approach. This means they treated 
 **Master:** This is the central controller or device that sends requests for data and controls the outstations.
 **Outstation:** These are the field devices (sensors, relays, remote terminal units) that respond to requests from the master. They collect and report data such as temperatures, voltages, etc.
 
-Data Points
+**Data Points**
+1. binaryValue (c_bool): (1 for ON, 0 for OFF).
+2. doubleBitBinaryValue (c_uint32): An enumerated value (usually 0-3)
+3. binaryOutputStatusValue (c_bool): Similar to binaryValue but  (ON or OFF).
+4. counterValue (c_uint32): A 32-bit unsigned integer, representing a counter 
+5. frozenCounterValue (c_uint32): Similar to counterValue, but the counter is "frozen" (i.e., a snapshot of the counter's value taken at a certain time).
+6. analogValue (c_double): A double-precision floating-point value representing analog measurements, such as temperature, voltage, etc.
+7. analogOutputStatusValue (c_double): Similar to analogValue, but for analog outputs. It can represent things like the current output status of a control.
 
+MASTER DNP3
 
+- The **client_state_on_change** callback handles client state changes, which prints the new state whenever it changes. 
+- The **port_state_on_change** callback is structured well for printing port state changes
+STEP 1
+<img width="727" alt="image" src="https://github.com/user-attachments/assets/79c2da30-9961-4079-bea2-d364c5035c68" />
 
