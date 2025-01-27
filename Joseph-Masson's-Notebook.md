@@ -456,6 +456,13 @@ Highlight - improvements to ros_gz
 
 I'll be handling finishing off Mission 1's Gazebo integration with Safiy and Shrayes will handle the onboarding for now. Once we have a new Jira, we can digitize this as well. We also want to start switching over to our standard containers, so I think I'll take time next week to go ahead and start with that so I can test the NAV2 demo for Natalie.
 
+## Week 4 (1/30)
+
+**1/27/2025** My first goal is to get the new VM working on my machine from Sabina.
+
+I located the VM container in the Packages tab on the cps-vip GitHub. I used these instructions in my terminal to login/link Docker to my GitHub: https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry. After setting up the PAT and executing the login command, I was able to run the ```docker pull``` command. I needed to remove some stuff from Docker for storage but got it to run fully after three tries.
+
+I ran the image and bound it to port ```6080```, like the old VMs. I got it to boot in browser and it had ROS2 installed. I should look at updating it with Gazebo installations! I'll talk to them about that later.
 
 
 # Appendix
