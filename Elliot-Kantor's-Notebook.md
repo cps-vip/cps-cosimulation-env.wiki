@@ -56,3 +56,9 @@
   - Creating rough blockout of robot, starting with wood(?) base to attach mounts onto
   - Need to consider drivetrain and belt tensioning mechanisms
   - Making mostly parametric but starting rough for now and refining soon
+
+- Started motor mount
+  - Chose 12V motor (seen in HBOM)
+  - Sketched out motor mount dimensions, assigned to Sabina to prototype some 3D printed mounts to go on a 1/4" - 1/2" wooden board
+  - Planning to design belt system
+  - Need to find encoder and attach direct to a wheel on each side (left/right)
