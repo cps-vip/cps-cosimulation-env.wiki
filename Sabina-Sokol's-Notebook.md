@@ -773,11 +773,19 @@ https://github.com/fizzyforever101/ros2-helics
 > * Elliot will send me a few tutorials/exercises for some simple designs and then we'll work on something more relevant to our actual task
 > * Will meet tomorrow at 6 pm at PG1 to start CAD
 
-## 1/24/25 - Team Meeting
+## 1/24/25 - Team Meeting & Subteam Meeting
 * Reviewed each subteam's tasking:
 > * Mission and Trajectory planning: research on LIDAR/NAV2 and look into new GAZEBO package
 > * Physical Simulation: look into new GAZEBO package and bring new members up to speed
 > * Fault Detection: pick up where we left off last semester with sending keyboard commands from Command Center to HELICS broker to ROS2 Federate to ROS2 node to ROSGZ bridge to GAZEBO to trigger movement in GAZEBO simulation
 > * Robot design: already made Gantt chart and we're on track so far, starting CAD and finishing up calculations today
+* Met up with Elliot at 6:00 pm to sketch out the motor mount
+![image](https://github.com/user-attachments/assets/27288840-67b6-406a-8e30-b9ee900708eb)
+* Started by following a few basic Youtube tutorials to refresh my memory on Onshape controls and capabilities:
+> * https://www.youtube.com/watch?v=HCIiN3OgfYg&list=PLzMIhOgu1Y5dY8DD5vnOPJ0a3d8F2TWHe&index=2
+> * https://www.youtube.com/watch?v=mdauyI8Dc_0&list=PLzMIhOgu1Y5dY8DD5vnOPJ0a3d8F2TWHe&index=1
+![image](https://github.com/user-attachments/assets/a509bdab-18ed-435f-b013-6e3de6ae223c)
+* Found a bunch of practice 2D -> 3D modeling exercises on Too Tall Toby's website (same guy I watched on Youtube to get reacquainted): https://tootalltoby.com/practice/
+* Elliot and I discussed different motor mount designs and agreed that I would try a few variations next week
 
 [Back to Top](#Spring-2024)
