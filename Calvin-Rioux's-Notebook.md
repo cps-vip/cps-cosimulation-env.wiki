@@ -5,7 +5,7 @@
 
 # 1/23 - 1/30
 * Went through the first part of the ROS tutorial
-* Using the Humble version which I believe everyone used last semester although there is a new version out, Jazzy
-* Turtle for tutorial, rqt, nodes
+* Using the Humble version which I think everyone used last semester although there is a newer version out, Jazzy
+* Turtle for tutorial, rqt, nodes, rest of the CLI tools section
 
 <img src="https://github.com/user-attachments/assets/669f04de-b5fc-4a36-93e5-fc690e0d2eec" width="200">
