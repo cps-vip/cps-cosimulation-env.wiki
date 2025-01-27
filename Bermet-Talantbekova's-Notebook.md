@@ -88,13 +88,7 @@ DNP3 (Distributed Network Protocol) is a communication protocol for SCADA system
 * Secure: Modern versions support encryption/authentication.
 
 
-
-
-Alright, let’s simplify and make sense of this for you:
-
-What is DNP3, and why does it matter?
 DNP3 (Distributed Network Protocol) is like the “language” that devices in a utility network (power, water, etc.) use to talk to each other. It’s commonly used in SCADA systems (those big control systems that keep critical infrastructure running).
-
 
 1. Using DNP3 in Python:
 Substation devices are programmed in Python. To use DNP3 with Python, they needed a library.
@@ -113,7 +107,10 @@ They used an FFI (Foreign Function Interface) approach. This means they treated 
 -  breakers 
 -  other control devices used in utilities like electricity and water systems.
 
+**Master:** This is the central controller or device that sends requests for data and controls the outstations.
+**Outstation:** These are the field devices (sensors, relays, remote terminal units) that respond to requests from the master. They collect and report data such as temperatures, voltages, etc.
 
+Data Points
 
 
 
