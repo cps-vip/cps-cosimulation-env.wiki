@@ -78,11 +78,40 @@ The Rust library exposes functions that you can call from C, which we then call 
 **Inter-substation and inter-protocol communication** - So far, we are building code around one substation and one communication protocol. In the future, we may want to be able to model multiple substations and other protocols. The current design accommodates inter-substation communication by having the Master inherit from the Substation class, and inter-protocol communication can be done through a data concentrator device. This is long-term and so lower priority.
 
 
+DNP3- Research 
+
+DNP3 (Distributed Network Protocol) is a communication protocol for SCADA systems in utilities (electric, water).
+
+* Efficient: Handles large data with low latency.
+* Reliable: Ensures error-checked, validated data.
+* Interoperable: Connects devices from different manufacturers.
+* Secure: Modern versions support encryption/authentication.
 
 
 
 
+Alright, let’s simplify and make sense of this for you:
 
+What is DNP3, and why does it matter?
+DNP3 (Distributed Network Protocol) is like the “language” that devices in a utility network (power, water, etc.) use to talk to each other. It’s commonly used in SCADA systems (those big control systems that keep critical infrastructure running).
+
+
+1. Using DNP3 in Python:
+Substation devices are programmed in Python. To use DNP3 with Python, they needed a library.
+Two libraries existed before: **dnp3-python** and **pydnp3**. Both relied on a tool called opendnp3, but that tool was discontinued in 2022.
+
+2. Switch to Rust:
+The maintainers of opendnp3 (Step Function I/O) created a new library written in Rust, called simply DNP3.
+Since there wasn’t a direct way to use this new Rust-based library in Python, the team decided to build a Python wrapper for it.
+
+3. How did they connect Rust to Python?
+They used an FFI (Foreign Function Interface) approach. This means they treated the Rust library as if it were a C library (because Rust can expose C-compatible functions). Then, Python can call those C functions, indirectly using Rust.
+
+
+### DEVICES ??????? What Devices, or devices that Chungman and Maria are working on?
+-  sensors 
+-  breakers 
+-  other control devices used in utilities like electricity and water systems.
 
 
 
