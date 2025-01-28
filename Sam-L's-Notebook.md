@@ -8,4 +8,6 @@ Joined ROS/Helics subteam, assigned to work on Navigation/Nodes and Sensors subt
 
 Week 3 (1/23 - 1/30)
 Setting up tech stack
-![image](https://github.com/user-attachments/assets/9ab89df0-aae1-4fdd-a0d0-59ecad84243b)
+Got Gazebo running
+![image](https://github.com/user-attachments/assets/931ec86a-2cbb-430f-a95c-49a749a02a33)
+
