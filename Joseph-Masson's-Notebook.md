@@ -464,6 +464,8 @@ I located the VM container in the Packages tab on the cps-vip GitHub. I used the
 
 I ran the image and bound it to port ```6080```, like the old VMs. I got it to boot in browser and it had ROS2 installed. I should look at updating it with Gazebo installations! I'll talk to them about that later.
 
+**1/28/2025** Followed my own documentation to get Gazebo and ROS-GZ bridge running on this new VM.
+
 
 # Appendix
 
