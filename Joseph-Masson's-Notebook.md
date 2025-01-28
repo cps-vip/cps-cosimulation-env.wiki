@@ -464,7 +464,7 @@ I located the VM container in the Packages tab on the cps-vip GitHub. I used the
 
 I ran the image and bound it to port ```6080```, like the old VMs. I got it to boot in browser and it had ROS2 installed. I should look at updating it with Gazebo installations! I'll talk to them about that later.
 
-**1/28/2025** Followed my own documentation to get Gazebo and ROS-GZ bridge running on this new VM.
+**1/28/2025** Followed my own documentation to get Gazebo and ROS-GZ bridge running on this new VM. Difficulty getting sudo to respond on the VM - permissions are not set right. I tried to fix with ```chown root:root /usr/bin/sudo && chmod 4755 /usr/bin/sudo``` in the Docker app - Exec tab in the folder. This just gets more problems and I've probably modified the sudo file the wrong way and will need to reinstall. I need to ask Safiy and Sabina to make sure this is part of the Dockerfile as well, or else we can't install Gazebo right on the VM.
 
 
 # Appendix
