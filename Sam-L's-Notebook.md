@@ -3,7 +3,8 @@ Introduction to the VIP, deciding which subteam to join.
 
 
 Week 2 (1/16 - 1/23)
-
+Joined ROS/Helics subteam, assigned to work on Navigation/Nodes and Sensors subteam.
 
 
 Week 3 (1/23 - 1/30)
+Setting up tech stack
