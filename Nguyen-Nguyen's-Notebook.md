@@ -43,8 +43,12 @@ Individual Time
         * Follow these instruction https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html
     * Run Docker with ROS2
         * Open docker and go to images tab. Run your docker through the play button
-        * `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:foxy`
+        * <img src="https://github.com/user-attachments/assets/29a4562d-392a-47f1-857c-a1962eee052d" width=600 height=300>
+        * Type this in cmd: `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:foxy`
         * <img src="https://github.com/user-attachments/assets/a31d3f7a-0e53-4aa8-96f7-3964e27168d3" width=600 height=300>
         * Then type this in browser: http://127.0.0.1:6080/
     * Install Gazebo
+        * from the emulator search firefox for this page and follow its instruction: https://gazebosim.org/docs/harmonic/install_ubuntu/ 
+        * To open Gazebo use the following command: `gazebo shapes.sdf`
+        * <img src="https://github.com/user-attachments/assets/9a7d350c-f11e-48f7-98ee-c5bbb424c306" width=600 height=300>
 
