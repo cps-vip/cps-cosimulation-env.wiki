@@ -1,10 +1,9 @@
 # Spring 2025
 ## 01/27 - 02/02
-- [ ] Help get new members up to speed
+- [ ] Help get new members get up to speed
 - [ ] Figure out best way to do DNP3 logging
 
-Now that the kickoff presentation is done, I'll be able to spend time helping the new members of the networking team get everything running. From there, we can hopefully start on the DNP3 documentation task, while I spend my time finishing some of the work that we didn't get to last semester (like logging).
-
+Now that the kickoff presentation is done, I'll be able to spend time helping the new members of the networking team get everything running (namely the dnp3-example repo, simple_gridlabd_example, and the WIP integration of DNP3 into the main repo). From there, they can hopefully start on the DNP3 documentation task, while I spend my time finishing some of the work that we didn't get to last semester (like logging). Under the goals I laid out last week, I will be working on #2, and the other members will be working on #1.
 
 ## 01/20 - 01/26
 - [x] Finish kickoff presentation
