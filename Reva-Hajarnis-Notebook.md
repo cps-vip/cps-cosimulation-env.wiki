@@ -1,7 +1,8 @@
 # Spring 2025
 # Week: 1/14/25 - 1/19/25
 ## To Do List:
-- [] Kickoff Presentation
+- Kickoff Presentation
+
 After finalizing the sub teams and getting new members introduced to the project, we were introduced to the Kickoff Presentation. We decided to divide up roles for who would work on each slide depending on their sub teams and what they did last semester.
 
 I was in charge of completing the Monitoring sub team Tasks slide and also recording my presentation. I added some details from the feedback we received after the final presentation last semester which included working with the ROS/Helics team.
