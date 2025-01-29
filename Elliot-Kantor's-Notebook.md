@@ -74,3 +74,14 @@
 ![image](https://github.com/user-attachments/assets/69582e14-7bdc-42fb-b6d3-79729f568b9c)
 ![image](https://github.com/user-attachments/assets/bc6c85d6-f58c-4289-99a9-50869094487c)
 
+- January 29, 2025 Motor-side pulley system
+  - Upgraded to dual pulley. Need to modify to be swappable with machined McMaster pulley
+  - Created D shaft to shaft converter with captive nut set screw implementation
+  - Added bearing for shaft support and created bearing mount to be mounted to base
+![image](https://github.com/user-attachments/assets/532486e4-b1e8-42e8-a4aa-f64cceaaf3f0)
+![image](https://github.com/user-attachments/assets/994bbb28-9cfd-4f4a-9716-9a1c3c5ad45b)
+![image](https://github.com/user-attachments/assets/2a67b5e0-0525-4018-91ad-a063a1cb0bfe)
+
+
+
+
