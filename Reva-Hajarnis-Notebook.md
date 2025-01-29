@@ -6,6 +6,8 @@
 
 The in person members presented the kickoff presentation and said the feedback was good! Since the Monitoring sub team has not gotten a chance to plan out exactly what work we are going to start / continue off of for this semester, that is what I plan on doing when communicating with Ethan and Dhruv this week.
 
+A good first starting point would be to continue working on the Helics federate I started last year and also continuing research on potential faults. I also aim to ask the ROS/Helics team how we can integrate with them.
+
 ## Week: 1/14/25 - 1/19/25
 ### To Do List:
 * Kickoff Presentation
