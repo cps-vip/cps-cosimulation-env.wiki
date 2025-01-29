@@ -1,6 +1,7 @@
 # Spring 2025
 # Week: 1/7/25 - 1/12/25
 This was the first meeting of the semester. I am a virtual student this semester so I had to reach out to my old team members and new members on the team that do attend in person to get caught up. The only thing that was discussed was an introduction to the research and past work.
+
 We filled out a form for all members and decided on an additional meeting time for the sub team. We picked Fridays.
 
 # Fall 2024
