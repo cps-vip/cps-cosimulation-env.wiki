@@ -25,20 +25,34 @@
 * Individual time
     * Skimmed the final paper from last semester as a refresher
     * Reviewed Hussein's notebook for Mission Trajectory Planning information (since he is now gone 😞)
-    * [ ] TODO: Work on updating slides for the Kickoff Presentation
+    * [x] TODO: Work on updating slides for the Kickoff Presentation
+    * [insert slide screenshots]
 
 ## Week 3 (1/20 - 1/24)
 * 3rd meeting on Thursday, 1/23
+    * Presented Mission and Navigation slides in the Kickoff Presentation
+    * Touched base with other Mission & Navigation members; will set up onboarding meeting with them
 
 * 2nd subteam meeting on Friday, 1/24
+    * Set up Mission and Navigation goals for the semester
+    * [insert screenshot]
 
 * Individual time
     * Went over Sabina, Joseph, and Safiy's notebooks, to stay updated with what they're up to
         * Joseph mentioned a new release of Gazebo with a NAV2 demo. Will need to look into that
     * [ ] TODO: Download Gazebo Ionic, the 9th major release of Gazebo (directly after our Gazebo Harmonic, which was the 8th release)
-    * [ ] TODO: Run the NAV2 demo
+    * [ ] TODO: Run the new NAV2 demo
 
 ## Week 4 (1/27 - 1/31)
+* 4th meeting on Thursday, 1/30
+    *
+
+* 3rd subteam meeting on Friday, 1/31
+    *
+
+* Individual time
+    * Met with Sam and Nguyen on Tuesday, 1/28 to set up their VMs.
+    * [ ] TODO: Make a quick start guide like Joseph's for Mission & Navigation
 
 ## Week 5 (2/3 - 2/7)
 
