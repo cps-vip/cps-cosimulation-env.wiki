@@ -36,3 +36,15 @@ Sub-team meeting (Jan 24 2025)
 Individual Time
 * Update Notebook
 * Read through last year notebook
+* Meet with Natalie and Same (Jan 29 2025)
+    * Install Docker
+        * Just search for the latest docker on google and install
+    * Install ROS2
+        * Follow these instruction https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html
+    * Run Docker with ROS2
+        * Open docker and go to images tab. Run your docker through the play button
+        * `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:foxy`
+        * <img src="https://github.com/user-attachments/assets/a31d3f7a-0e53-4aa8-96f7-3964e27168d3" width=600 height=300>
+        * Then type this in browser: http://127.0.0.1:6080/
+    * Install Gazebo
+
