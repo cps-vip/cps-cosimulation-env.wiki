@@ -15,5 +15,6 @@
 
 <img src="https://github.com/user-attachments/assets/669f04de-b5fc-4a36-93e5-fc690e0d2eec" width="200">
 
-* Installed Gazebo, version Fortress is compatible with ROS Humble
+* Installing Gazebo, version Fortress is apparently compatible with ROS Humble
 * I am not 100% sure I am getting the right versions of everything, it is a bit confusing
+* Tried a few different installs, seems to work but I get a black screen and the weird windows blue screen sound when I run it
