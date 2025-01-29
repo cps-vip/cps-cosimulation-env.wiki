@@ -62,3 +62,15 @@
   - Sketched out motor mount dimensions, assigned to Sabina to prototype some 3D printed mounts to go on a 1/4" - 1/2" wooden board
   - Planning to design belt system
   - Need to find encoder and attach direct to a wheel on each side (left/right)
+
+## Week 4: CAD Grind Begins
+
+- January 28, 2025 Start motor mount
+  - Gave Sabina crash course on Onshape and how to plan out and design a basic 12V motor mount
+  - Researched keyed shafts and ANSI key specs on McMaster for BOM
+![image](https://github.com/user-attachments/assets/37cf25a5-fd36-416b-a31b-69bd2b4170a4)
+  - Modeled in simple D shaft coupled belt pulley for motor. Will update with keyed model and put on bearing-supported keyed shaft to allow multiple pulleys driven by single motor
+  - Started assembly for robot design. Scale can change with belt size but working on motor mounts that we can screw into wooden plate
+![image](https://github.com/user-attachments/assets/69582e14-7bdc-42fb-b6d3-79729f568b9c)
+![image](https://github.com/user-attachments/assets/bc6c85d6-f58c-4289-99a9-50869094487c)
+
