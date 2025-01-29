@@ -17,7 +17,7 @@ Only real goal for this week is finishing up the kickoff presentation. These are
 
 I also remembered that last semester, I started some work on integrating logging. I made a few changes to the Networking_team branch to get run_simulation.py working, and have logging work across the different devices. I still have to figure out how to get DNP3 logs to go to the same log though, since that code is written in C. I looked at two solutions: [wurlitzer](https://github.com/minrk/wurlitzer), a way to redirect std out in C to a Python logger, and [Python extension modules](https://docs.python.org/3/extending/extending.html), which would allow me to get access to the Python logger directly in C.
 
-Each have some downsides. Wurlitzer works fine, but it makes all DNP3 logging messages appear as INFO logs, which is very undesirable. Creating an extension module is much more difficult - I tried for a few hours, but couldn't get it working.
+Each have some downsides. Wurlitzer works fine, but it makes all DNP3 logging messages appear as INFO logs, which is very undesirable. Creating an extension module is much more difficult - I tried for a few hours, but couldn't get it working. Specifically, I'm able to get Python calling C (through ctypes), and C calling Python (as a Python extension module), but when I try to combine both, I get a segfault.
 
 On Thursday, the kickoff presentation went well. We decided to not meet on Friday, and it didn't seem like there would be a large turnout anyways.
 
