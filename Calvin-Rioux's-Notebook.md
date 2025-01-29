@@ -18,5 +18,7 @@
 * Installing Gazebo, version Fortress is apparently compatible with ROS Humble
 * I am not 100% sure I am getting the right versions of everything, it is a bit confusing
 * Tried a few different installs (below), seemed to work but I got a black window and the weird windows blue screen sound when I run it
+
 https://gazebosim.org/docs/fortress/install_ubuntu/#binary-installation-on-ubuntu
+
 https://gazebosim.org/docs/all/ros_installation/
