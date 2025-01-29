@@ -20,6 +20,8 @@ I also remembered that last semester, I started some work on integrating logging
 
 Each have some downsides. Wurlitzer works fine, but it makes all DNP3 logging messages appear as INFO logs, which is very undesirable. Creating an extension module is much more difficult - I tried for a few hours, but couldn't get it working.
 
+On Thursday, the kickoff presentation went well. We decided to not meet on Friday, and it didn't seem like there would be a large turnout anyways.
+
 ## New Member Guide
 ### Goals
 Model how networking works in a substation (and potentially between multiple substations). The long term goal is to do security research on substation networking, but that will come after we've established an accurate simulation.
