@@ -1,13 +1,20 @@
 # Spring 2025
-# Week: 1/14/25 - 1/19/25
-## To Do List:
-- Kickoff Presentation
+## Week: 1/21/25 - 1/26/25
+### To Do List:
+* Discuss next steps with Ethan and Dhruv
+* Communicate with in person members
+
+The in person members presented the kickoff presentation and said the feedback was good! Since the Monitoring sub team has not gotten a chance to plan out exactly what work we are going to start / continue off of for this semester, that is what I plan on doing when communicating with Ethan and Dhruv this week.
+
+## Week: 1/14/25 - 1/19/25
+### To Do List:
+* Kickoff Presentation
 
 After finalizing the sub teams and getting new members introduced to the project, we were introduced to the Kickoff Presentation. We decided to divide up roles for who would work on each slide depending on their sub teams and what they did last semester.
 
 I was in charge of completing the Monitoring sub team Tasks slide and also recording my presentation. I added some details from the feedback we received after the final presentation last semester which included working with the ROS/Helics team.
 
-# Week: 1/7/25 - 1/12/25
+## Week: 1/7/25 - 1/12/25
 This was the first meeting of the semester. I am a virtual student this semester so I had to reach out to my old team members and new members on the team that do attend in person to get caught up. The only thing that was discussed was an introduction to the research and past work.
 
 We filled out a form for all members and decided on an additional meeting time for the sub team. We picked Fridays.
