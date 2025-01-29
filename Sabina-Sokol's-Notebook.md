@@ -789,4 +789,17 @@ https://github.com/fizzyforever101/ros2-helics
 * Found a bunch of practice 2D -> 3D modeling exercises on Too Tall Toby's website (same guy I watched on Youtube to get reacquainted): https://tootalltoby.com/practice/
 * Elliot and I discussed different motor mount designs and agreed that I would try a few variations next week
 
+# Week 4
+## 1/28/25 - Subteam Meeting & Individual
+* Did working CAD session with Elliot to start modeling motor mount
+* Elliot found a motor to use, and I used the dimensions on the specification sheet to constrain my model: [Motor](https://www.amazon.com/Greartisan-Electric-Reduction-Centric-Diameter/dp/B072R5G5GR/ref=sr_1_2_sspa?dib=eyJ2IjoiMSJ9.1GzIV1TAEMLE7r0ISbuVBmBdelk0N1eF7Z0TRzHv-cj1JZv_-NgKtkbXPpsS82RRljEqNXfWC0JafuTyqr0XOBU9NghQRfC7vyV9Jm0uYmG9l9OmGmCReMXWa0rylu5k6xR6yzLrQzJQkVa19fdaTywtdVpF5y8Jx6ddv3_2Nj5LCgPXk9_NyZ2wbvOWqAWnXgPEQv3NSBdHrRC-W3hdnM3jelIrM1R5jFuEj4lKHd8vKMl914C1FZZN28i_SRCV2tIlfBd9kfhOCwYMPXGzNdgrIv7FRxoq01V1rCN5vOA.WfaSCm8vn8RRKVOyQk5x6lGaL3GZDZUax7fzrbSwV3o&dib_tag=se&hvadid=580555473270&hvdev=c&hvlocphy=9010928&hvnetw=g&hvqmt=e&hvrand=13860464103504156528&hvtargid=kwd-30513676&hydadcr=8428_13498121&keywords=12v%2Bdc%2Bmotor&qid=1737761362&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)
+![image](https://github.com/user-attachments/assets/45bc9862-7262-4ee7-8fd5-21d300b77321)
+* I ran into issues with "sketch could not be solved," which I resolved by looking at the constraints I set up and deleting them systematically until I found the one that was the problem ([reference link to onshape forum](https://forum.onshape.com/discussion/18899/is-there-a-systematic-way-to-diagnose-sketch-could-not-be-solved-error))
+* I continued building my onshape skillset but researching fillets, circular pattern, etc. to create holes and shapes in the most efficient way possible (minimal number of actions)
+* I also added tolerances to the support scoop shape under the motor and the holes for the bolts
+![image](https://github.com/user-attachments/assets/b2dd85cd-982d-4e21-9f77-3b2f60de2632)
+![image](https://github.com/user-attachments/assets/e4958a8e-b582-4ee1-9bbf-b5d20d0e243e)
+![image](https://github.com/user-attachments/assets/63c27577-987b-467c-b09d-47d1483d800b)
+Next to do: chat with Elliot/research other potential issues with the design and add "wings" on the sides for extra support (this will attach to wood)
+
 [Back to Top](#Spring-2024)
