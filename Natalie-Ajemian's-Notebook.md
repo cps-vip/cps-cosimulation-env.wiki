@@ -57,8 +57,9 @@
 
 ## Week 4 (1/27 - 1/31)
 * 4th meeting on Thursday, 1/30
-    *
-
+    * Trying to figure out which versions of ROS2 and Gazebo will work with Nav2
+        * ROS2 Jazzy and Gazebo Ionic are incompatible due to docs that Shreyas found. Maybe look into ROS2 Rolling (which is compatible with Ionic?)
+   
 * 3rd subteam meeting on Friday, 1/31
     *
 
