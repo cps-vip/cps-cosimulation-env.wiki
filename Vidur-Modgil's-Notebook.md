@@ -436,4 +436,8 @@ I wasn't able to make too much progress this week due to this being a big exam w
 
 # Spring 2025
 ## 1/19-1/25
-We had the kickoff presentation this week. My goal was to find a suitable dataset with which to test the current ML pipeline I have. I researched and found a few that I could use including MATPOWER, PGLib, GridSTAGE and build a preprocessing pipeline for the data. I wont be able to do much work next week due to projects and tests. I also have a competition over the weekend. Hopefully I'll be able to get back on track at the beginning of Feb.
+We had the kickoff presentation this week. My goal was to find a suitable dataset with which to test the current ML pipeline I have. I researched and found a few that I could use including MATPOWER, PGLib, GridSTAGE and build a preprocessing pipeline for the data. I wont be able to do much work next week due to projects and tests. I also have a competition over the weekend. Hopefully I'll be able to get back on track at the beginning of Feb. This leaves for the semester:
+- [] Research the structure of listed datasets to see viability
+- [] Loads datasets into tensors to be read by the network
+- [] Interpret outputs meaningfully
+- [] Update UI accordingly 
