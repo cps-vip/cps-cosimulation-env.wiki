@@ -7,6 +7,7 @@
 * Did research into DNP3 networking protocol
 https://www.dpstele.com/dnp3/index.php
 ## Week 3: 1/23-1/30
-* Completed Github Setup
+* Completed Github Setup (for co-simulation environment)
 * Did more research into the project by reading through notebooks https://github.com/cps-vip/cps-cosimulation-env/wiki/Xin-Zhao-Notebook#power-system
 * Going to look into specific substation devices this upcoming week to choose which device I want to work on.
+<img width="678" alt="Screenshot 2025-01-30 at 2 54 56 PM" src="https://github.com/user-attachments/assets/ee0b2061-5a5b-4a92-9c1f-396d881a4cf5" />
