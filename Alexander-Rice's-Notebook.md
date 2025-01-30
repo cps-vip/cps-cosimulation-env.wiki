@@ -1,6 +1,6 @@
 #Week 4
 _1/27/2025-2/2/2025_
-Working on a python script to create the JSON Files. So far the program creates a correctly formatted JSON file and allows you to pull publications from other files found in src (I need to add in the distribution and transmission files as well). The mapping from publications to subscriptions is a little weird and does not allow custom input and needs to be made more flexible for the different types of subscriptions. [Python Script](cps-vip/cps-cosimulation-env/tree/helics-integration/device_modeling/helicsJSONmaker.py)
+Working on a python script to create the JSON Files. So far the program creates a correctly formatted JSON file and allows you to pull publications from other files found in src (I need to add in the distribution and transmission files as well). The mapping from publications to subscriptions is a little weird and does not allow custom input and needs to be made more flexible for the different types of subscriptions. [Python Script](https://github.com/cps-vip/cps-cosimulation-env/blob/helics-integration/device_modeling/helicsJSONmaker.py)
 
 #Week 3
 _1/20/2025-1/26/2025_
@@ -83,7 +83,7 @@ _11/14/24-11/20/24_
 ## Team Meeting
 * Discussed final presentation
 
-[HELICS Integration](cps-vip/cps-cosimulation-env/tree/helics-integration)
+[HELICS Integration](https://github.com/cps-vip/cps-cosimulation-env/tree/helics-integration)
 I worked on integrating HELICS into the simulation and getting a working simulation. I am using the simple_gridlabd_example as a starting point. Each device is simulated as a federate within HELICS. The setup uses a shell script that creates all the result files and runs each section and script accordingly. The heavy lifting gets done in the python scripts where the inputs and outputs are passed and processed.
 
 # Week 12:
