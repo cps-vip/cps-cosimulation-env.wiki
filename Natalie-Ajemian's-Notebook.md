@@ -25,8 +25,8 @@
 * Individual time
     * Skimmed the final paper from last semester as a refresher
     * Reviewed Hussein's notebook for Mission Trajectory Planning information (since he is now gone 😞)
-    * [x] TODO: Work on updating slides for the Kickoff Presentation
-    * [insert slide screenshots]
+    * [x] TODO: Work on updating slides for the [ROS/HELICS Kickoff Presentation Spring25](https://docs.google.com/presentation/d/1PzFSfdE7P5DuLSz1Z5o8c5uIV7gYJz90isba2AovtgE/edit?usp=sharing)\
+    ![](https://drive.google.com/uc?export=view&id=1MRtbY6QY20EHrxEMwAZ483UG2jCwRobh)
 
 ## Week 3 (1/20 - 1/24)
 * 3rd meeting on Thursday, 1/23
@@ -34,14 +34,22 @@
     * Touched base with other Mission & Navigation members; will set up onboarding meeting with them
 
 * 2nd subteam meeting on Friday, 1/24
-    * Set up Mission and Navigation goals for the semester
-    * [insert screenshot]
+    * Set up Mission and Navigation goals for the semester\
+    ![](https://drive.google.com/uc?export=view&id=1fCXZGZKpyiLYAcOFwEfLuJciTHuvakny)
 
 * Individual time
     * Went over Sabina, Joseph, and Safiy's notebooks, to stay updated with what they're up to
-        * Joseph mentioned a new release of Gazebo with a NAV2 demo. Will need to look into that
-    * [ ] TODO: Download Gazebo Ionic, the 9th major release of Gazebo (directly after our Gazebo Harmonic, which was the 8th release)
-    * [ ] TODO: Run the new NAV2 demo
+        * Joseph mentioned a new release of Gazebo with a NAV2 demo. Will need to look into that.
+    * [x] TODO: Download [Gazebo Ionic](https://gazebosim.org/docs/ionic/install_ubuntu/), the 9th major release of Gazebo (directly after our Gazebo Harmonic, which was the 8th release)
+        * Followed these commands:\
+         `sudo apt-get update`\
+         `sudo apt-get install lsb-release gnupg`\
+         `sudo curl https://packages.osrfoundation.org/gazebo.gpg --output /usr/share/keyrings/pkgs-osrf-archive-keyring.gpg`\
+         `echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg] http://packages.osrfoundation.org/gazebo/ubuntu-stable $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/gazebo-stable.list > /dev/null`\
+         `sudo apt-get update`\
+         `sudo apt-get install gz-ionic`
+
+    * [] TODO: Run the [new NAV2 demo](https://github.com/gazebosim/ionic_demo?tab=readme-ov-file#running-the-navigation-demo)
 
 ## Week 4 (1/27 - 1/31)
 * 4th meeting on Thursday, 1/30
@@ -51,8 +59,9 @@
     *
 
 * Individual time
-    * Met with Sam and Nguyen on Tuesday, 1/28 to set up their VMs.
+    * Met with Sam and Nguyen on Tuesday, 1/28 to set up their VMs. It was a little bit tricky.
     * [ ] TODO: Make a quick start guide like Joseph's for Mission & Navigation
+    * Looked at running the new NAV2 demo - it seems to require ROS2 Jazzy, which is the 10th release of ROS2. We currently use Humble, the 9th release. Need to talk to Joseph about this.
 
 ## Week 5 (2/3 - 2/7)
 
