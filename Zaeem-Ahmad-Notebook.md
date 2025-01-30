@@ -209,4 +209,15 @@ Started working on the final research paper due on Dec 4th
 
 ##
 
+# Spring 2025
+
+# January
+
+## Week of 01/20
+
+Caught up on last semesters work with teammates and started working on the Kickoff presentation.
+
+## Week of 01/27
+
+Finished the presentation and wasn't able to catch up on a lot of stuff this week since i had a lot class work and interviews this week.
 
