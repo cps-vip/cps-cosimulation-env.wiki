@@ -802,4 +802,10 @@ https://github.com/fizzyforever101/ros2-helics
 ![image](https://github.com/user-attachments/assets/63c27577-987b-467c-b09d-47d1483d800b)
 Next to do: chat with Elliot/research other potential issues with the design and add "wings" on the sides for extra support (this will attach to wood)
 
+## 1/30/25 - Individual
+* Got some feedback about my design from Elliot and made the T-shape structure thinner and added a chamfer
+* Added countersink M3 holes to drill part into board
+![image](https://github.com/user-attachments/assets/69ff6ff9-71d8-40c2-8ea4-057c8dbc2d7d)
+
+
 [Back to Top](#Spring-2024)
