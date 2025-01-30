@@ -7,7 +7,8 @@
 * Also featured on 1/10: Snow in Georgia! ❄️☃️🧣
 
 * Individual time
-    * Reviewed my notebook and Isabella's notebook from last semester
+    * Reviewed my notebook and Isabella's notebook from last semester to remind myself of what we did
+        * Mostly it was research and finding that NAV2 does not play very nice with humble
     * Reviewed syllabus to add important dates to my calendar
 
 ## Week 2 (1/13 - 1/17)
@@ -25,6 +26,8 @@
 * Individual time
     * Skimmed the final paper from last semester as a refresher
     * Reviewed Hussein's notebook for Mission Trajectory Planning information (since he is now gone 😞)
+        * It looks like the main points are that he collected information about which devices that are usable by the device modeling team.
+        * 
     * [x] TODO: Work on updating slides for the [ROS/HELICS Kickoff Presentation Spring25](https://docs.google.com/presentation/d/1PzFSfdE7P5DuLSz1Z5o8c5uIV7gYJz90isba2AovtgE/edit?usp=sharing)\
     ![](https://drive.google.com/uc?export=view&id=1MRtbY6QY20EHrxEMwAZ483UG2jCwRobh)
 
