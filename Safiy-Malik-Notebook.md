@@ -786,6 +786,14 @@ Presented slides for the final presentation detailing our progress with fault de
 Wrote sections of the final paper for fault injection and docker. Learned to use verbatim in Latex to display code and terminal output:
 ![image](https://github.com/user-attachments/assets/5c1866cc-fd2a-468c-a81d-1f006326c762)
 
+# Entry 59 1/17/2024
+
+
+
+# Entry 60 1/21/2024
+
+# Entry 61 1/24/2024
+
 
 
 
