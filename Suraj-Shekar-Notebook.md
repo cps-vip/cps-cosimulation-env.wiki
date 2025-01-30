@@ -383,3 +383,25 @@ I had to use the "sudo" function to remove the malformed file list which was not
 
 
 
+
+
+# SPRING 25
+
+
+## Week 1 (1/16-1/23) 
+1. Medical leave with dean absence
+## Week 2 (1/24-1/30)
+### 1/24
+1. Attended subteam meeting - going to work on setting up docker again.
+2. Have to catch up with peer notebooks.
+3. Working on the Physical environment subteam.
+
+### 1/26
+1. Spent some time reading through peers notebooks and past semester final presentation. 
+2. Also took some time to redownload ros 2 and rerun docker. 
+3. Getting up to date and setting up for the week.
+
+
+
+
+
