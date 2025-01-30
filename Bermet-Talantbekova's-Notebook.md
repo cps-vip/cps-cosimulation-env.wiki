@@ -129,6 +129,25 @@ STEP 1
 
 
 # Week 4 
+
+## Working on Example 
+### Example : https://github.com/cps-vip/dnp3-example
+
+- downloaded Cmake
+<img width="683" alt="image" src="https://github.com/user-attachments/assets/4138288b-1cda-4005-881d-e1a6d0a9b643" />
+- Countered issues being not compatible MAC architecture 
+<img width="792" alt="image" src="https://github.com/user-attachments/assets/09c25d79-46fb-4045-9a61-df528931acd3" />
+ 
+
+### Runing grid-lab
+- nix flake issue with M3 chip, even if I have permissions set
+![image](https://github.com/user-attachments/assets/6bfe046a-7ac5-43d5-8dc1-b7493ed71572)
+
+![image](https://github.com/user-attachments/assets/105cd35a-a3c4-424d-9034-d9c00f06fcc7)
+
+
+
+
 ## Bash & zsh Terminals
 ### Basic Navigation & File Management
 - pwd	Print the current directory.
@@ -199,8 +218,7 @@ iwconfig           # Show wireless interface details (for Wi-Fi)
 
 
 
-# Working on Example 
- Exsmple : https://github.com/cps-vip/dnp3-example
+
 
 
 
