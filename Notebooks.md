@@ -17,3 +17,6 @@
 [[Albert Nguyen's Notebook|Albert-Nguyen-Notebook]]<br>
 [[Reva's Notebook|Reva-Hajarnis-Notebook]]<br>
 [[Kyle's Notebook|Kyle-Sanquist's-Notebook]]<br>
+
+## Spring 2025
+[Nguyen Nguyen's Notebook](https://github.com/cps-vip/cps-cosimulation-env/wiki/Nguyen-Nguyen's-Notebook)
