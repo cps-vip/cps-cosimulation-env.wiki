@@ -595,3 +595,21 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 - To do list:
     - Finish final paper and note book for feedback and continue preparing for finals.
 
+
+# January 7 2025 - January 12 2025
+- First meeting of the semester and so I reached out to team members to discuss the plan moving forward. Currently, the monitoring team is at a standstill as I've done research on the faults but haven't worked on establishing a log. Simple log implementation can be derived via a log template in Notion, which contains fields to document the co-simulation environments efficiency and points of weakness.
+- Essentially, we discussed the research conducted last semester and made points to improve our contributions this semester.
+- A application resembling LettuceMeet was used to establish additional meeting times for this semester. The team finalized on Friday; however, Fridays are difficult for me as I have work.
+- To Do List:
+- Discuss Kickoff presentation and assign roles and slides to each member of monitoring subteam.
+
+# January 14 2025 - January 19 2025
+- We ended up finalizing the subteams this week and afterward we discussed the project (while briefing new team members).
+- Discussed Kickoff presentation and how to address the slides that require alterations. Specifically, I updated the goals portion of the monitoring subteam to include our progression on the HELICS federate file.
+- I was unable to record a video for my portion as I fell ill, and it was difficult to talk. I informed the VIP lead via Discord of my problems.
+- To Do List:
+- Discuss steps moving forward with Ethan and Reva.
+# January 21 2025 - January 26 2025
+- Planned to communicate steps moving forward with Ethan and Reva. Currently, the monitoring subteam is at a standstill and I'd like to discuss the next steps to continue progression. Specifically, we need to provide steps on what needs to be covered and who is responsible, provide a description of the next priority alongside the dependencies or receive external input. I plan to aid in the development of the HELICS federate this semester.
+- To Do List:
+- Establish private meeting with Reva and Ethan to discuss progress on HELICS federate and what to target next.
