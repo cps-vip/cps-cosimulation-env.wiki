@@ -153,3 +153,6 @@ class Switchgear:
 - [ ] meet with the rest of the team to decide which devices we want to model.
 - [ ] Begin plans to integrate DNP3 with the current device models.  
 
+### Week of 01/26/2025
+
+* Installed nix on my system, but running into problems with nix develop. 
