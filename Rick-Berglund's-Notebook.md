@@ -7,4 +7,5 @@ Week 2 (1/16 - 1/23)
 
 Week 3 (1/23 - 1/30) 
 - Was still sick but began to set up tech stack.
+- Started my notebook; looked at other notebook's as reference.
 - Work with other team members to get gazebo etc. working.
