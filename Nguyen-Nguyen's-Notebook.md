@@ -52,3 +52,9 @@ Individual Time
         * To open Gazebo use the following command: `gazebo shapes.sdf`
         * <img src="https://github.com/user-attachments/assets/9a7d350c-f11e-48f7-98ee-c5bbb424c306" width=600 height=300>
 
+***
+
+### Week 4 (Jan 27 2025 - Feb 2 2025)
+
+Team Meeting (Jan 30 2025)
+* Install ROS Jazzy
