@@ -57,4 +57,5 @@ Individual Time
 ### Week 4 (Jan 27 2025 - Feb 2 2025)
 
 Team Meeting (Jan 30 2025)
-* Install ROS Jazzy
+* Install/Update to ROS Jazzy
+* Install/Update to Gazebo Ionic
