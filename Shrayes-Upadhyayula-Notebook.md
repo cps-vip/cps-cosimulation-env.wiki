@@ -8,11 +8,16 @@ Successfully got the ros gz bridge to work and let the robot begin to move by ha
 ![rosgz](https://github.com/user-attachments/assets/c30c1b0e-7604-4141-a00a-0d6049b58a7f)
 
 Step 1: In terminal 1, run: sudo apt install ros-humble-ros-gz-bridge,
-source your files by running: source /opt/ros/humble/setup.bash
+source your files by running: 
+source /opt/ros/humble/setup.bash
 source /usr/share/gazebo/setup.sh
-then run run gz sim empty.sdf to open an empty world in gazebo
+then run
 
-Step 2: In Terminal 2, run something like ros2 run ros_gz_bridge parameter_bridge /scan@sensor_msgs/msg/LaserScan@gz.msgs.LaserScan, but you can replace the topic type, ROS msg, and GZ message, for whatever is appropriate for your work
+gz sim empty.sdf to open an empty world in gazebo
+
+Step 2: In Terminal 2, run something like 
+
+ros2 run ros_gz_bridge parameter_bridge /scan@sensor_msgs/msg/LaserScan@gz.msgs.LaserScan, but you can replace the topic type, ROS msg, and GZ message, for whatever is appropriate for your work
 ![test](https://github.com/user-attachments/assets/d138ce1b-9576-4340-ae26-dd5289e107ed)
 
 I attempted to build a robot from the gazebo tutorial here but had no dice.
