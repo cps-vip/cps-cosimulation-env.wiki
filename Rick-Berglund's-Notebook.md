@@ -9,3 +9,5 @@ Week 3 (1/23 - 1/30)
 - Was still sick but began to set up tech stack.
 - Started my notebook; looked at other notebook's as reference.
 - Work with other team members to get gazebo etc. working.
+- During class:
+    - Began downloading docker and following Joseph's notebook https://github.com/cps-vip/cps-cosimulation-env/wiki/Joseph-Masson's-Notebook#Appendix.
