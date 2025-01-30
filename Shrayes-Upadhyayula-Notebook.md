@@ -6,22 +6,29 @@ I then followed the install instructions listed here:
 https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Gazebo/Gazebo.html
 In Terminal 1: 
 Run to launch Gazebo: 
+
 ign gazebo -v 4 -r visualize_lidar.sdf
 
 In Terminal 2:
 _Install Ros GZ Bridge Package_
+
 sudo apt-get install ros-humble-ros-ign-bridge
 
 _Launch bridge from ROS to Gazebo_
+
 source /opt/ros/humble/setup.bash
+
 ros2 run ros_gz_bridge parameter_bridge /model/vehicle_blue/cmd_vel@geometry_msgs/msg/Twist]ignition.msgs.Twist
+
 <img width="1266" alt="Screenshot 2025-01-30 at 3 05 01 PM" src="https://github.com/user-attachments/assets/3a66dd6c-b7ed-4255-9a83-25acb97ec9e0" />
 
 In Terminal 3: 
 _Install Twist Package_
+
 sudo apt-get install ros-humble-teleop-twist-keyboard
 
 _Send command using ros2 topic pub_
+
 ros2 topic pub /model/vehicle_blue/cmd_vel geometry_msgs/Twist "linear: { x: 0.1 }"
 
 I'll look more into the visualizing lidar data later
