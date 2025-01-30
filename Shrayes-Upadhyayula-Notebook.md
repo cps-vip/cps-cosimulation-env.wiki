@@ -33,6 +33,15 @@ ros2 topic pub /model/vehicle_blue/cmd_vel geometry_msgs/Twist "linear: { x: 0.1
 
 I'll look more into the visualizing lidar data later
 
+_Lookin at Jazzy_
+
+Jazzy docker pull: docker pull tiryoh/ros2-desktop-vnc:jazzy
+
+_Added a new port for jazzy impage_
+
+docker run -d --name upbeat_hypatia -p 6080:6080 tiryoh/ros2-desktop-vnc:latest
+
+
 
 # 1/15-1/22
 Presentation week! Met up w/ the group and consolidated slides. Still presented the Ros GZ bridge one as part of the presentation. Otherwise, didn't do much. Cleaned up last semester's notebook so that the Ros GZ bridge install is easier to install. 
