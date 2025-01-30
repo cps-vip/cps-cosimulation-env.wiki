@@ -806,6 +806,8 @@ Next to do: chat with Elliot/research other potential issues with the design and
 * Got some feedback about my design from Elliot and made the T-shape structure thinner and added a chamfer
 * Added countersink M3 holes to drill part into board
 ![image](https://github.com/user-attachments/assets/69ff6ff9-71d8-40c2-8ea4-057c8dbc2d7d)
+![image](https://github.com/user-attachments/assets/51890db9-362a-4939-879f-15a41cd7a944)
+
 
 
 [Back to Top](#Spring-2024)
