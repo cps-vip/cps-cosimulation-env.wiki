@@ -13,3 +13,7 @@ Setting up tech stack
 Got Gazebo running
 ![image](https://github.com/user-attachments/assets/931ec86a-2cbb-430f-a95c-49a749a02a33)
 
+
+Moved from humble --> jazzy
+![image](https://github.com/user-attachments/assets/632e99be-ffd1-402f-b5eb-f0cf9307c1cc)
+
