@@ -11,3 +11,5 @@ Week 3 (1/23 - 1/30)
 - Work with other team members to get gazebo etc. working.
 - During class:
     - Began downloading docker and following Joseph's notebook https://github.com/cps-vip/cps-cosimulation-env/wiki/Joseph-Masson's-Notebook#Appendix.
+    - Switched over from humble to jazzy, was able to get VM running with no issues.
+![image](https://github.com/user-attachments/assets/a331b6a3-6cbd-44ff-b2f8-a008e5de9eef)
