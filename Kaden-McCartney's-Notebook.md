@@ -5,6 +5,10 @@
 
 Now that the kickoff presentation is done, I'll be able to spend time helping the new members of the networking team get everything running (namely the [dnp3-example](https://github.com/cps-vip/dnp3-example) repo, [simple_gridlabd_example](https://github.com/cps-vip/cps-cosimulation-env/tree/main/simple_gridlabd_example), and the WIP integration of DNP3 into the main repo). From there, they can hopefully start on the DNP3 documentation task, while I spend my time finishing some of the work that we didn't get to last semester (like logging). Under the goals I laid out last week, I will be working on #2, and the other members will be working on #1.
 
+At our Thursday meeting, I gave a demo of our current work to the new members, and helped them with getting the dnp3-example repo. However, we encountered an issue because they are using Macs. I believe the issue is inherent to the Rust dnp3 library, so it isn't something fixable on our side. This leaves two options: Docker or a VM.
+
+Traditionally, Docker isn't used for hardware emulation, although it does seem to support that. Instead, I plan on creating a QEMU image, since it's a tool I'm familiar with, and would guarantee that it works on all devices.
+
 ## 01/20 - 01/26
 - [x] Finish kickoff presentation
 - [x] Get logging to work in main repo 
