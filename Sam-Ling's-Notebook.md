@@ -9,6 +9,7 @@ Reviewed slides/paper from last semester.
 
 Week 3 (1/23 - 1/30)
 Setting up tech stack
+
 Got Gazebo running
 ![image](https://github.com/user-attachments/assets/931ec86a-2cbb-430f-a95c-49a749a02a33)
 
