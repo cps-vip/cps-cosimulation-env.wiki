@@ -2,7 +2,7 @@
 _1/27/2025-2/2/2025_
 Working on a python script to create the JSON Files. So far the program creates a correctly formatted JSON file and allows you to pull publications from other files found in src (I need to add in the distribution and transmission files as well). The mapping from publications to subscriptions is a little weird and does not allow custom input and needs to be made more flexible for the different types of subscriptions. [Python Script](https://github.com/cps-vip/cps-cosimulation-env/blob/helics-integration/device_modeling/helicsJSONmaker.py)
 ## Tasks
-- [] Improve python script
+- [ ] Improve python script
 
 # Week 3
 _1/20/2025-1/26/2025_
@@ -10,8 +10,8 @@ Presented the kickoff presentations. Both teams seem to have a clear grasp on th
 
 Currently working some persisting bugs where there is some odd behavior in the passing of the helics information (i.e. circuit breaker trip does not change the outputting voltage sometimes) and the result files are not being created correctly with a File Not Found error popping up (current fix just throws results into /dev/null). I will try reinstalling my cosim to see if the issue lies in the file structure.
 ## Tasks
-- [] Reinstall cosim and test results file
-- [] Fix bugs in circuit breaker behavior
+- [ ] Reinstall cosim and test results file
+- [ ] Fix bugs in circuit breaker behavior
 # Week 2
 _1/14/2025-1/19/2025_
 Covered more details on the cosim and began working on kickoff presentation. I added my part of the helics integration to the networking tasks slide.
