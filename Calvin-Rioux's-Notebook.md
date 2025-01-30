@@ -25,4 +25,4 @@ https://gazebosim.org/docs/all/ros_installation/
 
 * Tried to install again using this: https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Gazebo/Gazebo.html
 
-<img src="https://github.com/user-attachments/assets/fa72a0a3-b579-45f9-bc36-7580a50c3fb1" width="200">
+<img src="https://github.com/user-attachments/assets/fa72a0a3-b579-45f9-bc36-7580a50c3fb1" width="600">
