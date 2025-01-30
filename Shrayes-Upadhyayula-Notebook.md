@@ -1,6 +1,6 @@
-#1/23-1/30
+# 1/23-1/30
 
-#1/15-1/22
+# 1/15-1/22
 Presentation week! Met up w/ the group and consolidated slides. Still presented the Ros GZ bridge one as part of the presentation. Otherwise, didn't do much. Cleaned up last semester's notebook so that the Ros GZ bridge install is easier to install. 
 
 # 11/10-11/16
