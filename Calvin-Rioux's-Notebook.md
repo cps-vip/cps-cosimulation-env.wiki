@@ -32,3 +32,5 @@ https://gazebosim.org/docs/all/ros_installation/
 <img src="https://github.com/user-attachments/assets/b0859c32-86f6-4722-a461-61059250eb91" width="600">
 
 * ok it doesn't work at all anymore
+
+* Reinstalling and troubleshooting, could be problem with running out of ram mid install
