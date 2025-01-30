@@ -128,4 +128,37 @@ STEP 1
 
 <img width="1038" alt="image" src="https://github.com/user-attachments/assets/92486e72-54e9-4137-9b35-61b68b238511" />
 
+# Week 4 
+## Bash & zsh Terminals
+### Basic Navigation & File Management
+- pwd	Print the current directory.
+- ls	List files in the directory.
+- ls -la	List all files, including hidden, with details.
+- cd <dir>	                Change directory.
+- cd -	                        Go back to the last directory.
+- mkdir <dir>	                Create a new directory.
+- touch <file>              	Create an empty file.
+- rm <file>	                Remove a file.
+- rm -rf <dir>              	Force delete a directory and its contents.
+- cp <source> <destination>	Copy files or directories.
+- mv <source> <destination>	Move or rename files.
+
+### Netwokring commands 
+- curl -O <URL>	        Download a file from a URL.
+- wget <URL>	        Another way to download files.
+- ping <host>	        Test connectivity to a host.
+- traceroute <host>	Show the route packets take to a host.
+- netstat -tulnp	Show open ports.
+
+###
+ps aux Show all running processes. 
+- top or htop.   Display active processes (htop is more user-friendly).
+- kill <PID>.    Terminate a process by PID. 
+- kill -9 <PID>  Force kill a process. 
+- jobs           List background jobs. 
+- fg <job_id>         Bring a background job to the foreground.
+- bg <job_id>.        Resume a job in the background.
+- nohup <command> &   Run a command immune to logouts.
+
+
 
