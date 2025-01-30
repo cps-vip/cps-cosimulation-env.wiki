@@ -1,7 +1,12 @@
 # Spring 2025
-## 1/27
+## Week 1: 1/9-1/16
+* Virtually attended first class of semester, learned about different teams and started thinking about which specific team I wanted to join
+## Week 2: 1/16-1/23
 * Decided which subteam I wanted to be a part of within device modeling (devices)
-* Looked into previous work done within the Git repo, looked through other people's notebooks to get familiar with the project and to understand the work being done better.
+* Completed Kickoff Presentation
 * Did research into DNP3 networking protocol
 https://www.dpstele.com/dnp3/index.php
-* Going to look into specific substation devices this upcoming week to choose what I want to work on.
+##Week 3: 1/23-1/30
+* Completed Github Setup
+* Did more research into the project by reading through notebooks https://github.com/cps-vip/cps-cosimulation-env/wiki/Xin-Zhao-Notebook#power-system
+* Going to look into specific substation devices this upcoming week to choose which device I want to work on.
