@@ -788,11 +788,23 @@ Wrote sections of the final paper for fault injection and docker. Learned to use
 
 # Entry 59 1/17/2024
 
-
+Held the first standup of the semester. I had new members list preferences and skills in order to help them decide their subtasks within helics-ros subteam. We also merged mission and trajectory, and nodes/sensors to mission and navigation to better allocate resources and reduce redundancy in subtasks. Additionally, I asked for goals for each subtask by their assignees. Only ROS/HELICS had a clear idea during the meeting, which was to build a physical robot.
 
 # Entry 60 1/21/2024
 
+Wrote my parts for and recorded for my kickoff presentation. I scrapped all the magnetic field information as it is no longer relevant to our goal. I came up with a clear plan for fault injection: to continue last semester's work and get the command and control to move the robot in Gazebo.
+
 # Entry 61 1/24/2024
+
+We had our retrospect about the presentation. We had a comprehensive discussion on goal setting and milestones for each subtask.
+Here were our goals and progress:
+
+![image](https://github.com/user-attachments/assets/9dbb6674-b94d-4c27-8448-53a145d0568c)
+
+We also changed our docker images to internal visibility
+
+![image](https://github.com/user-attachments/assets/8e65a542-9fb8-4d30-bfad-827809f9cc7b)
+
 
 
 
