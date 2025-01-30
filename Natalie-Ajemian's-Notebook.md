@@ -4,7 +4,7 @@
 * 1st meeting on Thursday, 1/9
     * Intro slides, reviewing how everything comes together; these slides were much more comprehensible now that I've been here for a semester
     * Mingled with the new folks
-* Also featured: Snow in Georgia! ❄️☃️🧣
+* Also featured on 1/10: Snow in Georgia! ❄️☃️🧣
 
 * Individual time
     * Reviewed my notebook and Isabella's notebook from last semester
@@ -29,6 +29,7 @@
     ![](https://drive.google.com/uc?export=view&id=1MRtbY6QY20EHrxEMwAZ483UG2jCwRobh)
 
 ## Week 3 (1/20 - 1/24)
+* SNOW DAY AGAIN! ☃️ (1/21-1/22)
 * 3rd meeting on Thursday, 1/23
     * Presented Mission and Navigation slides in the Kickoff Presentation
     * Touched base with other Mission & Navigation members; will set up onboarding meeting with them
