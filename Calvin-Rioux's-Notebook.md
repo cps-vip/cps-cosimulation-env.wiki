@@ -26,3 +26,7 @@ https://gazebosim.org/docs/all/ros_installation/
 * Tried to install again using this: https://docs.ros.org/en/humble/Tutorials/Advanced/Simulators/Gazebo/Gazebo.html
 
 <img src="https://github.com/user-attachments/assets/fa72a0a3-b579-45f9-bc36-7580a50c3fb1" width="600">
+
+* Troubleshooting, ran it with Ogre 1 instead of Ogre 2 (don't really know what this means) and it kind of works but the screen is constantly flashing, so not really usable.
+
+<img src="https://github.com/user-attachments/assets/b0859c32-86f6-4722-a461-61059250eb91" width="600">
