@@ -7,7 +7,10 @@ Now that the kickoff presentation is done, I'll be able to spend time helping th
 
 At our Thursday meeting, I gave a demo of our current work to the new members, and helped them with getting the dnp3-example repo. However, we encountered an issue because they are using Macs. I believe the issue is inherent to the Rust dnp3 library, so it isn't something fixable on our side. This leaves two options: Docker or a VM.
 
-Traditionally, Docker isn't used for hardware emulation, although it does seem to support that. Instead, I plan on creating a QEMU image, since it's a tool I'm familiar with, and would guarantee that it works on all devices.
+Traditionally, Docker isn't used for hardware emulation, although it does seem to support that. Instead, I created a QEMU image, since it's a tool I'm familiar with, and would guarantee that it works on all devices.
+
+I created a Debian VM with a minimal install, and a corresponding script to run and ssh into. Unfortunately, I wasn't able to get the image below 2GB for uploading to GitHub or Dropbox, so for now I'm storing it on my [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG). I may also create another image that has the cps-cosimulation-env repo pre-installed, built, and ready for development. I haven't done it yet because it would deprive new members of the learning experience, plus the image would probably get upwards of 8GB.
+
 
 ## 01/20 - 01/26
 - [x] Finish kickoff presentation
