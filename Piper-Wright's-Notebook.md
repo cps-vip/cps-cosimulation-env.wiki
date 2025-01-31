@@ -14,4 +14,4 @@ I chose the device modeling subteam in class and we met briefly to decide on a s
 
 ## Week 1
 
-I Joined the first meeting virtually on January 9th.
+I joined the first meeting virtually on January 9th.
