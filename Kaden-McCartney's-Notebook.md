@@ -1,7 +1,12 @@
 # Spring 2025
+## 02/03 - 02/09
+- [ ] Write guide for QEMU
+- [ ] Finish new example in dnp3-example repo using Python C extension
+
 ## 01/27 - 02/02
-- [ ] Help get new members get up to speed
-- [ ] Figure out best way to do DNP3 logging
+- [x] Help get new members get up to speed
+- [x] Create QEMU image
+- [x] Figure out best way to do DNP3 logging
 
 Now that the kickoff presentation is done, I'll be able to spend time helping the new members of the networking team get everything running (namely the [dnp3-example](https://github.com/cps-vip/dnp3-example) repo, [simple_gridlabd_example](https://github.com/cps-vip/cps-cosimulation-env/tree/main/simple_gridlabd_example), and the WIP integration of DNP3 into the main repo). From there, they can hopefully start on the DNP3 documentation task, while I spend my time finishing some of the work that we didn't get to last semester (like logging). Under the goals I laid out last week, I will be working on #2, and the other members will be working on #1.
 
@@ -9,9 +14,45 @@ At our Thursday meeting, I gave a demo of our current work to the new members, a
 
 Traditionally, Docker isn't used for hardware emulation, although it does seem to support that. Instead, I created a QEMU image, since it's a tool I'm familiar with, and would guarantee that it works on all devices.
 
-I created a Debian VM with a minimal install, and a corresponding script to run and ssh into. Unfortunately, I wasn't able to get the image below 2GB for uploading to GitHub or Dropbox, so for now I'm storing it on my [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG). I may also create another image that has the cps-cosimulation-env repo pre-installed, built, and ready for development. I haven't done it yet because it would deprive new members of the learning experience, plus the image would probably get upwards of 8GB.
+I created a Debian VM with a minimal install, and a corresponding script to run and ssh into. Unfortunately, I wasn't able to get the image below 2GB for uploading to GitHub or Dropbox, so for now I'm storing it on my [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG). The login username is networking, and the password is also networking. Root's password is root. I may also create another image that has the cps-cosimulation-env repo pre-installed, built, and ready for development. I haven't done it yet because it would deprive new members of the learning experience, plus the image would probably get upwards of 8GB.
 
-By far the biggest challenge was getting shared directories working.
+By far the biggest challenge was getting shared directories working. On Friday, I guided Piper through using the VM, and we ran into a permissions issue with Mac. Thankfully, [this GitHub comment](https://github.com/utmapp/UTM/discussions/4458#discussioncomment-3818945) has the fix.
+
+Even my Linux machine was having some issues with the shared directory when I mounted it through /etc/fstab, so to solve this issue, I created three scripts on the Debian VM to set up the shared directory (for Linux, Mac, and Windows). I'll explain how to use these scripts in the QEMU guide, so I'll write here about how they work.
+
+setup_mac.sh:
+```bash
+#!/usr/bin/env bash
+
+# We need two directories for this to work. One will have the wrong permissions, so I name it .bad_share to keep it hidden.
+mkdir -p /home/networking/.bad_share
+mkdir -p /home/networking/share
+
+# This is the only command needed on Linux - just a standard mount using 9p with virtfs. The file permissions on Mac get messed up though.
+sudo mount -t 9p -o trans=virtio share /home/networking/.bad_share
+
+# To fix the permission issue, we remap the .bad_share mount with the incorrect permissions (uid=501, gid=@dialout) 
+# to the correct persmission (uid=1000, gid=1000 which correspond to the networking user/group)
+sudo bindfs --map=501/1000:@dialout/@1000 /home/networking/.bad_share /home/networking/share
+```
+
+setup_windows.sh:
+```bash
+#!/usr/bin/env bash
+
+# With Windows, we can use the sharing feature of folders to specify a host folder from the guest VM.
+# WINDOWS_DIR_PATH is the path to the folder we want to share on the Windows host
+# WINDOWS_USERNAME is the username of the owner of that folder (so whatever you are logged in as)
+WINDOWS_DIR_PATH="Users/Kaden/Documents/myshare"
+WINDOWS_USERNAME="Kaden"
+
+# This mounts using cifs, which is able to work between Windows/Linux
+# We set the uid and gid of the mount to the current uid and gid (which will be 1000/networking)
+# 10.0.2.2 is specifically set up by QEMU for a use like this to refer to the host machine
+sudo mount -t cifs -o user="$WINDOWS_USERNAME",uid=$(id -u),gid=$(id -g) "//10.0.2.2/$WINDOWS_DIR_PATH" /home/networking/share
+```
+
+I also made a bit more progress on logging. I was able to get a C extension able to use Python's logger, and I started writing a new example in the dnp3-example repo that uses a C extension instead of ctypes. I'll write more about this once I'm finished with it.
 
 
 ## 01/20 - 01/26
