@@ -54,6 +54,10 @@ There's a lot going on in that qemu command. I'll break it down:
 * device virtio-9p-pci,fsdev=fs0,mount_tag=share - creates a virtio-9p-pci device on fs0 (specified above) with a mount_tag share (to be used by mount)
 * nographic - runs qemu in the terminal. Removing this will open an interactive GUI.
 
+The flags that can be modified are m, smp, and nographic. For additional speed, look if your machine supports any of these accelerators: https://www.qemu.org/docs/master/system/introduction.html
+
+The most common would be KVM for Linux, in which case you add `-accel kvm`, or Hypervisor Framework for MacOS, in which case you add `-accel hvf`. In my experience, whpx didn't work.
+
 connect.sh:
 ```bash
 #!/usr/bin/env bash
