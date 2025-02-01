@@ -83,7 +83,7 @@ sudo mount -t 9p -o trans=virtio share /home/networking/.bad_share
 sudo bindfs --map=501/1000:@dialout/@1000 /home/networking/.bad_share /home/networking/share
 ```
 
-setup_windows.sh:
+setup_windows.sh (modified from https://gist.github.com/neelabhg/8c6bfcdb44c0aa3f86bed00fe1f6da49)
 ```bash
 #!/usr/bin/env bash
 
