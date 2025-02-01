@@ -1,7 +1,7 @@
 ## Week 4
 At the Thursday meeting, Kaden showed us a demo of his work from last semester. He also tried to get us set up with the dnp3 example, but there was an error with our Macs so it's not working. Since we couldn't get it to work on our computers, he showed it on his computer. We discussed setting up a Virtual Machine so that we can run the example on our Macs. 
 
-On the Friday subteam meeting, K
+On the Friday networking subteam meeting, Kaden walked me through how to run the VM. I was also able to run his DNP3 example on my Mac. 
 
 ## Week 3
 
