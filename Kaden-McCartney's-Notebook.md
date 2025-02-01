@@ -16,9 +16,56 @@ Traditionally, Docker isn't used for hardware emulation, although it does seem t
 
 I created a Debian VM with a minimal install, and a corresponding script to run and ssh into. Unfortunately, I wasn't able to get the image below 2GB for uploading to GitHub or Dropbox, so for now I'm storing it on my [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG). The login username is networking, and the password is also networking. Root's password is root. I may also create another image that has the cps-cosimulation-env repo pre-installed, built, and ready for development. I haven't done it yet because it would deprive new members of the learning experience, plus the image would probably get upwards of 8GB.
 
-By far the biggest challenge was getting shared directories working. On Friday, I guided Piper through using the VM, and we ran into a permissions issue with Mac. Thankfully, [this GitHub comment](https://github.com/utmapp/UTM/discussions/4458#discussioncomment-3818945) has the fix.
+I'll explain how to use the VM and provided scripts in the QEMU guide, so I'll write here about how they work.
 
-Even my Linux machine was having some issues with the shared directory when I mounted it through /etc/fstab, so to solve this issue, I created three scripts on the Debian VM to set up the shared directory (for Linux, Mac, and Windows). I'll explain how to use these scripts in the QEMU guide, so I'll write here about how they work.
+run.sh:
+```bash
+#!/usr/bin/env bash
+
+# These next few lines just make sure the argument passed in is a valid directory
+if [[ $# -ne 1 ]]; then
+    echo 'Please specify the path to the shared directory on the host'
+    exit 1
+fi
+
+if [ ! -d "$1" ]; then
+  echo "Specified shared directory $1 does not exist."
+  exit 1
+fi
+
+qemu-system-x86_64 -hda debian.qcow2 \
+                   -m 8192 \
+                   -smp 4 \
+                   -netdev user,id=net0,hostfwd=tcp::5555-:22 \
+                   -device virtio-net,netdev=net0 \
+                   -fsdev local,id=fs0,path=$1,security_model=none \
+                   -device virtio-9p-pci,fsdev=fs0,mount_tag=share \
+                   -nographic \
+```
+
+There's a lot going on in that qemu command. I'll break it down:
+* qemu-system-x86_64 - this is the binary to emulate a full x86_64 processor.
+* hda debian.qcow2 - the virtual disk image that will be ran.
+* m 8192 - amount of RAM for the guest VM in MB, 8 GB
+* smp 4 - number of CPUs for the guest VM
+* netdev user,id=net0,hostfwd=tcp::5555-:22 - opens up port 22 (ssh) on the guest for port 5555 on the host
+* device virtio-net,netdev=net0 - creates a virtual network device in net0 (specified in line above)
+* fsdev local,id=fs0,path=$1,security_model=none - specifies a filesystem device with the path specified by the argument to run.sh
+* device virtio-9p-pci,fsdev=fs0,mount_tag=share - creates a virtio-9p-pci device on fs0 (specified above) with a mount_tag share (to be used by mount)
+* nographic - runs qemu in the terminal. Removing this will open an interactive GUI.
+
+connect.sh:
+```bash
+#!/usr/bin/env bash
+
+# TERM=xterm fixed a bug in Linux. Not sure if it's relevant in Windows or Mac, but it works so I kept it.
+# Rest is a normal ssh on the port 5555 we specified in connect.sh
+TERM=xterm ssh networking@localhost -p 5555
+```
+
+The biggest challenge was getting shared directories working. On Friday, I guided Piper through using the VM, and we ran into a permissions issue with Mac. Thankfully, [this GitHub comment](https://github.com/utmapp/UTM/discussions/4458#discussioncomment-3818945) has the fix.
+
+Even my Linux machine was having some issues with the shared directory when I mounted it through /etc/fstab, so to solve this issue, I created three scripts on the Debian VM to set up the shared directory (for Linux, Mac, and Windows).
 
 setup_mac.sh:
 ```bash
@@ -54,6 +101,7 @@ sudo mount -t cifs -o user="$WINDOWS_USERNAME",uid=$(id -u),gid=$(id -g) "//10.0
 
 Of course, because the guest is now the one referencing the host's shared directory path, the run script is also modified to remove the shared directory argument.
 
+run.ps1:
 ```bash
 & "C:\Program Files\qemu\qemu-system-x86_64.exe" -hda debian.qcow2 `
                    -m 8192 `
@@ -62,6 +110,7 @@ Of course, because the guest is now the one referencing the host's shared direct
                    -device virtio-net,netdev=net0 `
                    -nographic
 ```
+
 For the rest of the VM, I kept things very minimal. The only things I installed are the tools for shared directories (bindfs for Mac and cifs for Windows) and Nix (since the setup can be a bit complicated).
 
 I also made a bit more progress on logging. I was able to get a C extension able to use Python's logger, and I started writing a new example in the dnp3-example repo that uses a C extension instead of ctypes. I'll write more about this once I'm finished with it.
