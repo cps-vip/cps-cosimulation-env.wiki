@@ -3,6 +3,9 @@ At the Thursday meeting, Kaden showed us a demo of his work from last semester. 
 
 On the Friday networking subteam meeting, Kaden walked me through how to run the VM. I was also able to run his DNP3 example on my Mac. 
 
+
+
+
 ## Week 3
 
 We had the kickoff presentation. The Friday subteam meeting was cancelled this week since there was not much to discuss. 
