@@ -52,6 +52,18 @@ WINDOWS_USERNAME="Kaden"
 sudo mount -t cifs -o user="$WINDOWS_USERNAME",uid=$(id -u),gid=$(id -g) "//10.0.2.2/$WINDOWS_DIR_PATH" /home/networking/share
 ```
 
+Of course, because the guest is now the one referencing the host's shared directory path, the run script is also modified to remove the shared directory argument.
+
+```bash
+& "C:\Program Files\qemu\qemu-system-x86_64.exe" -hda debian.qcow2 `
+                   -m 8192 `
+                   -smp 4 `
+                   -netdev user,id=net0,hostfwd=tcp::5555-:22 `
+                   -device virtio-net,netdev=net0 `
+                   -nographic
+```
+For the rest of the VM, I kept things very minimal. The only things I installed are the tools for shared directories (bindfs for Mac and cifs for Windows) and Nix (since the setup can be a bit complicated).
+
 I also made a bit more progress on logging. I was able to get a C extension able to use Python's logger, and I started writing a new example in the dnp3-example repo that uses a C extension instead of ctypes. I'll write more about this once I'm finished with it.
 
 
