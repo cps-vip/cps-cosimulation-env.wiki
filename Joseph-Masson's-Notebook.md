@@ -466,6 +466,7 @@ I ran the image and bound it to port ```6080```, like the old VMs. I got it to b
 
 **1/28/2025** Followed my own documentation to get Gazebo and ROS-GZ bridge running on this new VM. Difficulty getting sudo to respond on the VM - permissions are not set right. I tried to fix with ```chown root:root /usr/bin/sudo && chmod 4755 /usr/bin/sudo``` in the Docker app - Exec tab in the folder. This just gets more problems and I've probably modified the sudo file the wrong way and will need to reinstall. I need to ask Safiy and Sabina to make sure this is part of the Dockerfile as well, or else we can't install Gazebo right on the VM.
 
+**2/2/2025** I tried to fix the issue with this link https://github.com/nextcloud/docker/issues/1037 from Sabina. Unfortunately, no dice. I think I will need to ask her for the Dockerfile, and then I can add a RUN command to get Gazebo for a new VM too.
 
 # Appendix
 
