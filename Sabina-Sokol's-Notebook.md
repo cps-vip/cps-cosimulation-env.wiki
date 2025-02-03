@@ -813,13 +813,16 @@ Next to do: chat with Elliot/research other potential issues with the design and
 > * Reviewed Elliot's motor calculations
 > * Sabina will start on building the electronics holder (research electronic standoffs) for a modular design
 
-## 1/31/25 - Team Meeting 
+## 1/31/25 - Team Meeting & Individual
 * Briefly provided updates for each subteam
 * Nodes and sensors will continue troubleshooting with humble for now until we finish and demo mission 1 -> we need a working simulation to ensure the transition to jazzy or other distributions is as smooth as possible
 * Gazebo team is waiting on Safiy (fault detection) on next steps with finishing up mission 1 (sending keyboard commands from control center federate to ros2 node to move robot in Gazebo)
 * Robot design will continue CAD design, should finish up in the next week
 * Joseph was having issues with running my docker container off the registry, so I sent him a couple troubleshooting links in the discord so that he can get sudo on there and build Gazebo
 ![image](https://github.com/user-attachments/assets/cd3ec8e7-5391-4c22-befd-5ff9c113ecb9)
+* Spoke with Senior Design professor and he told me that there is funding for projects, but all purchases parts need to be returned after the project is over
+* Will said that I should order parts via Senior Design because it'll be faster and then we'll get the final parts later (over the summer)
+* I found the senior design order form and sent it to Elliot to fill out for motors, motor controllers, and a teensy because he did the parts research for those: https://instructionallabs.ece.gatech.edu/ece-senior-design-support/
 
 # Week 5
 ## 2/3/25 - Individual
