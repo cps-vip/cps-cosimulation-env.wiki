@@ -802,12 +802,27 @@ https://github.com/fizzyforever101/ros2-helics
 ![image](https://github.com/user-attachments/assets/63c27577-987b-467c-b09d-47d1483d800b)
 Next to do: chat with Elliot/research other potential issues with the design and add "wings" on the sides for extra support (this will attach to wood)
 
-## 1/30/25 - Individual
+## 1/30/25 - Individual & Class Meeting
 * Got some feedback about my design from Elliot and made the T-shape structure thinner and added a chamfer
 * Added countersink M3 holes to drill part into board
 ![image](https://github.com/user-attachments/assets/69ff6ff9-71d8-40c2-8ea4-057c8dbc2d7d)
 ![image](https://github.com/user-attachments/assets/51890db9-362a-4939-879f-15a41cd7a944)
+* Chatted with Will and Elliot about next steps
+> * Set a very ambitious deadline for completing CAD by next Thursday
+> * Sabina will figure out whether Senior Design provides funding for projects tomorrow
+> * Reviewed Elliot's motor calculations
+> * Sabina will start on building the electronics holder (research electronic standoffs) for a modular design
 
+## 1/31/25 - Team Meeting 
+* Briefly provided updates for each subteam
+* Nodes and sensors will continue troubleshooting with humble for now until we finish and demo mission 1 -> we need a working simulation to ensure the transition to jazzy or other distributions is as smooth as possible
+* Gazebo team is waiting on Safiy (fault detection) on next steps with finishing up mission 1 (sending keyboard commands from control center federate to ros2 node to move robot in Gazebo)
+* Robot design will continue CAD design, should finish up in the next week
+* Joseph was having issues with running my docker container off the registry, so I sent him a couple troubleshooting links in the discord so that he can get sudo on there and build Gazebo
+![image](https://github.com/user-attachments/assets/cd3ec8e7-5391-4c22-befd-5ff9c113ecb9)
 
+# Week 5
+## 2/3/25 - Individual
+* Joseph asked about extracting the Dockerfile from the container I put on the registry, so I pointed him to Dedockify, which is a tool I've used to reverse engineer images: https://github.com/mrhavens/Dedockify
 
 [Back to Top](#Spring-2024)
