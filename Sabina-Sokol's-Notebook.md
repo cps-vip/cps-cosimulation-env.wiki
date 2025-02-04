@@ -828,4 +828,29 @@ Next to do: chat with Elliot/research other potential issues with the design and
 ## 2/3/25 - Individual
 * Joseph asked about extracting the Dockerfile from the container I put on the registry, so I pointed him to Dedockify, which is a tool I've used to reverse engineer images: https://github.com/mrhavens/Dedockify
 
+## 2/4/25 - Individual
+* Beginning work on electronic stack
+* Looking at electronic standoffs and schematic of RPI 3B+ and Teensy 3.2 (I found a teensy/micro-ros package that runs foxy ros that I'm going to modify such that's compatible with jazzy ros: https://micro.ros.org/docs/tutorials/core/teensy_with_arduino/)
+![image](https://github.com/user-attachments/assets/a7d9117d-a9bb-4aba-aecb-2ab6190b46ea)
+![image](https://github.com/user-attachments/assets/2f672070-3741-4e75-82f7-66dd3046f2e0)
+![image](https://github.com/user-attachments/assets/72d1515a-10d8-4fe9-8757-9eb6e68fdfcc)
+* teensy will be placed on a breadboard which will be glued to the platform
+* Platform should look something like this (based on TurtleBot3):
+![image](https://github.com/user-attachments/assets/bc7a2b89-6037-4c32-ad1e-fbdb5eb582e6)
+* Looking at the spacer & standoff options on Mouser, I realized I needed to understand the difference between spacers, standoffs, and differences in the genders, so I reviewed this resource: https://www.lyntron.com/blog/spacers/spacers-vs-standoffs-understanding-the-differences/
+> * Standoffs are threaded and are good for stability, spacers are not threaded and just provide separation
+> * Aluminum or brass standoffs provide the most structural support
+> * 30-50 mm is usually enough clearance between layers to allow wire plugging/unplugging access
+* our biggest component in terms of size on the electronic stack is the RPI 3B+, which is 85 x 56 mm, and we need some space around the boards so that the components aren't right the edge of the platform, so our stack should be around 150 x 100 mm
+> * consideration: in the TurtleBot burger, the motor mounts and motors are also inclosed in the stack at the base, which is something we could also do
+* For height, we'll need at least three layers to house the teensy, the RPI, and then the LIDAR + IR camera + whatever other sensors on top
+* I found the CAD model of the TurtleBot burger and it looks like they're using 45 mm tall standoffs:
+![image](https://github.com/user-attachments/assets/86fef4f1-0126-4f77-846b-9438fefb8fa9)
+* For now, we'll also say 45 mm (I used my 3D printed mini calibers!) between each layer, given that a RPI 3 is roughly 22 mm at max height including the USB ports
+* Assuming a platform thickness of 5 mm, that means that this electronics stack will be 80 mm (distance from base to max height of the motor mount) + 5 mm (level 1 platform) + 45 mm (teensy storage) + 5 mm (level 2 platform) + 45 mm (rpi storage) + 5 mm (level 3 platform) + ~45 mm (other gadgets storage) = 230 mm. This isn't too bad compared to the TurtleBot burger at 192 mm.
+* Both 45 mm and 80 mm M3 standoffs exist so yay! (see links https://www.mouser.com/c/electromechanical/hardware/standoffs-spacers/?length=45%20mm&srsltid=AfmBOopk5CVlvettL2rCq9xkm_OJTl2BU-kn6EygNI34hW_y3fF62S7C and https://www.mouser.com/c/electromechanical/hardware/standoffs-spacers/?length=80%20mm&srsltid=AfmBOor2PXu6fM8Bhvdg7S1wwWGyGSPgMb8i6juNXa0Zq6iXNK7YXpoN)
+* Here's the basic shape of the platform with a model rpi 3b on top (screws/male connectors aren't depicted because that would melt my computer)
+![image](https://github.com/user-attachments/assets/d7b588b2-69ab-491f-979a-ed67764e2a16)
+* We'll need to figure out where else to put holes (TurtleBot burger has a waffle like shape)
+
 [Back to Top](#Spring-2024)
