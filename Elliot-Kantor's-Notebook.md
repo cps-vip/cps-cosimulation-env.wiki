@@ -102,7 +102,14 @@
 ![image](https://github.com/user-attachments/assets/bf7062d2-aef5-42e6-be5a-f46220a3382e)
   - Still need to couple the encoder to the driven shaft, create an encoder mount, add fasteners everywhere, and add a system for creating a wooden frame around the robot and a mounting point on top for payloads
 
-- February 4, 2025.
+- February 4, 2025. Encoder and wheel
+  - Added WIP encoder and encoder mount. WIP because I cannot find a spec sheet online for this, so I will wait until I have one and can measure it with calipers. The rough size is correct though and works for layout purposes
+  - Updated the simple wheel with a PLA core and a captive nut setscrew setup and an outer tire made of TPU
+    - Outer tire has 0 tolerance to conform tightly to the PLA core. Overhangs limited to 45 degrees to 3D print without frustrating supports, at the expense of slightly less secure attachment between core and tire (but glue could help). 
+![image](https://github.com/user-attachments/assets/c5db8f57-6669-405f-a4a7-3db905d619f2)
+  - Need to verify belt lengths, check for collisions with wiring etc, and mount electronics. Also need to add wheels at the front to be either free spin or driven, depending on hardware we order for now. 
+  ![image](https://github.com/user-attachments/assets/432e4123-37a9-4844-bcc2-d58b89d5ba6e)
+
 
 
 
