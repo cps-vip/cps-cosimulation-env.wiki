@@ -468,6 +468,8 @@ I ran the image and bound it to port ```6080```, like the old VMs. I got it to b
 
 **2/2/2025** I tried to fix the issue with this link https://github.com/nextcloud/docker/issues/1037 from Sabina. Unfortunately, no dice. I think I will need to ask her for the Dockerfile, and then I can add a RUN command to get Gazebo for a new VM too.
 
+**2/4/2025** I used the Dedockify tool from Sabina to get the Dockerfile for the packages. I've pushed it and an attempt to simplify it to my physical environment repo (https://github.com/cps-vip/gazebo-physical-env/commit/56047a4713e1e2c5b056ab73b7144c531250abfb). I think there are more files I need to build it because I get an error without a file in the directory. I really need Safiy to respond for this or my messages about Mission 1 to continue I think.
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
