@@ -1,3 +1,22 @@
+**2/4/2025-2/9/2025**
+- [ ] https://ieeexplore.ieee.org/document/7418646 - Design of sensors for a Smart Power Substation
+- [ ] https://ieeexplore.ieee.org/document/10148232 - Research on Intelligent Monitoring Technology of Substation Equipment Based on Power IoT
+
+Attempting to complete the first couple of research papers. 
+
+**"Design of sensors for a Smart Power Substation" - Notes:**
+
+"A modern sensor should have the following characteristics:
+High linearity: to reduce the measurement errors and use of signal elaboration system with a reduced complexity.
+High time response: depending on the electromechanical sensors which are ohmic-inductive loads. It is necessary to act on the physical characteristics of the devices (i.e. materials, eventual air-gaps, turns number, etc.).
+Integration of different functions: design of devices able to guarantee contemporarily many functions, such as integrate in a single device voltage and current measurements."
+
+"The Rogowski sensor is well studied and many applications are presented in literature: in particular in [[1]](javascript:void()) is presented the application of Rogowski coil for the protection relay, in [[2]](javascript:void()) is investigated a protection application with Rogowski sensors from the EMC point of view; the EMC of a Rogowski coil is very important for all of application of the sensors, because the low output voltage of the sensor can be easily corrupted by the noise and an external signal."
+
+
+
+
+
 **1/28/2025-2/2/2025**
 - [X] Github issues
 - [ ] Research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
@@ -5,6 +24,16 @@
 We figured out the Github issues by moving the cloned repository out of the OneDrive, as well as moving GitHub Desktop out of OneDrive. That way, I was able to push my work on the switchgear object to the main github. 
 ![image](https://github.com/user-attachments/assets/744a56e3-a4cb-4c49-aee3-07c9f432c8d4)
 
+I have also gathered several research papers to help with the development of the sensors:
+https://ieeexplore.ieee.org/document/10148232
+https://ieeexplore.ieee.org/document/7418646
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4168462/
+https://ieeexplore.ieee.org/document/5275829
+https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5422181/
+\https://accelconf.web.cern.ch/ibic2014/papers/wepf31.pdf
+
+During the meeting on Friday, the device team met briefly. We discussed our next plans. My plan is looking at the first couple of research papers and gathering info on that. 
 
 **1/20/2025-1/26/2025**
 - [X] Kickoff Presentation
