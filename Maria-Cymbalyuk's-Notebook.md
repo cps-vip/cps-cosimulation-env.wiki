@@ -1,3 +1,11 @@
+**1/28/2025-2/2/2025**
+- [X] Github issues
+- [ ] Research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+
+We figured out the Github issues by moving the cloned repository out of the OneDrive, as well as moving GitHub Desktop out of OneDrive. That way, I was able to push my work on the switchgear object to the main github. 
+![image](https://github.com/user-attachments/assets/744a56e3-a4cb-4c49-aee3-07c9f432c8d4)
+
+
 **1/20/2025-1/26/2025**
 - [X] Kickoff Presentation
 - [ ] Github issues
