@@ -82,6 +82,31 @@
 ![image](https://github.com/user-attachments/assets/994bbb28-9cfd-4f4a-9716-9a1c3c5ad45b)
 ![image](https://github.com/user-attachments/assets/2a67b5e0-0525-4018-91ad-a063a1cb0bfe)
 
+- January 30, 2025. Wheel and pulley 
+  - Created basic wheel and printable flange coupler 
+![image](https://github.com/user-attachments/assets/2ff77a16-6253-4291-b99e-66cd9d3080f4)
+  - Modeled OTS pulley system
+    - Learned how to use Onshape configurations to change properties as I add new things into the assembly
+    - Useful for trying out different configurations of 40 vs 60 tooth pulleys. I can model both and toggle a dropdown to see the difference
+![image](https://github.com/user-attachments/assets/268c3d54-c54b-439a-88b6-cd055e09f317)
+
+## Week 5: Working more on CAD
+- February 2, 2025
+  - Created new bearing mount for the driven side of the pulley (with the wheel on it)
+![image](https://github.com/user-attachments/assets/52314b44-2e93-49c7-af73-583ab8834d71)
+  - Discussed mounting solution with Sabina. She will design plates that can mount the SBC, microcontroller, etc and use standoffs and captive nuts
+
+- February 3, 2025. Motor controller details
+  - Found cheap motor drivers for Sabina to order through capstone.
+  - They will likely break but will get the motors working and controllable through the Teensy 4.1 (also on the order sheet)
+![image](https://github.com/user-attachments/assets/bf7062d2-aef5-42e6-be5a-f46220a3382e)
+  - Still need to couple the encoder to the driven shaft, create an encoder mount, add fasteners everywhere, and add a system for creating a wooden frame around the robot and a mounting point on top for payloads
+
+- February 4, 2025.
+
+
+
+
 
 
 
