@@ -1,5 +1,5 @@
 **2/4/2025-2/9/2025**
-- [ ] https://ieeexplore.ieee.org/document/7418646 - Design of sensors for a Smart Power Substation
+- [X] https://ieeexplore.ieee.org/document/7418646 - Design of sensors for a Smart Power Substation
 - [ ] https://ieeexplore.ieee.org/document/10148232 - Research on Intelligent Monitoring Technology of Substation Equipment Based on Power IoT
 
 Attempting to complete the first couple of research papers. 
