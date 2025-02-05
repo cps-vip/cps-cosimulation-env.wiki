@@ -15,6 +15,7 @@ Integration of different functions: design of devices able to guarantee contempo
 ![image](https://github.com/user-attachments/assets/659a8dd6-e3dc-43c2-9571-ce07ef748549)
 
 **Research on Intelligent Monitoring Technology of Substation Equipment Based on Power IoT - Notes:**
+![image](https://github.com/user-attachments/assets/c88bef38-939a-4343-a692-01e64c9bbd3c)
 
 
 
