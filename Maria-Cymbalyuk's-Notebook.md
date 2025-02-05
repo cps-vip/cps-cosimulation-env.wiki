@@ -14,10 +14,18 @@ Integration of different functions: design of devices able to guarantee contempo
 "The Rogowski sensor is well studied and many applications are presented in literature: in particular in [[1]](javascript:void()) is presented the application of Rogowski coil for the protection relay, in [[2]](javascript:void()) is investigated a protection application with Rogowski sensors from the EMC point of view; the EMC of a Rogowski coil is very important for all of application of the sensors, because the low output voltage of the sensor can be easily corrupted by the noise and an external signal."
 ![image](https://github.com/user-attachments/assets/659a8dd6-e3dc-43c2-9571-ce07ef748549)
 
+
+This research goes over modern sensors in substations and what they should be able to do. There are specifics, as well, like the Rogowski sensor.
+
 **Research on Intelligent Monitoring Technology of Substation Equipment Based on Power IoT - Notes:**
 ![image](https://github.com/user-attachments/assets/c88bef38-939a-4343-a692-01e64c9bbd3c)
 
+"The basic purpose of the remote image monitoring system of the power system is to transmit the real-time image information of the substation to the inspection, centralized control center and other relevant departments to provide services for power safety production. Perform real-time online monitoring of parameters such as voltage, current, power and switching value signals for onsite power distribution. Once the monitored parameters at the monitoring point are abnormal, the alarm can be detected in time, and the relevant personnel shall take necessary measures to avoid safety accidents Support real-time acquisition, automatic periodic acquisition (timed acquisition) and configurable cycle (1 minute–24 hours)."
+![image](https://github.com/user-attachments/assets/a9ef5c7e-2f10-4628-b240-5684927b6a48)
+![image](https://github.com/user-attachments/assets/b934d371-2cfa-4b3a-9da3-599ccfdb2531)
+![image](https://github.com/user-attachments/assets/e149455e-a670-4273-a7a9-88868a5e88c1)
 
+This research provides a baseline or model to build the sensors off of (this article is particularly in-depth).
 
 **1/28/2025-2/2/2025**
 - [X] Github issues
