@@ -12,6 +12,7 @@ High time response: depending on the electromechanical sensors which are ohmic-i
 Integration of different functions: design of devices able to guarantee contemporarily many functions, such as integrate in a single device voltage and current measurements."
 
 "The Rogowski sensor is well studied and many applications are presented in literature: in particular in [[1]](javascript:void()) is presented the application of Rogowski coil for the protection relay, in [[2]](javascript:void()) is investigated a protection application with Rogowski sensors from the EMC point of view; the EMC of a Rogowski coil is very important for all of application of the sensors, because the low output voltage of the sensor can be easily corrupted by the noise and an external signal."
+![image](https://github.com/user-attachments/assets/659a8dd6-e3dc-43c2-9571-ce07ef748549)
 
 
 
