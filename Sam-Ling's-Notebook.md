@@ -17,3 +17,6 @@ Got Gazebo running
 Moved from humble --> jazzy
 ![image](https://github.com/user-attachments/assets/632e99be-ffd1-402f-b5eb-f0cf9307c1cc)
 
+Week 4 (1/30 - 2/6) 
+Beginning to research what nodes/sensors can be applicable to our use scenario.
+
