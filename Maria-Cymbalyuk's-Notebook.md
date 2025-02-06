@@ -37,6 +37,7 @@ We figured out the Github issues by moving the cloned repository out of the OneD
 ![image](https://github.com/user-attachments/assets/744a56e3-a4cb-4c49-aee3-07c9f432c8d4)
 
 I have also gathered several research papers to help with the development of the sensors:
+
 https://ieeexplore.ieee.org/document/10148232
 https://ieeexplore.ieee.org/document/7418646
 https://pmc.ncbi.nlm.nih.gov/articles/PMC4168462/
