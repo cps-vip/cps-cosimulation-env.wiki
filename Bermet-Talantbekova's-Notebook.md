@@ -263,6 +263,7 @@ Everything is good to go. Keep the first terminal open (the one that says "Welco
 > If you see a bunch of text on both terminals, then the example is working.
 > Press Ctrl+c on both terminals to stop the example.
 
+# cps-cosimulation-env
 
 
 
