@@ -853,4 +853,11 @@ Next to do: chat with Elliot/research other potential issues with the design and
 ![image](https://github.com/user-attachments/assets/d7b588b2-69ab-491f-979a-ed67764e2a16)
 * We'll need to figure out where else to put holes (TurtleBot burger has a waffle like shape)
 
+## 2/6/25 - Class Meeting
+* Notes from Will:
+> * Can do PWM with non-basic timers, so consideration for choosing a microcontroller
+> * How to turn robot on and off
+> * Will send list of preliminary purchases for hardware and software testing because can't get senior design funding until proposal is submitted at the end of the semester
+> * Will design electronics base plate with captive nut design
+
 [Back to Top](#Spring-2024)
