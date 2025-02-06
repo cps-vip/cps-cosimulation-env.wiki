@@ -155,11 +155,11 @@ class Switchgear:
 
 ### Week of 01/26/2025
 
-* Installed nix on my system, but running into problems with 'nix develop'. 
+* Installed nix on my system, but running into problems with `nix develop`. 
 * Could not do much else this week, was super busy with other courses and interviews. 
 
 ### Week of 02/02/2025
 
 * I updated my OS over the weekend and could no longer use the nix command on the terminal.
-* Re-installed Nix on my machine and ran into similar issues with 'Nix develop'. If I attempt 'Nix develop' in the cloned repository, I get the following message:
+* Re-installed Nix on my machine and ran into similar issues with `Nix develop`. If I attempt `Nix develop` in the cloned repository, I get the following message:
 <img width="743" alt="Screenshot 2025-02-06 at 4 53 15 PM" src="https://github.com/user-attachments/assets/d940b33a-9862-40c3-bd7f-b33fdaf775e0" />
