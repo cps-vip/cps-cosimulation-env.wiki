@@ -61,14 +61,24 @@
         * ROS2 Jazzy and Gazebo Ionic are incompatible due to docs that Shreyas found. Maybe look into ROS2 Rolling (which is compatible with Ionic?)
    
 * 3rd subteam meeting on Friday, 1/31
-    *
-
+    * Touched base with everyone. Planning to download ROS2 Rolling and try figuring out how to get NAV2 Demo working. Currently, my hypothesis is that the Turtlebot is what's causing problems, since I retried and the package deletion was happening during Turtlebot download.
 * Individual time
     * Met with Sam and Nguyen on Tuesday, 1/28 to set up their VMs. It was a little bit tricky.
     * [ ] TODO: Make a quick start guide like Joseph's for Mission & Navigation
     * Looked at running the new NAV2 demo - it seems to require ROS2 Jazzy, which is the 10th release of ROS2. We currently use Humble, the 9th release. Need to talk to Joseph about this.
 
 ## Week 5 (2/3 - 2/7)
+Note: This week has felt like a month. Everything has been a bit hectic, so wasn't able to accomplish as much as I'd like this week
+
+* 5th meeting on Thursday, 2/6
+    *
+
+* 4th subteam meeting on Thursday, 2/7
+    *
+
+* Individual time
+    * Tried downloading Rolling. Docker decided to update itself instead. [insert screenshot]
+    * Finally got ROS2 Rolling VM downloaded.
 
 ## Week 6 (2/10 - 2/14)
 
