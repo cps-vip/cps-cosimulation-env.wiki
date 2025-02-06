@@ -39,12 +39,19 @@ We figured out the Github issues by moving the cloned repository out of the OneD
 I have also gathered several research papers to help with the development of the sensors:
 
 https://ieeexplore.ieee.org/document/10148232
+
 https://ieeexplore.ieee.org/document/7418646
+
 https://pmc.ncbi.nlm.nih.gov/articles/PMC4168462/
+
 https://ieeexplore.ieee.org/document/5275829
+
 https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage
+
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5422181/
+
 \https://accelconf.web.cern.ch/ibic2014/papers/wepf31.pdf
+
 
 During the meeting on Friday, the device team met briefly. We discussed our next plans. My plan is looking at the first couple of research papers and gathering info on that. 
 
