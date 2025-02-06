@@ -214,6 +214,65 @@ iwconfig           # Show wireless interface details (for Wi-Fi)
 - ip link set eth0 up      # Enable an interface
 
 
+# Week 5
+The files are hosted on my personal [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG) since nowhere else has >2GB for free. Download the files there.
+
+## Steps (Linux or Mac)
+
+If you downloaded the files as a zip, unzip them and delete the zip file. Open a terminal in the directory with the unzipped files.
+Open a second terminal in the same directory
+Make scripts executable: chmod +x run.sh connect.sh
+Make a directory for sharing files between the host and VM: mkdir share
+In the first terminal, type ./run.sh share/
+In the second terminal, type ./connect.sh
+Wait for the second terminal to display a login. It might take a while. If it starts taking >1 minute, type Ctrl+c to cancel the command and retry it.
+You should see that you are logging into the VM with username networking. I made the password the same as the username: networking. The password won't display while you are typing.
+You should now be logged into the VM. Type ls -la and you should see some files already there named setup_linux.sh, setup_mac.sh, and setup_windows.sh.
+If on Linux, run ./setup_linux.sh. If on Mac, run ./setup_mac.sh.
+It will prompt for your password. Enter networking.
+If nothing happens, then you are good. That setup script should've activated the share directory, so test it out by doing touch share/test.
+Now, on your host machine, navigate to the same directory you've been working out of (the one with the directory named share that we created in step 4). Look inside that share directory, and you should see a file named test. This is the same one we created in step 12, which means that the shared directory between the host and VM is working.
+Everything is good to go. Keep the first terminal open (the one that says "Welcome to Grub!") in the background. This is running your VM in the background, while the second terminal is ssh'd into it.
+
+There are two ways you can use this VM:
+
+Do your development work inside the VM
+Keep your work in the share directory. Edit the files there on your host machine (so you can use the text editor and environment you are comfortable with), and just use the VM for running the simulation.
+If you choose to go with the first option, you can modify run.sh to have it open as a graphical session. This would eliminate the need to run ./connect.sh, and you could also install an entire desktop environment.
+
+If you choose the second option, just clone all your repos and keep all your files in the share directory on the VM. Do all text editing from your host machine, and whenever you need to run something, do it from inside the VM.
+
+## dnp-example
+
+The VM has very, very minimal tools right now. The only thing I've preconfigured is Nix since it can be a bit finicky. The VM is running Debian Linux, so the package manager is [apt](https://itsfoss.com/apt-command-guide/). Follow along with these commands to get the dnp3-example repo running. If prompted for the password at any point, type networking.
+
+# Install basic tools we need to run the example
+sudo apt update
+sudo apt install git gcc g++ cmake -y
+
+# Clone the repo and change directory into it
+git clone https://github.com/cps-vip/dnp3-example.git
+cd dnp3-example/default_example
+
+# Create a build directory for CMake to place its files
+mkdir build
+cd build
+
+# Build the project
+cmake ..
+make
+
+# From here, you will need to open another terminal through ssh. This means repeating steps 2, 6, 7, and 8 to get another terminal open.
+# In that newly connected terminal, run these commands:
+cd dnp3-example/default_example/build
+./outstation_example tcp
+
+# Now in the other terminal, run this:
+./master_example tcp
+
+# If you see a bunch of text on both terminals, then the example is working.
+# Press Ctrl+c on both terminals to stop the example.
+
 
 
 
