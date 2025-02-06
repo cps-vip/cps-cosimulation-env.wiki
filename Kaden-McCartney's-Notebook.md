@@ -1,6 +1,6 @@
 # Spring 2025
 ## 02/03 - 02/09
-- [ ] Write guide for QEMU
+- [x] Write guide for QEMU
 - [ ] Finish new example in dnp3-example repo using Python C extension
 
 ### VM Guide
