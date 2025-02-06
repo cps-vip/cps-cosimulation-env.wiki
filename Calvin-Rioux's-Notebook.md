@@ -39,6 +39,10 @@ https://gazebosim.org/docs/all/ros_installation/
 
 * Trying install again, this time through Docker, using versions Jazzy and Harmonic, and using XLaunch for the visual (although I'm not sure it'll actually be used)
 
-* Works, although with docker I have to reinstall gazebo everytime so I'm not sure what everyone else is doing
+* Works, although with docker I have to reinstall gazebo every time so I'm not sure what everyone else is doing
 
 * Try setting up custom image
+
+<img src = "https://github.com/user-attachments/assets/324e5408-83b0-42ee-b7cf-9f4a54d71495" width="600">
+
+* Doesn't run amazingly but it does run
