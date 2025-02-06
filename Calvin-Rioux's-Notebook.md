@@ -16,6 +16,9 @@
 <img src="https://github.com/user-attachments/assets/669f04de-b5fc-4a36-93e5-fc690e0d2eec" width="200">
 
 * Installing Gazebo, version Fortress is apparently compatible with ROS Humble
+
+* Following tutorial below to make a robot in gazebo
+* https://gazebosim.org/docs/harmonic/building_robot/
 * I am not 100% sure I am getting the right versions of everything, it is a bit confusing
 * Tried a few different installs (below), seemed to work but I got a black window and the weird windows blue screen sound when I run it
 
