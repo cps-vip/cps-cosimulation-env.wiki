@@ -6,6 +6,8 @@
 ## VM Guide
 The files are hosted on my personal [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG) since nowhere else has >2GB for free. Download the files there.
 
+First install qemu: https://www.qemu.org/download/
+
 ### Steps (Linux or Mac)
 1. If you downloaded the files as a zip, unzip them and delete the zip file. Open a terminal in the directory with the unzipped files.
 2. Open a second terminal in the same directory
