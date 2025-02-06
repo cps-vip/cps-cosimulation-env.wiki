@@ -118,6 +118,9 @@ nix develop
 
 # This will also take a while
 make all-install
+
+cd simple_gridlabd_example
+./run_example.sh
 ```
 
 ## 01/27 - 02/02
