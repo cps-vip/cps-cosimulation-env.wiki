@@ -14,4 +14,7 @@ Week 3 (1/23 - 1/30)
     - Switched over from humble to jazzy, was able to get VM running with no issues. Use: docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy to get VM running in cmd.
 
 ![image](https://github.com/user-attachments/assets/a331b6a3-6cbd-44ff-b2f8-a008e5de9eef)
+
+Week 4 (1/30 - 2/6)
+- Began to research into node/sensor options for the robot by looking into this document: https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit?tab=t.0.
    
