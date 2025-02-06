@@ -17,4 +17,5 @@ Week 3 (1/23 - 1/30)
 
 Week 4 (1/30 - 2/6)
 - Began to research into node/sensor options for the robot by looking into this document: https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit?tab=t.0.
+- Reviewed Hussein's notebook and looked at Device Modeling Response to identify different nodes/sensors and possible cases (error, damage, etc.)
    
