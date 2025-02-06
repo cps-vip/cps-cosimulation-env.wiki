@@ -49,3 +49,6 @@ https://gazebosim.org/docs/all/ros_installation/
 <img src = "https://github.com/user-attachments/assets/324e5408-83b0-42ee-b7cf-9f4a54d71495" width="600">
 
 * Doesn't run amazingly but it does run
+
+* Following tutorial to make a moving robot in Gazebo
+* https://gazebosim.org/docs/harmonic/building_robot/
