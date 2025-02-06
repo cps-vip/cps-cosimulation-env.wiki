@@ -3,10 +3,10 @@
 - [x] Write guide for QEMU
 - [ ] Finish new example in dnp3-example repo using Python C extension
 
-### VM Guide
+## VM Guide
 The files are hosted on my personal [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG) since nowhere else has >2GB for free. Download the files there.
 
-Steps (Linux or Mac)
+### Steps (Linux or Mac)
 1. If you downloaded the files as a zip, unzip them and delete the zip file. Open a terminal in the directory with the unzipped files.
 2. Open a second terminal in the same directory
 3. Make scripts executable: `chmod +x run.sh connect.sh`
@@ -22,7 +22,7 @@ Steps (Linux or Mac)
 13. Now, on your host machine, navigate to the same directory you've been working out of (the one with the directory named share that we created in step 4). Look inside that share directory, and you should see a file named `test`. This is the same one we created in step 12, which means that the shared directory between the host and VM is working.
 14. Everything is good to go. Keep the first terminal open (the one that says "Welcome to Grub!") in the background. This is running your VM in the background, while the second terminal is ssh'd into it.
 
-Steps (Windows)
+### Steps (Windows)
 1. If you downloaded the files as a zip, unzip them and delete the zip file. Open Powershell and navigate to the directory with the unzipped files
 2. Open a second Powershell in the same directory
 3. Open File Explorer in the same directory
@@ -63,7 +63,7 @@ If you choose to go with the first option, you can modify run.sh to have it open
 
 If you choose the second option, just clone all your repos and keep all your files in the share directory on the VM. Do all text editing from your host machine, and whenever you need to run something, do it from inside the VM.
 
-### Getting the repos
+### dnp-example
 The VM has very, very minimal tools right now. The only thing I've preconfigured is Nix since it can be a bit finicky. The VM is running Debian Linux, so the package manager is [apt](https://itsfoss.com/apt-command-guide/). Follow along with these commands to get the dnp3-example repo running. If prompted for the password at any point, type `networking`.
 
 ```bash
@@ -95,6 +95,7 @@ cd dnp3-example/default_example/build
 # Press Ctrl+c on both terminals to stop the example.
 ```
 
+### cps-cosimulation-env
 Now for the cosimulation repo (the one this Wiki is in). You can close one of the terminals (doesn't matter which). If you feel comfortable, you can also follow the [README](https://github.com/cps-vip/cps-cosimulation-env) from step 2 and on, but here are the exact commands to run. Warning: all of these commands take a while, so be patient.
 ```bash
 # Clone the repo
