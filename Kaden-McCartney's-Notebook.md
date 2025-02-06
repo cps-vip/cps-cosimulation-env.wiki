@@ -7,11 +7,11 @@
 The files are hosted on my personal [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG) since nowhere else has >2GB for free. Download the files there.
 
 Steps (Linux or Mac)
-1. If you downloaded the files as a zip, unzip them
-2. Open a second terminal in the directory with the unzipped files
+1. If you downloaded the files as a zip, unzip them and delete the zip file. Open a terminal in the directory with the unzipped files.
+2. Open a second terminal in the same directory
 3. Make scripts executable: `chmod +x run.sh connect.sh`
 4. Make a directory for sharing files between the host and VM: `mkdir share`
-5. In the first terminal, do `./run.sh share/`
+5. In the first terminal, type `./run.sh share/`
 6. In the second terminal, type `./connect.sh`
 7. Wait for the second terminal to display a login. It might take a while. If it starts taking >1 minute, type Ctrl+c to cancel the command and retry it.
 8. You should see that you are logging into the VM with username `networking`. I made the password the same as the username: `networking`. The password won't display while you are typing.
@@ -22,11 +22,23 @@ Steps (Linux or Mac)
 13. Now, on your host machine, navigate to the same directory you've been working out of (the one with the directory named share that we created in step 4). Look inside that share directory, and you should see a file named `test`. This is the same one we created in step 12, which means that the shared directory between the host and VM is working.
 14. Everything is good to go. Keep the first terminal open (the one that says "Welcome to Grub!") in the background. This is running your VM in the background, while the second terminal is ssh'd into it.
 
+Steps (Windows)
+1. If you downloaded the files as a zip, unzip them and delete the zip file. Open Powershell and navigate to the directory with the unzipped files
+2. Open a second Powershell in the same directory
+4. Make a directory for sharing files between the host and VM: `mkdir share`
+5. In the first terminal, type `./run.ps1`
+6. In the second terminal, type `./connect.ps1`
+7. Wait for the second terminal to display a login. It might take a while. If it starts taking >1 minute, type Ctrl+c to cancel the command and retry it.
+8. You should see that you are logging into the VM with username `networking`. I made the password the same as the username: `networking`. The password won't display while you are typing.
+9. You should now be logged into the VM. Type `ls -la` and you should see some files already there named setup_linux.sh, setup_mac.sh, and setup_windows.sh.
+10. Run the command `./setup_windows.sh`.
+11. 
+
 To shutoff the VM, you have two options. First is powering it off from the ssh session (second terminal) by typing `sudo shutdown -h now`, and entering `networking` for the password when prompted. Second, with the first terminal in focus, press Ctrl+a, then press x after. This will completely shutdown the VM. To restart it, run `./run.sh share/` again.
 
 If instead you want to disconnect from ssh while keeping the VM running in the background, press Ctrl+d from the second terminal. To reconnect, run `./connect.sh`.
 
-Any work you do on this VM will persist in the debian.qcow2 file, so as long as you don't delete that, your work will be fine.
+Any work you do on this VM will persist in the debian.qcow2 file, so as long as you don't delete that, your work will be fine. Remember though, run the ./setup_{os}.sh every time you start up the VM (step 10).
 
 There are two ways you can use this VM:
 1. Do your development work inside the VM
