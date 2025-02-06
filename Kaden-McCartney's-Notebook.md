@@ -25,20 +25,35 @@ Steps (Linux or Mac)
 Steps (Windows)
 1. If you downloaded the files as a zip, unzip them and delete the zip file. Open Powershell and navigate to the directory with the unzipped files
 2. Open a second Powershell in the same directory
-4. Make a directory for sharing files between the host and VM: `mkdir share`
+3. Open File Explorer in the same directory
+4. Right click on run.ps1, click on Properties. At the bottom of the new popup, check `Unblock`, then press Apply and OK.
+5. Repeat step 4 for connect.ps1
+5. Make a directory for sharing files between the host and VM: from Powershell, run `mkdir share`, or create it in File Explorer.
 5. In the first terminal, type `./run.ps1`
 6. In the second terminal, type `./connect.ps1`
 7. Wait for the second terminal to display a login. It might take a while. If it starts taking >1 minute, type Ctrl+c to cancel the command and retry it.
 8. You should see that you are logging into the VM with username `networking`. I made the password the same as the username: `networking`. The password won't display while you are typing.
 9. You should now be logged into the VM. Type `ls -la` and you should see some files already there named setup_linux.sh, setup_mac.sh, and setup_windows.sh.
-10. Run the command `./setup_windows.sh`.
-11. 
+10. Now, we need to edit setup_windows.sh to point to the correct share directory. Type `vi setup_windows.sh`.
+11. If you aren't familiar with vi/vim, follow these next steps very closely. Press the following keys:
+jjci"
+Then type in the path to the share directory you created on your Windows machine. For example, User/{YOUR_USERNAME}/Documents/share.
+Press escape, then j, then ci"
+Now type your Windows username. This will probably be the same as the username in the path you just entered.
+Press escape, then :wq, then press enter
+12. Run the command `./setup_windows.sh`.
+13. When prompted for a password, enter `networking`.
+14. When prompted for another password, enter the password to your Windows machine.
+15. If nothing happens, then you are good. That setup script should've activated the share directory, so test it out by doing `touch share/test`.
+16. Now, on your host machine, navigate to the same directory you've been working out of (the one with the directory named share that we created in step 4). Look inside that share directory, and you should see a file named `test`. This is the same one we created in step 15, which means that the shared directory between the host and VM is working.
+17. Everything is good to go. Keep the first terminal open (the one that says "Welcome to Grub!") in the background. This is running your VM in the background, while the second terminal is ssh'd into it.
 
+### Next Steps
 To shutoff the VM, you have two options. First is powering it off from the ssh session (second terminal) by typing `sudo shutdown -h now`, and entering `networking` for the password when prompted. Second, with the first terminal in focus, press Ctrl+a, then press x after. This will completely shutdown the VM. To restart it, run `./run.sh share/` again.
 
 If instead you want to disconnect from ssh while keeping the VM running in the background, press Ctrl+d from the second terminal. To reconnect, run `./connect.sh`.
 
-Any work you do on this VM will persist in the debian.qcow2 file, so as long as you don't delete that, your work will be fine. Remember though, run the ./setup_{os}.sh every time you start up the VM (step 10).
+Any work you do on this VM will persist in the debian.qcow2 file, so as long as you don't delete that, your work will be fine. Remember though, run the ./setup_{os}.sh every time you start up the VM (step 10 for Linux/Mac, steps 12-14 for Windows).
 
 There are two ways you can use this VM:
 1. Do your development work inside the VM
