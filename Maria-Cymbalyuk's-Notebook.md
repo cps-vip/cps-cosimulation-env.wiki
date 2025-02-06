@@ -15,7 +15,7 @@ Integration of different functions: design of devices able to guarantee contempo
 "The Rogowski sensor is well studied and many applications are presented in literature: in particular in [[1]](javascript:void()) is presented the application of Rogowski coil for the protection relay, in [[2]](javascript:void()) is investigated a protection application with Rogowski sensors from the EMC point of view; the EMC of a Rogowski coil is very important for all of application of the sensors, because the low output voltage of the sensor can be easily corrupted by the noise and an external signal."
 ![image](https://github.com/user-attachments/assets/659a8dd6-e3dc-43c2-9571-ce07ef748549)
 
-This research goes over modern sensors in substations and what they should be able to do. There are specifics, as well, like the Rogowski sensor. Provides insight into what a sensor should be able to do in a substation.
+This research goes over modern sensors in substations and what they should be able to do. There are specifics, as well, like the Rogowski sensor. Provides insight into what a sensor should be able to do in a substation. 
 
 
 **Research on Intelligent Monitoring Technology of Substation Equipment Based on Power IoT - Notes:**
@@ -26,7 +26,7 @@ This research goes over modern sensors in substations and what they should be ab
 ![image](https://github.com/user-attachments/assets/b934d371-2cfa-4b3a-9da3-599ccfdb2531)
 ![image](https://github.com/user-attachments/assets/e149455e-a670-4273-a7a9-88868a5e88c1)
 
-This research provides a baseline or model to build the sensors off of (this article is particularly in-depth). 
+This research provides a baseline or model to build the sensors off of (this article is particularly in-depth). Zigbee is a possible implementation in the future (a way to wirelessly transfer data). However, for right now, we simply need a sensor that will communicate data. How it is implemented (wirelessly or through a wire) is something will come along in the future.
 
 
 **1/28/2025-2/2/2025**
