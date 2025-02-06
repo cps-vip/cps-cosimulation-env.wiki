@@ -46,6 +46,7 @@ https://gazebosim.org/docs/all/ros_installation/
 
 * Try setting up custom image
 
+* End up reopening same image which has Gazebo installed and keeps everything
 <img src = "https://github.com/user-attachments/assets/324e5408-83b0-42ee-b7cf-9f4a54d71495" width="600">
 
 * Doesn't run amazingly but it does run
