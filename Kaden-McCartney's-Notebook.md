@@ -3,6 +3,39 @@
 - [ ] Write guide for QEMU
 - [ ] Finish new example in dnp3-example repo using Python C extension
 
+### VM Guide
+The files are hosted on my personal [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG) since nowhere else has >2GB for free. Download the files there.
+
+Steps (Linux or Mac)
+1. If you downloaded the files as a zip, unzip them
+2. Open a second terminal in the directory with the unzipped files
+3. Make scripts executable: `chmod +x run.sh connect.sh`
+4. Make a directory for sharing files between the host and VM: `mkdir share`
+5. In the first terminal, do `./run.sh share/`
+6. In the second terminal, type `./connect.sh`
+7. Wait for the second terminal to display a login. It might take a while. If it starts taking >1 minute, type Ctrl+c to cancel the command and retry it.
+8. You should see that you are logging into the VM with username `networking`. I made the password the same as the username: `networking`. The password won't display while you are typing.
+9. You should now be logged into the VM. Type `ls -la` and you should see some files already there named setup_linux.sh, setup_mac.sh, and setup_windows.sh.
+10. If on Linux, run `./setup_linux.sh`. If on Mac, run `./setup_mac.sh`.
+11. It will prompt for your password. Enter `networking`.
+12. If nothing happens, then you are good. That setup script should've activated the share directory, so test it out by doing `touch share/test`.
+13. Now, on your host machine, navigate to the same directory you've been working out of (the one with the directory named share that we created in step 4). Look inside that share directory, and you should see a file named `test`. This is the same one we created in step 12, which means that the shared directory between the host and VM is working.
+14. Everything is good to go. Keep the first terminal open (the one that says "Welcome to Grub!") in the background. This is running your VM in the background, while the second terminal is ssh'd into it.
+
+To shutoff the VM, you have two options. First is powering it off from the ssh session (second terminal) by typing `sudo shutdown -h now`, and entering `networking` for the password when prompted. Second, with the first terminal in focus, press Ctrl+a, then press x after. This will completely shutdown the VM. To restart it, run `./run.sh share/` again.
+
+If instead you want to disconnect from ssh while keeping the VM running in the background, press Ctrl+d from the second terminal. To reconnect, run `./connect.sh`.
+
+Any work you do on this VM will persist in the debian.qcow2 file, so as long as you don't delete that, your work will be fine.
+
+There are two ways you can use this VM:
+1. Do your development work inside the VM
+2. Keep your work in the share directory. Edit the files there on your host machine (so you can use the text editor and environment you are comfortable with), and just use the VM for running the simulation.
+
+If you choose to go with the first option, you can modify run.sh to have it open as a graphical session. This would eliminate the need to run `./connect.sh`, and you could also install an entire desktop environment.
+
+If you choose the second option, just clone all your repos and keep all your files in the share directory on the VM. Do all text editing from your host machine, and whenever you need to run something, do it from inside the VM.
+
 ## 01/27 - 02/02
 - [x] Help get new members get up to speed
 - [x] Create QEMU image
