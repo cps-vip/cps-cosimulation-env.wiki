@@ -1,3 +1,5 @@
+//electric field coupling principle
+
 **2/4/2025-2/9/2025**
 - [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
 - [X] https://ieeexplore.ieee.org/document/7418646 - Design of sensors for a Smart Power Substation
