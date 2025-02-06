@@ -63,6 +63,63 @@ If you choose to go with the first option, you can modify run.sh to have it open
 
 If you choose the second option, just clone all your repos and keep all your files in the share directory on the VM. Do all text editing from your host machine, and whenever you need to run something, do it from inside the VM.
 
+### Getting the repos
+The VM has very, very minimal tools right now. The only thing I've preconfigured is Nix since it can be a bit finicky. The VM is running Debian Linux, so the package manager is [apt](https://itsfoss.com/apt-command-guide/). Follow along with these commands to get the dnp3-example repo running. If prompted for the password at any point, type `networking`.
+
+```bash
+# Install basic tools we need to run the example
+sudo apt update
+sudo apt install git gcc g++ cmake -y
+
+# Clone the repo and change directory into it
+git clone https://github.com/cps-vip/dnp3-example.git
+cd dnp3-example/default_example
+
+# Create a build directory for CMake to place its files
+mkdir build
+cd build
+
+# Build the project
+cmake ..
+make
+
+# From here, you will need to open another terminal through ssh. This means repeating steps 2, 6, 7, and 8 to get another terminal open.
+# In that newly connected terminal, run these commands:
+cd dnp3-example/default_example/build
+./outstation_example tcp
+
+# Now in the other terminal, run this:
+./master_example tcp
+
+# If you see a bunch of text on both terminals, then the example is working.
+# Press Ctrl+c on both terminals to stop the example.
+```
+
+Now for the cosimulation repo (the one this Wiki is in). You can close one of the terminals (doesn't matter which). If you feel comfortable, you can also follow the [README](https://github.com/cps-vip/cps-cosimulation-env) from step 2 and on, but here are the exact commands to run. Warning: all of these commands take a while, so be patient.
+```bash
+# Clone the repo
+cd
+git clone https://github.com/cps-vip/cps-cosimulation-env.git
+cd cps-cosimulation-env
+
+# Enable nix develop 
+sudo vi /etc/nix/nix.conf
+# Follow these next steps closely.
+Press o
+Type this: experimental-features = nix-command flakes
+Press escape
+Type :wq
+
+# The git repo points to other GitHub repositories that we need to bring in
+git submodule update --init --recursive
+
+# This will take a while - you may have to press enter at some point if it looks like it has stalled
+nix develop
+
+# This will also take a while
+make all-install
+```
+
 ## 01/27 - 02/02
 - [x] Help get new members get up to speed
 - [x] Create QEMU image
