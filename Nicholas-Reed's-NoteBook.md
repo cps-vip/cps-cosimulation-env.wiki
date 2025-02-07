@@ -163,4 +163,5 @@ class Switchgear:
 * I updated my OS over the weekend and could no longer use the nix command on the terminal.
 * Re-installed Nix on my machine and ran into similar issues with `Nix develop`. If I attempt `Nix develop` in the cloned repository, I get the following message:
 <img width="743" alt="Screenshot 2025-02-06 at 4 53 15 PM" src="https://github.com/user-attachments/assets/d940b33a-9862-40c3-bd7f-b33fdaf775e0" />
+
 * Attended this week's meeting. We decided to get an early start on the paper and discussed the Logging library we're using and the device that we will build. 
