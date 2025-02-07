@@ -1,3 +1,7 @@
+Week of - 2/6/2025
+
+Formally joined networking subdivision of Device Modeling team. Networking Team did not meet this week. Followed github cosimulation guide to best of ability with help in class. Currently attempting to install through powershell following steps on github installation guide. Followed discord correspondence and now downloading VM xfce4.
+
 Week of - 1/30/2025
 
 Device Modeling team did not meet this week, however I looked through the resources in the discord and through Vidur's notebook to somewhat acquaint myself with what the team is doing.
