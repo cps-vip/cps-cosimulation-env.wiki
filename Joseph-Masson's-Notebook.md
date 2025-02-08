@@ -470,6 +470,20 @@ I ran the image and bound it to port ```6080```, like the old VMs. I got it to b
 
 **2/4/2025** I used the Dedockify tool from Sabina to get the Dockerfile for the packages. I've pushed it and an attempt to simplify it to my physical environment repo (https://github.com/cps-vip/gazebo-physical-env/commit/56047a4713e1e2c5b056ab73b7144c531250abfb). I think there are more files I need to build it because I get an error without a file in the directory. I really need Safiy to respond for this or my messages about Mission 1 to continue I think.
 
+**2/6/2025** My class conflict was cancelled today so I was able to go to the in-person workday. Shared my updates with the instructor and helped a new student with their VM. Talked with Natalie a bit about NAV2 demos and her bugs. Still waiting for a response from Safiy.
+
+**2/7/2025** We had our standup meeting this morning online. Kind of brief since not a lot of progress has been made. I discussed my VM issues with Safiy and afterwards he was able to upload the directory he built from to our GitHub: https://github.com/cps-vip/helics-dockerfiles
+
+Here's my task list for the next week/week and a half:
+- [ ] Use Safiy's files to build the Docker container on my own
+- [ ] Change how the container assigns account to create a root user that can use sudo
+- [ ] Include a Gazebo Fortress installation to the container
+- [ ] Publish new container to GHCR (will need Safiy's notes on this)
+
+Going to start taking a closer look Monday!
+
+
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
@@ -483,3 +497,4 @@ I ran the image and bound it to port ```6080```, like the old VMs. I got it to b
 Other Resources:
 - Last semester, we used https://docs.ros.org/en/humble/Tutorials.html and did all of the Beginner: CLI Tools and Client Libraries guides to learn ROS. I think they are worth skimming to understand.
 - You can also refer to my section in our research paper (should be in Discord) or my notebook starting at Week 8 from Spring 2024 Semester to understand our progress/research so far.
+
