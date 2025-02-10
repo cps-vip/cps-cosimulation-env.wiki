@@ -7,7 +7,7 @@
 
 I wrote up the guide for QEMU below. My other goal was to finish the DNP3 example. However, I ran into some technical issues with linking the dnp3 library into the Python extension module. I'm close to getting it working, so I will write the entry detailing the issues and solution next week.
 
-At our Thursday and Friday meeting, I helped the other members with the VM guide. 
+At our Thursday and Friday meeting, I helped the other members with the VM guide, and also set up a [Google Doc](https://docs.google.com/document/d/1JA5iwsnysaFsMC9W7VEYxdXiY-zo9hsI4uF3qKb53Dc/edit?usp=sharing) for our internal DNP3 documentation.
 
 ## VM Guide
 The files are hosted on my personal [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG) since nowhere else has >2GB for free. Download the files there.
