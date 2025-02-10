@@ -1,5 +1,7 @@
 # Spring 2025
 ## 02/10 - 02/16
+- [ ] Finish new example in dnp3-example repo using Python C extension
+- [ ] Finish my part of the DNP3 documentation (implementation)
 
 ## 02/03 - 02/09
 - [x] Write guide for QEMU
