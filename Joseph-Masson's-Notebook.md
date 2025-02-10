@@ -470,17 +470,25 @@ I ran the image and bound it to port ```6080```, like the old VMs. I got it to b
 
 **2/4/2025** I used the Dedockify tool from Sabina to get the Dockerfile for the packages. I've pushed it and an attempt to simplify it to my physical environment repo (https://github.com/cps-vip/gazebo-physical-env/commit/56047a4713e1e2c5b056ab73b7144c531250abfb). I think there are more files I need to build it because I get an error without a file in the directory. I really need Safiy to respond for this or my messages about Mission 1 to continue I think.
 
+## Week 5 (2/6)
+
 **2/6/2025** My class conflict was cancelled today so I was able to go to the in-person workday. Shared my updates with the instructor and helped a new student with their VM. Talked with Natalie a bit about NAV2 demos and her bugs. Still waiting for a response from Safiy.
 
 **2/7/2025** We had our standup meeting this morning online. Kind of brief since not a lot of progress has been made. I discussed my VM issues with Safiy and afterwards he was able to upload the directory he built from to our GitHub: https://github.com/cps-vip/helics-dockerfiles
 
 Here's my task list for the next week/week and a half:
-- [ ] Use Safiy's files to build the Docker container on my own
-- [ ] Change how the container assigns account to create a root user that can use sudo
+- [x] Use Safiy's files to build the Docker container on my own **Complete 2/10**
+- [x] Change how the container assigns account to create a root user that can use sudo **Complete 2/10**
 - [ ] Include a Gazebo Fortress installation to the container
 - [ ] Publish new container to GHCR (will need Safiy's notes on this)
 
 Going to start taking a closer look Monday!
+
+## Week 6 (2/13)
+
+**2/10/2025** I cloned Safiy's repo and ran ```docker build``` on my own system. Unsurprisingly, it takes a long time to download all the different files (Ubuntu, HELICS) and build them. Safiy's Dockerfile is notably different from what DeDockify spat out for Sabina's, either her Dockerfile was really different or that tool did not do well with our containers. I also needed to a little work to clean my Docker storage - it was clogged and stopped the build from working. Total build time was 15 minutes.
+
+When I tried to run the image through the GUI, it did not automatically let me select a port. I solved this with ```docker run -p 6080:80 container-name``` and it popped up in the container screen. This version also has sudo working correctly! I'll start reading documentation to ship a container with Gazebo.
 
 
 
