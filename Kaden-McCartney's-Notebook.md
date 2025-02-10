@@ -1,7 +1,13 @@
 # Spring 2025
+## 02/10 - 02/16
+
 ## 02/03 - 02/09
 - [x] Write guide for QEMU
 - [ ] Finish new example in dnp3-example repo using Python C extension
+
+I wrote up the guide for QEMU below. My other goal was to finish the DNP3 example. However, I ran into some technical issues with linking the dnp3 library into the Python extension module. I'm close to getting it working, so I will write the entry detailing the issues and solution next week.
+
+At our Thursday and Friday meeting, I helped the other members with the VM guide. 
 
 ## VM Guide
 The files are hosted on my personal [GT OneDrive](https://gtvault-my.sharepoint.com/:f:/g/personal/kmccartney7_gatech_edu/EoqdNuzsbdpNqJnwiRKvs4oBKoky1gC3vjHXWBD7KcMidw?e=4fOcrG) since nowhere else has >2GB for free. Download the files there.
@@ -125,6 +131,18 @@ make all-install
 cd simple_gridlabd_example
 ./run_example.sh
 ```
+
+### Graphical/Desktop Environment
+First, install the packages for xfce4, a light-weight desktop environment:
+```bash
+sudo apt install xfce4
+sudo apt install xfce4-goodies
+sudo shutdown -h now
+```
+
+Now edit the run file (run.sh on Mac, run.ps1 on Windows). Just remove the line that says "-nographic " and run the script again. This time, it will open a new graphical window. You don't need to run ./connect.sh anymore in a second terminal.
+
+When the VM boots up, it should show a graphical login. Username is "networking" and password is "networking". Now you should be logged into a desktop like the one in the screenshot I attached. The button on the top left that says "Applications" is how you launch things.
 
 ## 01/27 - 02/02
 - [x] Help get new members get up to speed
