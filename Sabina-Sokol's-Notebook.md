@@ -860,4 +860,28 @@ Next to do: chat with Elliot/research other potential issues with the design and
 > * Will send list of preliminary purchases for hardware and software testing because can't get senior design funding until proposal is submitted at the end of the semester
 > * Will design electronics base plate with captive nut design
 
+# Week 6
+## 2/11/25 - Individual
+* Looked into captive nuts:
+> * Fixed in position, making it easier to fasten in hard-to-reach areas  
+> * Permanently attached, reducing the risk of losing the nut  
+> * Maintains proper alignment in precise assemblies  
+> * Allows fastening when only one side is accessible
+> * Can insert during 3D printing (embedded), press fit (best with PLA) (pocket), heat-set with soldering iron
+* Video on how on captive nut extension in onshape: https://www.youtube.com/watch?v=yWPM9o08TuM
+* Article on captive nuts, pitfalls, purpose, application, etc: https://sendcutsend.com/blog/captive-nuts/#:~:text=Captive%20nuts%20are%20a%20type,tight%20to%20use%20traditional%20tools.
+> * Hole with some tolerance should be the size of the nut so you can slide it in, but should not be too loose that it can fall out under pressure or spin
+> * typical tolerance: a clearance of about 5 thousandths of an inch
+> * thicker materials needs a little more tolerance
+> * can use epoxy or hot glue to hold it in place
+> * Make sure the length of screws is appropriate for the thickness of the material. If the screw is too long, it might bottom out before fully tightening, leading to a weak connection --> basically leave a little extra room in terms of length to make sure entire length of screw fits
+* My problem is that each platform is 5 mm in thickness but the male heads of my female/male standoffs is 3 mm. So, the male thread isn't long enough to fully engage with the captive nut if it's mounted flush with the top surface of the platform
+* My solution is to counterbore from the bottom side of the platform, which will create a recess so the captive nut can sit deeper into the platform, which basically reduces the thickness at the mounting points
+* After counterboring, the captive nut's threaded portion will be closer to the top surface of the platform, so when I insert the 3 mm male thread of the standoff, it can fully engage with the captive nut, even though the platform remains 5 mm thick.
+* Will use M3 x 6 mm as the flange diameter of the captive nuts: https://www.amazon.com/Foyoram-Captive-Assemblies-Stainless-Phillips/dp/B0D1JCTP26?th=1
+* Am getting an issue with my dimensions after adjusting depth of counterbore to 3 mm
+![image](https://github.com/user-attachments/assets/d8cf2625-3772-418b-a1b0-fb6d305e5ac7)
+* Looking at example of Captive Nut FS Ovyl, I just realized I needed to merge with all: https://cad.onshape.com/documents/d40f3bfc679b364ebb9f35df/v/2241be3321d5be8e1abd7a0b/e/368eb0fdce8f6d196267ac93
+![image](https://github.com/user-attachments/assets/11eaae9c-8797-41f5-8e18-09e95d466043)
+
 [Back to Top](#Spring-2024)
