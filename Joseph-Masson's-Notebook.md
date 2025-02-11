@@ -490,6 +490,9 @@ Going to start taking a closer look Monday!
 
 When I tried to run the image through the GUI, it did not automatically let me select a port. I solved this with ```docker run -p 6080:80 container-name``` and it popped up in the container screen. This version also has sudo working correctly! I'll start reading documentation to ship a container with Gazebo.
 
+**2/11/2025** Success! I added the binary installation code at the end of the Dockerfile. It compiles and builds on my device and works on the port. You can test with ```gz sim empty.sdf```. 
+
+Here is my PR with code changes: https://github.com/cps-vip/helics-dockerfiles/pull/1. I'll continue soon by adding it to the container registry soon.
 
 
 # Appendix
