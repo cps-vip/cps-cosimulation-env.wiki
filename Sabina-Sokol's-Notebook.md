@@ -884,4 +884,49 @@ Next to do: chat with Elliot/research other potential issues with the design and
 * Looking at example of Captive Nut FS Ovyl, I just realized I needed to merge with all: https://cad.onshape.com/documents/d40f3bfc679b364ebb9f35df/v/2241be3321d5be8e1abd7a0b/e/368eb0fdce8f6d196267ac93
 ![image](https://github.com/user-attachments/assets/11eaae9c-8797-41f5-8e18-09e95d466043)
 
+## 2/12/25 - Individual
+* Researched/planned for power system design of robot
+* considerations for voltage/current requirements:
+> * teensy (3.3V, but can usually accept 5V)
+> * raspberry pi (5V)
+> * LIDAR (depends, can vary from 5V to 12V)
+> * motor drivers (12V+ for motors but may need 5V for logic control)
+> * current draws differ significantly, especially during startup (ie. raspberry pi needs 2.5A, LIDAR needs 500mA+)
+* considerations for batteries:
+> * Lithium Polymer has high energy density (high energy storage) and is lightweight but charging and monitoring require some overhead
+> * Lithium Ion is more stable and good for longer runtimes
+> * Nickel Metal Hydride is safer but has lower energy density (low energy storage)
+> * Lead Acid is heavier but robust for high current draw
+* battery voltage needs to match highest required voltage and then be stepped down (ie. if motors needs 12V, then need a 12V battery with 5V regulator for raspberry pi)
+* need to decide desired operational runtime per single charge
+> * high milliamp-hours -> longer runtime but heavier
+* considerations for voltage regulation:
+> * buck converters are used to step down higher to lower voltage
+> * boost converters are used to step up lower to higher voltage
+> * buck-boost converters work in both directions if voltage fluctuates
+* high power efficiency is critical here because the robot is battery powered, so a switching regulator will be more efficient than a linear regulator (more expensive though and might need inductors/capacitors to filter noise)
+* considerations for power distribution:
+> * either buy or design our own power distribution board (PDB), need to check for input voltage compatibility, current capacity, built-in regulators (?), connector types, and built-in protections (against overcurrent, fuses, EMI)
+> * can also use DC-DC converters for voltage regulation
+* considerations for interfacing components:
+> * logic level shifters for 3.3V to 5V conversion
+> * matching communicational protocol (UART, I2C, SPI) between devices?
+> * need to build bridge between ROS and motor drivers to run on raspberry pi
+* considerations for wiring/connectors:
+> * thicker gauge for high-current components (ie. motors)
+> * shield sensitive cables for LIDAR/sensors to avoid data corruption
+* considerations for thermal management:
+> * heat sinks on the raspberry pi, motor drivers, voltage regulators, etc.
+* considerations for power-on/startup sequence
+> * power raspberry pi first, then peripherals
+> * use relay-controlled power switch + capacitors (?) to prevent high inrush current that could crash the raspberry pi and allow for smoother shut off of teensy and raspberry pi
+> * MOSFET-based switch might actually be a better option for fast switching speed and better efficiency
+* **overall setup**
+> * power supply and distribution by battery and PDB
+> * power management by voltage regulators and MOSFET-based switching (controls power to PDB and selectively powers motors, sensors, LIDAR, etc.)
+> * wiring and signal isolation with logic level shifters and shielded cables
+> * low level hardware control by teensy (sensor data collection from encoders and IMU + motor control via PWM signals to motor drivers)
+> * high level processing by raspberry pi (SLAM, LIDAR data processing, ros2)
+> * ros2/serial bridge to facilitate data transfer between sensors, microcontrollers, and ros2
+
 [Back to Top](#Spring-2024)
