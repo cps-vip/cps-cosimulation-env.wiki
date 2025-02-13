@@ -111,7 +111,48 @@
   ![image](https://github.com/user-attachments/assets/432e4123-37a9-4844-bcc2-d58b89d5ba6e)
 
 
+- February 5, 2025
+  - Arranged all components on the robot to create a representative BOM
+  - Verified belt lengths using a sketch and driven dimensions. This lets me choose the distance between belts and calculate the perimeter of the shape (aka the length of the belt)
+  - Found that the belts included with the 2pc belt/pulley system are very short, so found cheap larger (500mm) belts and added to HBOM. This gives more flexibility for robot size, and we can order larger ones to parametrically adjust the robot size. 
+  - Added grooves to TPU tires for better traction
+<img width="1086" alt="image" src="https://github.com/user-attachments/assets/f46f8337-d4d0-438d-9ddc-9dd415c0850b" />
 
+## Week 6: CAD wrap-up, HBOM, power distribution
+
+- February 11, 2025
+  - Added side walls to robot. I will use 1/4" MDF or plywood for the walls and 1/4"-1/2" wood for the base and top
+  - Will need to punch a hole through the top surface and route wires for lidar etc
+<img width="885" alt="image" src="https://github.com/user-attachments/assets/1112c892-ca66-4433-ae86-436d335eee45" />
+
+- February 12, 2025
+  - Met with Sabina to discuss power distribution boards
+  - We agreed to do whatever possible to get to a prototype ASAP, meaning we will prefer COTS power distribution boards (PDBs)
+  - Taught Sabina how assemblies work for her electronics stack subassembly
+  - Discussed common panels for electronics stack. Turtlebots use an injection molded common part with space for captive nuts at a fixed pitch grid. We will do something similar and make sure the design is print in place 
+  - Another consideration is to make sure that stuff like raspberry pi, etc., can mount cleanly to this board. We're thinking of ideally designing the grid board to be compatible with raspberry pi hole locations, but small adapters can be made to convert from arbitrary hole spacing to our standardized grid of holes. We understand that the point of 3d printing is to be able to customize this stuff, but it's much faster to iterate through a few small adapter pieces than reprint the three-or-so common plates we need for the electronics stack
+
+- February 13, 2025: HBOM
+  - Slapped a top onto the robot (it's very cute now) but need to punch out holes and add 3d printed mounting system for future payloads (lidar, robot arm, cameras, etc)
+  - Worked with Sabina to semi-finalize the HBOM and make sure we see the whole picture
+  - Only remaining parts are PDB. It is difficult to find an OTS solution perfect for us, but here's what we need:
+    - Power output to 12V and 5V (or 3.3V or both)
+    - High current capacity for motor controllers
+    - Minimal noise from regulators. We may choose switching regulators instead of linear for performance, but add capacitors or something to reduce noise
+    - MOSFET or relay switching system to sequence startup of peripherals and raspberry pi. Probably teensy and peripherals first, then raspberry pi to make sure we don't brown out the pi on peripheral startup, especially as the power load increases in the future
+  - I really would love to make a PCB but that takes a lot of time. If we can find open-source PCB designs online to order from somewhere, that would be best, and maybe we could slap together a bunch of OTS components (though it will be less clean, sub-optimal, and harder to reproduce in the future)
+  - Future work: 
+    - Sabina will find PDB system
+    - Sabina will do powerup sequence and figure out ROS2/teensy integration for talking with the motor controller, encoder, etc
+    - Verify design components like belts and everything are sized correctly
+    - Punch out holes in the wood panels and have a plan for assembling and removing sides/top easily (ideally not butt-joint wood screws as they can delaminate plywood)
+    - Get components ordered and parts printed
+    - Add fasteners and plan for assembling everything
+    - Add a top universal mount for lidar and add lidar to subassembly
+    - Include location for batteries and easy way to remove them
+    - Re: batteries: get battery charging setup (though it can be plugged into the wall for now)
+    - Phew. 
+<img width="931" alt="image" src="https://github.com/user-attachments/assets/08ef5f91-2e1a-4100-96c5-fa2ab6ae458e" />
 
 
 
