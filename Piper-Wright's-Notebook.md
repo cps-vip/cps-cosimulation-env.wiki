@@ -1,3 +1,10 @@
+## Week 6
+
+
+## Week 5
+I installed Linux on my Mac and also ran the DNP3 example again. I also tried to run the main cps-cosimulation-env simulation but I had some problems with the make all-install command. 
+
+
 ## Week 4
 At the Thursday meeting, Kaden showed us a demo of his work from last semester. He also tried to get us set up with the dnp3 example, but there was an error with our Macs so it's not working. Since we couldn't get it to work on our computers, he showed it on his computer. We discussed setting up a Virtual Machine so that we can run the example on our Macs. 
 
