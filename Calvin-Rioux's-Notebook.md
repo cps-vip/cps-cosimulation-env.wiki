@@ -38,7 +38,7 @@ https://gazebosim.org/docs/all/ros_installation/
 
 * Reinstalling and troubleshooting, could be problem with running out of ram mid install
 
-# 1/30 - 1/6
+# 1/30 - 2/6
 
 * Trying install again, this time through Docker, using versions Jazzy and Harmonic, and using XLaunch for the visual (although I'm not sure it'll actually be used)
 
@@ -53,3 +53,8 @@ https://gazebosim.org/docs/all/ros_installation/
 
 * Following tutorial to make a moving robot in Gazebo
 * https://gazebosim.org/docs/harmonic/building_robot/
+
+# 2/6 - 2/13
+
+* Continuing to work on tutorials for ros and gazebo, building the robot
+* Bit annoying editing files in image, surely a better way to do it
