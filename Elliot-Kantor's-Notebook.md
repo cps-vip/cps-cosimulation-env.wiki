@@ -141,6 +141,9 @@
     - Minimal noise from regulators. We may choose switching regulators instead of linear for performance, but add capacitors or something to reduce noise
     - MOSFET or relay switching system to sequence startup of peripherals and raspberry pi. Probably teensy and peripherals first, then raspberry pi to make sure we don't brown out the pi on peripheral startup, especially as the power load increases in the future
   - I really would love to make a PCB but that takes a lot of time. If we can find open-source PCB designs online to order from somewhere, that would be best, and maybe we could slap together a bunch of OTS components (though it will be less clean, sub-optimal, and harder to reproduce in the future)
+  - Further updated HBOM to include practically everything we need. Total comes out to ~$500 (probably cheaper than a turtlebot and potentially more versatile). Including raspberry pi and plywood in the costs! We can shave off $150 by reusing turtlebot pi and lidar
+<img width="492" alt="image" src="https://github.com/user-attachments/assets/d894869b-e08b-478e-a50b-cbc85d602241" />
+
   - Future work: 
     - Sabina will find PDB system
     - Sabina will do powerup sequence and figure out ROS2/teensy integration for talking with the motor controller, encoder, etc
