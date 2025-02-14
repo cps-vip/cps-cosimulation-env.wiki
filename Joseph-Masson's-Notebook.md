@@ -479,8 +479,11 @@ I ran the image and bound it to port ```6080```, like the old VMs. I got it to b
 Here's my task list for the next week/week and a half:
 - [x] Use Safiy's files to build the Docker container on my own **Complete 2/10**
 - [x] Change how the container assigns account to create a root user that can use sudo **Complete 2/10**
-- [ ] Include a Gazebo Fortress installation to the container
+- [x] Include a Gazebo Fortress installation to the container **Complete 2/13**
 - [ ] Publish new container to GHCR (will need Safiy's notes on this)
+Milestone 2:
+- [ ] Iterate on container and add NAV2 installations
+- [ ] Republish to GHCR
 
 Going to start taking a closer look Monday!
 
@@ -494,6 +497,17 @@ When I tried to run the image through the GUI, it did not automatically let me s
 
 Here is my PR with code changes: https://github.com/cps-vip/helics-dockerfiles/pull/1. I'll continue soon by adding it to the container registry soon.
 
+**2/13/2025** We met today in lecture and had two guest speakers!
+
+**2/14/2025** Brief standup meeting this morning since a couple of people were absent. We talked about our updates and discussed paper logistics. I shared my progress on the Silicon VM. Safiy doesn't have any notes for pushing the VM to GHCR, but I think it's simple. I saw the documentation on GitHub when I was pulling it initially. Since I've authenticated in Docker to the cps-vip organization, I hopefully can push outright.
+
+I was right, it's just a new build and push command. I've run it for a first try and I'm waiting for it to push this 10gb container.
+
+Update: success! I accidentally pushed to my personal git, but I changed the repo to the organization.
+<img width="983" alt="Screenshot 2025-02-14 at 12 46 23 PM" src="https://github.com/user-attachments/assets/7b47be33-3d91-4d3a-a625-348131ee3bb4" />
+
+
+**2/16/2025** I added a new goal for this container work for the team - I'll try and get a working NAV2 demo on it too. I know we've been struggling with getting that to run on these containers, so if we can solve it, we should have the entire ROS sub team tech stack on one machine.
 
 # Appendix
 
