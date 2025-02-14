@@ -5,6 +5,11 @@
 
 It works!!! After over a week of struggling, I have DNP3 integrated into Python as a C extension module.
 
+WIP
+https://setuptools.pypa.io/en/latest/userguide/ext_modules.html
+gdb --args python somefile.py
+https://stackoverflow.com/a/63837811
+
 ## 02/03 - 02/09
 - [x] Write guide for QEMU
 - [ ] Finish new example in dnp3-example repo using Python C extension
