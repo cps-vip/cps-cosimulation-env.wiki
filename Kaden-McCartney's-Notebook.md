@@ -1,6 +1,6 @@
 # Spring 2025
 ## 02/10 - 02/16
-- [ ] Finish new example in dnp3-example repo using Python C extension
+- [x] Finish new example in dnp3-example repo using Python C extension
 - [ ] Finish my part of the DNP3 documentation (implementation)
 
 It works!!! After over a week of struggling, I have DNP3 integrated into Python as a C extension module.
