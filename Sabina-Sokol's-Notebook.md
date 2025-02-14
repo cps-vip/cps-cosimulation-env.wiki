@@ -929,4 +929,45 @@ Next to do: chat with Elliot/research other potential issues with the design and
 > * high level processing by raspberry pi (SLAM, LIDAR data processing, ros2)
 > * ros2/serial bridge to facilitate data transfer between sensors, microcontrollers, and ros2
 
+2/13/25 - Subteam Meeting & Advisor Meeting
+Meeting Minutes - VIP Autonomous Robot
+Location:	Remote (Zoom)
+Date:		2/13/25
+Time:		6:30 pm
+Attendance
+Sabina Sokol, Professor Aaron Lanterman
+Agenda Items
+> * Establish cadence for check-ins with ECE advisor
+> * Debrief on project scope and goals
+> * Update on current progress and next steps
+> * Note any feedback from advisor
+Problems 
+> * Briefly discussed current progress on CAD and HBOM, Lanterman approved
+> * Everything is on track as per out Gantt chart, so no problems
+Action Items 
+> * Will finish up CAD design and HBOM this week
+> * Will set up preliminary design review with VIP advisor (Will) to review CAD
+> * Will start on SBOM next week
+> * Will start on ROS/serial communication bridge next week
+> * Schedule next meeting with Lanterman after next milestone (probably after proposal is completed)
+Other Notes 
+> * Professor Lanterman said that his job is really to make sure that my project has an EE component and that as long as my VIP advisors are content with my work, then he’s content.
+
+* met with Elliot and he helped me fix my mate connectors/fasteners to put the electronics platform into the main assembly
+> * create subassembly and insert all parts
+> * use fasten mates (not mate connectors!)
+> * import into main assembly
+![image](https://github.com/user-attachments/assets/de7b1ec8-568e-4a28-a5c9-da8259c7ca50)
+* discussed options for how to accommodate for different electronics in the stack
+> * Elliot proposed just design custom platforms for each electronic (Raspberry Pi, LIDAR, etc.)
+> * I advocated for a platform design like the TurtleBot has with the waffle plates that have lots of holes and then design custom adaptors to actually screw in each component (see example under LIDAR in image below)
+![image](https://github.com/user-attachments/assets/ddf828d2-0105-4e95-aab0-a63e3eaa0ed6)
+> * We agreed that my design is more modular
+* finished HBOM:
+https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5EpyXHkQtxEtMBNMs9nODNX12zyFrS1slucg?e=I6mkVo
+![image](https://github.com/user-attachments/assets/225dd45e-a0ff-4a32-8c6f-813dae9c07ef)
+* Next steps are to start playing around with Arduino and Raspberry Pi to build serial/ROS software bridge
+* Need to finish designing platform with the base hole design + adaptors 
+* Will start SBOM next week as well
+ 
 [Back to Top](#Spring-2024)
