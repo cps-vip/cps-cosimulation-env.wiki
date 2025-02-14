@@ -3,6 +3,8 @@
 - [ ] Finish new example in dnp3-example repo using Python C extension
 - [ ] Finish my part of the DNP3 documentation (implementation)
 
+It works!!! After over a week of struggling, I have DNP3 integrated into Python as a C extension module.
+
 ## 02/03 - 02/09
 - [x] Write guide for QEMU
 - [ ] Finish new example in dnp3-example repo using Python C extension
