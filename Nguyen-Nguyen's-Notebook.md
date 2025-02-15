@@ -62,4 +62,16 @@ Team Meeting (Jan 30 2025)
 * New CMD command: `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy`
 
 Individual Time 
-* 
+* Research on how Docker container and volume work.
+
+***
+
+### Week 5 (Feb 3 2025 - Feb 9 2025)
+
+Team Meeting (Feb 6 2025)
+* Discuss and decide on what to work on
+* I'm gonna learn work on robot modeling 
+
+Individual Time
+* Trying out the robot gazebo robot tutorial
+<img src="https://github.com/user-attachments/assets/fabc3d60-c450-4304-a180-e1b95ea09565" width=600 height=300>
