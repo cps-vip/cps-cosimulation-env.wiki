@@ -1,9 +1,36 @@
-//electric field coupling principle
+**2/18/2025-2/23/2025**
+- [ ] Midterm Paper
+- [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+- [ ] Voltage_transformer_sensor
+- [ ] Current_transformer_sensor
+
+This whole week was essentially writing the paper. We plan on meeting Wednesday to finalize some parts. I plan on using the research I have already found to discuss sensors in smart grids and then provide the work I have done in terms of making the object. 
+
+**2/11/2025-2/16/2025**
+- [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+- [X] Sensor Device (overall)
+- [ ] Voltage_transformer_sensor
+- [ ] Current_transformer_sensor
+- [ ] Midterm Paper
+
+This week during class, two researchers came in and discussed their current research. One researcher discussed FPGAs and it was interesting. I, however, was not completely sure what an FPGA was until the end and so, some parts of the presentation went over my head. I understood the need for testing consistently, since bugs are costly. The second researcher was a recent PhD graduate and was doing research on side channel attacks (if I remember that correctly). It was amazing how noise could be used to infiltrate hardware! Again, some things went over my head but I didn't realize how big of a role hardware played in security.
+
+I was not able to attend the meeting on Friday because of TA duties (I had to demo students) and it went a bit over time. However, I got caught up on the fact that we have to begin work on the midterm paper that is due next Thursday. The device modeling subteam is working on the introduction and each team member needs to reference two peer reviewed sources, as well as progress. 
+
+I made some progress on my objects. Specifically, I created the sensorDevice parent object. I may have to tweak things as I make the children (Voltage_transformer_sensor and Current_transformer_sensor) but I think this works for now.
+
+The read_value method is going to be cool to implement because this is where the simulation comes in (I am assuming?) and takes in the said value (whatever that value may be). I will get some help from Chungman to push. It is a fairly simple object. 
+
+![image](https://github.com/user-attachments/assets/4882af75-a844-419a-b1ae-40f6c66a4aef)
+
 
 **2/4/2025-2/9/2025**
-- [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
 - [X] https://ieeexplore.ieee.org/document/7418646 - Design of sensors for a Smart Power Substation
 - [X] https://ieeexplore.ieee.org/document/10148232 - Research on Intelligent Monitoring Technology of Substation Equipment Based on Power IoT
+- [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+- [ ] Sensor Device (overall)
+- [ ] Voltage_transformer_sensor
+- [ ] Current_transformer_sensor
 
 Attempting to complete the first couple of research papers. 
 
@@ -34,6 +61,9 @@ This research provides a baseline or model to build the sensors off of (this art
 **1/28/2025-2/2/2025**
 - [X] Github issues
 - [ ] Research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+- [ ] Sensor Device (overall)
+- [ ] Voltage_transformer_sensor
+- [ ] Current_transformer_sensor
 
 We figured out the Github issues by moving the cloned repository out of the OneDrive, as well as moving GitHub Desktop out of OneDrive. That way, I was able to push my work on the switchgear object to the main github. 
 ![image](https://github.com/user-attachments/assets/744a56e3-a4cb-4c49-aee3-07c9f432c8d4)
