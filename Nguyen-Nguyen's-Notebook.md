@@ -59,3 +59,7 @@ Individual Time
 Team Meeting (Jan 30 2025)
 * Install/Update to ROS Jazzy
 * Install/Update to Gazebo Ionic
+* New CMD command: `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy`
+
+Individual Time 
+* 
