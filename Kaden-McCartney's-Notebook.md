@@ -3,12 +3,13 @@
 - [x] Finish new example in dnp3-example repo using Python C extension
 - [ ] Finish my part of the DNP3 documentation (implementation)
 
-It works!!! After over a week of struggling, I have DNP3 integrated into Python as a C extension module.
+It works!!! After over a week of struggling, I have DNP3 integrated into Python as a C extension module. However, my code likely has some memory issues, and I'm still not able to get logging working. Because of this, I'm still not able to start integrating it into the cosimulation repo and I'll also hold off on writing documentation until I get everything working.
 
-WIP
-https://setuptools.pypa.io/en/latest/userguide/ext_modules.html
-gdb --args python somefile.py
-https://stackoverflow.com/a/63837811
+Some resources that helped me:
+* https://setuptools.pypa.io/en/latest/userguide/ext_modules.html
+* https://stackoverflow.com/a/63837811
+* https://docs.python.org/3/c-api/init.html#non-python-created-threads
+* To debug: `gdb --args python somefile.py`
 
 ## 02/03 - 02/09
 - [x] Write guide for QEMU
