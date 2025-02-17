@@ -19,6 +19,10 @@ dnp3_logger_t get_logger() {
 }
 ```
 
+Nice and simple, and the [current code](https://github.com/cps-vip/dnp3-example/commit/4a036f32a9becfe6ecd9891b78a1dd9193fd7f49) works perfectly fine with logging like this.
+
+However, just printing to stdout isn't a nice solution, especially when we want to use a proper logger. Inconsistency between the message formats (and where the messages go) is less than ideal.
+
 ## 02/10 - 02/16
 - [x] Finish new example in dnp3-example repo using Python C extension
 - [ ] Finish my part of the DNP3 documentation (implementation)
