@@ -992,9 +992,8 @@ https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5
 * If the hole were meant for an M2.5 screw, it would typically be slightly larger (around 2.6 mm or more for a clearance fit), making 2.4 mm the correct size for an M2 clearance hole
 * So, we need a design that can support both M2.5 and M2 for the LIDAR and RPI. Based on my discussion with Elliot last week, my idea for having a standardized platform and then designing adaptors for each component seems to be the best approach here. We need to make some array of tapped holes that are evenly spaced and then design adaptors so that we can screw in RPI and LIDAR -> this is what Will had in mind when we were discussing having a platform that fits a general mechanical/electrical specification so that we can fit any number of components
 * I'm feeling pretty lazy though so I currently have a platform that supports both a RPI (2.7 mm clearance holes) and the LIDAR (2.4 mm clearance holes). This is just a prototype, and so we want to get an MVP as soon as possible. The turtlebot designers probably spent a lot more time and resources devising their waffle board, though we could do something like that in the future
+
 ![image](https://github.com/user-attachments/assets/e480255b-997d-48ab-aeca-9ead855fa3bf)
 ![image](https://github.com/user-attachments/assets/92d421d5-f19a-4f15-8e3b-2500181000dd)
-
-
  
 [Back to Top](#Spring-2024)
