@@ -969,5 +969,12 @@ https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5
 * Next steps are to start playing around with Arduino and Raspberry Pi to build serial/ROS software bridge
 * Need to finish designing platform with the base hole design + adaptors 
 * Will start SBOM next week as well
+
+# Week 7
+## 2/17/25 - Individual
+* Sent HBOM to Will to order parts
+* Added system design overview, design requirements, hardware requirements, development timeline, and future work sections under "III. Research and Progress" for our robot in the interim paper
+![image](https://github.com/user-attachments/assets/cb132186-e618-4cc5-813e-5ce1de14a945)
+
  
 [Back to Top](#Spring-2024)
