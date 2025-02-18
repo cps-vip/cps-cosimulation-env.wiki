@@ -21,7 +21,313 @@ dnp3_logger_t get_logger() {
 
 Nice and simple, and the [current code](https://github.com/cps-vip/dnp3-example/commit/4a036f32a9becfe6ecd9891b78a1dd9193fd7f49) works perfectly fine with logging like this.
 
-However, just printing to stdout isn't a nice solution, especially when we want to use a proper logger. Inconsistency between the message formats (and where the messages go) is less than ideal.
+However, just printing to stdout isn't a nice solution, especially when we want to use a proper logger. Even if we use a solution like [Wurlitzer](https://github.com/minrk/wurlitzer) to redirect stdout to Python's logger, we will still have no control over how it shows up in the Python logger.
+
+### Calling the Python logger
+Ok, so let's call the Python logger from C. That's why I chose to use a Python extension module, after all. How hard can it be?
+
+```C
+void log_message(const char *msg, dnp3_log_level_t level) {
+    static PyObject *logging_library = NULL;
+    static PyObject *logging_object = NULL;
+
+    if (logging_library == NULL || logging_object == NULL) {
+        logging_library = PyImport_ImportModule("logging");
+        if (logging_library == NULL) {
+            PyErr_Print();
+            return;
+        }
+
+        logging_object = PyObject_CallMethod(logging_library, "getLogger", "s", "master");
+        if (logging_object == NULL) {
+            PyErr_Print();
+            Py_DECREF(logging_library);
+            return;
+        }
+    }
+
+    // Just to be 100% safe...
+    char *dup_msg = strdup(msg);
+    if (dup_msg == NULL) {
+        fprintf(stderr, "Failed to allocate memory for log message\n");
+        return;
+    }
+    PyObject *logging_message = PyUnicode_FromString(dup_msg);
+    free(dup_msg);
+
+    if (logging_message == NULL) {
+        PyErr_Print();
+        return;
+    }
+
+    const char *method_name;
+    switch (level) {
+        // Python's logger doesn't have a trace level
+        case DNP3_LOG_LEVEL_TRACE:
+        case DNP3_LOG_LEVEL_DEBUG:
+            method_name = "debug";
+            break;
+        case DNP3_LOG_LEVEL_INFO:
+            method_name = "info";
+            break;
+        case DNP3_LOG_LEVEL_WARN:
+            method_name = "warning";
+            break;
+        case DNP3_LOG_LEVEL_ERROR:
+            method_name = "error";
+            break;
+        default:
+            method_name = "info";
+            break;
+    }
+
+    // Returns None, which is an immortal object since Python 3.12 (https://peps.python.org/pep-0683/)
+    // So no need to Py_DECREF the return value
+    PyObject_CallMethod(logging_object, method_name, "O", logging_message);
+    Py_DECREF(logging_message);
+}
+```
+
+Wow... that's a lot more code for sure. Lots of footguns also - we need proper NULL checking and manual reference counting.
+
+But what if I told you there's more?
+
+### Multi-Threading
+Remember that get_logger function from earlier?
+```C
+dnp3_logger_t get_logger() {
+    return (dnp3_logger_t){
+        .on_message = &on_log_message,
+        .on_destroy = NULL,
+        .ctx = NULL,
+    };
+}
+```
+
+The reason this exists is so the Rust dnp3 library can call on_log_message... and it can call it from multiple threads. Fun, right?
+
+Turns out that this requires special handling since the Python interpreter isn't fully thread-safe. Since our threads aren't being created by Python, [they require an even more special handling](https://docs.python.org/3/c-api/init.html#non-python-created-threads). I spent a while before realizing this - debugging multi-threaded segfaults is NOT fun.
+
+Thankfully, the fix is fairly simple. Just wrap the function in the ensure and release:
+```C
+void log_message(const char *msg, dnp3_log_level_t level) {
+    PyGILState_STATE gstate;
+    gstate = PyGILState_Ensure();
+
+    ...
+    // Make sure to release on any early exits
+    ...
+
+    PyGILState_Release(gstate);
+}
+```
+
+Fixed, right?
+
+### Tokio Runtime
+Not quite. This code works fine, but at the very end of running a simple example, you get a very cryptic error:
+```
+FATAL: exception not rethrown
+fish: Job 1, 'python run.py' terminated by signal SIGABRT (Abort)
+```
+
+Let's consult gdb:
+```bash
+$ gdb -args python run.py
+...
+Enable debuginfod for this session? (y or [n]) y
+...
+
+(gdb) r
+...
+End fragment
+FATAL: exception not rethrown
+
+Thread 17 "tokio-runtime-w" received signal SIGABRT, Aborted.
+[Switching to Thread 0x7ffff47f06c0 (LWP 858946)]
+__pthread_kill_implementation (threadid=<optimized out>, signo=signo@entry=6,
+    no_tid=no_tid@entry=0) at pthread_kill.c:44
+44	     return INTERNAL_SYSCALL_ERROR_P (ret) ? INTERNAL_SYSCALL_ERRNO (ret) : 0;
+
+(gdb) bt
+#0  __pthread_kill_implementation (threadid=<optimized out>, signo=signo@entry=6,
+    no_tid=no_tid@entry=0) at pthread_kill.c:44
+#1  0x00007ffff78a56d3 in __pthread_kill_internal (threadid=<optimized out>, signo=6)
+    at pthread_kill.c:89
+#2  0x00007ffff784bba0 in __GI_raise (sig=sig@entry=6) at ../sysdeps/posix/raise.c:26
+#3  0x00007ffff7833582 in __GI_abort () at abort.c:73
+#4  0x00007ffff78343bf in __libc_message_impl (fmt=fmt@entry=0x7ffff79c101d "%s")
+    at ../sysdeps/posix/libc_fatal.c:134
+#5  0x00007ffff7898e69 in __GI___libc_fatal (
+    message=message@entry=0x7ffff79c3e00 "FATAL: exception not rethrown\n")
+    at ../sysdeps/posix/libc_fatal.c:143
+#6  0x00007ffff78ac2d4 in unwind_cleanup (reason=<optimized out>,
+    exc=<optimized out>) at unwind.c:114
+#7  0x00007ffff69da6ec in __rust_panic_cleanup ()
+   from /home/steel/git/dnp3-example/c_api_example/venv/lib/python3.13/site-packages/dnp3/lib/./libdnp3_ffi.so
+#8  0x00007ffff664bcfd in std::panicking::try::cleanup ()
+   from /home/steel/git/dnp3-example/c_api_example/venv/lib/python3.13/site-packages/dnp3/lib/./libdnp3_ffi.so
+#9  0x00007ffff669f054 in tokio::runtime::task::harness::Harness<T,S>::poll ()
+   from /home/steel/git/dnp3-example/c_api_example/venv/lib/python3.13/site-packages/dnp3/lib/./libdnp3_ffi.so
+#10 0x00007ffff6995b4d in tokio::runtime::scheduler::multi_thread::worker::Context::run_task ()
+   from /home/steel/git/dnp3-example/c_api_example/venv/lib/python3.13/site-packages/dnp3/lib/./libdnp3_ffi.so
+#11 0x00007ffff6994f05 in tokio::runtime::scheduler::multi_thread::worker::Context::run ()
+   from /home/steel/git/dnp3-example/c_api_example/venv/lib/python3.13/site-packages/dnp3/lib/./libdnp3_ffi.so
+...
+```
+That stack trace goes on longer, but something is missing... where is our code? The only non-libc/libpthread code seems to be something called [Tokio](https://docs.rs/tokio/latest). This provides the [runtime](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/runtime) that the Rust library uses to manage threads.
+
+Since the error is happening at the end of execution and involves the Tokio runtime, a logical conclusion is that the issue lies with the runtime destructor.
+
+### Capsules and Destructors
+The C wrapper makes extensive use of [Capsules](https://docs.python.org/3/c-api/capsule.html). This provides a convenient way to wrap the dnp3 types without having to replicate their internal structure (like done in some of the types for the [ctypes example](https://github.com/cps-vip/dnp3-example/blob/main/ctypes_example/src/config_classes.py)).
+
+Even better, when creating a capsule, you can specify a destructor! This is great for allowing Python's reference counter automatically do its thing, effectively eliminating the need for a destroy() method in the Device base class. Naturally, when implementing the wrapper, I made use of these destructors.
+
+Here's what that looked like for the init_runtime method:
+```C
+static PyObject* py_init_runtime(PyObject *self, PyObject *Py_UNUSED(ignored)) {
+    dnp3_runtime_t *runtime = init_runtime();
+    if (runtime == NULL) {
+        Py_RETURN_NONE;
+    }
+    return PyCapsule_New((void*)runtime, "dnp3_runtime_t", runtime_destructor);
+}
+```
+
+But of course, lifetimes are always tricky. Getting rid of the capsule destructor and manually calling the destructor method from Python got rid of the `FATAL: exception not rethrown` error for some reason still unknown to me.
+
+And since nothing is easy, it led to a new error - the code now hangs. After some painful debugging and [rr](https://rr-project.org/) magic, I was able to find the actual lines of code it was hanging on:
+```C
+void log_message(const char *msg, dnp3_log_level_t level) {
+    ...
+    // One thread hangs here
+    logging_object = PyObject_CallMethod(logging_library, "getLogger", "s", "master");
+    ...
+}
+
+static PyObject* py_destroy_runtime(PyObject *self, PyObject *args) {
+    ...
+    // And another hangs here
+    destroy_runtime(runtime);
+    Py_RETURN_NONE;
+}
+```
+So it wasn't a regular hang, it was a deadlock.
+
+Why? No clue. There's three programming languages, multi-threading for a language that doesn't support threading well, and weird object lifetimes. I cannot be bothered to figure out why.
+
+I'm not the only one who's had the issue though, and there doesn't seem to be a particularly good solution.
+* https://stackoverflow.com/questions/29100082/python-gil-and-threads
+* https://stackoverflow.com/questions/47167251/pygilstate-ensure-causing-deadlock
+* https://bugs.python.org/issue38680
+* https://stackoverflow.com/questions/77243572/python-gil-and-deadlock-detection
+* https://github.com/PyO3/pyo3/issues/1305
+
+### Current Fix
+There are actually two ways to fix this issue. The first is very simple - just set a timeout on the runtime shutdown. Looks like the Rust dnp3 library creators might've seen an issue similar to this at some point since the API [provides a method to do just this](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/runtime#shutdown). Obviously, this is unsavory since it might leak memory.
+
+The second fix is also hacky: manually check if the runtime is shutting down before logging through a global variable, is_shutting_down. This at least doesn't leak memory, so it's worth using both methods (this as the primary, and the timeout as the backup).
+
+Here's what the final result looks like:
+```C
+atomic_bool is_shutting_down = ATOMIC_VAR_INIT(false);
+
+void log_message(const char *msg, dnp3_log_level_t level) {
+    static PyObject *logging_library = NULL;
+    static PyObject *logging_object = NULL;
+
+    if (atomic_load(&is_shutting_down)) {
+        return;
+    }
+
+    PyGILState_STATE gstate;
+    gstate = PyGILState_Ensure();
+
+    if (logging_library == NULL || logging_object == NULL) {
+        logging_library = PyImport_ImportModule("logging");
+        if (logging_library == NULL) {
+            PyErr_Print();
+            PyGILState_Release(gstate);
+            return;
+        }
+
+        logging_object = PyObject_CallMethod(logging_library, "getLogger", "s", "master");
+        if (logging_object == NULL) {
+            PyErr_Print();
+            Py_DECREF(logging_library);
+            PyGILState_Release(gstate);
+            return;
+        }
+    }
+
+    // Just to be 100% safe...
+    char *dup_msg = strdup(msg);
+    if (dup_msg == NULL) {
+        fprintf(stderr, "Failed to allocate memory for log message\n");
+        PyGILState_Release(gstate);
+        return;
+    }
+    PyObject *logging_message = PyUnicode_FromString(dup_msg);
+    free(dup_msg);
+
+    if (logging_message == NULL) {
+        PyErr_Print();
+        PyGILState_Release(gstate);
+        return;
+    }
+
+    const char *method_name;
+    switch (level) {
+        // Python's logger doesn't have a trace level
+        case DNP3_LOG_LEVEL_TRACE:
+        case DNP3_LOG_LEVEL_DEBUG:
+            method_name = "debug";
+            break;
+        case DNP3_LOG_LEVEL_INFO:
+            method_name = "info";
+            break;
+        case DNP3_LOG_LEVEL_WARN:
+            method_name = "warning";
+            break;
+        case DNP3_LOG_LEVEL_ERROR:
+            method_name = "error";
+            break;
+        default:
+            method_name = "info";
+            break;
+    }
+
+    // Returns None, which is an immortal object since Python 3.12 (https://peps.python.org/pep-0683/)
+    // So no need to Py_DECREF the return value
+    PyObject_CallMethod(logging_object, method_name, "O", logging_message);
+    Py_DECREF(logging_message);
+
+    PyGILState_Release(gstate);
+}
+
+void destroy_runtime(dnp3_runtime_t *runtime) {
+    dnp3_runtime_set_shutdown_timeout(runtime, 5);
+    atomic_store(&is_shutting_down, true);
+    dnp3_runtime_destroy(runtime);
+}
+
+static PyObject* py_destroy_runtime(PyObject *self, PyObject *args) {
+    PyObject *runtime_capsule;
+    if (!PyArg_ParseTuple(args, "O", &runtime_capsule)) {
+        return NULL;
+    }
+    dnp3_runtime_t *runtime = PyCapsule_GetPointer(runtime_capsule, "dnp3_runtime_t");
+    if (runtime == NULL) {
+        PyErr_SetString(PyExc_TypeError, "Invalid runtime capsule");
+        return NULL;
+    }
+    destroy_runtime(runtime);
+    Py_RETURN_NONE;
+}
+```
+
+Sadly, a consequence of this is needing a destroy() method in the Device base class.
 
 ## 02/10 - 02/16
 - [x] Finish new example in dnp3-example repo using Python C extension
