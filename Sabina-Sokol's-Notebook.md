@@ -976,5 +976,25 @@ https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5
 * Added system design overview, design requirements, hardware requirements, development timeline, and future work sections under "III. Research and Progress" for our robot in the interim paper
 ![image](https://github.com/user-attachments/assets/cb132186-e618-4cc5-813e-5ce1de14a945)
 
+## 2/18/25 - Individual
+* Working on refining electronics platform such that it can modularly fit components
+* The two components that we're planning to have right now are the turtlebot LIDAR and raspberry pi 4B
+![image](https://github.com/user-attachments/assets/501af2b8-98c1-40ea-8812-6378fbe608da)
+![image](https://github.com/user-attachments/assets/e5b166ca-da2f-46f4-bcc2-20b218131e5d)
+* the RPI has M2.5 screw holes
+* The specification for the LIDAR was a little confusing, and I was researching what screw would best fit, I came across tapped vs clearance holes
+> * A tapped hole is a hole that has been drilled and then threaded using a tap tool, allowing a screw or bolt to fasten directly into the material without the need for a nut
+> * The hole diameter for a tapped hole is smaller than the screw’s nominal diameter to allow for proper thread formation. In contrast, a clearance hole is an unthreaded hole that allows a screw or bolt to pass through freely 
+> * Clearance holes are typically used when fastening components together with a nut or when the screw threads into another part.
+* According to the schematic, the φ2.4 mm hole is not a tapped hole, meaning it is intended for a fastener to pass through without threading into the material 
+* In standard ISO metric fastener charts, a 2.4 mm diameter hole aligns with a normal clearance fit for an M2 screw: https://amesweb.info/Screws/Metric-Clearance-Hole-Chart.aspx?utm_source=chatgpt.com#google_vignette
+![image](https://github.com/user-attachments/assets/0166b537-d69b-4b23-99d3-5c266ccd9fb8)
+* If the hole were meant for an M2.5 screw, it would typically be slightly larger (around 2.6 mm or more for a clearance fit), making 2.4 mm the correct size for an M2 clearance hole
+* So, we need a design that can support both M2.5 and M2 for the LIDAR and RPI. Based on my discussion with Elliot last week, my idea for having a standardized platform and then designing adaptors for each component seems to be the best approach here. We need to make some array of tapped holes that are evenly spaced and then design adaptors so that we can screw in RPI and LIDAR -> this is what Will had in mind when we were discussing having a platform that fits a general mechanical/electrical specification so that we can fit any number of components
+* I'm feeling pretty lazy though so I currently have a platform that supports both a RPI (2.7 mm clearance holes) and the LIDAR (2.4 mm clearance holes). This is just a prototype, and so we want to get an MVP as soon as possible. The turtlebot designers probably spent a lot more time and resources devising their waffle board, though we could do something like that in the future
+![image](https://github.com/user-attachments/assets/e480255b-997d-48ab-aeca-9ead855fa3bf)
+![image](https://github.com/user-attachments/assets/92d421d5-f19a-4f15-8e3b-2500181000dd)
+
+
  
 [Back to Top](#Spring-2024)
