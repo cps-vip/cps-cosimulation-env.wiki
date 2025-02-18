@@ -997,6 +997,6 @@ https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5
 ![image](https://github.com/user-attachments/assets/92d421d5-f19a-4f15-8e3b-2500181000dd)
 * Theoretically, we could add more holes via linear pattern, but this would be kind of nonsensical if we don't verify that adding these holes actually enables more hardware to be attached. That would require a lot more research and time, which we don't have right now, so it can be stretch goal for the final product next semester
 ![image](https://github.com/user-attachments/assets/fd08d54c-ad31-45d3-81f7-b26a3cdef6a9)
-
+![image](https://github.com/user-attachments/assets/f655c6a8-ff4e-4e9d-ab49-6fae0b488aa1)
  
 [Back to Top](#Spring-2024)
