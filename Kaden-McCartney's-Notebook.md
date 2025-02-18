@@ -327,7 +327,7 @@ static PyObject* py_destroy_runtime(PyObject *self, PyObject *args) {
 }
 ```
 
-Sadly, a consequence of this is needing a destroy() method in the Device base class.
+Sadly, a consequence of this is needing a destroy() method in the Device base class. If anybody wants a particularly tough challenge, you could try to get the capsule destructor working, but good luck.
 
 ## 02/10 - 02/16
 - [x] Finish new example in dnp3-example repo using Python C extension
