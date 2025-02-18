@@ -224,10 +224,12 @@ I'm not the only one who's had the issue though, and there doesn't seem to be a 
 * https://stackoverflow.com/questions/77243572/python-gil-and-deadlock-detection
 * https://github.com/PyO3/pyo3/issues/1305
 
-### Current Fix
+### Current Fix/Hack
 There are actually two ways to fix this issue. The first is very simple - just set a timeout on the runtime shutdown. Looks like the Rust dnp3 library creators might've seen an issue similar to this at some point since the API [provides a method to do just this](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/runtime#shutdown). Obviously, this is unsavory since it might leak memory.
 
 The second fix is also hacky: manually check if the runtime is shutting down before logging through a global variable, is_shutting_down. This at least doesn't leak memory, so it's worth using both methods (this as the primary, and the timeout as the backup).
+
+I'm actually relying on the first method in the TCP server/outstation since the runtime shutdown happens in tcpserver.c, but not outstation.c (meaning `is_shutting_down` can't easily exist in outstation.c). There should be some way to pass `is_shutting_down` to outstation.c, but it isn't trivial since the two files compile to their own shared libraries.
 
 Here's what the final result looks like:
 ```C
