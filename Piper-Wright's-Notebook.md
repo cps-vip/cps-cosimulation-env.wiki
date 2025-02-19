@@ -1,5 +1,7 @@
-## Week 6
+## Week 7
 
+## Week 6
+I worked on our DNP3 documentation [google doc](https://docs.google.com/document/d/1JA5iwsnysaFsMC9W7VEYxdXiY-zo9hsI4uF3qKb53Dc/edit?tab=t.0#heading=h.jvje732d0ut). I wrote the section on DNP3 protocol, and I plan to add more with specific examples/screenshots of how the substations communicate. 
 
 ## Week 5
 I installed Linux on my Mac and also ran the DNP3 example again. I also tried to run the main cps-cosimulation-env simulation but I had some problems with the make all-install command. 
