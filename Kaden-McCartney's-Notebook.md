@@ -354,6 +354,7 @@ The first is the one actually calling the client_state_on_change callback that t
 I'm not 100% sure, but I'm fairly convinced that there is some deadlock here due to interaction between the async operations, thread spawning, and blocking in the Rust code plus locking the GIL in the C code. I don't believe this is a solvable issue without more investigation (and potentially modifications to the Rust library), and I have already spent WAY too much time on this issue. As such, there will be some callbacks that just don't log.
 
 THE FOLLOWING IS SUBJECT TO CHANGE
+
 Currently, I'm still struggling with getting both the outstation and master to write to the log when the outstation (technically the TCP server) and master are handled by the same process. It's not an issue with my logging code - it doesn't even work with printf. When I run the master and outstation separately (through fork or in a separate terminal), it works fine. But when I run both in the same process, only the first one that gets initialized has the on_log_message called. In fact, the on_log_message doesn't even show up in the GDB disassembly.
 
 ## 02/10 - 02/16
