@@ -1,11 +1,11 @@
 # Spring 2025
 ## 02/17 - 02/23
-- [ ] Fix issue in logging
-- [ ] Write my part of the midterm paper
+- [x] Fix issue in logging
+- [x] Write my part of the midterm paper
 
-I found the bug in the logging code. It's a particularly nasty bug involving three different programming languages and multi-threading... I had to pull out all the debugging tools I know of to even figure out where it was happening at. Just explaining the bug will be this week's notebook entry.
+I found the bug in the logging code. It's a particularly nasty bug involving three different programming languages and multi-threading... I had to pull out all the debugging tools I know of to even figure out where it was happening at. Below is a description of the bug and how I solved it.
 
-### Bug Motivation
+### The Problem
 The Rust dnp3 library gives us a simple example for logging: just printf.
 ```C
 void on_log_message(dnp3_log_level_t level, const char *msg, void *arg) { printf("%s", msg); }
