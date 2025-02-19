@@ -229,8 +229,6 @@ There are actually two ways to fix this issue. The first is very simple - just s
 
 The second fix is also hacky: manually check if the runtime is shutting down before logging through a global variable, is_shutting_down. This at least doesn't leak memory, so it's worth using both methods (this as the primary, and the timeout as the backup).
 
-I'm actually relying on the first method in the TCP server/outstation since the runtime shutdown happens in tcpserver.c, but not outstation.c (meaning `is_shutting_down` can't easily exist in outstation.c). There should be some way to pass `is_shutting_down` to outstation.c, but it isn't trivial since the two files compile to their own shared libraries.
-
 Here's what the final result looks like:
 ```C
 atomic_bool is_shutting_down = ATOMIC_VAR_INIT(false);
@@ -263,16 +261,7 @@ static void on_log_message(dnp3_log_level_t level, const char *msg, void *ctx) {
         }
     }
 
-    // Just to be 100% safe...
-    char *dup_msg = strdup(msg);
-    if (dup_msg == NULL) {
-        fprintf(stderr, "Failed to allocate memory for log message\n");
-        PyGILState_Release(gstate);
-        return;
-    }
-    PyObject *logging_message = PyUnicode_FromString(dup_msg);
-    free(dup_msg);
-
+    PyObject *logging_message = PyUnicode_FromString(msg);
     if (logging_message == NULL) {
         PyErr_Print();
         PyGILState_Release(gstate);
