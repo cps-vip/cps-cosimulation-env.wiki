@@ -235,7 +235,7 @@ Here's what the final result looks like:
 ```C
 atomic_bool is_shutting_down = ATOMIC_VAR_INIT(false);
 
-void log_message(const char *msg, dnp3_log_level_t level) {
+static void on_log_message(dnp3_log_level_t level, const char *msg, void *ctx) {
     static PyObject *logging_library = NULL;
     static PyObject *logging_object = NULL;
 
@@ -330,6 +330,35 @@ static PyObject* py_destroy_runtime(PyObject *self, PyObject *args) {
 ```
 
 Sadly, a consequence of this is needing a destroy() method in the Device base class. If anybody wants a particularly tough challenge, you could try to get the capsule destructor working, but good luck.
+
+### Outstanding Issues
+While that solution works for just the on_log_message callback, once I tried calling on_log_message from other functions in the default example that print (such as client_state_on_change), I ran into yet another deadlock. Ugh.
+
+Some functions work fine though - for example, replacing the printf in begin_fragment with a call to the logger works fine:
+```C
+void begin_fragment(dnp3_read_type_t read_type, dnp3_response_header_t header, void *arg)
+{
+    char* string;
+    if (asprintf(&string, "Beginning fragment (broadcast: %u)\n", header.iin.iin1.broadcast) < 0) {
+        fprintf(stderr, "Failed to allocate memory for log message\n");
+        return;
+    }
+
+    on_log_message(DNP3_LOG_LEVEL_INFO, string, NULL);
+    free(string);
+}
+```
+
+What this tells us is that the issue isn't with on_log_message. The issue is some form of interdependence between the on_log_message calls and the other callback functions like client_state_on_change. 
+
+Using GDB to see which calls were deadlocked shows three different threads stuck on the following functions:
+* dnp3::tcp::master::client::spawn_master_tcp_client_2 ([source code](https://github.com/stepfunc/dnp3/blob/main/dnp3/src/tcp/master/client.rs))
+* dnp3::tcp::outstation::server::Server::bind_no_spawn ([source code](https://github.com/stepfunc/dnp3/blob/main/dnp3/src/tcp/outstation/server.rs))
+* dnp3_ffi::master::functions::master_channel_add_association [(source code](https://github.com/stepfunc/dnp3/blob/main/ffi/dnp3-ffi/src/master/functions.rs))
+
+The first is the one actually calling the client_state_on_change callback that triggers the log call. The second is logging about the outstation accepting connections, and I actually found two threads on this for some reason. The third is creating the association for the master channel.
+
+I'm not 100% sure, but I'm fairly convinced that there is some deadlock here due to interaction between the async operations, thread spawning, and blocking in the Rust code plus locking the GIL in the C code. I don't believe this is a solvable issue without more investigation (and potentially modifications to the Rust library), and I have already spent WAY too much time on this issue. As such, there will be some callbacks that just don't log.
 
 ## 02/10 - 02/16
 - [x] Finish new example in dnp3-example repo using Python C extension
