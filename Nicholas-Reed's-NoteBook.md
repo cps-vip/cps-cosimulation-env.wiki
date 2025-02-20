@@ -165,3 +165,14 @@ class Switchgear:
 <img width="743" alt="Screenshot 2025-02-06 at 4 53 15 PM" src="https://github.com/user-attachments/assets/d940b33a-9862-40c3-bd7f-b33fdaf775e0" />
 
 * Attended this week's meeting. We decided to get an early start on the paper and discussed the Logging library we're using and the device that we will build. 
+
+### Week of 02/09/2025
+
+* I was not able to attend class this week. Got super busy with interviews.
+* Attended the meeting this week. We went over our progress on the Paper.
+
+### Week of 02/26/2025
+
+* Finished setting up the co-simulation environment and nix. This issue was the name of my directory, "GT Courses"
+* nix was splitting up the file path since there was a space between GT and Courses. The fix was to rename the directory to "GT_Courses"
+* Got some work done on the research paper. 
