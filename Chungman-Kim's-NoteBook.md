@@ -41,6 +41,16 @@ For multi-ratio CTs, a single secondary winding with multiple tap points is used
 
 # Week 04
 
+Start deeper research about Transformers.
+
+We have two type of transformer.
+1. Voltage
+2. Current
+
+Since last semester's research was purely about voltage (general) transformer, I will focus on current transformers (CTs).
+
+We know there is tap changer in voltage transformer to change the ratio during operation. However, while I researched about CTs, there is no such thing tap changer in CTs. I wonder there should be similar one that work as tap changer in CTs.
+
 ***
 
 # Week 03
