@@ -36,6 +36,18 @@ In most cases, a CT has a fixed ratio (like 600/5), but multi-ratio CTs also exi
 
 For multi-ratio CTs, a single secondary winding with multiple tap points is used. By selecting which tap operator connects to the secondary terminals, the current ratio can be switched.
 
+
+
+***
+
+# Week 05
+
+Current Transformers (CTs) operate similarly to Voltage Transformers (VTs) based on the principle of magnetic field induction. Inducing a primary current into the core generates a secondary current that is induced in the primary winding and then transmitted to the secondary winding. Unlike VTs, CTs are designed to provide a small current to other measurement devices and have a fixed current value. Consequently, they do not require a tap changer for adjustment. However, I have discovered the existence of multi-ratio CTs, which operate similarly to tap changers. Notably, this multi-ratio mechanism is integrated into the CT, and the entire CT must be shut down before changing the ratio of the CTs. While the precise purpose of this feature remains unclear, I intend to conduct further research to gain a deeper understanding of its functionality.
+To alter the ratio in multi-ratio CTs, the operator must first deactivate the transformer. Subsequently, either shorting the screw or joining the screw to the shorting bar can be performed to manually adjust the ratio.
+<img width="723" alt="Multi" src="https://github.com/user-attachments/assets/63504860-51ee-408a-ab23-6dd307f3d14c" />
+<img width="480" alt="single" src="https://github.com/user-attachments/assets/8e509fc1-aa32-4ac5-8068-736f7b74502d" />
+
+
 ***
 
 
