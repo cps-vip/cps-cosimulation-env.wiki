@@ -71,9 +71,9 @@
 Note: This week has felt like a month. Everything has been a bit hectic, so wasn't able to accomplish as much as I'd like this week
 
 * 5th meeting on Thursday, 2/6
-    *
+    * Not too much progress. I've been working on getting Docker to work and download the Rolling VM. Learned that Sam and Will are going to be out next week, so we'll have a guest lecture.
 
-* 4th subteam meeting on Thursday, 2/7
+* 4th subteam meeting on Friday, 2/7
     *
 
 * Individual time
@@ -81,8 +81,26 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
     * Finally got ROS2 Rolling VM downloaded.
 
 ## Week 6 (2/10 - 2/14)
+* 5th meeting on Thursday, 2/13
+    * Sam and Will were absent, so we received a guest lecture about CPS instead. It was cool.
+
+* 4th subteam meeting on Friday, 2/14
+    * Had to miss due to a doctor's appointment. Plan to review meeting notes by next meeting.
+    * Got an update from Samuel Ling that the meeting was silent for the first 5 minutes. Should I start bringing icebreakers?
+    * We will need to start working on the midterm paper (due next Thursday, 2/20)
+
+* Individual time
+    * This semester is entirely swamped with work. Been trying to consistently do things, but it's been difficult. I might choose a weekend to power through some work? Currently planning to spend March 1st and 2nd for that, if so.
 
 ## Week 7 (2/17 - 2/21)
+* 6th meeting on Thursday, 2/20
+
+* 5th subteam meeting on Friday, 2/21
+
+* Individual time
+    * Updated the verbiage on the Nodes & Sensors part of the midterm paper to reflect that we're looking into solving the compatibility issues by updating ROS and Gazebo.
+    * Updated the Mission and Trajectory part of the midterm paper to reflect the research we're probing into.
+    * Been so busy. Another exam hell week is next week 😨
 
 ## Week 8 (2/24 - 2/28)
 
