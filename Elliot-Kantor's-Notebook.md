@@ -157,7 +157,15 @@
     - Phew. 
 <img width="931" alt="image" src="https://github.com/user-attachments/assets/08ef5f91-2e1a-4100-96c5-fa2ab6ae458e" />
 
+## Week 7: ROS2 Microcontroller integration, SBOM, Ordering
 
+- February 19, 2025
+  - Familiarized myself with microROS system to integrate ROS2 with our future teensy 4.1 (which I don't have yet)
+  - I heavily referenced this article https://manzurmurshid.medium.com/how-to-connect-teensy-3-2-with-micro-ros-and-ros2-foxy-6c8f99c9b66a
+  - In ROS1 you can use the presumably lightweight ROSSERIAL package to read and write through the serial port of the ROS computer's USB port. Handy for microcontroller stuff
+  - In ROS2 afaik there's no ROSSERIAL package that's maintained as well. MicroROS steps in to fix that, but it does NOT work with Arduino Unos (which I do have). It does work with RP2040 boards, so maybe I can hack a little devkit together on a breadboard to figure some stuff out between a raspberry pi and the microcontroller
+  - As I discussed with Sabina, we will have ROS2 handle all the high-level robot stuff (where to go, which motors to turn on, etc) and the microcontroller handles everything like: what PWM to send to the motors? what's the battery voltage? etc.
+  - Once I get a devkit set up I can also follow these (https://micro.ros.org/docs/tutorials/core/first_application_linux/) official instructions to get everything working, and I shouldn't have to compile firmware or anything since RP2040 and Teensy 4.1's are pretty standard and officially supported 
 
 
 
