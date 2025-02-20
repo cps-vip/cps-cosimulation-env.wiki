@@ -264,12 +264,14 @@ Everything is good to go. Keep the first terminal open (the one that says "Welco
 > Press Ctrl+c on both terminals to stop the example.
 
 # cps-costimulation-env
-#Week 6 - Guest Lecture
+# Week 6 - Guest Lecture
 - Aerospace and defense Research team within GTRI
 - Hardware Security in Power Grid(both physical and digital locks)
 - Hardware - vulnerable due to being remote
 - Digital is secured using cryptography
 - Every code runs on hardware. side effect: timing, electromagnetic radiation, power consumption 
+
+# Week 7
 
 
 
