@@ -273,6 +273,7 @@ Everything is good to go. Keep the first terminal open (the one that says "Welco
 
 # Week 7
 
+Worked on research paper this week. OWkred on section 4, pard 5 implementing DNP3 architecture
 
 
 
