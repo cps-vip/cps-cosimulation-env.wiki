@@ -143,6 +143,9 @@ class Switchgear:
 - [ ] Finish building the incomplete device models.
 - [ ] Continue building more devices. 
 
+# Spring 2025
+***
+
 ## January
 ### Week of 01/19/2025
 
@@ -166,6 +169,7 @@ class Switchgear:
 
 * Attended this week's meeting. We decided to get an early start on the paper and discussed the Logging library we're using and the device that we will build. 
 
+## February 
 ### Week of 02/09/2025
 
 * I was not able to attend class this week. Got super busy with interviews.
@@ -176,3 +180,8 @@ class Switchgear:
 * Finished setting up the co-simulation environment and nix. This issue was the name of my directory, "GT Courses"
 * nix was splitting up the file path since there was a space between GT and Courses. The fix was to rename the directory to "GT_Courses"
 * Got some work done on the research paper. 
+* To-do:
+- [X] Set up Nix environment, HELICS, and Gridlab-D.
+- [X] meet with the rest of the team to decide which devices we want to model.
+- [ ] Begin plans to integrate DNP3 with the current device models. 
+
