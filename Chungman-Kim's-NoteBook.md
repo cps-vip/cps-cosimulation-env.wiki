@@ -1,4 +1,47 @@
+# Week 06
 
+This week is for mid research paper due. So I focused on writing this.
+
+
+Last semester, we implemented a transformer device within the process level station. During that time, we did not identify the voltage and current transformation but instead made a brief idea that the transformer changes the voltage up and down. However, in further study this semester, we discovered a significant difference between voltage transformers and current transformers. Therefore, we decided to divide these two transformers into a child class of 'transformer.py' so that we can select the appropriate transformer at the appropriate time.
+
+There are several types of transformers, but we can categorize them into two main groups: voltage transformers and current transformers. Voltage transformers are the most common type of transformer, as they convert voltage levels. They are primarily used to transform voltage from the power generation source (such as thermal, nuclear, hydraulic, or wind energy) to substations and then distribute it to end users (businesses and individuals). The primary reason for using voltage transformers is to reduce energy waste. Over long distances from the power source to the end user, energy is likely to be lost during transmission. Therefore, it is more efficient to increase the voltage to send more energy while minimizing losses. On the other hand, at the distribution point, we need to maintain the correct voltage level to ensure that the end user can use the energy safely. This is why voltage transformers are essential.
+
+We didn’t research the current transformer last semester, and We are interested in delving deeper into its mechanism. We’ll likely discuss the research we conducted in the next section.
+
+Unlike a voltage transformer, a current transformer(CT) reduces the primary current in high-current equipment to a much lower, standardized secondary current (5A or 1A). This serves two primary purposes: accurate measurement for metering and reliable input for protection relay. Directly measuring the high currents found in substations would overload most devices, so the CT's magnetic coupling safely steps down the current and provides isolation from unsafely high voltages.
+
+Just like Voltage transformer, CT also relies on the electromagnetic induction. the primary conductor passes through magnetic core, creating a magnetic field. The secondary winding, wrapped around the same core, picks up this magnetic field and carries a reduced current as determined by the ratio of turns between the primary and secondary. 
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=1\linewidth]{single.png}
+    \caption{Mechanism of CTs}
+    \label{fig:sensorDeviceParent}
+\end{figure}
+
+The ratio of primary winding and secondary winding convert primary current inversely proportional to the secondary current. 
+$$
+Current_{secondary} = Current_{primary}*\frac{Ratio_{primary}}{Ratio_{Secondary}}
+$$
+
+In most cases, a CT has a fixed ratio (like 600/5), but multi-ratio CTs also exist and allow selection of different ratios through secondary taps. This flexibility lets operators match the CT to varying current ranges without replacing the entire unit. However because a CT's produces high voltage if left open-circuited under load, it must always be connected to a proper 'SHORT' to ensure safe operation.
+
+\begin{figure}[ht]
+    \centering
+    \includegraphics[width=1\linewidth]{Multi.png}
+    \caption{Multi-ratio CTs}
+    \label{fig:sensorDeviceParent}
+\end{figure}
+
+For multi-ratio CTs, a single secondary winding with multiple tap points is used. By selecting which tap operator connects to the secondary terminals, the current ratio can be switched.
+
+***
+
+
+# Week 04
+
+***
 
 # Week 03
 
