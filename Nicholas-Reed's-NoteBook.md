@@ -179,7 +179,7 @@ class Switchgear:
 
 * Finished setting up the co-simulation environment and nix. This issue was the name of my directory, "GT Courses"
 * nix was splitting up the file path since there was a space between GT and Courses. The fix was to rename the directory to "GT_Courses"
-* Got some work done on the research paper. 
+* Got some work done on the research paper. Mostly focused on updating the introduction to include our plans to continue building more device models and begin integrating DNP3 and Monitoring. 
 * To-do:
 - [X] Set up Nix environment, HELICS, and Gridlab-D.
 - [X] meet with the rest of the team to decide which devices we want to model.
