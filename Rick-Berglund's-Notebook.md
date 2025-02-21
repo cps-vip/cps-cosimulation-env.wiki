@@ -18,4 +18,13 @@ Week 3 (1/23 - 1/30)
 Week 4 (1/30 - 2/6)
 - Began to research into node/sensor options for the robot by looking into this document: https://docs.google.com/document/d/1qahLI94dMqfTStKbR0jQHLw6i1UoKdbhupvES3_hNEk/edit?tab=t.0.
 - Reviewed Hussein's notebook and looked at Device Modeling Response to identify different nodes/sensors and possible cases (error, damage, etc.)
+
+Week 5 (2/6 - 2/13)
+- Not much progress was made (Exams were rough this week) besides more background research into sensors that we will use in the bot. Specifically on LIDAR, optical sensors, and heat sensors.
+- Reviewed the paper midterm draft, looking for improvements to the NAV/Sensors section.
+
+Weel 6 (2/13 - 2/20)
+- Shifting focus from research into testing sensors in ROS/Gazebo. Will have to follow ROS tutorials to understand it better.
+- Decided to focus on heat and infrared sensors for robot and figuring how to configure in ROS.
+
    
