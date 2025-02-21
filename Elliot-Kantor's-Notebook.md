@@ -167,5 +167,6 @@
   - As I discussed with Sabina, we will have ROS2 handle all the high-level robot stuff (where to go, which motors to turn on, etc) and the microcontroller handles everything like: what PWM to send to the motors? what's the battery voltage? etc.
   - Once I get a devkit set up I can also follow these (https://micro.ros.org/docs/tutorials/core/first_application_linux/) official instructions to get everything working, and I shouldn't have to compile firmware or anything since RP2040 and Teensy 4.1's are pretty standard and officially supported 
 
-
-
+- February 20, 2025
+  - Added a sorta-universal mount to the top panel of the robot and Will LOVES it. I designed it thinking about mounting a robotic arm with a large circular base, but with a smaller circular bolt hold inside that you could use if your robot arm is smaller or something. Ultimately this isn't too important as we can just drill more holes in the wooden top if needed
+  - Discussed we should not regulate the motor voltage and just get batteries that are 12V etc and make sure that works
