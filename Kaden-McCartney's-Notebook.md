@@ -2,10 +2,13 @@
 ## 02/17 - 02/23
 - [x] Fix issue in logging
 - [x] Write my part of the midterm paper
+- [x] Write networking team parts of midterm presentation
 
 Finished writing my part of the [midterm paper](https://www.overleaf.com/project/67a67658b1b60e082fb6efc2) on DNP3 integration. Here is the main addition describing how the new extension module based architecture works:
 
 ![image](https://github.com/user-attachments/assets/54899b78-4f00-4cc4-ab10-77a6c8f810f7)
+
+I also finished up my part of the [midterm presentation](https://docs.google.com/presentation/d/1fSYy692nnUgr_O8wGIfjqJwO3bRCvrKbw8LEQBYU6KU/edit?usp=sharing). As part of this, I assigned the first coding tasks to the team members.
 
 Also, I found the bug in the logging code. It's a particularly nasty bug involving three different programming languages and multi-threading... I had to pull out all the debugging tools I know of to even figure out where it was happening at. Below is a description of the bug and how I solved it.
 
