@@ -506,8 +506,22 @@ I was right, it's just a new build and push command. I've run it for a first try
 Update: success! I accidentally pushed to my personal git, but I changed the repo to the organization.
 <img width="983" alt="Screenshot 2025-02-14 at 12 46 23 PM" src="https://github.com/user-attachments/assets/7b47be33-3d91-4d3a-a625-348131ee3bb4" />
 
+## Week 7 (2/20)
 
 **2/16/2025** I added a new goal for this container work for the team - I'll try and get a working NAV2 demo on it too. I know we've been struggling with getting that to run on these containers, so if we can solve it, we should have the entire ROS sub team tech stack on one machine.
+
+**2/17/2025** We started working on our midterm paper this week. I updated the sections about the containers with my data and progress on that front.
+
+**2/19/2025** To help the team, I went and condensed/removed unneeded parts of the paper. Like our presentations, we have a lot of dead weight from semesters past. I clean up a lot of Section 2 (past research/case studies/etc) and our current progress areas.
+
+**2/21/2025** Subteam Meeting today. We discussed progress and started assigning tasks for our presentation this week. Shared successes in the Docker and getting ready to transition to NAV2 installations. My plan is very similar to how I got Gazebo on board - figure out how to get a stable installation within the container - then alter the image's Dockerfile. We also discussed the topic setup for fault detection work.
+
+**2/22/2025** To help the team understand my work, I reorganized the physical environment repo. I was just dumping files and some had bugs that needed to be patched. Here's the commit: https://github.com/cps-vip/gazebo-physical-env/commit/545b80034d7767529a7d237ac4b3d8cf054236c4
+Going to look at the presentation next time.
+
+## Week 8 (2/27)
+
+
 
 # Appendix
 
