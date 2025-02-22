@@ -92,3 +92,8 @@ Individual Time
 * The keyboard part seem to be outdated and doesn't work.
 * <img src="https://github.com/user-attachments/assets/e2f969b3-8c9c-48ac-8799-773214b7c987" width=600 height=300>
 
+* Figured out what went wrong
+* Have to click and find the key publisher tab (really bizarre) 
+* <img src="https://github.com/user-attachments/assets/d7586b80-9b23-4131-a53f-f4a89f6a9d71" width=600 height=300>
+
+
