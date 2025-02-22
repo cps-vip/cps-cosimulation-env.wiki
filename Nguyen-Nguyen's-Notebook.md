@@ -97,4 +97,21 @@ Individual Time
 * Have to click and find the key publisher tab (really bizarre) 
 * <img src="https://github.com/user-attachments/assets/d7586b80-9b23-4131-a53f-f4a89f6a9d71" width=600 height=300>
 
+***
+
+### Week 7 (Feb 17 - Feb 23 2025)
+
+Team Meeting
+* Going over the robot requirement and current objective of the VIP to help new people figure out what to do
+* I'm going to try to implement sensor such as lidar, IMU, etc.. on the simulation robot. Then, I will try to connect it with other sub-team finished substation
+
+Individual Time
+* My goal is to finish this guide in the next 2 week: https://www.youtube.com/watch?v=eJZXRncGaGM
+* This week I'm doing the requisite guide: https://www.youtube.com/watch?v=QyvHhY4Y_Y8&t=0s
+* TF or Transform system is one of ROS2 tool to navigate robot position in the simulation
+* Moving shifting robot coordinate and using rviz visualization tool of ROS2 to show (it a lot smoother than gazebo)
+* <img src="https://github.com/user-attachments/assets/e3c3ed0b-0b25-4de1-a096-60711514d8a7" width=600 height=300> 
+* <img src="https://github.com/user-attachments/assets/aaebbf55-0e95-40a7-9862-2ab0e4ea8571" width=600 height=300>
+
+
 
