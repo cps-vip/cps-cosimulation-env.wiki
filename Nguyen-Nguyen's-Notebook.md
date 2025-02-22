@@ -75,3 +75,20 @@ Team Meeting (Feb 6 2025)
 Individual Time
 * Trying out the robot gazebo robot tutorial
 <img src="https://github.com/user-attachments/assets/fabc3d60-c450-4304-a180-e1b95ea09565" width=600 height=300>
+
+
+### Week 6 (Feb 10 2025 - Feb 16 2025)
+
+Team Meeting (Feb 13)
+* We have guest speaker today nothing much happen
+
+Sub-team Meeting (Feb 14)
+* Discuss mid-term paper coming up.
+* Plan on removing redundant part
+* New people should revise the system introduction part
+
+Individual Time
+* Following Joseph footstep, I'm trying out the moving robot tutorial https://gazebosim.org/docs/harmonic/moving_robot/
+* The keyboard part seem to be outdated and doesn't work.
+* <img src="https://github.com/user-attachments/assets/e2f969b3-8c9c-48ac-8799-773214b7c987" width=600 height=300>
+
