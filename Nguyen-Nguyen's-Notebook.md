@@ -40,8 +40,7 @@ Individual Time
     * Install Docker
         * Just search for the latest docker on google and install
     * Install ROS2
-        * Pull docker imagine: 'docker pull tiryoh/ros2-desktop-vnc'
-        * Then to run: 'docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy'
+        * Run: 'docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy'
     * Run Docker with ROS2
         * Open docker and go to images tab. Run your docker through the play button
         * <img src="https://github.com/user-attachments/assets/29a4562d-392a-47f1-857c-a1962eee052d" width=600 height=300>
