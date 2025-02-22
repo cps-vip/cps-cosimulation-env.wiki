@@ -76,6 +76,7 @@ Individual Time
 * Trying out the robot gazebo robot tutorial
 <img src="https://github.com/user-attachments/assets/fabc3d60-c450-4304-a180-e1b95ea09565" width=600 height=300>
 
+***
 
 ### Week 6 (Feb 10 2025 - Feb 16 2025)
 
