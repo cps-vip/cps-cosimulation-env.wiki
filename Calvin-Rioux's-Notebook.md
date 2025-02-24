@@ -58,3 +58,11 @@ https://gazebosim.org/docs/all/ros_installation/
 
 * Continuing to work on tutorials for ros and gazebo, building the robot
 * Bit annoying editing files in image, surely a better way to do it
+
+# 2/13 - 2/20
+
+* using ubuntu 24.04 now since nav2 is easier to use on there
+* trying to get what other members did on my system, Joseph's models
+
+# 2//20 - 2/27
+* doing tutorials for nav2, goal is to eventually help robot navigate through substation environment
