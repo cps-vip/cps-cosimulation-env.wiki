@@ -1,3 +1,12 @@
+**2/25/2025-3/2/2025**
+- [X] Midterm Paper
+- [ ] Midterm Presentation
+- [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+- [ ] Voltage_transformer_sensor
+- [ ] Current_transformer_sensor
+
+This week, we are preparing the midterm presentation which will essentially go over our progress thus far. In my case, it is creating an object and completing research on sensors present in substations.
+
 **2/18/2025-2/23/2025**
 - [ ] Midterm Paper
 - [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
