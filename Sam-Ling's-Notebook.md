@@ -19,5 +19,14 @@ Moved from humble --> jazzy
 
 Week 4 (1/30 - 2/6) 
 Beginning to do mission research on how device models may malfunction in the real world.
+Reading over relevant peer reviewed articles.
 
+Week 5 (2/6 - 2/13)
 
+Continued to research use cases, secifically LIDAR, optical sensors, and heat sensors.
+Reviewed the paper midterm draft, made some slight modifications to the NAV/Sensors section.
+
+Weel 6 (2/13 - 2/20)
+
+We decided to begin finding out how to implement the sensors in simulation. We will start with heat sensors and see what progress is made 
+from there. During class we reviewed the project structure to make sure everyone had a good understanding of what is going on.
