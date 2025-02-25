@@ -998,5 +998,36 @@ https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5
 * Theoretically, we could add more holes via linear pattern, but this would be kind of nonsensical if we don't verify that adding these holes actually enables more hardware to be attached. That would require a lot more research and time, which we don't have right now, so it can be stretch goal for the final product next semester
 ![image](https://github.com/user-attachments/assets/fd08d54c-ad31-45d3-81f7-b26a3cdef6a9)
 ![image](https://github.com/user-attachments/assets/f655c6a8-ff4e-4e9d-ab49-6fae0b488aa1)
+
+## 2/20/25 - Class Meeting
+* Elliot filled me in on the first half of class, which was a foundational lecture on the components required to navigate a robot (how LIDAR works, what is NAV2 actually doing, what sensors do we need and how the data they gather is useful)
+* Reviewed our more-or-less finished CAD design with Will
+* Will gave a few suggestions on where to buy material for robot casing
+* Because this is very much a prototype, there's not really a need for a formal design review
+* Things to keep in mind:
+> * where are batteries going to go?
+> * how sophisticated do we want to get with the wiring?
+> * this is a prototype, so rats nest will do
+> * Sabina will start working on an electrical schematic (use WiringPi: https://github.com/WiringPi/WiringPi-Python)
+> * Elliot will continue working on ROS2/Serial bridge
+
+# Week 8
+## 2/24/25 - Individual & Subteam Meeting
+* Worked on slides for interim presentation on Thursday
+![image](https://github.com/user-attachments/assets/8778aed8-137d-4213-ad2a-28b19db4d3bf)
+![image](https://github.com/user-attachments/assets/ab8850b5-cc78-4f3b-b924-5f71ac6d1878)
+![image](https://github.com/user-attachments/assets/6377a6f6-0802-4e2c-adb6-653fc43cf959)
+![image](https://github.com/user-attachments/assets/f7c55e81-75a6-465a-add9-ed47ee298a3d)
+![image](https://github.com/user-attachments/assets/3d2c6ce8-83ec-46fd-9350-23049a417360)
+![image](https://github.com/user-attachments/assets/2750cb51-0b0e-4617-a959-4170b1b92ebc)
+![image](https://github.com/user-attachments/assets/d68927e7-bd1d-42f9-9567-fe2fc3058317)
+![image](https://github.com/user-attachments/assets/62962a84-ab8a-477d-b6e4-b7bac989adcb)
+* For the security posture/assessment, I looked at 3 different case studies of ROS-specific exploits that would realistically impact our inspection robot and cause harm to the power grid it is supposed to be supporting
+* The Man-in-the-Middle attack seemed pretty obvious because ROS topics and messages are not encrypted by default, so anyone could theoretically intercept and potentially modify the data being sent between the robot and the control center or between the robot and the raspberry pi
+* I thought the arbitrary code execution and unauthorized/remote control attacks were quite interesting. It seems like the solution is to isolate and secure the network, though I wonder what the performance drawbacks are, as cryptography requires some compute power that would drain our batteries faster. In the future, I might do some more concrete analysis of power and time requirements. The reality is that OT systems are just not secured for the most part because they can't be brought offline to update and it just requires more resources to secure
+* Chatted with Elliot about changes we need to make to our CAD after building our HBOM
+> * Need space for batteries + are batteries on the list actually enough? need 3S
+> * bearings are thicker than we anticipated, can do an embedded print for fun but more realistic approach is to design some sort of clasp so they don't slide out even though they are listed as snap fit
+* Overall, looking at our checklist in the presentation, we've made significant progress! I will continue working on the electrical schematic and verifying the voltage regulation and logic level shifting requirements and Elliot will continue working on the software bridge, which may take a little longer than expected and is a little out of comfort zone so I'll support when I'm done with my task
  
 [Back to Top](#Spring-2024)
