@@ -520,6 +520,11 @@ Update: success! I accidentally pushed to my personal git, but I changed the rep
 Going to look at the presentation next time.
 
 ## Week 8 (2/27)
+**2/23/2025** Created a slide for my physical environment updates in our slideshow.
+
+<img width="719" alt="Screenshot 2025-02-25 at 5 19 07 PM" src="https://github.com/user-attachments/assets/32b806b8-1b48-441f-afc3-9a67e24c8be1" />
+
+**2/25/2025** Did a review of the slide deck to make sure we didn't have any extra information or errors. I will circle back before we submit to resolve all of these issues!
 
 
 
