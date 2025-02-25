@@ -15,7 +15,7 @@ Finished writing my part of the [midterm paper](https://www.overleaf.com/project
 
 I also finished up my part of the [midterm presentation](https://docs.google.com/presentation/d/1fSYy692nnUgr_O8wGIfjqJwO3bRCvrKbw8LEQBYU6KU/edit?usp=sharing). As part of this, I assigned the first coding tasks to the team members.
 
-Also, I found the bug in the logging code. It's a particularly nasty bug involving three different programming languages and multi-threading... I had to pull out all the debugging tools I know of to even figure out where it was happening at. Below is a description of the bug and how I solved it.
+Also, I found the bug in the logging code. It's a particularly nasty bug involving three different programming languages and multi-threading... I had to pull out all the debugging tools I know of to even figure out where it was happening at. Below is a description of the bug and how I solved (most of) it.
 
 ### The Problem
 The Rust dnp3 library gives us a simple example for logging: just printf.
