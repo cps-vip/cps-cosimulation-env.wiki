@@ -2,7 +2,7 @@
 ## 02/24 - 03/02
 - [ ] Provide support for teammates
 
-Going to take a break from technical work this week. Got behind in other classes since I spent a lot of time last week working on the logging issues.
+Going to take a break from technical work this week. Got behind in other classes since I spent a lot of time last week working on the logging issues, midterm paper, and midterm presentation.
 
 ## 02/17 - 02/23
 - [x] Fix issue in logging
