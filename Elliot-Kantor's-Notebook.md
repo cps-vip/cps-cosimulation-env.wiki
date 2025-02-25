@@ -170,3 +170,13 @@
 - February 20, 2025
   - Added a sorta-universal mount to the top panel of the robot and Will LOVES it. I designed it thinking about mounting a robotic arm with a large circular base, but with a smaller circular bolt hold inside that you could use if your robot arm is smaller or something. Ultimately this isn't too important as we can just drill more holes in the wooden top if needed
   - Discussed we should not regulate the motor voltage and just get batteries that are 12V etc and make sure that works
+
+## Week 8: uROS link to ROS
+
+- February 24, 2025
+  - Scrounged around my closet and found a few rp2040s lying around (weird flex) and breadboarded it up to test integration of microROS and ROS
+  - Created a ROS instance on my PC with docker 
+  - Followed linux installation instructions here: https://micro.ros.org/docs/tutorials/core/first_application_linux/
+  - Got stuck because the agent is not creating a ros publisher correctly. I'm supposed to see stuff published to a topic but the topic does not exist. 
+  - Took a detour and started watching a video version by this youtube guy who explains it very well and is even using an rp2040 like me
+  - I will try to recreate his steps and then adapt the C code and learn to read in analog details like from an encoder and write pwm through the rp2040 and eventually teensy to control the motor and take encoder info back
