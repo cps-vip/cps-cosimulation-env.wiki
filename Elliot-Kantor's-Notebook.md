@@ -178,5 +178,5 @@
   - Created a ROS instance on my PC with docker 
   - Followed linux installation instructions here: https://micro.ros.org/docs/tutorials/core/first_application_linux/
   - Got stuck because the agent is not creating a ros publisher correctly. I'm supposed to see stuff published to a topic but the topic does not exist. 
-  - Took a detour and started watching a video version by this youtube guy who explains it very well and is even using an rp2040 like me
+  - Took a detour and started watching a video version by this youtube guy who explains it very well and is even using an rp2040 like me https://www.youtube.com/watch?v=MBKAZ_2P1Sk
   - I will try to recreate his steps and then adapt the C code and learn to read in analog details like from an encoder and write pwm through the rp2040 and eventually teensy to control the motor and take encoder info back
