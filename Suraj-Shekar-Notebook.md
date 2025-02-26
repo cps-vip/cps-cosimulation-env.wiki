@@ -401,6 +401,32 @@ I had to use the "sudo" function to remove the malformed file list which was not
 2. Also took some time to redownload ros 2 and rerun docker. 
 3. Getting up to date and setting up for the week.
 
+## Week 3 (1/30 - 2/5) 
+
+### 1/31
+1. I redownloaded VNC Viewer and Docker to set up and run ROS 2 and Ignition for simulation. I encountered issues when trying to run sudo apt update, which did not let me set up my environment. I will trouble shoot into so I can run ROS2 locally.
+<img width="1512" alt="Screenshot 2025-02-25 at 6 13 44 PM" src="https://github.com/user-attachments/assets/c7bda19a-2a24-4ce2-92bb-eefcc50cc85d" />
+
+2. I also was able to run the GAZEBO simulation for the basic shapes sdf to get some refreshers from the semester I missed. 
+<img width="1512" alt="Screenshot 2025-02-25 at 6 25 01 PM" src="https://github.com/user-attachments/assets/6ead8dc9-b663-473a-a702-778613e554b0" />
+
+### 2/4
+1. I spent most of the time researching SDFs and how to create my own world in Gazebo `http://sdformat.org/tutorials`
+2. I was trying to create my own world but was running into gazebo installation problems, but after debugging I found out the Ubuntu repos do not have gazebo available after which I installed. 
+<img width="1512" alt="Screenshot 2025-02-25 at 6 30 43 PM" src="https://github.com/user-attachments/assets/1bcc073d-adff-49af-8960-96301d9592f7" />
+<img width="1512" alt="Screenshot 2025-02-25 at 6 35 40 PM" src="https://github.com/user-attachments/assets/757e0b36-e353-4ba6-b29c-f75eae6cc504" />
+
+### 2/5
+1. I spent most of my time trying to debug my gazebo booting issues. I keep getting a `Package 'gazbeo' has no installation candidate`. I think this is because I might be running a later version of Ubuntu or because I am using a old version of ROS 2. I am going to try to download ROS2 Humble again.
+<img width="1512" alt="Screenshot 2025-02-25 at 8 48 08 PM" src="https://github.com/user-attachments/assets/2b77625f-c40d-4ed6-a24b-b47f98a06726" />
+2. I figured out that the issue was being caused by a missing GPG key for the OSRF repo. Ubuntu does not allow keys to be stored so i needed to manually add the correct key and associate it with the repo.
+
+## Week 4 (2/6 - 2/12)
+
+## Week 5 (2/13 - 2/19)
+
+## Week 6 (2/20 - 2/26)
+
 
 
 
