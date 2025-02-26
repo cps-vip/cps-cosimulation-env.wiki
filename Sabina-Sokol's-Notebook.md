@@ -1029,5 +1029,59 @@ https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5
 > * Need space for batteries + are batteries on the list actually enough? need 3S
 > * bearings are thicker than we anticipated, can do an embedded print for fun but more realistic approach is to design some sort of clasp so they don't slide out even though they are listed as snap fit
 * Overall, looking at our checklist in the presentation, we've made significant progress! I will continue working on the electrical schematic and verifying the voltage regulation and logic level shifting requirements and Elliot will continue working on the software bridge, which may take a little longer than expected and is a little out of comfort zone so I'll support when I'm done with my task
+
+## 2/26/25: Individual
+* Verified all of the components we ordered (batteries, encoder, motors, microcontrollers, logic level shifters, motor controller, LIDAR, and buck-boost converters) are compatible with each other electrically and logically
+* Made a crude mock-up of the system to visualize connectivity of components:
+![image](https://github.com/user-attachments/assets/4b8ce8dd-f66f-4b2d-a28b-1c7b16b3c2a6)
+* LiPo Battery (22.2V)
+> * Connected to: Buck-Boost Converter input
+* Buck-Boost Converter
+> * Input: LiPo Battery
+> * Outputs:
+>> * 12V to Motor Controller
+>> * 5V to Raspberry Pi, Teensy, LIDAR, Logic Level Shifter, and Encoders
+* Raspberry Pi
+> * Power: 5V from Buck-Boost Converter
+> * Connected to:
+>> * LIDAR (via UART)
+>> * Teensy (via UART or SPI for data exchange)
+* Teensy
+> * Power: 5V from Buck-Boost Converter
+> * Connected to:
+>> * Encoders (digital input pins)
+>> * Logic Level Shifter (3.3V side)
+>> * Raspberry Pi (for data exchange)
+* Encoders
+> * Power: 5V from Buck-Boost Converter
+> * Connected to: Teensy (digital input pins)
+> * Mechanically coupled to: 12V Motors
+* LIDAR Sensor
+> * Power: 5V from Buck-Boost Converter
+> * Connected to: Raspberry Pi (via UART)
+>> * Logic Level Shifter
+>> * Low voltage side (3.3V): Connected to Teensy
+>> * High voltage side (5V): Connected to Motor Controller
+> * Power:
+>> * 3.3V from Teensy
+>> * 5V from Buck-Boost Converter
+* Motor Controller (BTS7960)
+> * Power: 12V from Buck-Boost Converter
+> * Control inputs: Connected to Logic Level Shifter (5V side)
+> * Outputs: Connected to 12V Motors
+* 12V Motors
+> * Connected to: Motor Controller outputs
+> * Mechanically coupled to: Encoders
+
+System Operation:
+1. Raspberry Pi processes LIDAR data and determines movement needs
+2. Raspberry Pi communicates desired motion to Teensy
+3. Teensy generates appropriate PWM signals
+4. Logic level shifter converts Teensy's 3.3V signals to 5V
+5. Motor controller receives 5V signals and controls 12V motors
+6. Encoders provide feedback on motor movement to Teensy
+7. Teensy uses encoder data to adjust motor control for precise movement
+8. Teensy sends movement data back to Raspberry Pi
+
  
 [Back to Top](#Spring-2024)
