@@ -1083,5 +1083,7 @@ System Operation:
 7. Teensy uses encoder data to adjust motor control for precise movement
 8. Teensy sends movement data back to Raspberry Pi
 
+* created slide for midterm presentation:
+![image](https://github.com/user-attachments/assets/0fae9573-1383-4a8e-869d-67e33c6fae52)
  
 [Back to Top](#Spring-2024)
