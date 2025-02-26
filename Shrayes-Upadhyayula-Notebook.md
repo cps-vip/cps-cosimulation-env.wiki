@@ -1,3 +1,60 @@
+#2/18-2/25
+I spent this week troubleshooting and configuring Wireshark to capture ROS 2 traffic. Here’s a summary of what happened:
+
+Permission Issues and wireshark Group
+
+Initially, Wireshark didn’t show standard network interfaces (eth0, wlan0, lo). We discovered the user needed to be in the wireshark group, so we ran:
+sudo usermod -aG wireshark ubuntu
+newgrp wireshark
+
+Then we had to set permissions on dumpcap so non-root users can capture packets:
+sudo chown root:wireshark /usr/bin/dumpcap
+sudo chmod 4750 /usr/bin/dumpcap
+
+Verified permissions with:
+ls -l /usr/bin/dumpcap
+
+After these changes, Wireshark could display network interfaces properly.
+
+Checking Network Interfaces
+
+Found the containerized environment interface named eth0@if26. 
+Ran: ip link show
+
+Confirmed it’s assigned an IP address: ip addr show eth0
+
+Next, installed tshark to test interface detection:
+sudo apt update
+sudo apt install tshark
+
+Next, captured Capturing ROS 2 Traffic
+ROS 2 uses UDP ports 7400 (discovery) and 7401-7500 (data). In Wireshark, we used filters:
+# Discovery only
+udp.port == 7400
+
+# Data only
+udp.port >= 7401 && udp.port <= 7500
+
+# All ROS 2 traffic
+udp.port >= 7400 && udp.port <= 7500
+Verified that discovery packets appear with destination IP 239.255.0.1 on port 7400.
+
+Data packets are shown in the range 7401-7500, containing RTPS (Real-Time Publish-Subscribe) data.
+
+Wireshark Capture Options
+
+Selected eth0@if26 (and lo if needed) in Capture → Options....
+
+Enabled Promiscuous Mode to capture all traffic.
+
+Used Follow → UDP Stream in Wireshark to view packet sequences.
+
+Outcome
+<img width="1219" alt="Screenshot 2025-02-20 at 5 07 48 PM" src="https://github.com/user-attachments/assets/027382a1-6f04-4446-a19d-0f3bd91bcf25" />
+
+
+
+
 # 1/23-1/30
 I fixed my install issue of Ros GZ bridge from my previous semester. Turns out according to this reddit thread: https://www.reddit.com/r/ROS/comments/16wc472/unable_to_install_gazeboros_and_its_plugins_on/
 "If you installed using sudo apt-get install ros-humble-ros-gz, the version that would have got installed is Gazebo Fortress. This version can't opened with either gz or gazebo. You need to use 'ign gazebo' instead."
