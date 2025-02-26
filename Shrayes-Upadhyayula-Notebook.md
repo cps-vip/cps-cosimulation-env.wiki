@@ -1,4 +1,4 @@
-#2/18-2/25
+# 2/18-2/25
 
 I spent this week troubleshooting and configuring Wireshark to capture ROS 2 traffic. Here’s a summary of what happened:
 
@@ -53,7 +53,7 @@ Used Follow → UDP Stream in Wireshark to view packet sequences.
 Outcome
 <img width="1219" alt="Screenshot 2025-02-20 at 5 07 48 PM" src="https://github.com/user-attachments/assets/027382a1-6f04-4446-a19d-0f3bd91bcf25" />
 
-#2/11-2/18
+# 2/11-2/18
 
 SROS (Secure ROS): A set of ROS 2 security features that leverages DDS-Security to ensure authentication, access control, and encryption.
 DDS Security:
