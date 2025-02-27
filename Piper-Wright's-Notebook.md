@@ -1,4 +1,5 @@
 ## Week 7
+This week I worked on the paper, section 3 part C, the previous work section for the networking team. My task for next week is to expose database update methods to the Python code.
 
 ## Week 6
 I worked on our DNP3 documentation [google doc](https://docs.google.com/document/d/1JA5iwsnysaFsMC9W7VEYxdXiY-zo9hsI4uF3qKb53Dc/edit?tab=t.0#heading=h.jvje732d0ut). I wrote the section on DNP3 protocol, and I plan to add more with specific examples/screenshots of how the substations communicate. 
