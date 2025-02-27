@@ -437,7 +437,7 @@ I had to use the "sudo" function to remove the malformed file list which was not
 ### 2/13
 1. I was able to attend the guest speaker lecture since my conflicting class got cancelled. 
 ### 2/14
-1. During todays stand up meeting we discussed our updates and ideas for the midterm paper. 
+1. During todays stand up meeting we discussed our updates and ideas for the midterm paper. We focused on what parts of the paper we needed to fix and remove. I wanted to change the ROS2 section because the information seemed redundant and outdated. 
 
 ### 2/16
 1. I worked on the Midterm paper today. I went through and added Gazebo and Ubuntu issues into the paper and refined the ROS2 section and steps to install since I was going through a lot of issues to reinstall it on my mac this semester.
