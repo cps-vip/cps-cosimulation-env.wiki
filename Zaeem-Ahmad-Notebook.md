@@ -221,3 +221,23 @@ Caught up on last semesters work with teammates and started working on the Kicko
 
 Finished the presentation and wasn't able to catch up on a lot of stuff this week since i had a lot class work and interviews this week.
 
+## Week of 02/03
+
+Discussed and divided tasks in meeting and continued on research. 
+
+## Week of 02/10
+
+Met in a virtual meeting and discussed finishing up the midterm paper submitted on Wednesday. We divided up the tasks for the midterm paper but couldn't make much progress this week due to a heavy workload of exams and project deadlines. Additionally, we started working on the midterm presentation and split up the slides among team members.
+
+## Week of 02/17
+
+Met in a virtual meeting and discussed finishing up the midterm paper submitted on Wednesday. We also started working on the midterm presentation and split up the slides for each team member.
+
+## Week of 02/24
+
+We primarily worked on the midterm presentation, completed it, and delivered it on Thursday.
+
+
+
+
+
