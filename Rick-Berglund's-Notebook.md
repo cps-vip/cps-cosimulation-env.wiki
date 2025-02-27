@@ -23,8 +23,14 @@ Week 5 (2/6 - 2/13)
 - Not much progress was made (Exams were rough this week) besides more background research into sensors that we will use in the bot. Specifically on LIDAR, optical sensors, and heat sensors.
 - Reviewed the paper midterm draft, looking for improvements to the NAV/Sensors section.
 
-Weel 6 (2/13 - 2/20)
+Week 6 (2/13 - 2/20)
 - Shifting focus from research into testing sensors in ROS/Gazebo. Will have to follow ROS tutorials to understand it better.
 - Decided to focus on heat and infrared sensors for robot and figuring how to configure in ROS.
+
+Week 8 (2/20 - 2/27)
+- Was really busy this week with outside work so not much progress on the side of the heat/infrared sensors.
+- Worked on updating the midterm presentation slides with progress from this semester and future plans.
+![image](https://github.com/user-attachments/assets/10705e42-d197-4e5d-ab31-a6de23b3fbb0)
+
 
    
