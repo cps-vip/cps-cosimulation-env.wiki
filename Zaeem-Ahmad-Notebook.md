@@ -221,6 +221,8 @@ Caught up on last semesters work with teammates and started working on the Kicko
 
 Finished the presentation and wasn't able to catch up on a lot of stuff this week since i had a lot class work and interviews this week.
 
+# February
+
 ## Week of 02/03
 
 Discussed and divided tasks in meeting and continued on research. 
