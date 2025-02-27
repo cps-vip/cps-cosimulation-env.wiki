@@ -423,10 +423,28 @@ I had to use the "sudo" function to remove the malformed file list which was not
 
 ## Week 4 (2/6 - 2/12)
 
+### 2/7 
+1. We had our standup meeting this morning which was consistent of everyone talking about the work for the next week. 
+2. Joseph and I tried to figure out the gazebo issues that I was running into on Ubuntu, but were not able to find out. I am going to make a stackoverflow post to figure this out. 
+3. I also went through the github to see the updates that Safiy and Sabina made. 
+
+### 2/9 
+1. Cloned all of the GitHub repos to my Ubuntu VM
+<img width="700" alt="Screenshot 2025-02-26 at 8 13 24 PM" src="https://github.com/user-attachments/assets/edfc9521-81d3-4499-a40f-19e0c581cce2" />
+2. Planning on meeting with Safiy and Sabina to get their branches running on my laptop and possibly a demo of the integration which was worked on in the previous semester. 
+
 ## Week 5 (2/13 - 2/19)
+### 2/13
+1. I was able to attend the guest speaker lecture since my conflicting class got cancelled. 
+### 2/14
+1. During todays stand up meeting we discussed our updates and ideas for the midterm paper. 
+
+### 2/16
+1. I worked on the Midterm paper today. I went through and added Gazebo and Ubuntu issues into the paper and refined the ROS2 section and steps to install since I was going through a lot of issues to reinstall it on my mac this semester.
 
 ## Week 6 (2/20 - 2/26)
-
+### 2/21 
+1. During this subteam meeting we discussed progress again and setbacks. All the notes were taken on the weekly agenda. 
 
 
 
