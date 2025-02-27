@@ -64,5 +64,6 @@ https://gazebosim.org/docs/all/ros_installation/
 * using ubuntu 24.04 now since nav2 is easier to use on there
 * trying to get what other members did on my system, Joseph's models
 
-# 2//20 - 2/27
+# 2/20 - 2/27
 * doing tutorials for nav2, goal is to eventually help robot navigate through substation environment
+<img src = "https://github.com/user-attachments/assets/10f7289d-0fdc-4d46-b4b7-3d4333ad0c70" width="800">
