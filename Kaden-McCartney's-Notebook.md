@@ -459,13 +459,6 @@ sudo apt install git gcc g++ cmake -y
 git clone https://github.com/cps-vip/dnp3-example.git
 cd dnp3-example/default_example
 
-# This step may or may not be needed depending on how powerful your computer is
-# Follow these next inputs very closely and exactly. If at any point you mess up, press <Escape>:wq<Enter>. 
-# You don't type the <>, just press the escape and enter key.
-vi Makefile
-# Once inside vi, type the following
-23ggf$cE1<Escape>:wq
-
 # Create a build directory for CMake to place its files
 mkdir build
 cd build
@@ -493,6 +486,13 @@ Now for the cosimulation repo (the one this Wiki is in). You can close one of th
 cd
 git clone https://github.com/cps-vip/cps-cosimulation-env.git
 cd cps-cosimulation-env
+
+# This step may or may not be needed depending on how powerful your computer is
+# Follow these next inputs very closely and exactly. If at any point you mess up, press <Escape>:wq<Enter>. 
+# You don't type the <>, just press the escape and enter key.
+vi Makefile
+# Once inside vi, type the following
+23ggf$cE1<Escape>:wq
 
 # Enable nix develop 
 sudo vi /etc/nix/nix.conf
