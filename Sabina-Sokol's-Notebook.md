@@ -1085,5 +1085,9 @@ System Operation:
 
 * created slide for midterm presentation:
 ![image](https://github.com/user-attachments/assets/0fae9573-1383-4a8e-869d-67e33c6fae52)
+
+2/27/25: Class Meeting
+* Presented interim slides
+* Feedback from Will: put mission description at the beginning, good explanations of how everything works together, keep exploring sensors
  
 [Back to Top](#Spring-2024)
