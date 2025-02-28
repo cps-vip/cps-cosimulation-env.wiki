@@ -526,6 +526,13 @@ Going to look at the presentation next time.
 
 **2/25/2025** Did a review of the slide deck to make sure we didn't have any extra information or errors. I will circle back before we submit to resolve all of these issues!
 
+**2/27/2025** We presented first today. I helped Suraj debug some issues now that he's recovering from his injury. The presentation went well, we got good feedback on our slide order (Mission 1 slide needs to be moved). Will also gave notes on some of the new stuff we are pursuing, like SROS and NAV2 sensors.
+
+**2/28/2025** Had to miss subteam meeting this morning. No real updates since we've been working on report/presentation for past two weeks. Plan is to resume with NAV2 documentation next week.
+
+## Week 9 (3/6)
+ 
+
 
 
 # Appendix
