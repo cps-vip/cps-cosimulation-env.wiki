@@ -613,3 +613,47 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 - Planned to communicate steps moving forward with Ethan and Reva. Currently, the monitoring subteam is at a standstill and I'd like to discuss the next steps to continue progression. Specifically, we need to provide steps on what needs to be covered and who is responsible, provide a description of the next priority alongside the dependencies or receive external input. I plan to aid in the development of the HELICS federate this semester.
 - To Do List:
 - Establish private meeting with Reva and Ethan to discuss progress on HELICS federate and what to target next.
+
+
+# January 28 2025 - February 2 2025
+- 
+
+
+
+# February 4 2025 - February 9 2025
+-
+
+
+
+# February 11 2025 - February 16 2025
+- 
+
+
+
+# February 18 2025 - February 23 2025
+- Overview: 
+- Conducted a subteam realignment meeting with Ethan, Reva, and our instructor Samuel Litchfield. We honed in on the issues with the standstill the monitoring subteam faced and developed options to resolve it while paving lanes to advance development.
+- Meeting Notes:
+- Fault injection modules in test set up, do rough threshold comparison, then literature survey in anomaly detection for variables. Protection relays look over currents.
+- Additional Notes from Reva:
+- look into anomaly detection
+- receive values from fault creation from grid lab d and check if they fall out of a range of values which means it is a fault
+- ros helics figured out how to get grid lab d to model the faults
+- fix helics federate
+
+- I also contributed to the conclusion section of our midterm research paper.
+- This is my work:
+- This progress sets the groundwork for future enhancements in our power grid resilience by leveraging optimal communication protocols. As we continue, we plan to explore and enhance compatibility with various grid simulation tools and expand the fault detection capacity to strengthen response mechanisms.
+
+- To Do List:
+- Work on dividing up midterm presentation and fulfill my part.
+
+# February 25 2025 - March 2 2025
+- I was tasked to revise the goals for the monitoring subteam (since we conducted a meeting to expedite our progress):
+- My contribution:
+- 1. Integrate Fault Detection Modules: Continue to improve HELICS federate, ensure smooth interaction with GridLAB-D for fault modeling, and ensure physical variables are received and processed correctly for faults.
+- 2. Develop Threshold-Based Fault Detection System: Implement a fault detection system that identifies and documents expected voltage and ranges for normal operations. Implement logic to compare values against inflated and minute thresholds.
+- 3. Research and Implement Anomaly Detection Procedures: Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
+
+- To Do List:
+- Begin researching and updating the existing HELICS federate.
