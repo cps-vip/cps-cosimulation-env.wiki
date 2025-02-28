@@ -175,7 +175,7 @@ class Switchgear:
 * I was not able to attend class this week. Got super busy with interviews.
 * Attended the meeting this week. We went over our progress on the Paper.
 
-### Week of 02/26/2025
+### Week of 02/19/2025
 
 * Finished setting up the co-simulation environment and nix. This issue was the name of my directory, "GT Courses"
 * nix was splitting up the file path since there was a space between GT and Courses. The fix was to rename the directory to "GT_Courses"
