@@ -1,8 +1,8 @@
 # Spring 2025
 ## 02/24 - 03/02
-- [ ] Provide support for teammates
+- [x] Provide support for teammates
 
-Going to take a break from technical work this week. Got behind in other classes since I spent a lot of time last week working on the logging issues, midterm paper, and midterm presentation.
+Going to take a break from technical work this week. Got behind in other classes since I spent a lot of time last week working on the logging issues, midterm paper, and midterm presentation. We didn't have a normal Friday meeting, but I did spend two hours helping Jude get up to speed with the rest of the team members. He still isn't able to get a shared directory working due to some weird permissions issue, so we will try sorting that out in class on Thursday.
 
 ## 02/17 - 02/23
 - [x] Fix issue in logging
@@ -447,17 +447,19 @@ If you choose to go with the first option, you can modify run.sh to have it open
 
 If you choose the second option, just clone all your repos and keep all your files in the share directory on the VM. Do all text editing from your host machine, and whenever you need to run something, do it from inside the VM.
 
-### dnp-example
+### dnp3-example
 The VM has very, very minimal tools right now. The only thing I've preconfigured is Nix since it can be a bit finicky. The VM is running Debian Linux, so the package manager is [apt](https://itsfoss.com/apt-command-guide/). Follow along with these commands to get the dnp3-example repo running. If prompted for the password at any point, type `networking`.
 
 ```bash
-# Install basic tools we need to run the example
-sudo apt update
-sudo apt install git gcc g++ cmake -y
-
 # Clone the repo and change directory into it
 git clone https://github.com/cps-vip/dnp3-example.git
-cd dnp3-example/default_example
+cd dnp3-example
+
+# Install required dependencies. Look at the README file for the updated dependency list.
+cat README.md
+# Follow the instructions in the README
+
+cd default_example
 
 # Create a build directory for CMake to place its files
 mkdir build
