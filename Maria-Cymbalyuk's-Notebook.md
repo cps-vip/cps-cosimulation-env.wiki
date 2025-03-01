@@ -1,7 +1,49 @@
+**3/3/2025-3/9/2025**
+- [X] Midterm Presentation
+- [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+- [ ] "The design of the sensor in electronic voltage transformer" (https://ieeexplore.ieee.org/document/5275829) 
+- [ ] "Voltage Transformers And Sensors For Power Quality Measurements In Medium Voltage" (https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage)
+- [ ] Voltage_transformer_sensor
+- [ ] Current_transformer_sensor
+
+We presented our midterm presentation this past week and I think it went really well! We are continuing our work. For me, I am continuing research, specifically in voltage and current transformer sensors. I need to ask Chungman for help in pushing my sensor_device. 
+
+https://ieeexplore.ieee.org/document/5275829
+**"The design of the sensor in electronic voltage transformer" - Notes: **
+"Compared with traditional electromagnetic voltage transformers, EVT has many advantages such as excellent insulation, immune to magnetic saturation, excellent linearity, and is suitable for digital signal processing [[1]](javascript:void()), [[2]](javascript:void())."
+
+"If adopting EVTs, we can measure the primary voltage in terms of optical principle, resistance voltage divider and capacitive voltage divider. However, the optical measurement is sensitive to the temperature, and the optical sensor is very expensive."
+![image](https://github.com/user-attachments/assets/84f20565-d01d-4cde-92fb-fa4d99e1c8f1)
+![image](https://github.com/user-attachments/assets/f1824c63-e94b-4c23-88dd-0cf5c559c4a6)
+
+This paper provided a possible model for an electronic voltage transformer (EVT). It has a simple structure, it is small, measures precisely, and can be mass produced. They also can be used in medium/voltage grids. At the moment, however, it is not great for high voltage grids due to the limitations of the insulation. A substation is high voltage, so that will have to be accounted for. 
+
+https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage
+**"Voltage Transformers And Sensors For Power Quality Measurements In Medium Voltage" - Notes:**
+
+![image](https://github.com/user-attachments/assets/b68f9bcd-082d-4899-84e0-e1f2417151e5)
+![image](https://github.com/user-attachments/assets/9eef9ea3-2679-43ad-880a-8f123e60e2ec)
+"Already today, voltage sensors are mainly installed in existing local network stations that require additional voltage measurement on the medium-voltage side. Measuring panels with conventional inductive voltage transformers can only be retrofitted in rare cases for reasons of space. A proven method is to mount sensors in so-called T-connectors. This solution is space-saving and the assembly is carried out by trained personnel in a reasonable time window."
+![image](https://github.com/user-attachments/assets/f7c5be8b-841c-445e-9b26-ade8804feb94)
+"For PQ measurements, frequency-optimized sensors are absolutely necessary in order to comply with the minimum requirement (class 1 according to IEC 61869-6)."
+![image](https://github.com/user-attachments/assets/47dd39ac-a355-47c6-8ed4-24731fd24654)
+"With this frequency-optimized version, PQ measurements up to 150 kHz should also be possible. In addition to good transmission up to 9 or 150 kHz, attention should be paid to the following points for voltage sensors.
+
+- Resistance to temperature and humidity fluctuations over the entire service life
+- The sensors should have the widest possible working and storage temperature range
+- The hexagonal nut should be made of metal, as wear or damage can occur at higher tightening torques with a pure cast resin design.
+- The overall height should be as small as possible so that the door of the switchgear can still be closed according to regulations.
+- It would also be helpful to see that the voltage sensors remain undamaged in the T-connectors during the VLF cable test.
+- The sensors should be purely passive in order to keep life cycle costs low."
+
+This article presented the functionalities of voltage sensors and what they should be able to accomplish (as noted above). This can provide a good guideline for the object, as well as in the future with other implementations that we may want to consider.
+
 **2/25/2025-3/2/2025**
 - [X] Midterm Paper
 - [ ] Midterm Presentation
 - [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
+- [ ] "The design of the sensor in electronic voltage transformer" (https://ieeexplore.ieee.org/document/5275829) 
+- [ ] "Voltage Transformers And Sensors For Power Quality Measurements In Medium Voltage" (https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage)
 - [ ] Voltage_transformer_sensor
 - [ ] Current_transformer_sensor
 
