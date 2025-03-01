@@ -1,8 +1,8 @@
 **3/3/2025-3/9/2025**
 - [X] Midterm Presentation
 - [ ] Overall research on Sensor_Device and Subclasses (Voltage_transformer_sensor, Current_transformer_sensor)
-- [ ] "The design of the sensor in electronic voltage transformer" (https://ieeexplore.ieee.org/document/5275829) 
-- [ ] "Voltage Transformers And Sensors For Power Quality Measurements In Medium Voltage" (https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage)
+- [X] "The design of the sensor in electronic voltage transformer" (https://ieeexplore.ieee.org/document/5275829) 
+- [X] "Voltage Transformers And Sensors For Power Quality Measurements In Medium Voltage" (https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage)
 - [ ] Voltage_transformer_sensor
 - [ ] Current_transformer_sensor
 
