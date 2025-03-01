@@ -9,6 +9,7 @@
 We presented our midterm presentation this past week and I think it went really well! We are continuing our work. For me, I am continuing research, specifically in voltage and current transformer sensors. I need to ask Chungman for help in pushing my sensor_device. 
 
 https://ieeexplore.ieee.org/document/5275829
+
 **"The design of the sensor in electronic voltage transformer" - Notes:**
 "Compared with traditional electromagnetic voltage transformers, EVT has many advantages such as excellent insulation, immune to magnetic saturation, excellent linearity, and is suitable for digital signal processing [[1]](javascript:void()), [[2]](javascript:void())."
 
@@ -20,6 +21,7 @@ This paper provided a possible model for an electronic voltage transformer (EVT)
 
 
 https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage
+
 **"Voltage Transformers And Sensors For Power Quality Measurements In Medium Voltage" - Notes:**
 
 ![image](https://github.com/user-attachments/assets/b68f9bcd-082d-4899-84e0-e1f2417151e5)
