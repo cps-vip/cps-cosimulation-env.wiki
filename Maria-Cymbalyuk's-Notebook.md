@@ -9,7 +9,7 @@
 We presented our midterm presentation this past week and I think it went really well! We are continuing our work. For me, I am continuing research, specifically in voltage and current transformer sensors. I need to ask Chungman for help in pushing my sensor_device. 
 
 https://ieeexplore.ieee.org/document/5275829
-**"The design of the sensor in electronic voltage transformer" - Notes: **
+**"The design of the sensor in electronic voltage transformer" - Notes:**
 "Compared with traditional electromagnetic voltage transformers, EVT has many advantages such as excellent insulation, immune to magnetic saturation, excellent linearity, and is suitable for digital signal processing [[1]](javascript:void()), [[2]](javascript:void())."
 
 "If adopting EVTs, we can measure the primary voltage in terms of optical principle, resistance voltage divider and capacitive voltage divider. However, the optical measurement is sensitive to the temperature, and the optical sensor is very expensive."
@@ -17,6 +17,7 @@ https://ieeexplore.ieee.org/document/5275829
 ![image](https://github.com/user-attachments/assets/f1824c63-e94b-4c23-88dd-0cf5c559c4a6)
 
 This paper provided a possible model for an electronic voltage transformer (EVT). It has a simple structure, it is small, measures precisely, and can be mass produced. They also can be used in medium/voltage grids. At the moment, however, it is not great for high voltage grids due to the limitations of the insulation. A substation is high voltage, so that will have to be accounted for. 
+
 
 https://www.electrical-engineering.academy/posts/voltage-transformers-and-sensors-for-power-quality-measurements-in-medium-voltage
 **"Voltage Transformers And Sensors For Power Quality Measurements In Medium Voltage" - Notes:**
