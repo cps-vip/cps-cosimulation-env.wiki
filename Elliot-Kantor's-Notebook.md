@@ -180,3 +180,17 @@
   - Got stuck because the agent is not creating a ros publisher correctly. I'm supposed to see stuff published to a topic but the topic does not exist. 
   - Took a detour and started watching a video version by this youtube guy who explains it very well and is even using an rp2040 like me https://www.youtube.com/watch?v=MBKAZ_2P1Sk
   - I will try to recreate his steps and then adapt the C code and learn to read in analog details like from an encoder and write pwm through the rp2040 and eventually teensy to control the motor and take encoder info back
+
+- February 28, 2025 Presentation
+
+## Week 9: More microROS linking
+
+- March 4, 2025
+  - Pair programmed with Sabina to debug ping/pong example not working
+  - **Solution: do not export a ROS_DOMAIN_ID in your terminal before doing this stuff.** I had done the export command in my bashrc per the tutorial for getting a turtlebot working, but this prevents us from seeing ros topics in the command line
+  - This may become an issue in the future if we need to run the microros agent at the same time as a robot which requires a ros domain id but we will figure it out then I suppose
+  - Links
+    - https://github.com/micro-ROS/micro_ros_arduino/issues/7
+    - https://answers.ros.org/question/386323/
+![image](https://github.com/user-attachments/assets/67e46ef7-7589-4202-953d-54971e7b0398)
+
