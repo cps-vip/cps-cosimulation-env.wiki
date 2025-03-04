@@ -531,8 +531,17 @@ Going to look at the presentation next time.
 **2/28/2025** Had to miss subteam meeting this morning. No real updates since we've been working on report/presentation for past two weeks. Plan is to resume with NAV2 documentation next week.
 
 ## Week 9 (3/6)
- 
 
+**3/4/2025** I started with Natalie's notebook to find the correct NAV2 information. Here is the documentation for installation. https://docs.nav2.org/getting_started/index.html#installation
+
+The commands I got to work were:
+```
+sudo apt install ros-humble-navigation2
+sudo apt install ros-humble-nav2-bringup
+Sudo apt install ros-humble-turtlebot3*
+```
+ 
+The last command should be ```sudo apt install ros-humble-turtlebot3-gazebo```, but I received a "package not found" error in terminal when trying to run it. I did some research (https://robotics.stackexchange.com/questions/103620/cannot-install-ros-humble-turtlebot3-gazebo-package, https://roboticsbackend.com/ros2-nav2-tutorial/) and came up with the new command. After running these, there are still missing pieces? I'm going to see if they are necessary by testing the demo next time.
 
 
 # Appendix
