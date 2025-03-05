@@ -1,4 +1,9 @@
 # Spring 2025
+## 03/03 - 03/09
+- [ ] Provide support for teammates
+
+Still busy with a few large projects in other classes.
+
 ## 02/24 - 03/02
 - [x] Provide support for teammates
 
