@@ -1086,8 +1086,28 @@ System Operation:
 * created slide for midterm presentation:
 ![image](https://github.com/user-attachments/assets/0fae9573-1383-4a8e-869d-67e33c6fae52)
 
-2/27/25: Class Meeting
+## 2/27/25: Class Meeting
 * Presented interim slides
 * Feedback from Will: put mission description at the beginning, good explanations of how everything works together, keep exploring sensors
+
+## 2/28/25: Team Meeting
+* No new updates from other teams
+* Elliot and I will troubleshoot the micro-ROS tutorial (Elliot was experiencing an issue with not being able to see the ping and pong topics when running `ros2 topic list` after launching an example with a microros agent, ros2 node, and microros node)
+
+# Week 9
+## 3/4/25: Individual & Subteam Meeting
+* I've finished the rough draft of my proposal for senior design, which encompasses mine and Elliot's robot design work in this VIP
+* This final proposal is due the week of April 14th I believe, so I have some time to polish it and get feedback from Will, Sam, and Dr. Lanterman
+* I will probably revise it later this week or early next week
+* Pair programmed with Elliot later in the day to troubleshoot his issue with not seeing the ping and pong ros topics when running this micro-ros tutorial: https://micro.ros.org/docs/tutorials/core/first_application_linux/
+* He successfully ran `colcon build` and launched the micro-ros agent and ros2 node and we saw debug messages saying ros2 topics were created and what seemed to be successful sending and receiving of "pings" and "pongs," so we decided this was not an issue with the configuration of the micro-ros agent because communication seemed to be working
+* After some googling, we found some posts indicating similar issues:
+> * https://github.com/micro-ROS/micro_ros_arduino/issues/7
+> * https://answers.ros.org/question/386323/
+* We realized that the issue was that Elliot had exported ROS_DOMAIN_ID via his .bashrc file when doing the TurtleBot tutorial earlier, and commenting that out allowed us to successfully observe the "pings" and "pongs"
+![image](https://github.com/user-attachments/assets/36fc86a1-70ea-4184-bb9c-f54634f3bc1e)
+* While this works right now, this may become an issue in the future if we need to run the microros agent at the same time as a robot which requires a ros domain id, but an alternative solution suggested in multiple forums was using docker to run the micro-ros agent with a command like this (note that this is for an example with a teensyduino, which is not quite our use case but similar enough): `docker run -it --rm -v /dev:/dev --privileged --net=host microros/micro-ros-agent:foxy serial --dev /dev/serial/by-id/usb-Teensyduino_USB_Serial_6014540-if00 -v6`
+* One nice thing though is that we ran the micro-ros example on the humble distribution used by our VIP team, which is a relief that we do not need to try and migrate over from foxy ourselves as we previously thought
+* Next steps: our use case is having an encoder sending data to the Teensy, which will publish that data to a ros2 topic that the Raspberry Pi can also see and process, so we now need to see if we can replicate the micro-ros tutorial between a Teensy and an RPi, with the micro-ros node on the Teensy and the ros2 node and micro-ros agent (acts as middle-man) on the RPi
  
 [Back to Top](#Spring-2024)
