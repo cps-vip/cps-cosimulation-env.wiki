@@ -113,5 +113,15 @@ Individual Time
 * <img src="https://github.com/user-attachments/assets/e3c3ed0b-0b25-4de1-a096-60711514d8a7" width=600 height=300> 
 * <img src="https://github.com/user-attachments/assets/aaebbf55-0e95-40a7-9862-2ab0e4ea8571" width=600 height=300>
 
+### Week 8 (Feb 24 - March 2 2025)
+Team Meeting
+* Mid-term presentation
+* Talk to Will about how the current ROS Jazzy work with Gazebo (both have their own nodes/topics and servers. They communicate through ros_gz_bridge package)
+
+Individual Time
+* Finish up lidar tutorial
+* <img src="https://github.com/user-attachments/assets/ab78f9e0-8e08-4cd2-ac0d-83f9bda31324" width=600 height=300>   <img src="https://github.com/user-attachments/assets/8b82eed6-4f43-4bf0-bfbc-36d8a5c4bab7" width=600 height=300>
+
+
 
 
