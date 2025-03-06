@@ -192,5 +192,8 @@ class Switchgear:
 ## March
 ### Week of 03/02/2025
 * Made it to this weeks meeting. I decided to switch to the Networking team.
-* Downloaded the components for the VM and downloaded Qemu.
+* Downloaded the components for the VM and downloaded Qemu. Got the VM working and dnp3 seems to be working. Read through the README inside of default_example, will make sure to go through the other README files in the other directories.
+* New To-Do:
+- [ ] Go through Kanden's Wiki and read through all the documentation.
+- [ ] Go through the ReadMe files on c_api_example and ctypes_example
 
