@@ -175,7 +175,7 @@ class Switchgear:
 * I was not able to attend class this week. Got super busy with interviews.
 * Attended the meeting this week. We went over our progress on the Paper.
 
-### Week of 02/19/2025
+### Week of 02/16/2025
 
 * Finished setting up the co-simulation environment and nix. This issue was the name of my directory, "GT Courses"
 * nix was splitting up the file path since there was a space between GT and Courses. The fix was to rename the directory to "GT_Courses"
@@ -184,4 +184,12 @@ class Switchgear:
 - [X] Set up Nix environment, HELICS, and Gridlab-D.
 - [X] meet with the rest of the team to decide which devices we want to model.
 - [ ] Begin plans to integrate DNP3 with the current device models. 
+
+### Week of 02/23/2025
+
+* Was not able to attend meetings this week due to interviews and other courses.
+
+## March
+### Week of 03/02/2025
+* Made it to this weeks meeting. 
 
