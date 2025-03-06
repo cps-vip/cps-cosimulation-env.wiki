@@ -32,5 +32,11 @@ Week 8 (2/20 - 2/27)
 - Worked on updating the midterm presentation slides with progress from this semester and future plans.
 ![image](https://github.com/user-attachments/assets/10705e42-d197-4e5d-ab31-a6de23b3fbb0)
 
+Week 9 (2/27 - 3/6)
+- Went through Joseph's notebook and ensured that ROS was installed. The link for the ROS2 installation guide was for humble, so instead used jazzy one: https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html.
+- Set up VSCodium in VM and cloned the repo so that I can start to work on setting up the heat sensor with Sam.
+![image](https://github.com/user-attachments/assets/68cfba93-b5ff-4ebc-b485-faebcf380614)
+
+
 
    
