@@ -274,7 +274,22 @@ Everything is good to go. Keep the first terminal open (the one that says "Welco
 # Week 7
 
 Worked on research paper this week. OWkred on section 4, pard 5 implementing DNP3 architecture
+<img width="545" alt="image" src="https://github.com/user-attachments/assets/c0adef15-23f8-4f38-a057-2007071fa763" />
+<img width="289" alt="image" src="https://github.com/user-attachments/assets/484c3ec8-34cb-406d-89a6-4f650d24c02b" />
 
+
+# Week 8
+Day of presentation 
+
+# Week 9
+Details about Task 3. There are actually a lot of subtasks for this one, but these are the main two:
+Read handlers - whenever the master receives values from an outstation, the DNP3 library calls a function that you specify through a function pointer. These functions are called "callbacks." There are different functions for the different types of values the master receives (e.g., a binary value vs a string). More info: https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/master/read_handler
+
+The functions listed in the docs there still exist in all the examples (dnp3-example/c_api_example/dnp3-module/src/dnp3/master.c, dnp3-example/ctypes_example/src/master/master.c, and dnp3-example/default_example/master_example.c). 
+
+Our goal is to be able to write the callback functions in Python, since we don't want to specify how the master actually behaves in C (since Python is easier for that). For example, we might write a function in Python that says "when I receive a new analog value representing the voltage, print it, and if it is >50 kV, tell the other outstations to shut off."
+
+Controls - For that above example, how would we actually tell the other outstations to shut off? We need control functions. We want to be able to call the DNP3 library functions for sending commands/controls to outstations from Python. This should be pretty simple and mirrors Piper's task, which is simply exposing some methods to the Python code using the extension module API. More info: https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/master/association/controls
 
 
 
