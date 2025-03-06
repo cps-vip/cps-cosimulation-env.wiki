@@ -191,5 +191,6 @@ class Switchgear:
 
 ## March
 ### Week of 03/02/2025
-* Made it to this weeks meeting. 
+* Made it to this weeks meeting. I decided to switch to the Networking team.
+* Downloaded the components for the VM and downloaded Qemu.
 
