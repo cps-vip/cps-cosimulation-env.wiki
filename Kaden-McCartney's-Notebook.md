@@ -456,6 +456,8 @@ If you choose the second option, just clone all your repos and keep all your fil
 The VM has very, very minimal tools right now. The only thing I've preconfigured is Nix since it can be a bit finicky. The VM is running Debian Linux, so the package manager is [apt](https://itsfoss.com/apt-command-guide/). Follow along with these commands to get the dnp3-example repo running. If prompted for the password at any point, type `networking`.
 
 ```bash
+sudo apt install git -y
+
 # Clone the repo and change directory into it
 git clone https://github.com/cps-vip/dnp3-example.git
 cd dnp3-example
