@@ -26,7 +26,23 @@ Week 5 (2/6 - 2/13)
 Continued to research use cases, secifically LIDAR, optical sensors, and heat sensors.
 Reviewed the paper midterm draft, made some slight modifications to the NAV/Sensors section.
 
-Weel 6 (2/13 - 2/20)
+Week 6 (2/13 - 2/20)
 
 We decided to begin finding out how to implement the sensors in simulation. We will start with heat sensors and see what progress is made 
 from there. During class we reviewed the project structure to make sure everyone had a good understanding of what is going on.
+
+Week 7 (2/20 - 2/27)
+
+Researching how to actually implement the heat sensor in Gazebo. Found this tutorial:
+![image](https://github.com/user-attachments/assets/2224a362-1bac-404b-ba70-88f20bd24887)
+. It requires that we already have a model so I will begin implementing the robot in the team's github repo.
+USE JOSEPH'S APPENDIX/NOTEBOOK for setup help.
+
+Week 8 (2/27 - 3/6)
+Got github setup in VSCodium.
+![image](https://github.com/user-attachments/assets/68fea42f-9716-406b-afc7-b0f567b4550f).
+Making sure ROS is correctly installed in the VM, I can now begin implementing the heat sensor in Gazebo.
+Gazebo tutorial: https://gazebosim.org/api/sensors/6/thermalcameraigngazebo.html
+
+
+
