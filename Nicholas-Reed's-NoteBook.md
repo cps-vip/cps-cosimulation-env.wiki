@@ -200,7 +200,9 @@ class Switchgear:
 <img width="745" alt="Screenshot 2025-03-07 at 12 06 03 AM" src="https://github.com/user-attachments/assets/16af5219-bceb-4332-a85f-c6bfb9422954" />
 
 * Took a look at the ctypes_example directory and read the README. There was not a "main" directory to cd into.
-* Attended this weeks meeting. We are getting closer to integrating DNP3 with the device models. Networking has a couple tasks that must be completed before this can happen.
+* Managed to fix the issue with running the python script. I was forgetting to launch the virtual environment, so the module was not there. 
+* Attended this weeks meeting. We are getting closer to integrating DNP3 with the device models. Networking has a couple tasks that must be completed before this can happen. 
+* I am currently working on exposing methods in outstation.c, here is the documentation that I will be using: [Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls/)
 To-Do:
-- [ ] expose methods in outstation.c, which is in the ctypes_example directory.
+- [ ] expose methods in outstation.c, which is in the ctypes_example directory (/share/dnp3-example/c_api_example/dnp3-module/src/dnp3).
 
