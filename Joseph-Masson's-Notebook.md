@@ -480,8 +480,9 @@ Here's my task list for the next week/week and a half:
 - [x] Use Safiy's files to build the Docker container on my own **Complete 2/10**
 - [x] Change how the container assigns account to create a root user that can use sudo **Complete 2/10**
 - [x] Include a Gazebo Fortress installation to the container **Complete 2/13**
-- [ ] Publish new container to GHCR (will need Safiy's notes on this)
-Milestone 2:
+- [x] Publish new container to GHCR (will need Safiy's notes on this) **Complete 2/14**
+
+Milestone 2 (updated below):
 - [ ] Iterate on container and add NAV2 installations
 - [ ] Republish to GHCR
 
@@ -531,6 +532,10 @@ Going to look at the presentation next time.
 **2/28/2025** Had to miss subteam meeting this morning. No real updates since we've been working on report/presentation for past two weeks. Plan is to resume with NAV2 documentation next week.
 
 ## Week 9 (3/6)
+
+Milestone 2:
+- [ ] Iterate on container and add NAV2 installations
+- [ ] Republish to GHCR
 
 **3/4/2025** I started with Natalie's notebook to find the correct NAV2 information. Here is the documentation for installation. https://docs.nav2.org/getting_started/index.html#installation
 
