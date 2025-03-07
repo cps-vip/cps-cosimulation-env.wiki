@@ -203,6 +203,6 @@ class Switchgear:
 * Managed to fix the issue with running the python script. I was forgetting to launch the virtual environment, so the module was not there. 
 * Attended this weeks meeting. We are getting closer to integrating DNP3 with the device models. Networking has a couple tasks that must be completed before this can happen. 
 * I am currently working on exposing methods in outstation.c, here is the documentation that I will be using: [Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls/)
-To-Do:
+* To-Do:
 - [ ] expose methods in outstation.c, which is in the ctypes_example directory (/share/dnp3-example/c_api_example/dnp3-module/src/dnp3).
 
