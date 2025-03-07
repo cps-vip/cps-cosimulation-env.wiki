@@ -199,5 +199,6 @@ class Switchgear:
 * looked through the README file in c_api_example and installed the python extension module. Problems with running `run_fork.py` 
 <img width="745" alt="Screenshot 2025-03-07 at 12 06 03 AM" src="https://github.com/user-attachments/assets/16af5219-bceb-4332-a85f-c6bfb9422954" />
 
-* Took a look at the ctypes_example directory and read the README. There was not a "main" directory to cd into. 
+* Took a look at the ctypes_example directory and read the README. There was not a "main" directory to cd into.
+* Attended this weeks meeting. We are getting closer to integrating DNP3 with the device models. 
 
