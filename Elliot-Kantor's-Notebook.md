@@ -194,3 +194,23 @@
     - https://answers.ros.org/question/386323/
 ![image](https://github.com/user-attachments/assets/67e46ef7-7589-4202-953d-54971e7b0398)
 
+- March 6, 2025
+  - Reviewed feedback for VIP performance and know to maintain proper frequency of entries and add to-do lists
+
+To-Do list
+ - [ ] Keep a to-do list
+
+- March 7, 2025
+  - Watched a useful video on microROS and platformIO integration
+  - Platformio is a handy tool for developing stuff similar to the arduino IDE but more robust for a greater variety of microcontrollers. Basically write it once and it can run on esp32, rp2040, teensy, arduino, etc.
+  - Platformio integration with microros is huge because it means I can prototype stuff on an rp2040 and then use it with a teensy 4.1. Also c++ is easier than C (although there are ways around using C even without platformio)
+  - Official platformio instructions: https://github.com/micro-ROS/micro_ros_platformio
+  - Useful video I watched: https://www.youtube.com/watch?v=Nf7HP9y6Ovo
+  - Other useful video (no platformio but uses C++ workaround): https://www.youtube.com/watch?v=MBKAZ_2P1Sk&t=444s
+
+To-Do 3/7/25
+  - [x] Keep a to-do list
+  - [ ] Get platformio demo working on rp2040 at my desk
+  - [ ] Write custom logic to read and write encoder/motor and publish/subscribe to topic
+  - [ ] Add startup logic to raspberry pi or other computer to start microros and ros2 etc and push to a repo
+
