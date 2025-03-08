@@ -40,6 +40,10 @@ The outstation database is modified in database transactions, which give us a un
 
 These methods to create database transactions are what need to be exposed to Python from the C API.
 
+References: 
+* https://www.trianglemicroworks.com/docs/default-source/referenced-documents/DNP3_Overview.pdf
+* https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf
+* https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/database
 
 ## 02/24 - 03/02
 - [x] Provide support for teammates
