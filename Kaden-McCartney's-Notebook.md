@@ -1,8 +1,45 @@
 # Spring 2025
 ## 03/03 - 03/09
-- [ ] Provide support for teammates
+- [x] Provide support for teammates
 
-Still busy with a few large projects in other classes.
+Still busy with a few large projects in other classes. During our Thursday meeting, Nicholas Reed joined the networking team from the device modeling team, so I got him up to speed with the VM and dnp3-example repo. On Friday, I discussed with Christina and Chungman about about starting the DNP3 integration in the cosimulation repo. Working through that also helped me gain a better understanding of how the outstation portion works, which I'll document here.
+
+DNP3 outstations have two key purposes:
+1. Exposing internal data (measurements and values) to the master station
+2. Handling commands given by the master station
+
+I'll focus on the first since I'm still not fully clear on the exact mechanism for the second.
+
+Outstation data is handled by the [database abstraction](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/database). Each outstation has a "database" (in reality, it's just a data structure protected by a mutex). The master station usually sends periodic requests called [polls](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/master/association/polls) to the outstations asking for data from this database, to which the outstation responds with the appropriate data.
+
+The database holds device data (measurements/values such as voltage and temperature) in what are called "database points." Points consist of five components:
+1. Index
+2. Value
+3. Measurement Type/Group
+4. Variation
+5. Class
+
+The index and value are fairly self-explanatory. You use different indices to represent different values (for example, you might assign voltage to index 0, and temperature to index 1). The value would then be the actual value of the voltage or temperature - this is the main thing a device will be frequently updating.
+
+The measurement type, aka group, is the type of the value being stored - for example, a binary value, an analog (integer or floating point) value, a counter, etc. There is further breakdown between read-only/input types and output types, such as a binary input (a single bit value that the master station can only read) vs a binary output (a single bit value that the master can read and write). These types are assigned group numbers - for example, a binary input is group 1, and an analog output is group 40.
+
+A variation is a slightly different variation of the group type. For example, group 30 (analog input) has seven variations:
+* Group30Var0: Analog Input - Any Variation
+* Group30Var1: Analog Input - 32-bit With Flag
+* Group30Var2: Analog Input - 16-bit With Flag
+* Group30Var3: Analog Input - 32-bit Without Flag
+* Group30Var4: Analog Input - 16-bit Without Flag
+* Group30Var5: Analog Input - Single-precision With Flag
+* Group30Var6: Analog Input - Double-precision With Flag
+
+[This documentation](https://docs.stepfunc.io/dnp3/1.6.0/rust/dnp3/app/enum.Variation.html) gives a full list of groups and variations.
+
+Each point is also created in one of four class. Class 0 is for static data that doesn't change (for example, one time config). Classes 1, 2, and 3 are for regular data that does change, where class 1 is the highest priority, then class 2, and lastly class 3. This means the master station should poll class 1 data the most frequently and class 3 the least frequently. A poll to class 0 is specifically called an "integrity poll."
+
+The outstation database is modified in database transactions, which give us a uniform way of specifying database point creations and updates. A transaction specifies a handler (the function to call to execute the transaction) and a context (the data to be used by the handler). The transaction handler will contain a call to a method like dnp3_database_update_binary_input() to actually update the database. A transaction is applied with a call like this: dnp3_outstation_transaction(outstation, transaction).
+
+These methods to create database transactions are what need to be exposed to Python from the C API.
+
 
 ## 02/24 - 03/02
 - [x] Provide support for teammates
