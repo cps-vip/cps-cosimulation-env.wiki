@@ -549,6 +549,19 @@ Sudo apt install ros-humble-turtlebot3*
 The last command should be ```sudo apt install ros-humble-turtlebot3-gazebo```, but I received a "package not found" error in terminal when trying to run it. I did some research (https://robotics.stackexchange.com/questions/103620/cannot-install-ros-humble-turtlebot3-gazebo-package, https://roboticsbackend.com/ros2-nav2-tutorial/) and came up with the new command. After running these, there are still missing pieces? I'm going to see if they are necessary by testing the demo next time.
 
 
+**3/5/2025** I used a new command to resolve the issues from above. The new installs work fine after adding this new package. See: https://www.reddit.com/r/ROS/comments/16wc472/unable_to_install_gazeboros_and_its_plugins_on/. However, I have a new error where it cannot find a gazebo_ros package. I don't think Natalie got this error.
+
+```
+sudo apt-get install ros-humble-ros-gz
+sudo apt install ros-humble-navigation2
+sudo apt install ros-humble-nav2-bringup
+Sudo apt install ros-humble-turtlebot3*
+```
+
+**3/7/2025** Sub team meeting was cancelled for low attendance today. Spent more time diagnosing my error on GitHub issues and StackOverflow. No luck. My plan is to reset my VM and start fresh with the new commands I have and go from there!
+
+**3/9/2025** Reset VM and rebuilt to 6080:80.
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
