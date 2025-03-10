@@ -214,3 +214,15 @@ To-Do 3/7/25
   - [ ] Write custom logic to read and write encoder/motor and publish/subscribe to topic
   - [ ] Add startup logic to raspberry pi or other computer to start microros and ros2 etc and push to a repo
 
+- March 9, 2025
+  - Installed platformio project on my PC following the steps in the repo here https://github.com/micro-ROS/micro_ros_platformio
+  - My desktop PC is in my apartment and apartment wifi is down so development is slow. Should be fixed *soon* this week and then main todo is
+  - [ ] Upload platformio example code to rp2040 on my desktop PC
+  - [ ] Get ping/pong example running with serial connection between ROS2 Humble on my PC and the rp2040 in the breadboard
+
+## Week 10: Finalize microROS? Tiny hardware changes
+
+To-do
+- [ ] Update bearings for correct OD
+- [ ] Update battery order to be 3S, not 6S
+
