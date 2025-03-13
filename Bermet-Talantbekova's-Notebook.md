@@ -291,6 +291,10 @@ Our goal is to be able to write the callback functions in Python, since we don't
 
 Controls - For that above example, how would we actually tell the other outstations to shut off? We need control functions. We want to be able to call the DNP3 library functions for sending commands/controls to outstations from Python. This should be pretty simple and mirrors Piper's task, which is simply exposing some methods to the Python code using the extension module API. More info: https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/master/association/controls
 
+#Week 10 
+Still working on Task3 and completing DNP documentation
+
+
 
 
 
