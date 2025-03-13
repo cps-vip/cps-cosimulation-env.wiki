@@ -5,6 +5,8 @@ Spring break :)
 **3/10/2025-3/16/2025**
 - [X] Voltage_transformer_sensor
 - [X] Current_transformer_sensor
+- [ ] Push the devices
+- [ ] Merge devices?
 - [ ] Look into the remaining objects (Station_Device, Master_Station, station_gateway, etc)/research and see which ones to begin work on
 
 I completed the voltage_transformer_sensor and the current_transformer_sensor objects! They should also be able to inherit from the sensor_device parent class. However, there seems to be some sort of error occurring with the inheritance. I figured it out though...I have to import from the parent class sensorDevice! We have to go back and probably rename file/object names because with files, it needs to be snake case and for the class, it should be camelCase. I don't want to touch anything right now though because Chungman (or someone else) seems to have made the classes for the sensors already named like so. So right now, there are two copies of the voltageTransformer and currentTransformer, as as the sensorDevice. This will need to be discussed. They could probably be merged actually! 
