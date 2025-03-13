@@ -67,3 +67,9 @@ https://gazebosim.org/docs/all/ros_installation/
 # 2/20 - 2/27
 * doing tutorials for nav2, goal is to eventually help robot navigate through substation environment
 <img src = "https://github.com/user-attachments/assets/10f7289d-0fdc-4d46-b4b7-3d4333ad0c70" width="800">
+
+# 2/27 - 3/6
+* busy week, did a little more tutorials
+
+# 3/6 - 3/13
+<img src = "https://github.com/user-attachments/assets/41a85a23-a26a-44b7-a2cc-ec4e24498db7" width="800">
