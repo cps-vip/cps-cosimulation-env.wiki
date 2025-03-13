@@ -206,3 +206,6 @@ class Switchgear:
 * To-Do:
 - [ ] expose methods in outstation.c, which is in the c_api_example directory (/share/dnp3-example/c_api_example/dnp3-module/src/dnp3).
 
+
+* Go into virtual environment to work on exposing the C methods (look at the C_API_EXAMPLE README)
+
