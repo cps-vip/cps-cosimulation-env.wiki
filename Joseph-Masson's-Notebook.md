@@ -572,7 +572,7 @@ Sudo apt install ros-humble-turtlebot3*
 
 I think the issue is the combination of ROS2 Humble and Gazebo Harmonic is not easily compatible and there is a package issue. I can't understand why, since Natalie got it to run on Harmonic. I downgraded Gazebo to Fortress (https://github.com/josephmasson26/helics-dockerfiles/commit/daf33410c2074f1aa1532b2b8569aa0c7055ed0e). When I ran the commands, the error persisted. I'm going to revert back to Harmonic now then.
 
-**3/13/2025**
+**3/13/2025** Still zero idea what I'm missing. Natalie and I set up Gazebo the same way so I have no clue why random commands work differently. I'm going to look and see if I can clear up the compatibility issues after Spring Break. This is difficult to do on one computer (maybe I can upgrade the VM with real copy/paste functionality :| )
 
 **3/14/2025** - Meeting cancelled for break.
 
