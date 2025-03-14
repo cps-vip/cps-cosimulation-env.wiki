@@ -562,6 +562,21 @@ Sudo apt install ros-humble-turtlebot3*
 
 **3/9/2025** Reset VM and rebuilt to 6080:80.
 
+## Week 10 (3/13)
+
+**3/11/2025** - Resetting yielded the same error, I asked Natalie if she had seen it at all.
+<img width="655" alt="Screenshot 2025-03-13 at 8 19 47 PM" src="https://github.com/user-attachments/assets/127af78e-d229-4fbb-bc1c-ab6330fd5d3a" />
+
+
+
+**3/12/2025**
+
+**3/13/2025**
+
+**3/14/2025** - Meeting cancelled for break.
+
+## Week 11 - Spring Break
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
