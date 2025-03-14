@@ -567,9 +567,10 @@ Sudo apt install ros-humble-turtlebot3*
 **3/11/2025** - Resetting yielded the same error, I asked Natalie if she had seen it at all.
 <img width="655" alt="Screenshot 2025-03-13 at 8 19 47 PM" src="https://github.com/user-attachments/assets/127af78e-d229-4fbb-bc1c-ab6330fd5d3a" />
 
+**3/12/2025** Natalie got back to me overnight, but she's never seen the error. I'm still doing research, but this lead seems promising:
+<img width="632" alt="Screenshot 2025-03-14 at 9 27 44 AM" src="https://github.com/user-attachments/assets/3db11f4b-2ff0-46a5-8799-ca54fb565ede" />
 
-
-**3/12/2025**
+I think the issue is the combination of ROS2 Humble and Gazebo Harmonic is not easily compatible and there is a package issue. I can't understand why, since Natalie got it to run on Harmonic. I downgraded Gazebo to Fortress (https://github.com/josephmasson26/helics-dockerfiles/commit/daf33410c2074f1aa1532b2b8569aa0c7055ed0e). When I ran the commands, the error persisted. I'm going to revert back to Harmonic now then.
 
 **3/13/2025**
 
