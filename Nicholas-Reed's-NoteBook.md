@@ -206,6 +206,9 @@ class Switchgear:
 * To-Do:
 - [ ] expose methods in outstation.c, which is in the c_api_example directory (/share/dnp3-example/c_api_example/dnp3-module/src/dnp3).
 
-
+### Week of 03/09/2025
+* Attended class this week and worked on exposing the C methods. Did some research on the python C extension module, which is what we are using on the Networking Team.
+* I briefly read through the python documentation on C extension: [Documentation](https://docs.python.org/3/extending/extending.html)
+* I read through Kaden's notebook and familiarized myself with the extension module based architecture. 
 * Go into virtual environment to work on exposing the C methods (look at the C_API_EXAMPLE README)
 
