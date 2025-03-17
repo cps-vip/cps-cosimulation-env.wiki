@@ -466,5 +466,11 @@ Compiled a preliminary list of datasets that align with HELF and PINN research g
 Refined dataset selection criteria based on completeness, granularity, and compatibility with power flow solvers.
 Evaluated the data cleaning and transformation steps required for each dataset.
 Identified potential challenges in integrating multiple datasets for a unified analysis framework.
-Created a summary of dataset findings and outlined next steps for data preparation and validation.
+Currently this leaves the checklist with:
+- [X] Research the structure of listed datasets to see viability
+- [ ] Loads datasets into tensors to be read by the network
+- [ ] Interpret outputs meaningfully
+- [ ] Update UI accordingly 
+
+The second task on the list should take the most time out of the remaining ones, as updating the UI should be trivial, and the interpretation of the outputs should arise out of the choosing of the dataset.
 
