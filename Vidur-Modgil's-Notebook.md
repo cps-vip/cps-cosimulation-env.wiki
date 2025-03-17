@@ -443,29 +443,34 @@ We had the kickoff presentation this week. My goal was to find a suitable datase
 - [ ] Update UI accordingly 
 
 ## 2/1 - 2/7
-Researched publicly available power system datasets suitable for power flow analysis.
-Reviewed MATPOWER test cases, examining their structure and suitability for different load flow methods.
-Investigated Open Power System Data (OPSD) to assess its relevance for HELF-based studies.
-Looked into PGLib-OPF (Power Grid Library) and its benchmark datasets for AC optimal power flow problems.
+The tasks that I did this week were: 
+* Researched publicly available power system datasets suitable for power flow analysis.
+* Reviewed MATPOWER test cases, examining their structure and suitability for different load flow methods.
+* Investigated Open Power System Data (OPSD) to assess its relevance for HELF-based studies.
+* Looked into PGLib-OPF (Power Grid Library) and its benchmark datasets for AC optimal power flow problems.
 ## 2/8 - 2/14
-Compared the structure of GridSTAGE synthetic grid scenarios with traditional power system datasets.
-Identified key preprocessing steps required to adapt OPSD and MATPOWER datasets for analysis.
-Explored real-world power system datasets provided by utilities and research organizations.
-Investigated whether datasets from ENTSO-E or EIA could provide meaningful test cases.
+The tasks that I did this week were: 
+* Compared the structure of GridSTAGE synthetic grid scenarios with traditional power system datasets.
+* Identified key preprocessing steps required to adapt OPSD and MATPOWER datasets for analysis.
+* Explored real-world power system datasets provided by utilities and research organizations.
+* Investigated whether datasets from ENTSO-E or EIA could provide meaningful test cases.
 ## 2/15 - 2/21
-Examined the availability of historical load and generation data from open-source repositories.
-Assessed the granularity of different datasets—hourly vs. minute-level data—and their implications for modeling.
-Researched synthetic dataset generation techniques and whether they could supplement existing real-world data.
-Studied case studies that used PGLib-OPF to understand the applicability of its datasets.
+The tasks that I did this week were: 
+* Examined the availability of historical load and generation data from open-source repositories.
+* Assessed the granularity of different datasets—hourly vs. minute-level data—and their implications for modeling.
+* Researched synthetic dataset generation techniques and whether they could supplement existing real-world data.
+* Studied case studies that used PGLib-OPF to understand the applicability of its datasets.
 ## 2/22 - 2/28
-Reviewed dataset licensing and accessibility issues to determine feasibility for research use.
-Investigated possible ways to merge multiple datasets for a more comprehensive power flow test suite.
-Looked into academic papers that referenced large-scale power system datasets and evaluated their sources.
-Compiled a preliminary list of datasets that align with HELF and PINN research goals.
+The tasks that I did this week were: 
+* Reviewed dataset licensing and accessibility issues to determine feasibility for research use.
+* Investigated possible ways to merge multiple datasets for a more comprehensive power flow test suite.
+* Looked into academic papers that referenced large-scale power system datasets and evaluated their sources.
+* Compiled a preliminary list of datasets that align with HELF and PINN research goals.
 ## 3/1 - 3/7
-Refined dataset selection criteria based on completeness, granularity, and compatibility with power flow solvers.
-Evaluated the data cleaning and transformation steps required for each dataset.
-Identified potential challenges in integrating multiple datasets for a unified analysis framework.
+The tasks that I did this week were: 
+* Refined dataset selection criteria based on completeness, granularity, and compatibility with power flow solvers.
+* Evaluated the data cleaning and transformation steps required for each dataset.
+* Identified potential challenges in integrating multiple datasets for a unified analysis framework.
 Currently this leaves the checklist with:
 - [X] Research the structure of listed datasets to see viability
 - [ ] Loads datasets into tensors to be read by the network
