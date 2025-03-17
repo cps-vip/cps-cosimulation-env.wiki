@@ -593,6 +593,8 @@ The work I did today revolves around trying to install from source and using col
 
 ![image](https://github.com/user-attachments/assets/ceab2071-0cc8-4e64-9a4a-8f5e104a4ef7)
 
+**3/18/2025** Updated to Jazzy by testing a new Docker build. Switched over the ROS install, the base tiryoh Docker image, and had to change a setting on the HELICS building with an extra flag. The Jazzy base of course disables pip because none of this can be simple. I need to figure out how to VENV the pip commands.
+
 
 # Appendix
 
