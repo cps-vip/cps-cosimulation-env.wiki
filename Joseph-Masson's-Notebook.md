@@ -536,6 +536,7 @@ Going to look at the presentation next time.
 Milestone 2:
 - [ ] Iterate on container and add NAV2 installations
 - [ ] Republish to GHCR
+- [ ] Write installation guide in Notebook with commands and resources (don't forget GHCR auth)
 
 **3/4/2025** I started with Natalie's notebook to find the correct NAV2 information. Here is the documentation for installation. https://docs.nav2.org/getting_started/index.html#installation
 
@@ -577,6 +578,16 @@ I think the issue is the combination of ROS2 Humble and Gazebo Harmonic is not e
 **3/14/2025** - Meeting cancelled for break.
 
 ## Week 11 - Spring Break
+
+**3/17/2025** Tried to do some more poking around but I needed to rebuild the container again and of course Docker just created some random error to stop my progress. It won't run apt-get in the Dockerfile, which I'm pretty sure is because the cache is full or whatever. I've had to prune the Docker resources before, so I'll put a list of commands I use to reclaim space here and in the Dockerfile.
+
+```
+# docker image prune
+# docker builder prune
+# docker container prune
+```
+
+To check resource usage: ```docker system df```
 
 # Appendix
 
