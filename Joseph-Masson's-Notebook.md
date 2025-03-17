@@ -591,6 +591,9 @@ To check resource usage: ```docker system df```
 
 The work I did today revolves around trying to install from source and using colcon to build NAV2. I ended up in a rabbit hole of needing to colcon ros2 and gazebo just to find these missing packages, which of course don't exist there anyway. I'm starting to think the issue is going to be with our ROS2 installation. I'm going to try later to upgrade the Docker image to Jazzy - this version matches Harmonic best and will hopefully play nicer.
 
+![image](https://github.com/user-attachments/assets/ceab2071-0cc8-4e64-9a4a-8f5e104a4ef7)
+
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
