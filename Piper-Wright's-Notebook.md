@@ -1,4 +1,27 @@
-## Week 7
+
+
+
+
+
+
+## 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Week 8 Feb 24 - Feb 28
+
+## Week 7 Feb 17 - Feb 21
 This week I worked on the paper, section 3 part C, the previous work section for the networking team. My task for next week is to expose database update methods to the Python code.
 
 ## Week 6
