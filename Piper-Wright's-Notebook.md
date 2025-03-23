@@ -1,25 +1,15 @@
+## Week 12: March 24 - 28
 
+## Week 11: Spring break
 
+## Week 10: March 10 - March 14
+In class, Kayden and I tried to move my outstation.c code to a different directory because I was working out of the wrong one, but somehow it got deleted so I need to retype everything I did. 
 
+## Week 9: March 3 - March 7
+I started working on the exposing the database update methods to the Python code, and I think it may be finished but I am not sure if it works as I still need to test it. 
 
-
-
-## 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Week 8 Feb 24 - Feb 28
+## Week 8: Feb 24 - Feb 28
+We had the presentation.
 
 ## Week 7 Feb 17 - Feb 21
 This week I worked on the paper, section 3 part C, the previous work section for the networking team. My task for next week is to expose database update methods to the Python code.
