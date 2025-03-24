@@ -1,6 +1,7 @@
 # Spring 2025
 ## 03/24 - 03/30
-- [ ] Figure out issue with on_log_message in threads
+- [x] Figure out issue with on_log_message in threads
+- [ ] Document DNP3Outstation API changes for device modeling team
 
 The on_log_message issue with the outstation and master running in the same threads actually turned out to be very simple... it's not possible. 
 
