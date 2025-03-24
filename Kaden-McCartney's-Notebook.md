@@ -2,6 +2,30 @@
 ## 03/24 - 03/30
 - [ ] Figure out issue with on_log_message in threads
 
+The on_log_message issue with the outstation and master running in the same threads actually turned out to be very simple... it's not possible. 
+
+From dnp3.h (available at dnp3-example/c_api_example/dnp3-module/src/dnp3/include once built):
+```C
+/// @brief Set the callback that will receive all the log messages
+/// 
+/// There is only a single globally allocated logger. Calling this method a second time will return an error.
+/// 
+/// If this method is never called, no logging will be performed.
+/// @param config Configuration options for logging
+/// @param logger Logger that will receive each logged message
+/// @return Error code
+dnp3_param_error_t dnp3_configure_logging(dnp3_logging_config_t config, dnp3_logger_t logger);
+```
+
+I confirmed that the call to this function in [master.c](https://github.com/cps-vip/dnp3-example/blob/3bffa3671985809e6d88d74102605bb0caf99f73/c_api_example/dnp3-module/src/dnp3/master.c) fails, giving the error message "logging_already_configured". So the outstations and master will just have to run in two separate processes, which is already implemented in [run_fork.py](https://github.com/cps-vip/dnp3-example/blob/3bffa3671985809e6d88d74102605bb0caf99f73/c_api_example/run_fork.py).
+
+I also took a look at implementing the handler function callbacks to make sure I wasn't assigning an impossible task to my classmates. I found these resources, which show how it's possible:
+* https://stackoverflow.com/questions/53215786/when-writing-a-python-extension-in-c-how-does-one-pass-a-python-function-in-to
+* https://stackoverflow.com/questions/74899431/python-c-api-send-a-python-function-pointer-to-c-and-execute-it
+* https://docs.python.org/3/c-api/call.html#object-calling-api
+
+
+
 ## 03/17 - 03/23
 Spring break
 
