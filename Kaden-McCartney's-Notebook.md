@@ -1,4 +1,15 @@
 # Spring 2025
+## 03/24 - 03/30
+- [ ] Figure out issue with on_log_message in threads
+
+## 03/17 - 03/23
+Spring break
+
+## 03/10 - 03/16
+- [x] Provide support for teammates
+
+Still busy with exams and classes.
+
 ## 03/03 - 03/09
 - [x] Provide support for teammates
 
