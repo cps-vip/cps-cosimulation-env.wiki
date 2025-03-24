@@ -8,7 +8,7 @@ Spring break
 ## 03/10 - 03/16
 - [x] Provide support for teammates
 
-Still busy with exams and classes.
+Still busy with exams and classes. In class on Thursday, I helped Piper with getting her work running inside the VM, but somehow her progress got deleted in the process. No meeting on Friday due to the upcoming spring break.
 
 ## 03/03 - 03/09
 - [x] Provide support for teammates
