@@ -595,6 +595,12 @@ The work I did today revolves around trying to install from source and using col
 
 **3/18/2025** Updated to Jazzy by testing a new Docker build. Switched over the ROS install, the base tiryoh Docker image, and had to change a setting on the HELICS building with an extra flag. The Jazzy base of course disables pip because none of this can be simple. I need to figure out how to VENV the pip commands.
 
+## Week 12 (3/27)
+
+**3/24/2025** Natalie and I talked more about the bugs I've been having. She mentioned Nguyen has gotten NAV2 to work. I think the issue might be that I'm using a Mac? Based on my understanding of VMs that shouldn't be an issue, but I know I used a different base image of the ROS2 machine earlier in the VIP. Something I might try is having Natalie run the new VM for me and see if she can get it to work.
+
+**3/25/2025** Nguyen's notebook isn't up-to-date yet. Going to wait for that documentation for another two days and then I'll DM for his notes.
+
 
 # Appendix
 
