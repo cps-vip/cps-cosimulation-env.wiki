@@ -1136,4 +1136,5 @@ System Operation:
 * Checked in with Elliot and he's been swamped with midterms and big homework projects, so he hasn't made much progress on the software bridge
 * I'll coordinate with him to see if we can do another pair programming work session this week or next week 
 * I also got accepted for the research poster at the Undergraduate Research Symposium, but I have my ECE 4156 professor just announced a midterm during my timeblock. I reached out and was putting on the waiting list for a research talk earlier in the day if a slot opens up
+
 [Back to Top](#Spring-2024)
