@@ -220,9 +220,18 @@ To-Do 3/7/25
   - [ ] Upload platformio example code to rp2040 on my desktop PC
   - [ ] Get ping/pong example running with serial connection between ROS2 Humble on my PC and the rp2040 in the breadboard
 
-## Week 10: Finalize microROS? Tiny hardware changes
+## Week 12: Finalize microROS? Tiny hardware changes
 
 To-do
 - [ ] Update bearings for correct OD
 - [ ] Update battery order to be 3S, not 6S
+- [ ] Get platformio working
+
+- March 24, 2025
+  - Tried following instructions for rp2040 but getting error 'ament_cmake clone failed: too many arguments'
+  - I think this comes from too many spaces in the git clone command and there's no easy fix for this. All the github issues are still open
+    - https://github.com/micro-ROS/micro_ros_platformio/issues/111
+    - https://github.com/micro-ROS/micro_ros_platformio/issues/119
+  - I will try running the platformio code in a docker container to get it to work per wiki here https://github.com/hippo5329/micro_ros_arduino_examples_platformio/wiki#development-on-windows-or-linux-desktop-and-use-vscode-remote-development-ssh-to-rpi45
+
 
