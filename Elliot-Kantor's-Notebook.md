@@ -235,3 +235,16 @@ To-do
   - I will try running the platformio code in a docker container to get it to work per wiki here https://github.com/hippo5329/micro_ros_arduino_examples_platformio/wiki#development-on-windows-or-linux-desktop-and-use-vscode-remote-development-ssh-to-rpi45
 
 
+- March 25, 2025
+  - Fixed CAD to use 19mm bearings instead of 14mm
+  - Updated bearing mount and driven bearing mounts and ensured assembly still works
+  - May need to incorporate some way to keep the bearings in their mount during small lateral jostles
+  - Considering looking at 18650 batteries for the robot but it may not make sense for capacity and balancing reasons
+![image](https://github.com/user-attachments/assets/68b49dee-f2fd-4348-b366-75dc911a3d04)
+![image](https://github.com/user-attachments/assets/31e0b60e-bd4c-4bd6-bb26-4865cf20aaab)
+
+To-do
+- [x] Update bearings for correct OD
+- [ ] Update battery order to be 3S, not 6S
+- [ ] Investigate 18650 batteries
+- [ ] Get platformio working
