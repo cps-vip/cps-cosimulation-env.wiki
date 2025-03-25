@@ -1030,7 +1030,7 @@ https://gtvault-my.sharepoint.com/:x:/g/personal/ekantor3_gatech_edu/EXr7dCFVmT5
 > * bearings are thicker than we anticipated, can do an embedded print for fun but more realistic approach is to design some sort of clasp so they don't slide out even though they are listed as snap fit
 * Overall, looking at our checklist in the presentation, we've made significant progress! I will continue working on the electrical schematic and verifying the voltage regulation and logic level shifting requirements and Elliot will continue working on the software bridge, which may take a little longer than expected and is a little out of comfort zone so I'll support when I'm done with my task
 
-## 2/26/25: Individual
+## 2/26/25 - Individual
 * Verified all of the components we ordered (batteries, encoder, motors, microcontrollers, logic level shifters, motor controller, LIDAR, and buck-boost converters) are compatible with each other electrically and logically
 * Made a crude mock-up of the system to visualize connectivity of components:
 ![image](https://github.com/user-attachments/assets/4b8ce8dd-f66f-4b2d-a28b-1c7b16b3c2a6)
@@ -1086,16 +1086,16 @@ System Operation:
 * created slide for midterm presentation:
 ![image](https://github.com/user-attachments/assets/0fae9573-1383-4a8e-869d-67e33c6fae52)
 
-## 2/27/25: Class Meeting
+## 2/27/25 - Class Meeting
 * Presented interim slides
 * Feedback from Will: put mission description at the beginning, good explanations of how everything works together, keep exploring sensors
 
-## 2/28/25: Team Meeting
+## 2/28/25 - Team Meeting
 * No new updates from other teams
 * Elliot and I will troubleshoot the micro-ROS tutorial (Elliot was experiencing an issue with not being able to see the ping and pong topics when running `ros2 topic list` after launching an example with a microros agent, ros2 node, and microros node)
 
 # Week 9
-## 3/4/25: Individual & Subteam Meeting
+## 3/4/25 - Individual & Subteam Meeting
 * I've finished the rough draft of my proposal for senior design, which encompasses mine and Elliot's robot design work in this VIP
 * This final proposal is due the week of April 14th I believe, so I have some time to polish it and get feedback from Will, Sam, and Dr. Lanterman
 * I will probably revise it later this week or early next week
@@ -1109,5 +1109,31 @@ System Operation:
 * While this works right now, this may become an issue in the future if we need to run the microros agent at the same time as a robot which requires a ros domain id, but an alternative solution suggested in multiple forums was using docker to run the micro-ros agent with a command like this (note that this is for an example with a teensyduino, which is not quite our use case but similar enough): `docker run -it --rm -v /dev:/dev --privileged --net=host microros/micro-ros-agent:foxy serial --dev /dev/serial/by-id/usb-Teensyduino_USB_Serial_6014540-if00 -v6`
 * One nice thing though is that we ran the micro-ros example on the humble distribution used by our VIP team, which is a relief that we do not need to try and migrate over from foxy ourselves as we previously thought
 * Next steps: our use case is having an encoder sending data to the Teensy, which will publish that data to a ros2 topic that the Raspberry Pi can also see and process, so we now need to see if we can replicate the micro-ros tutorial between a Teensy and an RPi, with the micro-ros node on the Teensy and the ros2 node and micro-ros agent (acts as middle-man) on the RPi
- 
+
+## 3/6/25 - Class Meeting
+* I will continue revising my senior design proposal
+* Elliot will continue building the software bridge and I will help as needed
+
+# Week 10
+## 3/10/25 - Individual
+* Began deep cleaning my senior design proposal and cut down the executive summary from 2.5 pages to 1 page and revised the rest of the sections to remove redundant wording
+![image](https://github.com/user-attachments/assets/9e2d9402-e12f-4706-a177-3b7181df5796)
+
+## 3/11/25 - Class Meeting
+* Most people were gone because of spring break, and not much progress has been made because of midterms
+* Got added to the senior design parts order through Will, so I can manage and receive orders for me and Elliot
+## 3/12/25 - Individual
+* Checked with senior design professor about including part order links in references section because there's no IEEE format for those
+![image](https://github.com/user-attachments/assets/e0c74444-d575-4df9-b3c6-3cf809d49faf)
+
+# Week 11 - Spring Break!
+
+# Week 12
+## 3/25/25 - Individual
+* Reached out to Sam, Will, and Dr. Lanterman about revising my senior design proposal
+* I need to have 2 more meetings with Dr. Lanterman, so I'll schedule those once I get some feedback
+![image](https://github.com/user-attachments/assets/0f4b14c1-3589-4bfa-b546-f6c9751c7527)
+* Checked in with Elliot and he's been swamped with midterms and big homework projects, so he hasn't made much progress on the software bridge
+* I'll coordinate with him to see if we can do another pair programming work session this week or next week 
+* I also got accepted for the research poster at the Undergraduate Research Symposium, but I have my ECE 4156 professor just announced a midterm during my timeblock. I reached out and was putting on the waiting list for a research talk earlier in the day if a slot opens up
 [Back to Top](#Spring-2024)
