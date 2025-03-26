@@ -1,10 +1,10 @@
 ## Week 12: March 24 - 28
-- [] Finish exposing the database update methods in outstation.c in c_api_example
+- [ ] Finish exposing the database update methods in outstation.c in c_api_example
 
 ## Week 11: Spring break
 
 ## Week 10: March 10 - March 14
-- [] Finish exposing the database update methods in outstation.c in c_api_example
+- [ ] Finish exposing the database update methods in outstation.c in c_api_example
 In class, Kayden and I tried to move my outstation.c code to a different directory because I was working out of the wrong one, but somehow it got deleted so I need to retype everything I did. 
 
 ## Week 9: March 3 - March 7
