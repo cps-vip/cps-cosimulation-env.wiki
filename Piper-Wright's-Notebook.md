@@ -1,8 +1,10 @@
 ## Week 12: March 24 - 28
+[] Finish exposing the database update methods in outstation.c in c_api_example
 
 ## Week 11: Spring break
 
 ## Week 10: March 10 - March 14
+[] Finish exposing the database update methods in outstation.c in c_api_example
 In class, Kayden and I tried to move my outstation.c code to a different directory because I was working out of the wrong one, but somehow it got deleted so I need to retype everything I did. 
 
 ## Week 9: March 3 - March 7
@@ -12,6 +14,7 @@ I started working on the exposing the database update methods to the Python code
 We had the presentation.
 
 ## Week 7 Feb 17 - Feb 21
+[X] Write my portion of the paper. 
 This week I worked on the paper, section 3 part C, the previous work section for the networking team. My task for next week is to expose database update methods to the Python code.
 
 ## Week 6
