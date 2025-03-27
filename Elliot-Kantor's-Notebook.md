@@ -248,3 +248,16 @@ To-do
 - [ ] Update battery order to be 3S, not 6S
 - [ ] Investigate 18650 batteries
 - [ ] Get platformio working
+
+- March 27, 2025
+  - Updated battery assumptions to only use 30mins time instead of 2 hrs -> 2500mah capacity needed, 12V
+  - Investigated 18650 batteries ($3-7) but we need to load balance and have 3 of them. More convenient to get a pack if possible 
+  - Found a listing $21 for the right battery with included charger on amazon https://www.amazon.com/Seasider-2600mAh-Rechargeable-Battery-Replacement/dp/B0D3YW51WJ/ref=sr_1_3?dib=eyJ2IjoiMSJ9.Y0cj0xKV59onUMlJ733X26bViOUtq8mRYpxbknVebFz6mkaJxFrLA5MtpnsvsCUMCUwS7mZ0GTOkq3FMrWq7yaJv22TxfRMJlMM-dIuNS548doQYqM97cC9ObflqHHdDFkOgwViBgsxfE7i7lSprILHQoODQNNpK-5GuuTbqdUJGotctVC4XM-hfpbbFgQbkwxwlWFS29H6K8uxDWiqJiSJ2M5fuok2pHgCsrUNGUQKEFnVY9WX3ZGmhBnUn9sIBcA9AKaBeQLcGsHlusaYFlOK_HcsraBTsLru3RMDvoSITAgzCCslb9XmWh9xeH_jUyuPnW1BcIy6wD-R43DeWv3x5612ZPHHDEJH-GpPQFfEp2IzmYdmCxsDWa9x0ksUty9vxokhiDyJiXwvAhfJSThb6R6GVQuC3bRsn8G8ezdCG9RDH4IhmIaSArRe5XbTH.nSdgNqAS84fr8wo7GXrQhRSrcGqmG7QytUA9kNj-IFY&dib_tag=se&keywords=12v%2B2500mah%2Bbattery&qid=1743111390&sr=8-3&th=1
+  - Connected vscode to docker container to develop microros code in an environment where it can build with platformio
+
+To-do
+- [x] Update bearings for correct OD
+- [x] Update battery order to be 3S, not 6S
+- [x] Investigate 18650 batteries
+- [ ] Get platformio working
+- [ ] Update cad to include space for battery and charging port
