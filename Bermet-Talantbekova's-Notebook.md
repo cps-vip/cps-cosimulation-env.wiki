@@ -294,6 +294,18 @@ Controls - For that above example, how would we actually tell the other outstati
 #Week 10 
 Still working on Task3 and completing DNP documentation
 
+# Week 12 Guest Lecture
+Lecute guest - Trevor M.Lewis
+Cyber Network Operations 
+Observed problems in Critical Infrastructure:
+Why do attacks on Critical Infrsatructure exits? 
+- Vulnerabilities --> sush as knows CVs, patched, zero days
+- Architecture> Engineer Failires --> Inhelful Congiguration - Miscondfiguration 
+_ Defense Failures -->  Technolgy Indeqaucies , technology Bypasses --> Secuirty Operations Failures
+
+
+
+
 
 
 
