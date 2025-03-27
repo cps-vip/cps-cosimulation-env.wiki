@@ -1,3 +1,13 @@
+**3/24/2025-3/30/2025**
+
+- [ ] Write up API for the objects (so that data is known what to transfer)
+- [ ] Fix file names/class names + delete empty files (and look at what could be merged)
+- [ ] Look into the remaining objects (Station_Device, Master_Station, station_gateway, etc)/research and see which ones to begin work on
+
+I asked Chungman what more we could do and he said now we are talking with the networking team about integration. We asked the networking team what they need from us and they said they need an API for the objects/classes so they know what data is being transferred between the devices. I have to look at the extra files on the devices because it seems there is info in it and maybe something can be merged.
+
+A guest speaker came today and it was very informative. He discussed how there is a disconnect between theoretical/practical which leaves a lot of gaps in security. Also, most defense being developed right now is "junk", as in there are many vulnerabilities that can be taken advantage of. That is why research is so important, so that it can be thoroughly tested. Also, it is hard to protect large scale networks since there are so many points of entry. Within most corporations, there is the cyper group, the IT group, and the OT group. Each group has drastically different knowledge bases but they are intertwined. The problem is, these groups do not communicate frequently, which leaves a lot to be desired in security. There needs to be improvement here, where people, technology, and research is considered, not just technology.
+
 **3/17/2025-3/23/2025**
 
 Spring break :)
