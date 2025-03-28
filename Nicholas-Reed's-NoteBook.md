@@ -219,7 +219,8 @@ class Switchgear:
 * Updated my OS, so I had to re-install nix.
 * Was not able to attend class this week, but I attended Friday's meeting. 
 * Continued to read through the documentation on C extension. I noticed that in the current state, the outstation does not add the module to the initialization table. I added the following code to the outstation:
-`int main(int argc, char *argv[]) {
+```
+int main(int argc, char *argv[]) {
 
     PyStatus status;
     PyConfig config;
@@ -252,6 +253,13 @@ class Switchgear:
     if (!pmodule) {
         PyErr_Print();
         fprintf(stderr, "Error: could not import module 'dnp3_extensions'\n");
-    }`
+    }
+```
+* I am not 100% sure if this is necessary, but will check in with Kaden. This should allow the `PyInit_outstation()` function to be called automatically, which should initialize the module. 
+* Trying to understand compilation and linkage since this is the last step before using the extension. Currently reading this resource: [Source](https://docs.python.org/3/extending/building.html#building)
+* In the meantime, the Device Modeling team is almost done with their models, so the networking team is looking to get a working instance of DNP3. Currently, I am tasked with exposing callback functions. More specifically, the Outstation receives SELECT and OPERATE requests from the Master. The methods that handle this in the extension module need to be exposed python so that the Device-Modeling team can use these methods in a high-level language.
+* To-Do:
+- [ ] continue working on exposing methods in the outstation.
+- [ ] Begin writing methods in the C extension module to set callback methods. 
 
 
