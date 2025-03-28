@@ -217,5 +217,41 @@ class Switchgear:
 
 ### Week of 03/23/2025
 * Updated my OS, so I had to re-install nix.
+* Was not able to attend class this week, but I attended Friday's meeting. 
+* Continued to read through the documentation on C extension. I noticed that in the current state, the outstation does not add the module to the initialization table. I added the following code to the outstation:
+`int main(int argc, char *argv[]) {
+
+    PyStatus status;
+    PyConfig config;
+    PyConfig_InitPythonConfig(&config);
+
+    /* Add a built-in module, before Py_Initialize */
+    if (PyImport_AppendInittab("dnp3_extensions", PyInit_outstation) == -1) {
+        fprintf(stderr, "Error: could not extend in-built modules table\n");
+        exit(1);
+    }
+
+    /* Pass argv[0] to the Python interpreter */
+    status = PyConfig_SetBytesString(&config, &config.program_name, argv[0]);
+    if (PyStatus_Exception(status)) {
+        goto exception;
+    }
+
+    /* Initialize the Python interpreter.  Required.
+       If this step fails, it will be a fatal error. */
+    status = Py_InitializeFromConfig(&config);
+    if (PyStatus_Exception(status)) {
+        goto exception;
+    }
+    PyConfig_Clear(&config);
+
+    /* Optionally import the module; alternatively,
+       import can be deferred until the embedded script
+       imports it. */
+    PyObject *pmodule = PyImport_ImportModule("dnp3_extensions");
+    if (!pmodule) {
+        PyErr_Print();
+        fprintf(stderr, "Error: could not import module 'dnp3_extensions'\n");
+    }`
 
 
