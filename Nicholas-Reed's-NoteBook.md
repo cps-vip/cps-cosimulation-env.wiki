@@ -212,3 +212,10 @@ class Switchgear:
 * I read through Kaden's notebook and familiarized myself with the extension module based architecture. 
 * Go into virtual environment to work on exposing the C methods (look at the C_API_EXAMPLE README)
 
+### Week of 03/16/2025
+* This week was spring break, didn't really do anything. 
+
+### Week of 03/23/2025
+* Updated my OS, so I had to re-install nix.
+
+
