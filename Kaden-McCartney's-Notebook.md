@@ -3,6 +3,8 @@
 - [x] Figure out issue with on_log_message in threads
 - [ ] Document DNP3Outstation API changes for device modeling team
 
+Thursday we had a guest lecturer, so no progress there. At our Friday meeting, only Nicholas and Piper from the networking team showed up. Maria and Chungman also showed up, and I was able to walk them through next steps for network integration (mainly, diagramming and documenting what data should be sent to/from each device). They created a [Google Doc](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0) for it. I also walked Nicholas and Piper through their tasks in more detail.
+
 The on_log_message issue with the outstation and master running in the same threads actually turned out to be very simple... it's not possible. 
 
 From dnp3.h (available at dnp3-example/c_api_example/dnp3-module/src/dnp3/include once built):
