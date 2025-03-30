@@ -601,6 +601,9 @@ The work I did today revolves around trying to install from source and using col
 
 **3/25/2025** Nguyen's notebook isn't up-to-date yet. Going to wait for that documentation for another two days and then I'll DM for his notes.
 
+**3/28/2025** Was out of town for the weekend, so I was unable to attend the sub team meeting. I shared my progress with the team on Discord.
+
+**3/30/2025** Nguyen's notebook is still not up-to-date so I just sent him a few questions on his system/version/notes about installing NAV2. I'll work with his responses for a better direction this next week.
 
 # Appendix
 
