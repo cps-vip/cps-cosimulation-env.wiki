@@ -641,7 +641,6 @@ To run demo: ```ros2 launch nav2_bringup tb3_simulation_launch.py headless:=Fals
 Next step: adding commands to Dockerfile!
 
 
-# TODO update checklist with issue
 
 # Appendix
 
