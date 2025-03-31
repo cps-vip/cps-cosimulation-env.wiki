@@ -261,3 +261,14 @@ To-do
 - [x] Investigate 18650 batteries
 - [ ] Get platformio working
 - [ ] Update cad to include space for battery and charging port
+
+- March 30, 2025
+  - Met with Sabina and decided on the following action items for me
+  - Decided to go forward with a Gazebo simulation of the robot so Sabina can get the robot's ROS code working
+    - We will also get nav2 running in Gazebo. We would get the instructions from the robot navigation subteam but it seems they don't have theirs working at this point.
+
+To-do
+- [x] Get platformio working (works in a docker container)
+- [ ] Update cad to include space for battery and charging port
+- [ ] Make bearing mounts have embedded bearings to make sure they can't pop out during use
+- [ ] Start printing components and maybe screw down to a board or something
