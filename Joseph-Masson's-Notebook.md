@@ -605,6 +605,12 @@ The work I did today revolves around trying to install from source and using col
 
 **3/30/2025** Nguyen's notebook is still not up-to-date so I just sent him a few questions on his system/version/notes about installing NAV2. I'll work with his responses for a better direction this next week.
 
+## Week 13 (4/3)
+
+**3/31/2025** Nguyen confirmed with me that they were able to follow the basic setup instructions from NAV2 documentation on a Jazzy machine. After conferring with Natalie, I'm going to go back to trying to upgrade the VM to Jazzy, then I can add NAV2 on top of it. Just because of the compatibility errors, I think this is the next best step.
+
+# TODO update checklist
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
