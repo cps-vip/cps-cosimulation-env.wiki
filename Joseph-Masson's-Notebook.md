@@ -482,13 +482,13 @@ Here's my task list for the next week/week and a half:
 - [x] Include a Gazebo Fortress installation to the container **Complete 2/13**
 - [x] Publish new container to GHCR (will need Safiy's notes on this) **Complete 2/14**
 
-Milestone 2 (updated below):
+Milestone 2 (more updates below):
 - [ ] Iterate on container and add NAV2 installations
 - [ ] Republish to GHCR
 
 Going to start taking a closer look Monday!
 
-## Week 6 (2/13)
+## Week 6 (2/13)a
 
 **2/10/2025** I cloned Safiy's repo and ran ```docker build``` on my own system. Unsurprisingly, it takes a long time to download all the different files (Ubuntu, HELICS) and build them. Safiy's Dockerfile is notably different from what DeDockify spat out for Sabina's, either her Dockerfile was really different or that tool did not do well with our containers. I also needed to a little work to clean my Docker storage - it was clogged and stopped the build from working. Total build time was 15 minutes.
 
@@ -535,8 +535,11 @@ Going to look at the presentation next time.
 
 Milestone 2:
 - [ ] Iterate on container and add NAV2 installations
+    - [x] Update container to Jazzy **Complete 3/31**
+    - [ ] Add NAV2 installation to container
 - [ ] Republish to GHCR
 - [ ] Write installation guide in Notebook with commands and resources (don't forget GHCR auth)
+- [ ] Open issue for HELICS command failure in building image
 
 **3/4/2025** I started with Natalie's notebook to find the correct NAV2 information. Here is the documentation for installation. https://docs.nav2.org/getting_started/index.html#installation
 
@@ -609,7 +612,17 @@ The work I did today revolves around trying to install from source and using col
 
 **3/31/2025** Nguyen confirmed with me that they were able to follow the basic setup instructions from NAV2 documentation on a Jazzy machine. After conferring with Natalie, I'm going to go back to trying to upgrade the VM to Jazzy, then I can add NAV2 on top of it. Just because of the compatibility errors, I think this is the next best step.
 
-# TODO update checklist
+**4/1/2025** Using all of my skills, I was able to update the Docker VM to ROS2 Jazzy. The base Ubuntu image changes between Tiryoh's Humble and Jazzy VMs, so there were a couple of compatibility issues to change around the board. Updating to Jazzy was easy - all of the commands are the same after you change 'humble' to 'jazzy'.
+
+The challenge was making the C/HELICS stuff carry over. Ubuntu 22.04 disallows using ```RUN pip```, so you have to spin up a virtual environment to install packages with that. Even with that change, one command was not cooperating. I've commented it out for now, since it doesn't relate to my overall goals, but I'll need to open an issue to fix it later.
+
+Here's the commit with my changes: https://github.com/cps-vip/helics-dockerfiles/commit/bed1ec1040291c19e1f121f9be1cdfca434d7804
+
+Here's a better commit with more comments and organization: https://github.com/cps-vip/helics-dockerfiles/commit/4e518f88ab5f590a9196a9b4a847474213ea14db
+
+**4/2/2025** Today is the moment of truth! Can I install NAV2 after changing the entire system.
+
+# TODO update checklist with issue
 
 # Appendix
 
