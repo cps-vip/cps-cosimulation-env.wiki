@@ -620,7 +620,26 @@ Here's the commit with my changes: https://github.com/cps-vip/helics-dockerfiles
 
 Here's a better commit with more comments and organization: https://github.com/cps-vip/helics-dockerfiles/commit/4e518f88ab5f590a9196a9b4a847474213ea14db
 
-**4/2/2025** Today is the moment of truth! Can I install NAV2 after changing the entire system.
+**4/2/2025** Today's target was to successfully install NAV2 on the Jazzy machine. It worked like a charm. Compared to the compatibility issues I had in Humble, Jazzy went exactly as it should have.
+
+I followed the instructions here: https://docs.nav2.org/getting_started/index.html
+By using the commands for Jazzy (see below), I was able to get everything to install correctly. I got the demo to come up with Gazebo Harmonic and RViz:
+
+<img width="1436" alt="Screenshot 2025-03-31 at 3 46 56 PM" src="https://github.com/user-attachments/assets/a82c4173-9ae8-43e2-9906-7a07a3f54d96" />
+
+Here are the commands I ran:
+```
+sudo apt install ros-jazzy-navigation2
+sudo apt install ros-jazzy-nav2-bringup
+sudo apt install ros-jazzy-nav2-minimal-tb* #Doesn't do anything
+source /opt/ros/jazzy/setup.bash
+export GAZEBO_MODEL_PATH=$GAZEBO_MODEL_PATH:/opt/ros/jazzy/share/turtlebot3_gazebo/models #Possibly not needed
+```
+
+To run demo: ```ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False```
+
+Next step: adding commands to Dockerfile!
+
 
 # TODO update checklist with issue
 
