@@ -1137,4 +1137,26 @@ System Operation:
 * I'll coordinate with him to see if we can do another pair programming work session this week or next week 
 * I also got accepted for the research poster at the Undergraduate Research Symposium, but I have my ECE 4156 professor just announced a midterm during my timeblock. I reached out and was putting on the waiting list for a research talk earlier in the day if a slot opens up
 
+## 3/27/25 - Subteam Meeting
+* Elliot updated battery assumptions to only use 30mins time instead of 2 hrs, so only 2500mah capacity is needed
+* He found a listing $21 for the right battery with included charger on amazon https://www.amazon.com/Seasider-2600mAh-Rechargeable-Battery-Replacement/dp/B0D3YW51WJ/ref=sr_1_3?dib=eyJ2IjoiMSJ9.Y0cj0xKV59onUMlJ733X26bViOUtq8mRYpxbknVebFz6mkaJxFrLA5MtpnsvsCUMCUwS7mZ0GTOkq3FMrWq7yaJv22TxfRMJlMM-dIuNS548doQYqM97cC9ObflqHHdDFkOgwViBgsxfE7i7lSprILHQoODQNNpK-5GuuTbqdUJGotctVC4XM-hfpbbFgQbkwxwlWFS29H6K8uxDWiqJiSJ2M5fuok2pHgCsrUNGUQKEFnVY9WX3ZGmhBnUn9sIBcA9AKaBeQLcGsHlusaYFlOK_HcsraBTsLru3RMDvoSITAgzCCslb9XmWh9xeH_jUyuPnW1BcIy6wD-R43DeWv3x5612ZPHHDEJH-GpPQFfEp2IzmYdmCxsDWa9x0ksUty9vxokhiDyJiXwvAhfJSThb6R6GVQuC3bRsn8G8ezdCG9RDH4IhmIaSArRe5XbTH.nSdgNqAS84fr8wo7GXrQhRSrcGqmG7QytUA9kNj-IFY&dib_tag=se&keywords=12v%2B2500mah%2Bbattery&qid=1743111390&sr=8-3&th=1
+* I will reach out to Will next week to clarify the parts ordering process through GTRI
+* A couple parts have been delivered, so I need to pick them up next week from CRB
+* We decided to go forward with a Gazebo simulation of the robot so I can start working on the ROS code/sensor processing we need
+* We will also get nav2 running in Gazebo, and would get the instructions from the robot navigation subteam but it seems they don't have theirs working at this point
+* Elliot has gotten platformIO working for programming and will update our CAD to include space for battery and charging port
+
+## 3/28/25 - Team Meeting
+* I was about to board a flight to nationals so I provided an update about my and Elliot's progress on the CAD and platformIO
+* Elliot and I set up a work session next Tuesday (4/1) to continue working on the software component of the project
+* I also need to reach out the person at GTRI managing my charge code for the VIP PURA because I think getting close to running out of hours
+
+# Week 13
+## 4/1/25 - Individual & Subteam Meeting
+* Elliot and I agreed last week that I need to get Gazebo and NAV2 working to begin simulating the LIDAR and navigation of the robot based on feedback from our sensors
+* I pulled down the image with the ROS-Gazebo bridge with `docker pull ghcr.io/cps-vip/helics-ros2-gz:latest` and then ran it with `docker run -p 6080:80 --security-opt seccomp=unconfined --shm-size=512m ghcr.io/cps-vip/helics-ros2-gz:latest` (based on command for the tiyroh ros/humble image I initially worked with)
+* I read to Joseph's notebook to get a better understanding of what progress he's made on integrating ROS, HELICS, Gazebo, and NAV2
+> * It seems like he's been communicating with Natalie and Nguyen about the NAV2 installation and Nguyen got NAV2 working on a ROS Jazzy VM, and Joseph replicated this installation by doing it in his own VM and ran a basic NAV2 example
+* I reached out to Joseph to ask if he could put an image of his container on the registry so I can work off of it, and also asked him whether he wanted to work together on getting LIDAR/SLAM via Gazebo/NAV2 because that's a major component of the final product
+
 [Back to Top](#Spring-2024)
