@@ -272,3 +272,25 @@ To-do
 - [ ] Update cad to include space for battery and charging port
 - [ ] Make bearing mounts have embedded bearings to make sure they can't pop out during use
 - [ ] Start printing components and maybe screw down to a board or something
+
+## Week 13
+
+- April 1, 2025
+  - Met with Sabina to discuss actual steps to simulate the robot
+  - Asking Joseph to make robot in gazebo and use nav2 and slam toolbox to use lidar to sense the world, reference a nominal map, then pathfind to the destination
+  - Updated CAD to embed bearings inside while printing (and still not need supports). Before:
+<img width="513" alt="image" src="https://github.com/user-attachments/assets/f9fae0be-a754-4ba6-accf-d9b496e453d7" />
+<img width="633" alt="image" src="https://github.com/user-attachments/assets/7c5cec8f-e344-4e3e-9658-1e879e887cdc" />
+
+
+After:
+<img width="473" alt="image" src="https://github.com/user-attachments/assets/7d01b55f-fe3a-44eb-ac1a-15910addbf98" />
+<img width="712" alt="image" src="https://github.com/user-attachments/assets/3190c1d6-5096-4134-bd3b-437e5da4917d" />
+
+
+To-do
+- [x] Update cad to include space for battery and charging port
+- [x] Make bearing mounts have embedded bearings to make sure they can't pop out during use
+- [ ] Start printing components and maybe screw down to a board or something
+- [x] Write experimental code to pass stuff through teensy and see if it compiles lol
+- [ ] Transition to jazzy and make sure everything builds
