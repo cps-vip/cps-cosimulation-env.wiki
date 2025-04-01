@@ -654,7 +654,8 @@ The package is now available in the Packages page of the organization! (https://
 Pull with ```docker pull ghcr.io/cps-vip/ros2-jazzy-gz-harmonic-nav2:latest```
 Run with ```docker run -p 6080:80 ros2-jazzy-gz-harmonic-nav2```
 
-#todo fix package page, complete checklist
+# todo fix package page?, complete checklist
+# slides - jazzy compatibility -> demo photos, documentation, package page
 
 # Appendix
 
