@@ -534,9 +534,9 @@ Going to look at the presentation next time.
 ## Week 9 (3/6)
 
 Milestone 2:
-- [ ] Iterate on container and add NAV2 installations
+- [ ] Iterate on container and add NAV2 installations **Complete 4/2**
     - [x] Update container to Jazzy **Complete 3/31**
-    - [ ] Add NAV2 installation to container
+    - [x] Add NAV2 installation to container **Complete 4/2**
 - [ ] Republish to GHCR
 - [ ] Write installation guide in Notebook with commands and resources (don't forget GHCR auth)
 - [ ] Open issue for HELICS command failure in building image
@@ -608,11 +608,12 @@ The work I did today revolves around trying to install from source and using col
 
 **3/30/2025** Nguyen's notebook is still not up-to-date so I just sent him a few questions on his system/version/notes about installing NAV2. I'll work with his responses for a better direction this next week.
 
+**3/30/2025** Nguyen confirmed with me that they were able to follow the basic setup instructions from NAV2 documentation on a Jazzy machine. After conferring with Natalie, I'm going to go back to trying to upgrade the VM to Jazzy, then I can add NAV2 on top of it. Just because of the compatibility errors, I think this is the next best step.
+
+
 ## Week 13 (4/3)
 
-**3/31/2025** Nguyen confirmed with me that they were able to follow the basic setup instructions from NAV2 documentation on a Jazzy machine. After conferring with Natalie, I'm going to go back to trying to upgrade the VM to Jazzy, then I can add NAV2 on top of it. Just because of the compatibility errors, I think this is the next best step.
-
-**4/1/2025** Using all of my skills, I was able to update the Docker VM to ROS2 Jazzy. The base Ubuntu image changes between Tiryoh's Humble and Jazzy VMs, so there were a couple of compatibility issues to change around the board. Updating to Jazzy was easy - all of the commands are the same after you change 'humble' to 'jazzy'.
+**3/31/2025** Using all of my skills, I was able to update the Docker VM to ROS2 Jazzy. The base Ubuntu image changes between Tiryoh's Humble and Jazzy VMs, so there were a couple of compatibility issues to change around the board. Updating to Jazzy was easy - all of the commands are the same after you change 'humble' to 'jazzy'.
 
 The challenge was making the C/HELICS stuff carry over. Ubuntu 22.04 disallows using ```RUN pip```, so you have to spin up a virtual environment to install packages with that. Even with that change, one command was not cooperating. I've commented it out for now, since it doesn't relate to my overall goals, but I'll need to open an issue to fix it later.
 
@@ -620,7 +621,7 @@ Here's the commit with my changes: https://github.com/cps-vip/helics-dockerfiles
 
 Here's a better commit with more comments and organization: https://github.com/cps-vip/helics-dockerfiles/commit/4e518f88ab5f590a9196a9b4a847474213ea14db
 
-**4/2/2025** Today's target was to successfully install NAV2 on the Jazzy machine. It worked like a charm. Compared to the compatibility issues I had in Humble, Jazzy went exactly as it should have.
+**4/1/2025** Today's target was to successfully install NAV2 on the Jazzy machine. It worked like a charm. Compared to the compatibility issues I had in Humble, Jazzy went exactly as it should have.
 
 I followed the instructions here: https://docs.nav2.org/getting_started/index.html
 By using the commands for Jazzy (see below), I was able to get everything to install correctly. I got the demo to come up with Gazebo Harmonic and RViz:
@@ -640,7 +641,20 @@ To run demo: ```ros2 launch nav2_bringup tb3_simulation_launch.py headless:=Fals
 
 Next step: adding commands to Dockerfile!
 
+**4/2/2025** Today I added the necessary installation and sourcing commands to the Dockerfile.
 
+Here's the commit with the additions: https://github.com/cps-vip/helics-dockerfiles/commit/d624760d5c4b25d3edc3a4e3b4999433c4e36d76
+
+Here's the PR with the Jazzy/NAV2 changes: https://github.com/cps-vip/helics-dockerfiles/pull/3
+
+Since there is an existing Humble-Harmonic container available on GHCR here: https://github.com/orgs/cps-vip/packages/container/package/helics-ros2-gz, I feel okay overwriting the repo with the up-to-date version.
+
+The package is now available in the Packages page of the organization! (https://github.com/orgs/cps-vip/packages/container/package/ros2-jazzy-gz-harmonic-nav2)
+
+Pull with ```docker pull ghcr.io/cps-vip/ros2-jazzy-gz-harmonic-nav2:latest```
+Run with ```docker run -p 6080:80 ros2-jazzy-gz-harmonic-nav2```
+
+#todo fix package page, complete checklist
 
 # Appendix
 
