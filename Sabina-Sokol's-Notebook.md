@@ -1159,5 +1159,8 @@ System Operation:
 > * It seems like he's been communicating with Natalie and Nguyen about the NAV2 installation and Nguyen got NAV2 working on a ROS Jazzy VM, and Joseph replicated this installation by doing it in his own VM and ran a basic NAV2 example
 * I reached out to Joseph to ask if he could put an image of his container on the registry so I can work off of it, and also asked him whether he wanted to work together on getting LIDAR/SLAM via Gazebo/NAV2 because that's a major component of the final product
 * Elliot and I need to clarify later today what needs to go through ros/microros between the Teensy and the RPI and create a diagram of the communication and software requirements 
+* Update: Joseph put his container on the register and I was able to run the example he ran with `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`!
+![image](https://github.com/user-attachments/assets/3c95696d-3d90-4f64-87b8-6916bd44a3f1)
+
 
 [Back to Top](#Spring-2024)
