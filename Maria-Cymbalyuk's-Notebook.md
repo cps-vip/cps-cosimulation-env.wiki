@@ -1,3 +1,14 @@
+**3/31/2025-4/6/2025**
+
+- [X] Write up API for the objects
+- [ ] Fix file names/class names + delete empty files (and look at what could be merged)
+
+I wrote up the API for the objects, giving the priority (0-3), the protocol (DNP3 vs ICP), and the data that is being transferred from the object. Interestingly, it seems it depends on the methods. I used the help of https://docs.stepfunc.io/dnp3/1.6.0/rust/dnp3/app/enum.Variation.html and AI to write out the details. The problem is, I do not know all of the devices we need to do. I did the ones I made and the ones Chungman created. I think I also did one Kaden created.
+
+Here is an example of part of the switchgear.py:
+![image](https://github.com/user-attachments/assets/62c4899c-0961-44f7-b062-84e4c4912c70)
+
+
 **3/24/2025-3/30/2025**
 
 - [ ] Write up API for the objects (so that data is known what to transfer)
