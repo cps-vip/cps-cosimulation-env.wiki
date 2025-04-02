@@ -1160,6 +1160,9 @@ System Operation:
 * I reached out to Joseph to ask if he could put an image of his container on the registry so I can work off of it, and also asked him whether he wanted to work together on getting LIDAR/SLAM via Gazebo/NAV2 because that's a major component of the final product
 * Elliot and I need to clarify later today what needs to go through ros/microros between the Teensy and the RPI and create a diagram of the communication and software requirements 
 * Update: Joseph put his container on the register and I was able to run the example he ran with `ros2 launch nav2_bringup tb3_simulation_launch.py headless:=False`!
+
+![image](https://github.com/user-attachments/assets/3c95696d-3d90-4f64-87b8-6916bd44a3f1)
+
 * What runs on Teensy:
 > * takes in encoder data and sends that through microros
 > * takes in commands from rpi for motor speed via microros and spits out pwm signal to motor controller
@@ -1175,10 +1178,11 @@ Next steps for Sabina:
 > * Joseph will make robot in gazebo and use nav2 and slam toolbox to use lidar to sense the world and reference a nominal map (basically explore space to generate world map before doing pathfinding), then pathfind to the destination
 > * In the future, do lifelong mapping, which updates map if space drastically changes
 
-![image](https://github.com/user-attachments/assets/3c95696d-3d90-4f64-87b8-6916bd44a3f1)
+![image](https://github.com/user-attachments/assets/519a4474-03cc-4710-987e-39ce834fc2e0)
 
 > * work through NAV2 with SLAM tutorial to get a good grasp of how it works and how/what can be tweaked: https://docs.nav2.org/tutorials/docs/navigation2_with_slam.html
 > * It abstracts pretty much everything away
+> * Started reading through basic navigation concepts found here: https://docs.nav2.org/concepts/index.html and learned about behavior trees here: https://arxiv.org/pdf/1709.00084
 
 
 [Back to Top](#Spring-2024)
