@@ -1174,7 +1174,9 @@ Next steps for Sabina:
 > * see how lidar is visualized
 > * Joseph will make robot in gazebo and use nav2 and slam toolbox to use lidar to sense the world and reference a nominal map (basically explore space to generate world map before doing pathfinding), then pathfind to the destination
 > * In the future, do lifelong mapping, which updates map if space drastically changes
+
 ![image](https://github.com/user-attachments/assets/3c95696d-3d90-4f64-87b8-6916bd44a3f1)
+
 > * work through NAV2 with SLAM tutorial to get a good grasp of how it works and how/what can be tweaked: https://docs.nav2.org/tutorials/docs/navigation2_with_slam.html
 > * It abstracts pretty much everything away
 
