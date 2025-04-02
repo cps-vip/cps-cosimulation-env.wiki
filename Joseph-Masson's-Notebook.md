@@ -534,12 +534,13 @@ Going to look at the presentation next time.
 ## Week 9 (3/6)
 
 Milestone 2:
-- [ ] Iterate on container and add NAV2 installations **Complete 4/2**
+- [x] Iterate on container and add NAV2 installations **Complete 4/2**
     - [x] Update container to Jazzy **Complete 3/31**
     - [x] Add NAV2 installation to container **Complete 4/2**
-- [ ] Republish to GHCR
+- [x] Republish to GHCR **Complete 4/2**
 - [ ] Write installation guide in Notebook with commands and resources (don't forget GHCR auth)
-- [ ] Open issue for HELICS command failure in building image
+- [ ] Open issue for HELICS command failure in building image **Complete 4/2**
+- [ ] Resolve issue with HELICS command failure
 
 **3/4/2025** I started with Natalie's notebook to find the correct NAV2 information. Here is the documentation for installation. https://docs.nav2.org/getting_started/index.html#installation
 
@@ -653,6 +654,8 @@ The package is now available in the Packages page of the organization! (https://
 
 Pull with ```docker pull ghcr.io/cps-vip/ros2-jazzy-gz-harmonic-nav2:latest```
 Run with ```docker run -p 6080:80 ros2-jazzy-gz-harmonic-nav2```
+
+**4/3/2025** On a roll. I started investigating the HELICS installation errors. I think it has to do with needing to have C++ 20, which means we need to be on HELICS 3.6.0. I used this page (https://github.com/GMLC-TDC/HELICS/releases) to figure it out. I tested by bumping the Dockerfile to use HELICS 3.6.1 (newest release), and it worked perfectly. I messaged Sabina to make sure upgrading it was okay, if it works, I will repush to GHCR.
 
 # todo fix package page?, complete checklist
 # slides - jazzy compatibility -> demo photos, documentation, package page
