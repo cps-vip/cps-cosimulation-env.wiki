@@ -658,9 +658,11 @@ Run with ```docker run -p 6080:80 ros2-jazzy-gz-harmonic-nav2```
 **4/3/2025** On a roll. I started investigating the HELICS installation errors. I think it has to do with needing to have C++ 20, which means we need to be on HELICS 3.6.0. I used this page (https://github.com/GMLC-TDC/HELICS/releases) to figure it out. I tested by bumping the Dockerfile to use HELICS 3.6.1 (newest release), and it worked perfectly. I messaged Sabina to make sure upgrading it was okay, if it works, I will repush to GHCR.
 
 Here is the issue with the errors: https://github.com/cps-vip/helics-dockerfiles/issues/4
-Here is the PR resolving it: 
+Here is the PR resolving it: https://github.com/cps-vip/helics-dockerfiles/pull/6
 
 I also went ahead and updated the README for the repo with installation instructions. When it is back on GHCR I will see if I can put that on the container page as well. 
+
+Repushing to GHCR. I can see the next step will be to test ROS2-HELICS-GLD integration.
 
 # todo fix package page?, complete checklist
 # slides - jazzy compatibility -> demo photos, documentation, package page
