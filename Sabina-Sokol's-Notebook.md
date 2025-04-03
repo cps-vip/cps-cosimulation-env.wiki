@@ -1184,6 +1184,9 @@ Next steps for Sabina:
 > * It abstracts pretty much everything away
 > * Started reading through basic navigation concepts found here: https://docs.nav2.org/concepts/index.html and learned about behavior trees here: https://arxiv.org/pdf/1709.00084
 
+![image](https://github.com/user-attachments/assets/091433d2-0fcc-4e0e-9533-7a871f5c7b4b)
+
+
 ## 4/3/25 - Class Meeting
 * Chatted with Will to update about parts ordering (I should pick everything up)
 * Elliot and I agreed to chat with the navigation team: they will get the jazzy container up and running with the container and then will create a simple 4 wheeled, rectangular robot that can sense its surroundings with a simulated lidar sensor + navigate around if possible
