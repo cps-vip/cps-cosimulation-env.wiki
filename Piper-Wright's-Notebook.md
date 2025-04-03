@@ -1,5 +1,6 @@
 ## Week 13: March 31 - April 4
-- [ ] Make a copy of run_fork.py and alter it. Then update outstation.py
+- [ ] Make a copy of run_fork.py and alter it. 
+- [ ] Then update outstation.py
 
 ## Week 12: March 24 - 28
 - [X] Finish exposing the database update methods in outstation.c in c_api_example
