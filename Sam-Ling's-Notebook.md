@@ -53,3 +53,7 @@ Performance is questionable, will have to figure out a way to fix this. Continui
 
 Week 10 (3/13 - 3/20) 
 SPRING BREAK: not much progress made
+
+Week 11 (3/20 - 3/27) 
+![image](https://github.com/user-attachments/assets/aeb198d9-208d-4312-a210-bae23bc89805)
+Got the thermal camera model working, currently trying to figure out how to set up publisher/subscriber to actually extract meaningful information from the camera. As of now, the whiter an object is, the more heat it has.
