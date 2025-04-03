@@ -1184,5 +1184,11 @@ Next steps for Sabina:
 > * It abstracts pretty much everything away
 > * Started reading through basic navigation concepts found here: https://docs.nav2.org/concepts/index.html and learned about behavior trees here: https://arxiv.org/pdf/1709.00084
 
+## 4/3/25 - Class Meeting
+* Chatted with Will to update about parts ordering (I should pick everything up)
+* Elliot and I agreed to chat with the navigation team: they will get the jazzy container up and running with the container and then will create a simple 4 wheeled, rectangular robot that can sense its surroundings with a simulated lidar sensor + navigate around if possible
+* Challenges with SLAM and navigation: should be pretty plug and play when driving on flat surface (gets very confused when z-axis calcs are required)
+* Writing robot level controller for when you deviate from the path, depends on number of actuators linked
+
 
 [Back to Top](#Spring-2024)
