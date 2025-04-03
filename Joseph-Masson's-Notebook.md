@@ -538,8 +538,8 @@ Milestone 2:
     - [x] Update container to Jazzy **Complete 3/31**
     - [x] Add NAV2 installation to container **Complete 4/2**
 - [x] Republish to GHCR **Complete 4/2**
-- [ ] Write installation guide in Notebook with commands and resources (don't forget GHCR auth)
-- [ ] Open issue for HELICS command failure in building image **Complete 4/2**
+- [x] Write installation guide in Notebook with commands and resources (don't forget GHCR auth) **Complete 4/3 - see package page/README**
+- [x] Open issue for HELICS command failure in building image **Complete 4/2**
 - [ ] Resolve issue with HELICS command failure
 
 **3/4/2025** I started with Natalie's notebook to find the correct NAV2 information. Here is the documentation for installation. https://docs.nav2.org/getting_started/index.html#installation
@@ -663,6 +663,8 @@ Here is the PR resolving it: https://github.com/cps-vip/helics-dockerfiles/pull/
 I also went ahead and updated the README for the repo with installation instructions. When it is back on GHCR I will see if I can put that on the container page as well. 
 
 Repushing to GHCR. I can see the next step will be to test ROS2-HELICS-GLD integration.
+
+Went in to lecture today - shared my progress. Worked more on getting the HELICS-GLD demo to function, just missing an import and had to move stuff out of the read-only directory.
 
 # todo fix package page?, complete checklist
 # slides - jazzy compatibility -> demo photos, documentation, package page
