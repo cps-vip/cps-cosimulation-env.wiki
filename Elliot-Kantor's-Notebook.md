@@ -294,3 +294,31 @@ To-do
 - [ ] Start printing components and maybe screw down to a board or something
 - [x] Write experimental code to pass stuff through teensy and see if it compiles lol
 - [ ] Transition to jazzy and make sure everything builds
+
+- April 2, 2025
+  - Spoke with Sabina about next steps and starting to 3D print stuff once we get things delivered
+  - Now that most cad is done (until we have more parts in front of us)
+
+To-do
+- [ ] Transition to jazzy and make sure everything builds (platformio)
+- [ ] Start printing components and maybe screw down to a board or something
+- [ ] Make a container from Joseph's image and try to run nav2 and slam
+- [ ] Follow ros tutorials to learn to make a robot from scratch and have it localize itself in nav2, maybe navigation
+
+- April 3, 2025
+  - Need to get bearings to embed into 3d prints in my apartment or something
+  - Maybe build a custom 18650 battery pack? Seems a bit hard but could give good performance and cheap and probably fun to spot weld stuff. Would need to characterize discharge curves though
+  - Spoke about lidar implementation
+  - Will need to write motor controller and how to get back onto trajectory 
+  - Spoke to navigation team
+    - Tasked them with taking the tutorial for nav2 with the turtlebot and replacing the robot with a box with 4 wheels and bonus points if it can find its way to a waypoint
+    - They didn't have anything for me to do but I told them the general dimensions of the robot and that it should just be any generic lidar
+  - I want to follow nav2 and ros2 tutorials to spin up a jazzy gazebo server on my PC and have it drive around
+
+To-do
+- [ ] Transition to jazzy and make sure everything builds (platformio)
+- [ ] Start printing components and maybe screw down to a board or something
+- [ ] Make a container from Joseph's image and try to run nav2 and slam
+- [ ] Follow ros tutorials to learn to make a robot from scratch and have it localize itself in nav2, maybe navigation
+- [ ] Learn how to define a robot's size and stuff
+- [ ] Watch at least 2 youtube videos before Monday detailing high-level ros stuff and understand the context of inputs/outputs to nav2, how we can interface through python, and what further considerations we need for robot integration that I'm ignorant of currently.
