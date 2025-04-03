@@ -1,5 +1,11 @@
+## Week 13: March 31 - April 4
+- [ ] Make a copy of run_fork.py and alter it. 
+
 ## Week 12: March 24 - 28
-- [ ] Finish exposing the database update methods in outstation.c in c_api_example
+- [X] Finish exposing the database update methods in outstation.c in c_api_example
+- [ ] Write code to test my new code
+
+Our class was a guest lecture about substation systems. I finished with exposing the database update methods, and on the Friday subteam meeting Kayden went over how to test the code with me which is what I'll be working on next week. 
 
 ## Week 11: Spring break
 
