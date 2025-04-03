@@ -57,3 +57,8 @@ SPRING BREAK: not much progress made
 Week 11 (3/20 - 3/27) 
 ![image](https://github.com/user-attachments/assets/aeb198d9-208d-4312-a210-bae23bc89805)
 Got the thermal camera model working, currently trying to figure out how to set up publisher/subscriber to actually extract meaningful information from the camera. As of now, the whiter an object is, the more heat it has.
+
+Attempting to make a listener, running into this error.
+![image](https://github.com/user-attachments/assets/925259c5-e06a-4f19-bc1d-fb424be36102)
+
+
