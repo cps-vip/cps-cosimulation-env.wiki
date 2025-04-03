@@ -112,6 +112,8 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
 
 ## Week 12 (3/24 - 3/28)
 
+## Week 13 (3/31 - 4/4)
+
 # **Fall 2024 Notebook**
 
 ## Week 1 (8/19 - 8/23)
