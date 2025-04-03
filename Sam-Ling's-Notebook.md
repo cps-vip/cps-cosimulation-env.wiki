@@ -51,4 +51,5 @@ Got the electrical substation running on the VM.
 
 Performance is questionable, will have to figure out a way to fix this. Continuing to follow the Gazebo tutorial on adding a heat sensor to this model.
 
-
+Week 10 (3/13 - 3/20) 
+SPRING BREAK: not much progress made
