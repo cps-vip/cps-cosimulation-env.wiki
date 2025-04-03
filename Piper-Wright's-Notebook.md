@@ -2,6 +2,13 @@
 - [ ] Make a copy of run_fork.py and alter it. 
 - [ ] Then update outstation.py
 
+During class, Kayden changed binary_transaction and dnp3_binary_input_transaction. He changed binary_transaction to get the binary input directly from the big database instead of the database_points_t struct in outstation.c that was being used as a local database, although I'm not sure if pulling from the big database is working properly yet. 
+<img width="716" alt="Screenshot 2025-04-03 at 4 43 46 PM" src="https://github.com/user-attachments/assets/b0874fc0-db93-4ff8-a34f-d814d5262c3b" />
+
+For dnp3_binary_input_transaction before, I had made a database capsule and context capsule and called binary_transaction with these as inputs. Now, we only have the outstation capsule instead. This gets changed with PyCapsule_GetPointer so it can be used in python. Instead of calling binary_transaction in dnp3_binary_input_transaction like I had before, we call dnp3_outstation_transaction. 
+<img width="723" alt="Screenshot 2025-04-03 at 4 53 32 PM" src="https://github.com/user-attachments/assets/ae06bd0f-91f6-4980-865c-5157d955c732" />
+
+
 ## Week 12: March 24 - 28
 - [X] Finish exposing the database update methods in outstation.c in c_api_example
 - [ ] Write code to test my new code
