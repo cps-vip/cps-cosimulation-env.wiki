@@ -8,6 +8,8 @@ During class, Kayden changed binary_transaction and dnp3_binary_input_transactio
 For dnp3_binary_input_transaction before, I had made a database capsule and context capsule and called binary_transaction with these as inputs. Now, we only have the outstation capsule instead. This gets changed with PyCapsule_GetPointer so it can be used in python. Instead of calling binary_transaction in dnp3_binary_input_transaction like I had before, we call dnp3_outstation_transaction. 
 <img width="723" alt="Screenshot 2025-04-03 at 4 53 32 PM" src="https://github.com/user-attachments/assets/ae06bd0f-91f6-4980-865c-5157d955c732" />
 
+The next thing that I need to do is to call my binary_transaction method in outstation.py. 
+
 
 ## Week 12: March 24 - 28
 - [X] Finish exposing the database update methods in outstation.c in c_api_example
