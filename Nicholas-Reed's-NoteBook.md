@@ -263,3 +263,6 @@ int main(int argc, char *argv[]) {
 - [ ] Begin writing methods in the C extension module to set callback methods. 
 
 
+### Week of 03/30/2025
+* This week I attended class. Could not contribute too much at the beginning of the week because of another course, but I will make sure to get some work done over the weekend. 
+* 
