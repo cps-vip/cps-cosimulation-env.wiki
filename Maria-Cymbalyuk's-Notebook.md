@@ -1,3 +1,10 @@
+**4/7/2025-4/13/2025**
+
+- [ ]  Fix file names/class names + delete empty files (and look at what could be merged)
+- [ ] Determine if the data coming from the class is an input or an output to the rest of the network (so research into DNP3)
+
+Last meeting, we got a bit of help about the API write-up. We have to determine what the input is or if it is an output to the rest of the network (in DNP3 terms). There might be a convention in industry that determines whether it is input/input or output/output (master and device). We need to figure out the object group orientation for binary or whatever other return value. In the end, we can do what we want if we don't find it, as long as it is consistent and it works. This all means that further research into DNP3 must be done.
+
 **3/31/2025-4/6/2025**
 
 - [X] Write up API for the objects
