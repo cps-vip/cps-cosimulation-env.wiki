@@ -265,4 +265,4 @@ int main(int argc, char *argv[]) {
 
 ### Week of 03/30/2025
 * This week I attended class. Could not contribute too much at the beginning of the week because of another course, but I will make sure to get some work done over the weekend. 
-* 
+* Ok, so it turns out that the extension module is completely set up. So ignore everything from last week. Checked in with Kaden to get a better idea of how to approach the callback methods. I will try to understand how each of the call back methods work and how to write methods to set these call back methods. 
