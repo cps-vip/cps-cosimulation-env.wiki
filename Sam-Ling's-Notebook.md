@@ -44,5 +44,11 @@ Got github setup in VSCodium.
 Making sure ROS is correctly installed in the VM, I can now begin implementing the heat sensor in Gazebo.
 Gazebo tutorial: https://gazebosim.org/api/sensors/6/thermalcameraigngazebo.html
 
+Week 9 (3/6 - 3/13)
+
+Got the electrical substation running on the VM.
+![image](https://github.com/user-attachments/assets/cf78db26-57cc-419b-a2f8-178f94f28fd0)
+
+Performance is questionable, will have to figure out a way to fix this. Continuing to follow the Gazebo tutorial on adding a heat sensor to this model.
 
 
