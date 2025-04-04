@@ -666,7 +666,9 @@ Repushing to GHCR. I can see the next step will be to test ROS2-HELICS-GLD integ
 
 Went in to lecture today - shared my progress. Worked more on getting the HELICS-GLD demo to function, just missing an import and had to move stuff out of the read-only directory.
 
-# todo fix package page?, complete checklist
+**4/4/2025** Quick update - shared progress at sub team meeting on Discord. Linked the repository we've been adjusting the VM to the package page, so documentation is now visible. The repo README.MD syncs to the package page here: https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm. Going to open a new branch to look at the HELICS-GLD syncing.
+
+
 # slides - jazzy compatibility -> demo photos, documentation, package page
 
 # Appendix
