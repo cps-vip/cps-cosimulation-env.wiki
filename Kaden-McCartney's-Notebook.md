@@ -2,13 +2,12 @@
 ## 03/31 - 04/06
 - [x] Provide support to teammates
 
-Besides documentation, I haven't given myself a task since I'm focused on other classes. However, I have been spending some time writing up more details about the tasking for my teammates, and learning more myself in the process. I'll paste the main message I posted in Discard about callbacks at the end of the entry. 
+Besides documentation, I haven't given myself a task since I'm focused on other classes. However, I have been spending some time writing up more details about the tasking for my teammates, and learning more myself in the process. I'll paste one of the messages at the end of the entry. 
 
 On Thursday and Friday, I mainly helped out Piper and Nicholas with their tasks, explaining the callback mechanism to Nicholas and helping Piper with testing out her code. Also, Maria and Chungman made good progress on the networking [document](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0). I gave them some additional tasking (documenting IPC and HELICs in addition to DNP3).
 
-This was for Nicholas and Bermet's tasks of outstation callbacks (select/operator) and master callbacks (read handler) respectively.
+This was the Discord message for Nicholas and Bermet's tasks of outstation callbacks (select/operator) and master callbacks (read handler) respectively:
 
-"""
 What you and Bermet are working on is something more complicated than what Piper is. Piper's code just directly calls C methods that update database values in the outstation. You on the other hand want to write functions that add Python callback functions to the outstation (master in Bermet's case). What I mean by this:
 
 When a device receives values, it needs to know how to act. Currently, the code just logs what value it got, but in a real-world substation, the device will need to appropriately act upon that info. The way this is done in the dnp3 library is that you pass function pointers to the functions that will get called when a new value is received. These are called callback functions. Here's what this looks like in the code (outstation.c:596 in c_api_example):
