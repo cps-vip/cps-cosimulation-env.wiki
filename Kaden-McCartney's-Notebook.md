@@ -78,7 +78,6 @@ int add_association(dnp3_master_channel_t *channel, int outstation_addr, dnp3_as
         );
 ...
 ```
-"""
 
 ## 03/24 - 03/30
 - [x] Figure out issue with on_log_message in threads
