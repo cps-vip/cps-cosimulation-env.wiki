@@ -322,3 +322,6 @@ To-do
 - [ ] Follow ros tutorials to learn to make a robot from scratch and have it localize itself in nav2, maybe navigation
 - [ ] Learn how to define a robot's size and stuff
 - [ ] Watch at least 2 youtube videos before Monday detailing high-level ros stuff and understand the context of inputs/outputs to nav2, how we can interface through python, and what further considerations we need for robot integration that I'm ignorant of currently.
+
+- April 5, 2025
+  - Started 3D printing parts at the invention studio. They're low on TPU but printing one wheel to test the design
