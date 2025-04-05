@@ -2,13 +2,19 @@
 ## 03/31 - 04/06
 - [x] Provide support to teammates
 
-Besides documentation, I haven't given myself a task since I'm focused on other classes. However, I have been spending some time writing up more details about the tasking for my teammates, and learning more myself in the process. I'll paste the main message I posted in Discard about callbacks here. This was for Nicholas and Bermet's tasks of outstation callbacks (select/operator) and master callbacks (read handler) respectively.
+Besides documentation, I haven't given myself a task since I'm focused on other classes. However, I have been spending some time writing up more details about the tasking for my teammates, and learning more myself in the process. I'll paste the main message I posted in Discard about callbacks at the end of the entry. 
 
-```Python
+On Thursday and Friday, I mainly helped out Piper and Nicholas with their tasks, explaining the callback mechanism to Nicholas and helping Piper with testing out her code. Also, Maria and Chungman made good progress on the networking [document](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0). I gave them some additional tasking (documenting IPC and HELICs in addition to DNP3).
+
+This was for Nicholas and Bermet's tasks of outstation callbacks (select/operator) and master callbacks (read handler) respectively.
+
+"""
+
 What you and Bermet are working on is something more complicated than what Piper is. Piper's code just directly calls C methods that update database values in the outstation. You on the other hand want to write functions that add Python callback functions to the outstation (master in Bermet's case). What I mean by this:
 
 When a device receives values, it needs to know how to act. Currently, the code just logs what value it got, but in a real-world substation, the device will need to appropriately act upon that info. The way this is done in the dnp3 library is that you pass function pointers to the functions that will get called when a new value is received. These are called callback functions. Here's what this looks like in the code (outstation.c:596 in c_api_example):
 
+```C
 dnp3_outstation_t* add_outstation(dnp3_outstation_server_t *server, dnp3_address_filter_t *filter, dnp3_outstation_config_t *config) {
     dnp3_outstation_t *outstation = NULL;
     dnp3_param_error_t err = dnp3_outstation_server_add_outstation(
@@ -22,9 +28,10 @@ dnp3_outstation_t* add_outstation(dnp3_outstation_server_t *server, dnp3_address
         &outstation
     );
 ...
+```
 
 This code instantiates the main dnp3_outstation_t struct with a dnp3_control_handler_t, given by the get_control_hander method. This looks like:
-
+```C
 dnp3_control_handler_t get_control_handler() {
     return (dnp3_control_handler_t){
         .begin_fragment = &begin_fragment,
@@ -38,12 +45,14 @@ dnp3_control_handler_t get_control_handler() {
         .ctx = NULL,
     };
 }
+```
 
 This is making a struct of function pointers (e.g., select_g12v1 is a function name, which we get a pointer to via &). Then whenever the outstation receives a new SELECT command for a group 12 variation 1 (Binary Command) from the master, it will call the select_g12v1 method, passing in values like the actual command.
 
 Your job is then to allow the device modeling team to write these callback functions in Python so they can handle new data/commands in a higher-level language. The way to do this will be by creating methods in the C extension module that will set these callbacks functions. The Python code should be able to call these methods to set the callback to a Python function. You will need to require this to happen before the outstation object is created (since the dnp3_control_handler_t is passed to the dnp3_outstation_server_add_outstation method). You can do this by adding a similar Python class to the dnp3_control_handler_t as a parameter of the Outstation class constructor.
 
 Bermet, a very similar thing happens in the Master. Instead of a control_handler, it is called a read_handler. In master.c, you can find very similar code such as this:
+```C
 dnp3_read_handler_t get_read_handler()
 {
     return (dnp3_read_handler_t){
@@ -70,10 +79,7 @@ int add_association(dnp3_master_channel_t *channel, int outstation_addr, dnp3_as
             association_id
         );
 ...
-
 ```
-
-Maria and Chungman made good progress on the networking [document](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0).
 
 ## 03/24 - 03/30
 - [x] Figure out issue with on_log_message in threads
