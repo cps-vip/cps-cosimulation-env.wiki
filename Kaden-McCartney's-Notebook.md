@@ -9,7 +9,6 @@ On Thursday and Friday, I mainly helped out Piper and Nicholas with their tasks,
 This was for Nicholas and Bermet's tasks of outstation callbacks (select/operator) and master callbacks (read handler) respectively.
 
 """
-
 What you and Bermet are working on is something more complicated than what Piper is. Piper's code just directly calls C methods that update database values in the outstation. You on the other hand want to write functions that add Python callback functions to the outstation (master in Bermet's case). What I mean by this:
 
 When a device receives values, it needs to know how to act. Currently, the code just logs what value it got, but in a real-world substation, the device will need to appropriately act upon that info. The way this is done in the dnp3 library is that you pass function pointers to the functions that will get called when a new value is received. These are called callback functions. Here's what this looks like in the code (outstation.c:596 in c_api_example):
@@ -80,6 +79,7 @@ int add_association(dnp3_master_channel_t *channel, int outstation_addr, dnp3_as
         );
 ...
 ```
+"""
 
 ## 03/24 - 03/30
 - [x] Figure out issue with on_log_message in threads
