@@ -478,4 +478,10 @@ Currently this leaves the checklist with:
 - [ ] Update UI accordingly 
 
 The second task on the list should take the most time out of the remaining ones, as updating the UI should be trivial, and the interpretation of the outputs should arise out of the choosing of the dataset.
+## 3/23-3/30
+I had a lot of tests the previous couple of weeks, in addition to spring break, but this week I was able to implement a preprocessing pipeline for matpower testcases using the matpower-pip package. I plan to write a training loop using the 9-bus test case system next week, leaving the only remaining task being to update the UI accordingly and interpret meaningful outputs by April 7th. This leaves us with the following checklist:
+- [X] Research the structure of listed datasets to see viability
+- [X] Loads datasets into tensors to be read by the network
+- [ ] Interpret outputs meaningfully
+- [ ] Update UI accordingly 
 
