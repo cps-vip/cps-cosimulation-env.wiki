@@ -325,3 +325,6 @@ To-do
 
 - April 5, 2025
   - Started 3D printing parts at the invention studio. They're low on TPU but printing one wheel to test the design
+  - Trying to compile microros project with platformio on my mac, just following instructions here https://github.com/micro-ROS/micro_ros_platformio
+  - Need to use the brew install command to get it to build on mac
+  - Also did `brew install cmake` and `brew install binutils`
