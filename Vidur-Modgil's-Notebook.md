@@ -483,7 +483,7 @@ I had a lot of tests the previous couple of weeks, in addition to spring break, 
 - [X] Research the structure of listed datasets to see viability
 - [X] Loads datasets into tensors to be read by the network
 - [ ] Interpret outputs meaningfully
-- [ ] Update UI accordingly 
+- [ ] Update UI accordingly \
 This is the preprocessing function:
 ```python
 def preprocess_matpower_case(case_name):
