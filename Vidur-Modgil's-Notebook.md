@@ -512,5 +512,5 @@ def preprocess_matpower_case(case_name):
     # Return a PyTorch Geometric Data object
     return voltage_magnitudes, edge_index
 ```
-3/31-4/5
+## 3/31-4/5
 I finished building the preprocessing pipeline, including a train/test split, batch sizes, perturbations, etc. It looks like to generate the dataset from testcases will take forever on my machine. Hopefully I will be able to get access to some remote servers to do this. For now, it seems like Im on pace for this semester, as there is at least code which can take in a dataset and train an nn. This leaves our checklist in the same state as before. I added a function to generate data from matpower cases and a function to put the GNNs into a training loop.
