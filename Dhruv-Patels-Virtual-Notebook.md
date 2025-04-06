@@ -616,17 +616,17 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 
 
 # January 28 2025 - February 2 2025
-- 
+- Going to paste in after refining.
 
 
 
 # February 4 2025 - February 9 2025
--
+- Going to paste in after refining.
 
 
 
 # February 11 2025 - February 16 2025
-- 
+- Going to paste in after refining.
 
 
 
