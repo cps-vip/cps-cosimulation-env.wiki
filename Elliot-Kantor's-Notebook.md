@@ -328,3 +328,14 @@ To-do
   - Trying to compile microros project with platformio on my mac, just following instructions here https://github.com/micro-ROS/micro_ros_platformio
   - Need to use the brew install command to get it to build on mac
   - Also did `brew install cmake` and `brew install binutils`
+
+## Week 14
+- April 7, 2025
+  - Updated the ordering to reduce the stuff ordered through Amazon
+> * Need 2x https://www.adafruit.com/product/3190
+> * New battery (x1) https://hobbyking.com/en_us/turnigy-rapid-6000mah-3s-11-1v-100c-lipo-battery-pack-w-xt60-connector.html
+> * Battery to controllers (x1) https://hobbyking.com/en_us/genuine-xt60-female-connector-w-10cm-12awg-silicone-wire-5pcs.html
+> * Battery connector splitter (x1) https://hobbyking.com/en_us/xt60-harness-for-2-packs-in-parallel-1pc-2.html
+> * Battery charger (x1) https://www.getfpv.com/isdt-pd60-60w-6a-1-4s-usb-c-input-battery-charger.html?gc_id=21805212384&g_special_campaign=true&gad_source=1&gclid=Cj0KCQjw782_BhDjARIsABTv_JA-i1qqLeX7uocrc-UoRKHOan0r7Agr7NAicR6BNmf42NvB08BQjIgaAo8EEALw_wcB
+> > * Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/ 
+  - Getting PLA filament, different motor controllers, and a series of battery connectors to allow two motor controllers to be connected to a single lipo battery. And also got a battery charger
