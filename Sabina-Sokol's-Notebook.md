@@ -1193,5 +1193,25 @@ Next steps for Sabina:
 * Challenges with SLAM and navigation: should be pretty plug and play when driving on flat surface (gets very confused when z-axis calcs are required)
 * Writing robot level controller for when you deviate from the path, depends on number of actuators linked
 
+# Week 14
+## 4/7/25 - Subteam Meeting
+* Met up with Elliot to discuss reordering of Amazon parts
+> * H-Bridge motor drivers were unavailable, so Elliot found an Adafruit part after adjusting specs for amperage - has screw terminals
+> * Need to pick new battery with 1 hour of operation time but max voltage is 11.1V so will never get to motor max speed - XT-60 connector
+> * Now need to connect the two together and split the current, checked if battery can handle current and it can based on capacitance and amp-hours so yay
+> * Found XT60 pigtails but need splitter
+
+Need 2x https://www.adafruit.com/product/3190
+
+New battery (x1) https://hobbyking.com/en_us/turnigy-rapid-6000mah-3s-11-1v-100c-lipo-battery-pack-w-xt60-connector.html
+
+Battery to controllers (x1) https://hobbyking.com/en_us/genuine-xt60-female-connector-w-10cm-12awg-silicone-wire-5pcs.html
+
+Battery connector splitter (x1) https://hobbyking.com/en_us/xt60-harness-for-2-packs-in-parallel-1pc-2.html
+
+Battery charger (x1) https://www.getfpv.com/isdt-pd60-60w-6a-1-4s-usb-c-input-battery-charger.html?gc_id=21805212384&g_special_campaign=true&gad_source=1&gclid=Cj0KCQjw782_BhDjARIsABTv_JA-i1qqLeX7uocrc-UoRKHOan0r7Agr7NAicR6BNmf42NvB08BQjIgaAo8EEALw_wcB
+
+Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
+
 
 [Back to Top](#Spring-2024)
