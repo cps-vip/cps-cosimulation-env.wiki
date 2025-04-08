@@ -5,6 +5,12 @@
 
 Last meeting, we got a bit of help about the API write-up. We have to determine what the input is or if it is an output to the rest of the network (in DNP3 terms). There might be a convention in industry that determines whether it is input/input or output/output (master and device). We need to figure out the object group orientation for binary or whatever other return value. In the end, we can do what we want if we don't find it, as long as it is consistent and it works. This all means that further research into DNP3 must be done.
 
+So, it seems that in DNP3, input is "data gathering" and output is "control commands". Inputs are usually measurements/statuses and are read by the master. The devices act as servers to keep these values and then the master can collect the data. The output is actions that can be begun and are usually written by the master. The outstation acts as a receiver of these commands and responds to them. 
+
+In essence, the master station usually requests input data from the device and it can also issue output control commands to the outstation. The outstation has input data (from sensors, readings, etc) and it responds to output commands (control actions from the master). 
+
+More research needs to be done.
+
 **3/31/2025-4/6/2025**
 
 - [X] Write up API for the objects
