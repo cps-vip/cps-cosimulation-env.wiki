@@ -160,6 +160,8 @@ Team Meeting
 
 Individual Time
 * I made a moving robot using the previous mentioned tutorial (it didn't move before)
+* If make any changes: run `colcon build --symlink-install` to rebuild the package
+
 * To run the program:
     * cd into src file 
     * source install/setup.bash (basically add the package/our program to ros)
