@@ -160,9 +160,19 @@ Team Meeting
 
 Individual Time
 * I made a moving robot using the previous mentioned tutorial (it didn't move before)
+* To run the program:
+    * cd into src file 
+    * source install/setup.bash (basically add the package/our program to ros)
+    * Type: `ros2 launch NAV2 launch_sim.launch.py` (breakdown: ros2 launch <package_name> <launch_file>)
+    * To use keyboard: `ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r cmd_vel:=/diff_cont/cmd_vel_unstamped` (I wonder if I can add this to launch file)
+    * https://github.com/user-attachments/assets/da2d329c-7c9b-4597-a24a-0277a043a94d
+
+
 
 Sub-Team Meeting
 * Promise Elliot to get some sort of navigation by next week meeting
+
+
 
 
 
