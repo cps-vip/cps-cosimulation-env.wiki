@@ -668,6 +668,9 @@ Went in to lecture today - shared my progress. Worked more on getting the HELICS
 
 **4/4/2025** Quick update - shared progress at sub team meeting on Discord. Linked the repository we've been adjusting the VM to the package page, so documentation is now visible. The repo README.MD syncs to the package page here: https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm. Going to open a new branch to look at the HELICS-GLD syncing.
 
+## Week 14 (4/10)
+
+**4/7/2025** I isolated the last package missing in the Dockerfile and successfully ran the GLD-HELICS-ROS2 integration test from Sabina: https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57. I will submit a PR and push the updated VM.
 
 # slides - jazzy compatibility -> demo photos, documentation, package page
 
