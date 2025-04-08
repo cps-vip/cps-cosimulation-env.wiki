@@ -122,6 +122,48 @@ Individual Time
 * Finish up lidar tutorial
 * <img src="https://github.com/user-attachments/assets/ab78f9e0-8e08-4cd2-ac0d-83f9bda31324" width=600 height=300>   <img src="https://github.com/user-attachments/assets/8b82eed6-4f43-4bf0-bfbc-36d8a5c4bab7" width=600 height=300>
 
+### Week 9 (March 3 - March 9 2025)
+Team Meeting
+* Discuss current progress and what to do next
+* I wanted to use URDF as base robot file and work with ROS but was told we should focus on Gazebo since simulation is the focus
+* It also seem like my understanding of ROS and Gazebo node is lacking, so I want to make sure my understanding is concrete before actually building 
+
+Individual Time
+* Study up on ROS and watch a few tutorial
+
+### Week 10 (March 10 - March 16 2025)
+Team Meeting
+* Everyone in my sub-team seem like they got a pretty rough week
+* Plan on catching up during Spring Break (But what is there to catch up? I'm pretty lost on what to do)
+
+Individual Time
+* I didn't do much or anything at all because I just didn't know what to do. Sorry!!
+
+### Week 11 (March 17 - March 23 2025) - SPRING BREAK
+* Did a NAV2 tutorial to help Joseph since he couldn't get it to work
+* Pretty Cool: https://github.com/user-attachments/assets/63679236-6364-47be-ac4d-ac2bb73cb0fe
+
+### Week 12 (March 24 - March 30 2025)
+Team Meeting
+* I feel really sick on Thursday so I couldn't make it
+* I think we have guest speaker today so I don't think i missed out much
+
+Individual Time
+* I have some test combine with being sick this week so I didn't get much or anything done.
+
+### Week 13 (March 31 - March 6 2025)
+Team Meeting
+* Elliot and Sabina is waiting for part to come so in the mean time they want to work with Navigation team to get ready for when the robot is built
+* This is pretty much a wake up call for Navigation team
+* I make NAV2 repo on GitHub and will start working on a robot to show navigation demo
+* Discuss With Sam that for Navigation, it is better to focus on ROS so I will be working on URDF instead of SDF 
+
+Individual Time
+* I made a moving robot using the previous mentioned tutorial (it didn't move before)
+
+Sub-Team Meeting
+* Promise Elliot to get some sort of navigation by next week meeting
+
 
 
 
