@@ -672,7 +672,13 @@ Went in to lecture today - shared my progress. Worked more on getting the HELICS
 
 **4/7/2025** I isolated the last package missing in the Dockerfile and successfully ran the GLD-HELICS-ROS2 integration test from Sabina: https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57. I will submit a PR and push the updated VM.
 
-# slides - jazzy compatibility -> demo photos, documentation, package page
+**4/9/2025** Shared slides for Final presentation with everyone. Started working on mine. Planning on removing some extra recap slides from physical environment (since Safiy is connecting ROS-GZ-BRIDGE this semester).
+
+**4/10/2025** Created a recap slide from the Midterm presentation and a slide discussing the Jazzy update with some research.
+<img width="936" alt="Screenshot 2025-04-09 at 4 18 27 PM" src="https://github.com/user-attachments/assets/2c24d379-af67-440e-a216-51ee24aaf844" />
+
+**4/11/2025** Added some more information to the Jazzy slide about what I had to resolve with the Ubuntu image update, screenshot below.
+<img width="939" alt="Screenshot 2025-04-09 at 4 18 35 PM" src="https://github.com/user-attachments/assets/5ce7bd00-0b85-4a82-b56b-aff60ed7648c" />
 
 # Appendix
 
