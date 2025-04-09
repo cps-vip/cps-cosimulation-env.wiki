@@ -151,7 +151,7 @@ Team Meeting
 Individual Time
 * I have some test combine with being sick this week so I didn't get much or anything done.
 
-### Week 13 (March 31 - March 6 2025)
+### Week 13 (March 31 - April 6 2025)
 Team Meeting
 * Elliot and Sabina is waiting for part to come so in the mean time they want to work with Navigation team to get ready for when the robot is built
 * This is pretty much a wake up call for Navigation team
