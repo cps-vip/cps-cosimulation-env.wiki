@@ -73,3 +73,20 @@ https://gazebosim.org/docs/all/ros_installation/
 
 # 3/6 - 3/13
 <img src = "https://github.com/user-attachments/assets/41a85a23-a26a-44b7-a2cc-ec4e24498db7" width="800">
+
+# 3/13 - 3/20
+* spring break, did not do much, aim to use nav2 plugin in substation environment and perhaps write my own
+
+# 3/20 - 3/27
+* further explore tutorials, mostly looking at navigating physical environment
+* right now just with turtlebot
+* many topics, not sure which are relevant/best to dive deeper into
+
+# 3/27 - 4/3
+* in meeting, talked with Will about using existing team sdf and bot files instead of tutorial built in ones
+* had to find correct file which we did
+
+# 4/3 - 4/10
+* computer and simple things just like file explorer running abnormally slow, hopefully not due to things from this project
+* trying to put turtle bot into the substation world
+* gazebo and substation file especially run very badly on laptop
