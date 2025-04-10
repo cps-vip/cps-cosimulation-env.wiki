@@ -40,7 +40,21 @@ Week 9 (2/27 - 3/6)
 Week 10 (3/6 - 3/13)
 - Ensuring that NAV2 works on local device. Everything seemed to work and got NAV2 from Natalie's notebook working.
 ![Screenshot 2025-04-03 162059](https://github.com/user-attachments/assets/b6cd423e-505c-4a9a-8fcf-e4c8c65e0143)
+![Screenshot 2025-04-03 162126](https://github.com/user-attachments/assets/2622d2fb-2b5b-4f97-9add-c0f0fdc5e4fb)
+- Need to make sure to put the proper version (in this case jazzy).
 
+Week 11 (3/13 - 3/20)
+- Spring break not much progress.
+
+Week 12 (3/20 - 3/27)
+- Playing more with the heat sensor. Make sure to use proper commands to run it (see below):
+![Screenshot 2025-04-03 162506](https://github.com/user-attachments/assets/055b3e23-abc6-4e4b-ae3a-bd6062c26ff8)
+Instead, use this command:
+![Screenshot 2025-04-03 162514](https://github.com/user-attachments/assets/bf529560-95f2-4bf9-a200-a3e594b28aca)
+- The UI for the heat sensor looks like
+![Screenshot 2025-04-03 162708](https://github.com/user-attachments/assets/b0435a1b-6721-4762-97c4-a38726e32182)
+
+Week 13 (3/27 - 4/3)
 
 
 
