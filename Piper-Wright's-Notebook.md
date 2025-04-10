@@ -1,3 +1,9 @@
+## Week 14: April 7 - April 11
+- [ ] Make binary_input_transaction work in outstation.py and run_fork_outstation.py so that I know how to do the rest. 
+I tried to run _python run_fork_outstation.py_ after writing code for binary_transaction in outstation.py and run_fork_outstation.py but I got this error. 
+<img width="1086" alt="Screenshot 2025-04-10 at 10 29 18 AM" src="https://github.com/user-attachments/assets/9eea4825-18ba-4c44-b927-cbce9297ef3f" />
+
+
 ## Week 13: March 31 - April 4
 - [ ] Make a copy of run_fork.py and alter it. 
 - [ ] Then update outstation.py
