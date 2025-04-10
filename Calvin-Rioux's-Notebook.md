@@ -93,3 +93,8 @@ https://gazebosim.org/docs/all/ros_installation/
 * trying to put turtle bot into the substation world
 * gazebo and substation file especially run very badly on laptop
 * attempting to make a new launch.py file with the substation sdf so I can use nav2 with it
+* so when I run       it does open the substation in gazebo with the turtlebot and the nav2 view in rviz, but the nav2 view is the one
+      corresponding to the tb3 simulation so something there will have to change, but having the bot in the substation is a win I suppose
+    * the substation is very very laggy and I can barely move around, much less find the turtlebot and try to make it move, so i may 
+        try more things with other models before modeling more in the substation
+![image](https://github.com/user-attachments/assets/1ee5f7f3-ec48-43b1-8e79-4db9c53196b1)
