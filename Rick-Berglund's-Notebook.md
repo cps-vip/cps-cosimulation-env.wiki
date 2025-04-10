@@ -58,6 +58,11 @@ Week 13 (3/27 - 4/3)
 - I began to look into how to actually put the heat sensor into what we already have in the GitHub.
 ![image](https://github.com/user-attachments/assets/c0124ccd-2425-4f8d-a92e-9359fadfe4fb)
 
+Week 14 (4/3 - 4/10)
+- Try using example thermal camera sdf into the physical environment sdf in the github.
+![image](https://github.com/user-attachments/assets/e96d66f8-b9a1-44dd-b051-1d89582a15ea)
+- Having some problems getting the actual environment and everything set up and working well with the camera, the environment looks strange...
+![image](https://github.com/user-attachments/assets/410ad4c5-6ac1-410a-89ab-a430a4dec05c)
 
 
 
