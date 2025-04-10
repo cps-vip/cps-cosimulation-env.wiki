@@ -84,7 +84,9 @@ https://gazebosim.org/docs/all/ros_installation/
 
 # 3/27 - 4/3
 * in meeting, talked with Will about using existing team sdf and bot files instead of tutorial built in ones
-* had to find correct file which we did
+* had to find correct file which we did (nav2_bringup located in opt/ros/jazzy/share)
+<img src = "https://github.com/user-attachments/assets/e10efc28-f3b0-4ca7-ae9b-0bbb55ebad74" width="600">
+
 
 # 4/3 - 4/10
 * computer and simple things just like file explorer running abnormally slow, hopefully not due to things from this project
