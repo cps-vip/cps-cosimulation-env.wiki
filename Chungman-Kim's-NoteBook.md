@@ -7,6 +7,11 @@ Final Presentation
 
 ***
 # Week 10
+Read through the document for DNP protocol from [DataBase](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/database/)
+[DNP3 Protocol Primer](https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf)
+
+Summarizing the documents:
+
 
 ***
 # Week 09
