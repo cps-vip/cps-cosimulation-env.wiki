@@ -34,7 +34,7 @@ Week 8 (2/20 - 2/27)
 
 Week 9 (2/27 - 3/6)
 - Went through Joseph's notebook and ensured that ROS was installed. The link for the ROS2 installation guide was for humble, so instead used jazzy one: https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html.
-- Set up VSCodium in VM and cloned the repo so that I can start to work on setting up the heat sensor with Sam.
+- Set up VSCodium in VM and cloned the repo so that I can start to work on setting up the heat sensor with Sam: https://gazebosim.org/api/sensors/6/thermalcameraigngazebo.html
 ![image](https://github.com/user-attachments/assets/68cfba93-b5ff-4ebc-b485-faebcf380614)
 
 Week 10 (3/6 - 3/13)
