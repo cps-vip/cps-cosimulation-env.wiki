@@ -15,7 +15,11 @@ Spring break
 
 ***
 # Week 08
+Maria and I finished all devices in the substation. Now, we will collaborate with Networking team and try to implement device API for the DNP3.
 
+We will gather some more information at [Device API](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0)
+
+We will sort out what kind of information should be transferred in-between devices or through the network.
 
 ***
 # Week 07
