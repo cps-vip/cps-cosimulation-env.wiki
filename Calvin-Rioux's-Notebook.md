@@ -92,3 +92,4 @@ https://gazebosim.org/docs/all/ros_installation/
 * computer and simple things just like file explorer running abnormally slow, hopefully not due to things from this project
 * trying to put turtle bot into the substation world
 * gazebo and substation file especially run very badly on laptop
+* attempting to make a new launch.py file with the substation sdf so I can use nav2 with it
