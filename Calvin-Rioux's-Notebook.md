@@ -104,3 +104,4 @@ https://gazebosim.org/docs/all/ros_installation/
 * meeting - talked with Nguyen about using slam, specifically with existing substation sdf
 * very laggy, removing several things from sdf in hopes of running better
 * aim to run slam, will have to look into changing launch file
+* try headless gazebo
