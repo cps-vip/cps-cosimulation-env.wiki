@@ -9,6 +9,8 @@ So, it seems that in DNP3, input is "data gathering" and output is "control comm
 
 In essence, the master station usually requests input data from the device and it can also issue output control commands to the outstation. The outstation has input data (from sensors, readings, etc) and it responds to output commands (control actions from the master). 
 
+Here is a possibly good resource for the above: https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf
+
 More research needs to be done.
 
 **3/31/2025-4/6/2025**
