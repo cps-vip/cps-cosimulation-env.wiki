@@ -99,3 +99,8 @@ https://gazebosim.org/docs/all/ros_installation/
 <img src = "https://github.com/user-attachments/assets/1ee5f7f3-ec48-43b1-8e79-4db9c53196b1" width="600">
 * now looking at using slam to map the substation but I think I have to look into change some things in my launch file to run properly.
 (tried running this ros2 launch slam_toolbox substation_sim_launch.py use_sim_time:=true), which just returns the default nav2 rviz hexagon with dots thingy
+
+# 4/10 - 4/17
+* meeting - talked with Nguyen about using slam, specifically with existing substation sdf
+* very laggy, removing several things from sdf in hopes of running better
+* aim to run slam, will have to look into changing launch file
