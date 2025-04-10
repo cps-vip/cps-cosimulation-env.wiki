@@ -4,7 +4,8 @@ Final Presentation
 
 ***
 # Week 11
-
+I have not done anything due to upcoming midterms but I will make diagram from the [Device API](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0) that Maria already made. 
+ 
 ***
 # Week 10
 Read through the document for DNP protocol from [DataBase](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/database/)
