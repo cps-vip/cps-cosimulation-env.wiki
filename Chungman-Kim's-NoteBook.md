@@ -1,3 +1,27 @@
+***
+# Week 12
+Final Presentation 
+
+***
+# Week 11
+
+***
+# Week 10
+
+***
+# Week 09
+
+Spring break
+
+***
+# Week 08
+
+
+***
+# Week 07
+
+
+***
 # Week 06
 
 This week is for mid research paper due. So I focused on writing this.
