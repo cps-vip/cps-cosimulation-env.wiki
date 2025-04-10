@@ -10,8 +10,8 @@ Final Presentation
 
 ***
 # Week 09
-
 Spring break
+
 
 ***
 # Week 08
@@ -19,6 +19,14 @@ Spring break
 
 ***
 # Week 07
+We had Interim Presentation. 
+
+Our device modeling team is on the track and almost finished modeling.
+<img width="1074" alt="Screenshot 2025-04-10 at 3 56 53 PM" src="https://github.com/user-attachments/assets/fd103411-b1be-449f-9653-22e5fd0061b6" />
+<img width="887" alt="Screenshot 2025-04-10 at 3 58 28 PM" src="https://github.com/user-attachments/assets/5b4964d7-e6bd-4798-83a4-eb713ddd1f76" />
+<img width="880" alt="Screenshot 2025-04-10 at 3 58 53 PM" src="https://github.com/user-attachments/assets/0c89c283-a269-4102-bf49-6bfcb3cabb2e" />
+<img width="881" alt="Screenshot 2025-04-10 at 3 59 02 PM" src="https://github.com/user-attachments/assets/7d8a5869-1769-4eb8-8569-8cc0f9ae06aa" />
+
 
 
 ***
