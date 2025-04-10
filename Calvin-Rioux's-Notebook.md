@@ -97,3 +97,5 @@ https://gazebosim.org/docs/all/ros_installation/
     * the substation is very very laggy and I can barely move around and find the turtlebot, much less try to make it move, so i may 
         try more things with other models before modeling more in the substation
 <img src = "https://github.com/user-attachments/assets/1ee5f7f3-ec48-43b1-8e79-4db9c53196b1" width="600">
+* now looking at using slam to map the substation but I think I have to look into change some things in my launch file to run properly.
+(tried running this ros2 launch slam_toolbox substation_sim_launch.py use_sim_time:=true)
