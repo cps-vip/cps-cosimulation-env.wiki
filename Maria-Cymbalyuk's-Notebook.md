@@ -9,9 +9,22 @@ So, it seems that in DNP3, input is "data gathering" and output is "control comm
 
 In essence, the master station usually requests input data from the device and it can also issue output control commands to the outstation. The outstation has input data (from sensors, readings, etc) and it responds to output commands (control actions from the master). 
 
-Here is a possibly good resource for the above: https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf
+Here is a great resource for the above: https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf
 
-More research needs to be done.
+"What do the computers talk about? Outstation computers gather data for transmission to the master
+• Binary input data that is useful to monitor two-state devices. For example a circuit breaker is closed or tripped; a
+pipeline pressure alarm shows normal or excessive.
+• Analog input data that conveys voltages, currents, power, reservoir water levels and temperatures.
+• Count input data that reports energy in kilowatt hours or fluid volume.
+• Files that contain configuration data.
+The master station issues control commands that take the form of
+• Close or trip a circuit breaker, start or stop a motor, and open or close a valve.
+• Analog output values to set a regulated pressure or a desired voltage level.
+Other things the computers talk to each other about are synchronizing the time and date, sending historical or logged data,
+waveform data, and on and on."
+![image](https://github.com/user-attachments/assets/1a0be337-d9e7-4847-bad2-c3234574c736)
+
+
 
 **3/31/2025-4/6/2025**
 
