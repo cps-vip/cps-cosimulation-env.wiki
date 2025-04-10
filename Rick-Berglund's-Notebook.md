@@ -37,6 +37,11 @@ Week 9 (2/27 - 3/6)
 - Set up VSCodium in VM and cloned the repo so that I can start to work on setting up the heat sensor with Sam.
 ![image](https://github.com/user-attachments/assets/68cfba93-b5ff-4ebc-b485-faebcf380614)
 
+Week 10 (3/6 - 3/13)
+- Ensuring that NAV2 works on local device. Everything seemed to work and got NAV2 from Natalie's notebook working.
+![Screenshot 2025-04-03 162059](https://github.com/user-attachments/assets/b6cd423e-505c-4a9a-8fcf-e4c8c65e0143)
+
+
 
 
    
