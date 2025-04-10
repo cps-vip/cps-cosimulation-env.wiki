@@ -55,6 +55,10 @@ Instead, use this command:
 ![Screenshot 2025-04-03 162708](https://github.com/user-attachments/assets/b0435a1b-6721-4762-97c4-a38726e32182)
 
 Week 13 (3/27 - 4/3)
+- I began to look into how to actually put the heat sensor into what we already have in the GitHub.
+![image](https://github.com/user-attachments/assets/c0124ccd-2425-4f8d-a92e-9359fadfe4fb)
+
+
 
 
 
