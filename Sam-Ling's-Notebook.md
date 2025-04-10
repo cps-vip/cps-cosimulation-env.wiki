@@ -62,3 +62,10 @@ Attempting to make a listener, running into this error.
 ![image](https://github.com/user-attachments/assets/925259c5-e06a-4f19-bc1d-fb424be36102)
 
 
+Week 12 (3/27 - 4/3)
+Got thermal_camera subscriber working...
+
+Week 13 (4/3 - 4/10) 
+
+![image](https://github.com/user-attachments/assets/2fba60f6-9cb8-4ae1-8506-9c1f01a75b7c)
+Attempting to publish gazebo topic data to ros2, will read sensor data from rviz.
