@@ -175,7 +175,11 @@ Sub-Team Meeting
 * Promise Elliot to get some sort of navigation by next week meeting
 
 
+### Week 13 (March 31 - April 6 2025)
 
+Individual Time:
+* Implemented SLAM toolbox. To run type: `ros2 launch slam_toolbox online_async_launch.py slam_params_file:=./NAV2/config/mapper_params_online_async.yaml use_sim_time:=true`  (I will write launch file for convenience later)
+* Make rviz2 and keyboard launch file for convenience
 
 
 
