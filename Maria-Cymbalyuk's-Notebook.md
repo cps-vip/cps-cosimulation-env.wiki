@@ -6,9 +6,11 @@ We are working on the final paper for this semester! Fairly similar to the final
 
 **4/14/2025-4/20/2025**
 
-- [ ] Final Presentation
+- [X] Final Presentation
 
-We are primarily working on the final presentation. I will be adding my progress with the devices, as well as the documentation with the types of data transferring between. 
+We are primarily working on the final presentation. I will be adding my progress with the devices, as well as the documentation with the types of data transferring between.
+
+Progress has been added! May be refined a bit before the official presentation. 
 
 **4/7/2025-4/13/2025**
 
