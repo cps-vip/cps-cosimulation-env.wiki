@@ -1213,5 +1213,21 @@ Battery charger (x1) https://www.getfpv.com/isdt-pd60-60w-6a-1-4s-usb-c-input-ba
 
 Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 
+## 4/10/25 - Class Meeting
+* Checked in with navigation team and they've made good progress with adding LIDAR/SLAM into GAZEBO and importing a robot + substation into the environment
+* The current substation model is really complex and is causing the VMs to lag, so ideally we'd like to pair it down to a lower poly model. We also will first run this in a classroom environment, so it's no necessary to have a substation and instead have some rough objects, etc.
+* Got feedback from Ayleen about our new links for parts and they don't have a relationship with Hobby King so I told her that we would like to order from Amazon even with the restrictions GTRI has
+* Will try to pick up parts tomorrow
+* Pinged Dr. Lanterman again about receiving feedback about my proposal
+
+## 4/11/25 - Individual
+* Picked up the LIDAR, RPI, and something from Mouser. They said they had multiple parts from DigiKey so I'll need to ask where to they delivered those
+* Got feedback from Lanterman and Sam about my proposal:
+![image](https://github.com/user-attachments/assets/844a08f2-dd25-4441-8d8b-6e793160d12c)
+
+* Sam said to adjust the section about goals and constraints to have goals first before my explanation of technical specifications
+* I still need to schedule two more meetings with Dr. Lanterman to fulfill the senior design requirements, so I reached out to him about that
+* Sam also reviewed my URS presentation and provided suggestions to stay under 10 minutes by glossing over some of the details if things are moving a little slow. There's always more technical detail to get into if there's time left over or via questions people have.
+
 
 [Back to Top](#Spring-2024)
