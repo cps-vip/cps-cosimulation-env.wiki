@@ -1,6 +1,13 @@
 # Spring 2025
 ## 04/07 - 04/13
 - [ ] Get working example of callbacks
+- [x] Start on final presentation
+
+At our Thursday meeting, I helped some of the team members with their tasks again. I tried getting a simple example of the Master callback functionality working, but I wasn't able to. I strongly suspect a similar issue to the logging bug, which means it may not be fixable. When I do a simple example of setting a callback function in the C code from Python and calling it from a startup method, it works fine. But when I try to call the Python function from a handler method (e.g,. handle binary input), I get a segfault. I tried acquiring the GIL in the callback, but this led to race conditions (some runs were segfaulting, and others were deadlocking).
+
+Sadly, this might mean what I've been trying to achieve isn't possible. We may just have to write handler functions in C, instead of being able to write them in Python. This makes the networking team's job easier, but the device modeling team's job harder.
+
+Additionally, Piper is having issues with a crash when making a database transaction from Python. This would be even worse, since there is no aspect of calling Python from C, indicating the issue might be worse than anticipated. 
 
 ## 03/31 - 04/06
 - [x] Provide support to teammates
