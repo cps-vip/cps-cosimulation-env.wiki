@@ -339,3 +339,24 @@ To-do
 > * Battery charger (x1) https://www.getfpv.com/isdt-pd60-60w-6a-1-4s-usb-c-input-battery-charger.html?gc_id=21805212384&g_special_campaign=true&gad_source=1&gclid=Cj0KCQjw782_BhDjARIsABTv_JA-i1qqLeX7uocrc-UoRKHOan0r7Agr7NAicR6BNmf42NvB08BQjIgaAo8EEALw_wcB
 > > * Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/ 
   - Getting PLA filament, different motor controllers, and a series of battery connectors to allow two motor controllers to be connected to a single lipo battery. And also got a battery charger
+
+- April 8, 2025
+  - Watched video on how Gazebo simulations work https://www.youtube.com/watch?v=laWn7_cj434&list=PLunhqkrRNRhYYCaSTVP-qJnyUPkTxJnBt&index=8
+  - Learned about coordinate transforms in ROS and how to define a robot's state in a URDF file
+
+- April 10, 2025
+  - Team meeting and met up with navigation team
+  - Nav team has a demo working of driving a robot around and visualizing the lidar in RViz. They also have a substation model but it's too large and laggy to do much inside for now
+
+- April 11, 2025
+  - Learned how to implement lidar in ROS
+    - ROS just takes in a 3D point cloud stream which is standardized across a variety of manufacturers, so as long as it outputs that format we can deal with it in RViz and Nav2
+
+To-do
+- [ ] Transition to jazzy and make sure everything builds (platformio)
+- [x] Start printing components and maybe screw down to a board or something
+- [ ] Make a container from Joseph's image and try to run nav2 and slam
+- [ ] Follow ros tutorials to learn to make a robot from scratch and have it localize itself in nav2, maybe navigation
+- [x] Learn how to define a robot's size and stuff
+- [x] Watch at least 2 youtube videos before Monday detailing high-level ros stuff and understand the context of inputs/outputs to nav2, how we can interface through python, and what further considerations we need for robot integration that I'm ignorant of currently.
+- [ ] Give more links to ordering people for batteries on amazon??
