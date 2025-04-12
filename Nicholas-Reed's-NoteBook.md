@@ -204,7 +204,7 @@ class Switchgear:
 * Attended this weeks meeting. We are getting closer to integrating DNP3 with the device models. Networking has a couple tasks that must be completed before this can happen. 
 * I am currently working on exposing methods in outstation.c, here is the documentation that I will be using: [Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls/)
 * To-Do:
-- [ ] expose methods in outstation.c, which is in the c_api_example directory (/share/dnp3-example/c_api_example/dnp3-module/src/dnp3).
+- [ ] expose outstation methods in the c api (outstation.c).
 
 ### Week of 03/09/2025
 * Attended class this week and worked on exposing the C methods. Did some research on the python C extension module, which is what we are using on the Networking Team.
