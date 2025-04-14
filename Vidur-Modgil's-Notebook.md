@@ -514,3 +514,6 @@ def preprocess_matpower_case(case_name):
 ```
 ## 3/31-4/5
 I finished building the preprocessing pipeline, including a train/test split, batch sizes, perturbations, etc. It looks like to generate the dataset from testcases will take forever on my machine. Hopefully I will be able to get access to some remote servers to do this. For now, it seems like Im on pace for this semester, as there is at least code which can take in a dataset and train an nn. This leaves our checklist in the same state as before. I added a function to generate data from matpower cases and a function to put the GNNs into a training loop.
+
+## 4/6-4/13
+I multiprocessed the data generation phase of the training and sent it over to Sam so that we could use the GTRI computers to train an initial version of the network. It is unlikely that this will be done by presentation time. I hope that I will get to work on this more next semester.
