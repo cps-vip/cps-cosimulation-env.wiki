@@ -1,4 +1,8 @@
 # Spring 2025
+## 04/14 - 04/20
+- [ ] Finish final presentation
+- [ ] Start work on final paper
+
 ## 04/07 - 04/13
 - [ ] Get working example of callbacks
 - [x] Start on final presentation
