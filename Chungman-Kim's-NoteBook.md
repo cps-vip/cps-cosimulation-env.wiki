@@ -1,7 +1,20 @@
 ***
 # Week 12
 Final Presentation 
+1. Master Station
+Role: Central controller/supervisory system.
+Communication: Receives measurements (INPUTs) from outstations and sends commands (OUTPUTs) to them over DNP3.
 
+2. Outstation
+Role: A field device or gateway that interfaces with actual equipment (e.g., switchgear, circuit breakers, sensors).
+Communication: Sends measured data up to the master station (INPUT) and receives commands from the master (OUTPUT).
+
+3. DNP3 Protocol
+Role: Main industrial protocol used for real-time, event-driven communication between the Master Station and field devices (Outstations).
+INPUT vs. OUTPUT: In DNP3 terminology, “INPUT” means the field device is sending data to the master (e.g., measured values, statuses). “OUTPUT” means the master is sending control commands to the device (e.g., open, close, setpoint changes).
+
+4. IPC Protocol
+Role: Internal communication channel for configuration or non‑time‑critical data. For example, configuration updates or advanced diagnostics that do not require the guaranteed reliability or timing of DNP3.
 
 ![Screenshot 2025-04-14 at 3 45 50 PM](https://github.com/user-attachments/assets/861126bb-0d61-46eb-915b-3c7158fc578c)
 ![Screenshot 2025-04-14 at 3 46 53 PM](https://github.com/user-attachments/assets/48d8c850-5f77-450e-83be-17670200d50a)
