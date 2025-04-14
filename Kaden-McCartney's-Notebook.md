@@ -4,6 +4,8 @@
 - [ ] Start work on final paper
 - [x] Peer evals
 
+Final presentation slides: https://docs.google.com/presentation/d/1inUh7Owz4n2c59d4-hSA0mpdCEPt4-Qzhgzp9YmLKJw/edit
+
 ## 04/07 - 04/13
 - [ ] Get working example of callbacks
 - [x] Start on final presentation
