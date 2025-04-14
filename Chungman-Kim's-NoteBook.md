@@ -5,6 +5,15 @@ Final Presentation
 ***
 # Week 11
 I have not done anything due to upcoming midterms but I will make diagram from the [Device API](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0) that Maria already made. 
+
+According to Kaden's explanation, each outstation in a DNP3 system maintains a database which stores device data like voltage or current. This data is organized into points.
+
+Components of Points
+1. index : identification
+2. value : measurement (e.g. 120volts)
+3. type : group
+4. variation : input, output , bits
+5. class: priorities
  
 ***
 # Week 10
