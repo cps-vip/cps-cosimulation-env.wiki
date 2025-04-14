@@ -2,6 +2,11 @@
 # Week 12
 Final Presentation 
 
+
+![Screenshot 2025-04-14 at 3 45 50 PM](https://github.com/user-attachments/assets/861126bb-0d61-46eb-915b-3c7158fc578c)
+![Screenshot 2025-04-14 at 3 46 53 PM](https://github.com/user-attachments/assets/48d8c850-5f77-450e-83be-17670200d50a)
+
+
 ***
 # Week 11
 I have not done anything due to upcoming midterms but I will make diagram from the [Device API](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0) that Maria already made. 
@@ -15,6 +20,8 @@ Components of Points
 4. variation : input, output , bits
 5. class: priorities
  
+The Master nations sends periodic polls to request data by class. Higher the class -> frequent update.
+
 ***
 # Week 10
 Read through the document for DNP protocol from [DataBase](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/database/)
