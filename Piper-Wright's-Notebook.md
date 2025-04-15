@@ -1,20 +1,28 @@
 ## Week 15: April 14 - 18
-- [ ] Work on my slides of the 
+- [ ] Work on my slides of the final presentation
 
 ## Week 14: April 7 - April 11
 - [ ] Make binary_input_transaction work in outstation.py and run_fork_outstation.py so that I know how to do the rest. 
 I added some code to outstation.py and run_fork_outstation.py to include binary_input_transaction. 
 <img width="892" alt="Screenshot 2025-04-15 at 2 55 50 PM" src="https://github.com/user-attachments/assets/6d809c4f-95ad-4ff4-b002-592070ea6098" />
-<img width="430" alt="Screenshot 2025-04-15 at 2 56 06 PM" src="https://github.com/user-attachments/assets/01710823-b266-4652-b5cd-8eceb032ae5f" />
+<img width="413" alt="Screenshot 2025-04-15 at 3 04 47 PM" src="https://github.com/user-attachments/assets/6d720af4-00a7-44ff-beac-f439572d8ddf" />
+
 
 I tried to run _python run_fork_outstation.py_ after writing code for binary_transaction in outstation.py and run_fork_outstation.py but I got this error. 
 <img width="1086" alt="Screenshot 2025-04-10 at 10 29 18 AM" src="https://github.com/user-attachments/assets/9eea4825-18ba-4c44-b927-cbce9297ef3f" />
+
 I fixed this by correcting what I wrote in the methods[] array in outstation.c. The code was able to compile and run when I ran the dnp3 example, but with the command "python run_fork_oustation.py" I ran into some errors. When I looked at simulation.log it wasn't updating the database properly, and somehow I caused a disconnection. 
+
 <img width="837" alt="Screenshot 2025-04-15 at 2 58 55 PM" src="https://github.com/user-attachments/assets/d5f047b0-0d9e-448b-b308-7535bcff3346" />
+
 In the picture above you can see that the line I placed in outstation.py printed in the log but the line place after outstation.binary_input_transaction(self._outstation) did not print meaning that something is wrong with this method. Kayden and I tried to figure this out in class and we added some print lines to the method in outstation.c to see where the issue was. Here are the print lines added:
+
 <img width="918" alt="Screenshot 2025-04-15 at 3 01 16 PM" src="https://github.com/user-attachments/assets/69e3eba8-2e43-43c1-8589-19741c6f10f6" />
+
 and here is the result of that from again running "python run_fork_oustation.py" in the VM:
+
 <img width="715" alt="Screenshot 2025-04-15 at 3 01 36 PM" src="https://github.com/user-attachments/assets/3839c7b2-2bac-4788-b5ad-8c6bb86d08e5" />
+
 This would suggest that the problem is in the dnp3_outstation_transaction method since the print line after it did not print, but we don't know why and are very confused. 
 
 
