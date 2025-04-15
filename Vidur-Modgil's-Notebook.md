@@ -517,11 +517,7 @@ I finished building the preprocessing pipeline, including a train/test split, ba
 
 ## 4/6-4/13
 I multiprocessed the data generation phase of the training and sent it over to Sam so that we could use the GTRI computers to train an initial version of the network. It is unlikely that this will be done by presentation time. Seeing as this version of the generate_dataset() function was able to run for about 5 samples on my machine it should be able to run in a reasonable time for 500 samples on the compute over at GTRI. If Sam is unable to run it at GTRI, I will apply for PACE access next semester to run it. This leaves the checklist in the following state:
-- [X] Research the structure of listed datasets to see viability
-- [X] Loads datasets into tensors to be read by the network
-- [ ] Interpret outputs meaningfully
-- [ ] Update UI accordingly \\
-Which is the same as before. For next semester it will probably look something like:
+For next semester the goals look like:
 - [ ] Train ML model on PACE 
 - [ ] Validate model locally
 - [ ] Interpret outputs meaningfully
