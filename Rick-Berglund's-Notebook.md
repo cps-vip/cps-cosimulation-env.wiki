@@ -63,6 +63,7 @@ Week 14 (4/3 - 4/10)
 ![image](https://github.com/user-attachments/assets/e96d66f8-b9a1-44dd-b051-1d89582a15ea)
 - Having some problems getting the actual environment and everything set up and working well with the camera, the environment looks strange...
 ![image](https://github.com/user-attachments/assets/410ad4c5-6ac1-410a-89ab-a430a4dec05c)
+- Final presentation is due next week, so I have to start thinking about edits to make
 
 
 
