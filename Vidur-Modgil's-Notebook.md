@@ -520,7 +520,7 @@ I multiprocessed the data generation phase of the training and sent it over to S
 - [X] Research the structure of listed datasets to see viability
 - [X] Loads datasets into tensors to be read by the network
 - [ ] Interpret outputs meaningfully
-- [ ] Update UI accordingly \
+- [ ] Update UI accordingly \\
 Which is the same as before. For next semester it will probably look something like:
 - [ ] Train ML model on PACE 
 - [ ] Validate model locally
