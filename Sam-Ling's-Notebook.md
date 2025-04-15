@@ -63,7 +63,15 @@ Attempting to make a listener, running into this error.
 
 
 Week 12 (3/27 - 4/3)
+
+
 Got thermal_camera subscriber working...
+![image](https://github.com/user-attachments/assets/4eed7920-40fa-400e-a27a-54404122af07)
+The data has no useful meaning right now, but am working on finding a way to make use of it.
+
+
+
+
 
 Week 13 (4/3 - 4/10) 
 
