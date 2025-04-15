@@ -66,6 +66,9 @@ Week 14 (4/3 - 4/10)
 - Final presentation is due next week, so I have to start thinking about edits to make
 - Sam was also able to get a heat sensor and listener working, so hopefully I can be able to add that heat sensor onto what we already have and then take in data
 
+Week 15 (4/10-4/17)
+- Was very busy with 3 exams, so I wasn't able to make much progress with the enviro/heat sensor
+
 
 
 
