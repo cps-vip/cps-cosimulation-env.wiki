@@ -11,7 +11,7 @@ I added some code to outstation.py and run_fork_outstation.py to include binary_
 I tried to run _python run_fork_outstation.py_ after writing code for binary_transaction in outstation.py and run_fork_outstation.py but I got this error. 
 <img width="1086" alt="Screenshot 2025-04-10 at 10 29 18 AM" src="https://github.com/user-attachments/assets/9eea4825-18ba-4c44-b927-cbce9297ef3f" />
 
-I fixed this by correcting what I wrote in the methods[] array in outstation.c. The code was able to compile and run when I ran the dnp3 example, but with the command "python run_fork_oustation.py" I ran into some errors. When I looked at simulation.log it wasn't updating the database properly, and somehow I caused a disconnection. 
+I fixed this by correcting what I wrote in the methods[] array in outstation.c. The code was able to compile and run when I ran the dnp3 example, but with the command "python run_fork_outstation.py" I ran into some errors. When I looked at simulation.log it wasn't updating the database properly, and somehow I caused a disconnection. 
 
 <img width="837" alt="Screenshot 2025-04-15 at 2 58 55 PM" src="https://github.com/user-attachments/assets/d5f047b0-0d9e-448b-b308-7535bcff3346" />
 
@@ -19,7 +19,7 @@ In the picture above you can see that the line I placed in outstation.py printed
 
 <img width="918" alt="Screenshot 2025-04-15 at 3 01 16 PM" src="https://github.com/user-attachments/assets/69e3eba8-2e43-43c1-8589-19741c6f10f6" />
 
-and here is the result of that from again running "python run_fork_oustation.py" in the VM:
+and here is the result of that from again running "python run_fork_outstation.py" in the VM:
 
 <img width="715" alt="Screenshot 2025-04-15 at 3 01 36 PM" src="https://github.com/user-attachments/assets/3839c7b2-2bac-4788-b5ad-8c6bb86d08e5" />
 
