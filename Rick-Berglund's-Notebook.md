@@ -64,6 +64,7 @@ Week 14 (4/3 - 4/10)
 - Having some problems getting the actual environment and everything set up and working well with the camera, the environment looks strange...
 ![image](https://github.com/user-attachments/assets/410ad4c5-6ac1-410a-89ab-a430a4dec05c)
 - Final presentation is due next week, so I have to start thinking about edits to make
+- Sam was also able to get a heat sensor and listener working, so hopefully I can be able to add that heat sensor onto what we already have and then take in data
 
 
 
