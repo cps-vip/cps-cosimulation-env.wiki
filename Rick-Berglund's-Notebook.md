@@ -68,6 +68,7 @@ Week 14 (4/3 - 4/10)
 
 Week 15 (4/10-4/17)
 - Was very busy with 3 exams, so I wasn't able to make much progress with the enviro/heat sensor
+- Added information to our final presentation on the heat sensor progress and possible future steps
 
 
 
