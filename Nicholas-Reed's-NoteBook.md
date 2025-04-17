@@ -209,8 +209,11 @@ class Switchgear:
 ### Week of 03/09/2025
 * Attended class this week and worked on exposing the C methods. Did some research on the python C extension module, which is what we are using on the Networking Team.
 * I briefly read through the python documentation on C extension: [Documentation](https://docs.python.org/3/extending/extending.html)
-* I read through Kaden's notebook and familiarized myself with the extension module based architecture. 
-* Go into virtual environment to work on exposing the C methods (look at the C_API_EXAMPLE README)
+* I read through Kaden's notebook and familiarized myself with the extension module based architecture. I also read through his New Member Guide to get a better idea of what to start on. 
+* I briefly reviewed some of my notes from CS 2110 to remember the OSI model and TCP basics. I also looked through the rest of the DNP3 documentation: [Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls/)
+* To-Do:
+- [X] Go through Kanden's Wiki and read through all the documentation.
+- [ ] Go through the ReadMe files on c_api_example and ctypes_example
 
 ### Week of 03/16/2025
 * This week was spring break, didn't really do anything. 
