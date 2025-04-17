@@ -3,7 +3,7 @@
 **TASK**
 
 - [x] Final presentation
-- [] Final paper
+- [ ] Final paper
 
 
 Final Presentation 
