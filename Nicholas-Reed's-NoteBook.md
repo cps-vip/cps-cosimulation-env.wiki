@@ -276,6 +276,7 @@ int main(int argc, char *argv[]) {
 [Python API Documentation ](https://docs.python.org/3/c-api/call.html#object-calling-api)
 * From what I understand, for these functions to be used in python, they need to be called in wrapper functions. These wrapper functions will call the Control Handler methods and return a python object, allowing the functions to be used in the C extension module. I have written an outline of these wrapper function and will try to figure out how to implement them. Here is what I have so far:
 <img width="1255" alt="Screenshot 2025-04-11 at 8 47 49 AM" src="https://github.com/user-attachments/assets/a83f57b3-438c-43d6-ad24-8140713d732d" />
+
 * To-Do:
 - [ ] continue writing methods in the C extension module to set callback methods. 
 
