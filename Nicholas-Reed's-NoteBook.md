@@ -272,7 +272,22 @@ int main(int argc, char *argv[]) {
 [Python API Documentation ](https://docs.python.org/3/c-api/call.html#object-calling-api)
 * From what I understand, for these functions to be used in python, they need to be called in wrapper functions. These wrapper functions will call the Control Handler methods and return a python object, allowing the functions to be used in the C extension module. I have written an outline of these wrapper function and will try to figure out how to implement them. Here is what I have so far:
 <img width="1255" alt="Screenshot 2025-04-11 at 8 47 49 AM" src="https://github.com/user-attachments/assets/a83f57b3-438c-43d6-ad24-8140713d732d" />
+* To-Do:
+- [ ] continue writing methods in the C extension module to set callback methods. 
 
+## April
+### Week of 04/06/2025
+* Attended class and this weeks meeting. We have run into an issue with writing the callback methods. Attempting to call any of the methods in python lead to seg faults. Additionally, Kaden has run into numerous issues with race conditions and deadlocks. 
+* It looks like the issue is too complex to solve at the moment, since we do not have that much time left in the semester. So I will focus the rest of the semester towards the final presentation.
+* Additionally, Kaden has suggested that the issues may be so severe that we might need to find another way to call DNP3 functions in python. We could potentially use cTypes, although this would not be as good of a solution as the C extension module. We could also directly call the functions from Rust, but I would need time to learn Rust. 
+* To-Do:
+- [ ] Meet with the rest of the team and discuss solutions to the python extension module.
+- [ ] Work on the final presentation slides
 
-### Week of 03/30/2025
-* Attended class and this weeks meeting. We have run into an issue with exposing the 
+### Week of 04/13/2025
+* The beginning of the week was spent on the final presentation slides. I mostly added myself to the networking slides and updated the tasks that I focused on, which was mostly trying to expose methods in the outstation by writing callback functions. 
+* There was not that much to add to the Networking section since we ran into that bug, so unfortunately most of the work that we are presenting will be the same thing from last time, with some additional updates. 
+* To-Do:
+- [ ] Meet with the rest of the team and discuss solutions to the python extension module.
+- [X] Work on the final presentation slides
+
