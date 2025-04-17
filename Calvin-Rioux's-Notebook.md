@@ -106,5 +106,8 @@ https://gazebosim.org/docs/all/ros_installation/
 * aim to run slam, will have to look into changing launch file
 * try headless gazebo
 * on own, attempting to get nav2 demo to work with substation sdf, ran into issue " TF_OLD_DATA ignoring data from the past for frame left_gripper at time"
-* had multiple running things at once so restarted everything, now have new issue " Detected jump back in time. Clearing TF buffer." not sure how to fix, restarting does not seem to help
+* had multiple running things at once so restarted everything, now have new issue " Detected jump back in time. Clearing TF buffer." 
+* restarted computer and fixed
+* was previously attempting to use moving_robot model from a previous tutorial to run slam on the substation world, now trying to use turtlebot3 with some issues
+* looking through the specified launch files in the turtlebot's directory for issues
 
