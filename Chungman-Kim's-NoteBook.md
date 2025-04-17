@@ -41,6 +41,7 @@ Role: Internal communication channel for configuration or non‑time‑critical 
 - [x] Learning DNP3 database structures
 
 **During Team Meeting**
+- I will keep research and learn about DNP3 data structures.
 
 **During Class meeting**
 
@@ -63,6 +64,20 @@ The Master nations sends periodic polls to request data by class. Higher the cla
 
 ***
 # Week 10
+
+**TASK**
+
+- [x] Learning DNP3 data structure
+
+**During Team Meeting**
+Since Kaden shared the link to the documentation, Maria and I will begin reading it.
+
+**During Class meeting**
+- We’ve already implemented devices in the substation. Kaden suggested we begin integrating the DNP3 protocol into our substation. Our networking team is currently working on DNP3, while our device team will develop an API to integrate with DNP3. Based on Kaden’s research, we need to gather all information (data types, priorities, input/output) about each device.
+
+
+**Technical Note**
+
 Read through the document for DNP protocol from [DataBase](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/database/)
 [DNP3 Protocol Primer](https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf)
 
@@ -74,6 +89,20 @@ Spring break
 
 ***
 # Week 08
+
+**TASK**
+
+- [x] Push our branch repo
+- [ ] Read DNP3 document
+
+**During Team Meeting**
+- Since we have spring break next week, we skipped the meeting.
+
+**During Class meeting**
+- Kaden shared a document with us, and I’ll begin reviewing it now.
+
+**Technical Note**
+
 Maria and I finished all devices in the substation. Now, we will collaborate with Networking team and try to implement device API for the DNP3.
 
 We will gather some more information at [Device API](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0)
@@ -82,7 +111,15 @@ We will sort out what kind of information should be transferred in-between devic
 
 ***
 # Week 07
-We had Interim Presentation. 
+**TASK**
+
+- [x] Intrim presentation
+
+**During Team Meeting**
+- Device team will do Introduction of ppt.
+
+
+**Interim Presentation**
 
 Our device modeling team is on the track and almost finished modeling.
 <img width="1074" alt="Screenshot 2025-04-10 at 3 56 53 PM" src="https://github.com/user-attachments/assets/fd103411-b1be-449f-9653-22e5fd0061b6" />
@@ -94,6 +131,11 @@ Our device modeling team is on the track and almost finished modeling.
 
 ***
 # Week 06
+**TASK**
+
+- [x] Mid-term Paper
+
+**Technical Note**
 
 This week is for mid research paper due. So I focused on writing this.
 
@@ -136,6 +178,17 @@ For multi-ratio CTs, a single secondary winding with multiple tap points is used
 ***
 
 # Week 05
+**TASK**
+
+- [x] Keep implementing Current Transformer
+
+**During Team Meeting**
+- We don't have much thing to share to other teams but keep working on the current task.
+
+**During Class meeting**
+- Maria and I talked about transformer and its Sensor because both devices are closely interacting each other. 
+
+**Technical Note**
 
 Current Transformers (CTs) operate similarly to Voltage Transformers (VTs) based on the principle of magnetic field induction. Inducing a primary current into the core generates a secondary current that is induced in the primary winding and then transmitted to the secondary winding. Unlike VTs, CTs are designed to provide a small current to other measurement devices and have a fixed current value. Consequently, they do not require a tap changer for adjustment. However, I have discovered the existence of multi-ratio CTs, which operate similarly to tap changers. Notably, this multi-ratio mechanism is integrated into the CT, and the entire CT must be shut down before changing the ratio of the CTs. While the precise purpose of this feature remains unclear, I intend to conduct further research to gain a deeper understanding of its functionality.
 To alter the ratio in multi-ratio CTs, the operator must first deactivate the transformer. Subsequently, either shorting the screw or joining the screw to the shorting bar can be performed to manually adjust the ratio.
@@ -148,7 +201,11 @@ To alter the ratio in multi-ratio CTs, the operator must first deactivate the tr
 
 # Week 04
 
-Start deeper research about Transformers.
+**TASK**
+
+- [x] Start deeper research about Transformers
+
+**Technical Note**
 
 We have two type of transformer.
 1. Voltage
@@ -163,6 +220,12 @@ We know there is tap changer in voltage transformer to change the ratio during o
 # Week 03
 
 _Jan 24 2025_
+
+**TASK**
+
+- [x] Kickoff presentation
+
+**Note**
 
 This week, we concluded our kickoff presentation. Our goal for the device sub-team is to complete at least five substation devices by the end of this semester. I will continue with the transformer sub-devices, as I completed the transfer device last semester. We will initiate research on these devices and discuss them in our class meetings.
 
