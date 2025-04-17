@@ -105,3 +105,6 @@ https://gazebosim.org/docs/all/ros_installation/
 * very laggy, removing several things from sdf in hopes of running better
 * aim to run slam, will have to look into changing launch file
 * try headless gazebo
+* on own, attempting to get nav2 demo to work with substation sdf, ran into issue " TF_OLD_DATA ignoring data from the past for frame left_gripper at time"
+* had multiple running things at once so restarted everything, now have new issue " Detected jump back in time. Clearing TF buffer." not sure how to fix, restarting does not seem to help
+
