@@ -1,5 +1,11 @@
 ***
 # Week 12
+**TASK**
+
+- [x] Final presentation
+- [] Final paper
+
+
 Final Presentation 
 1. Master Station
 Role: Central controller/supervisory system.
