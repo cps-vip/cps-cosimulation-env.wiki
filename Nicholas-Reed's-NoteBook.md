@@ -213,7 +213,8 @@ class Switchgear:
 * I briefly reviewed some of my notes from CS 2110 to remember the OSI model and TCP basics. I also looked through the rest of the DNP3 documentation: [Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls/)
 * To-Do:
 - [X] Go through Kanden's Wiki and read through all the documentation.
-- [ ] Go through the ReadMe files on c_api_example and ctypes_example
+- [X] Go through the ReadMe files on c_api_example and ctypes_example.
+- [ ] expose outstation methods in the c api (outstation.c). 
 
 ### Week of 03/16/2025
 * This week was spring break, didn't really do anything. 
