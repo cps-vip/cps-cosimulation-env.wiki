@@ -3,9 +3,17 @@
 **TASK**
 
 - [x] Final presentation
+- [x] API diagram
 - [ ] Final paper
 
+**During Team Meeting**
+- Device team will take introduction
+- I will make a diagram for API using draw.io
 
+**During Class meeting**
+- Maria and I talked about API. Since Maria researched and made a document for API , I will make a diagram for final ppt.
+
+**Technical Note**
 Final Presentation 
 1. Master Station
 Role: Central controller/supervisory system.
@@ -28,6 +36,18 @@ Role: Internal communication channel for configuration or non‑time‑critical 
 
 ***
 # Week 11
+**TASK**
+
+- [x] Learning DNP3 database structures
+
+**During Team Meeting**
+
+**During Class meeting**
+
+- Sam gave us a lecture on the INPUT and OUTPUT of DNP3 structures. I understood that the INPUT is a signal from devices to the SCADA, and the OUTPUT is a command from the SCADA to the devices.
+
+**Technical Note**
+
 I have not done anything due to upcoming midterms but I will make diagram from the [Device API](https://docs.google.com/document/d/1RiFal0eXuAlBVKFcvcqrIHhF3KzVLacWo_0qn9VBkiM/edit?tab=t.0) that Maria already made. 
 
 According to Kaden's explanation, each outstation in a DNP3 system maintains a database which stores device data like voltage or current. This data is organized into points.
