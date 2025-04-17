@@ -1,10 +1,12 @@
 # Spring 2025
 ## 04/14 - 04/20
-- [ ] Finish final presentation
+- [x] Finish final presentation
 - [ ] Start work on final paper
 - [x] Peer evals
 
 Final presentation slides: https://docs.google.com/presentation/d/1inUh7Owz4n2c59d4-hSA0mpdCEPt4-Qzhgzp9YmLKJw/edit
+
+Not much to say other than finished the final presentation. I also added a bit to the [DNP3 documentation](https://docs.google.com/document/d/1JA5iwsnysaFsMC9W7VEYxdXiY-zo9hsI4uF3qKb53Dc).
 
 ## 04/07 - 04/13
 - [ ] Get working example of callbacks
