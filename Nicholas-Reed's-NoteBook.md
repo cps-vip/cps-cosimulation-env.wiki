@@ -193,9 +193,6 @@ class Switchgear:
 ### Week of 03/02/2025
 * Made it to this weeks meeting. I decided to switch to the Networking team.
 * Downloaded the components for the VM and downloaded Qemu. Got the VM working and dnp3 seems to be working. Read through the README inside of default_example, will make sure to go through the other README files in the other directories.
-* New To-Do:
-- [ ] Go through Kanden's Wiki and read through all the documentation.
-- [ ] Go through the ReadMe files on c_api_example and ctypes_example
 * looked through the README file in c_api_example and installed the python extension module. Problems with running `run_fork.py` 
 <img width="745" alt="Screenshot 2025-03-07 at 12 06 03 AM" src="https://github.com/user-attachments/assets/16af5219-bceb-4332-a85f-c6bfb9422954" />
 
@@ -205,6 +202,8 @@ class Switchgear:
 * I am currently working on exposing methods in outstation.c, here is the documentation that I will be using: [Documentation](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls/)
 * To-Do:
 - [ ] expose outstation methods in the c api (outstation.c).
+- [ ] Go through Kanden's Wiki and read through all the documentation.
+- [ ] Go through the ReadMe files on c_api_example and ctypes_example
 
 ### Week of 03/09/2025
 * Attended class this week and worked on exposing the C methods. Did some research on the python C extension module, which is what we are using on the Networking Team.
