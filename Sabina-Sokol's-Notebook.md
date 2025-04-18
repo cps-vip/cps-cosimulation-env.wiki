@@ -1229,5 +1229,16 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 * I still need to schedule two more meetings with Dr. Lanterman to fulfill the senior design requirements, so I reached out to him about that
 * Sam also reviewed my URS presentation and provided suggestions to stay under 10 minutes by glossing over some of the details if things are moving a little slow. There's always more technical detail to get into if there's time left over or via questions people have.
 
+# Week 15
+## 4/14/25 - Individual
+* Finished revising Senior Design proposal based on Sam's and Dr. Lanterman's feedback and submitted it
+
+## 4/17/25 - Class Meeting & Individual
+* Picked up parts from CRB 426A and hauled them over to Elliot's apartment
+* Elliot has started printing more parts
+* I need to bug him again to find the new 3S battery and the connectors we need on Amazon this week
+* Presented at the Undergraduate Research Symposium with Joseph and Safiy and it went really well! I'm excited for the feedback
+* Presented VIP final presentation, main feedback was just excitement about all the pieces coming together and now assembling everything into one cohesive simulation and system
+
 
 [Back to Top](#Spring-2024)
