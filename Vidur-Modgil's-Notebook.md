@@ -524,7 +524,7 @@ For next semester the goals look like:
 - [ ] integrate model with the rest of the simulation 
 ## 4/14-4/20
 Sam ran the model on GTRI servers, so all that's left for next semester is analysis and integration.
-- [ X ] Train ML model on PACE 
+- [X] Train ML model on PACE 
 - [ ] Validate model locally
 - [ ] Interpret outputs meaningfully
 - [ ] integrate model with the rest of the simulation 
