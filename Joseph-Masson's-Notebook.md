@@ -680,6 +680,18 @@ Went in to lecture today - shared my progress. Worked more on getting the HELICS
 **4/11/2025** Added some more information to the Jazzy slide about what I had to resolve with the Ubuntu image update, screenshot below.
 <img width="939" alt="Screenshot 2025-04-09 at 4 18 35 PM" src="https://github.com/user-attachments/assets/5ce7bd00-0b85-4a82-b56b-aff60ed7648c" />
 
+## Week 15 (4/17)
+
+**4/15/2025** I finished editing my slides and coordinated submission with the other members of the sub team.
+
+**4/17/2025** Today was the presentation for the VIP in class. I talked about the updates made to the VM. We got good feedback and will be in a great place to start connecting all of the pieces next semester.
+
+**4/18/2025** Missed the sub team meeting this morning (which possibly never took place). Hopefully the paper document is released soon and I can update my portion!
+
+## Week 16 (4/24)
+
+
+
 # Appendix
 
 ## CPS Setup Guide (as of September 2024)
