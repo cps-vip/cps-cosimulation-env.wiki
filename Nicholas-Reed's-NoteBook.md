@@ -292,6 +292,7 @@ int main(int argc, char *argv[]) {
 * The beginning of the week was spent on the final presentation slides. I mostly added myself to the networking slides and updated the tasks that I focused on, which was mostly trying to expose methods in the outstation by writing callback functions. 
 * There was not that much to add to the Networking section since we ran into that bug, so unfortunately most of the work that we are presenting will be the same thing from last time, with some additional updates. 
 * Attended the Final Presentation in class this week. The only thing left in the semester is the final paper, which will likely be discussed during the meeting. 
+* Attended this weeks meeting. Our main goal for the final paper is to condense it, since it is starting to get super long (about 10 pages at the moment). 
 * To-Do:
 - [ ] Meet with the rest of the team and discuss solutions to the python extension module.
 - [X] Work on the final presentation slides
