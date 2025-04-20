@@ -10,6 +10,7 @@ Reviewed slides/paper from last semester to get caught up.
 Week 3 (1/23 - 1/30)
 Setting up tech stack. USE JOSEPHS NOTEBOOK!!
 
+
 Got Gazebo running
 ![image](https://github.com/user-attachments/assets/931ec86a-2cbb-430f-a95c-49a749a02a33)
 
@@ -47,6 +48,8 @@ During class we reviewed the project structure to make sure everyone had a good 
 
 Figuring out where to start from here, the overall goal of the VIP is finally starting to make sense now.
 
+TODO: Find out how to get a heat sensor in Gazebo
+
 Week 7 (2/20 - 2/27)
 
 Researching how to actually implement the heat sensor in Gazebo. Found this tutorial:
@@ -54,6 +57,7 @@ Researching how to actually implement the heat sensor in Gazebo. Found this tuto
 It requires that we already have a model so I will begin implementing the robot in the team's github repo.
 USE JOSEPH'S APPENDIX/NOTEBOOK for setup help.
 
+TODO: Get the heat sensor working in an environment
 
 Week 8 (2/27 - 3/6)
 Got github setup in VSCodium.
@@ -64,6 +68,8 @@ Gazebo tutorial: https://gazebosim.org/api/sensors/6/thermalcameraigngazebo.html
 
 Natlie and Nguyen started working more on the navigation side of things, so Rick and I will be doing different things from them from now on.
 
+TODO: Get a working heat sensor in environment
+
 Week 9 (3/6 - 3/13)
 We already have an environment sdf with a robot in it, so the plan now is to get a working heat sensor on the robot here.
 
@@ -71,6 +77,8 @@ Got the electrical substation running on the VM.
 ![image](https://github.com/user-attachments/assets/cf78db26-57cc-419b-a2f8-178f94f28fd0)
 
 Performance is questionable, will have to figure out a way to fix this. Continuing to follow the Gazebo tutorial on adding a heat sensor to this model.
+
+TODO: Add a heat sensor to this environment (Rick will be doing this while I try to get the actual camera working).
 
 Week 10 (3/13 - 3/20) 
 SPRING BREAK: not much progress made
@@ -84,6 +92,7 @@ To run the camera: gz sim thermal_camera.sdf
 Attempting to make a listener, running into this error.
 ![image](https://github.com/user-attachments/assets/925259c5-e06a-4f19-bc1d-fb424be36102)
 
+TODO: Get data from the heat sensor
 
 Week 12 (3/27 - 4/3)
 
@@ -91,6 +100,8 @@ Got thermal_camera subscriber working...
 ![image](https://github.com/user-attachments/assets/4eed7920-40fa-400e-a27a-54404122af07)
 The data has no useful meaning right now, but am working on finding a way to make use of it.
 To get the subscriber working: gz topic -e -n 1 -t /thermal_camera
+
+TODO: Find a way to make sense of heat sensor data
 
 Week 13 (4/3 - 4/10) 
 
@@ -100,6 +111,8 @@ Attempting to publish gazebo topic data to ros2, will read sensor data from rviz
 To open RVIZ2: ros2 run rviz2 rviz2
 
 Natalie and Nguyen are doing the same thing for a LIDAR camera, so will ask them how they did it.
+
+TODO: Get heat sensor data into RVIZ2
 
 Week 14 (4/10 - 4/17)
 Final week of VIP, last week was very busy with other classes so didn't make too much progress on getting the thermal camera into RVIZ2.
