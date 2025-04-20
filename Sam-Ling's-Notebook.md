@@ -77,3 +77,8 @@ Week 13 (4/3 - 4/10)
 
 ![image](https://github.com/user-attachments/assets/2fba60f6-9cb8-4ae1-8506-9c1f01a75b7c)
 Attempting to publish gazebo topic data to ros2, will read sensor data from rviz.
+
+Week 14 (4/10 - 4/17)
+Final week of VIP, last week was very busy with other classes so didn't make too much progress on getting the thermal camera into RVIZ2.
+Prepared for the final presentation mostly this week. 
+I'll try getting the camera into RVIZ2 if I am able to find some time in between everything going on before the semester ends.
