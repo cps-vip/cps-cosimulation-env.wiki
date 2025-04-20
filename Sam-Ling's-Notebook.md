@@ -35,6 +35,7 @@ https://eprijournal.com/robots-take-on-tough-tasks-in-transmission-and-distribut
 
 https://newsroom.axis.com/en-us/blog/electrical-substations-thermal-imaging
 
+These artices emphasized the importance of heat sensors, so this semms like a good first step.
 
 
 Week 6 (2/13 - 2/20)
@@ -50,7 +51,7 @@ Week 7 (2/20 - 2/27)
 
 Researching how to actually implement the heat sensor in Gazebo. Found this tutorial:
 ![image](https://github.com/user-attachments/assets/2224a362-1bac-404b-ba70-88f20bd24887).
-It requires that we already have a model so I will begin implementing the robot in the team's github repo (Rick is working on this part).
+It requires that we already have a model so I will begin implementing the robot in the team's github repo.
 USE JOSEPH'S APPENDIX/NOTEBOOK for setup help.
 
 
@@ -60,6 +61,8 @@ Got github setup in VSCodium.
 
 Made sure ROS is correctly installed in the VM, I can now begin implementing the heat sensor in Gazebo.
 Gazebo tutorial: https://gazebosim.org/api/sensors/6/thermalcameraigngazebo.html
+
+Natlie and Nguyen started working more on the navigation side of things, so Rick and I will be doing different things from them from now on.
 
 Week 9 (3/6 - 3/13)
 We already have an environment sdf with a robot in it, so the plan now is to get a working heat sensor on the robot here.
@@ -73,8 +76,10 @@ Week 10 (3/13 - 3/20)
 SPRING BREAK: not much progress made
 
 Week 11 (3/20 - 3/27) 
+
 ![image](https://github.com/user-attachments/assets/aeb198d9-208d-4312-a210-bae23bc89805)
 Got the thermal camera model working, currently trying to figure out how to set up publisher/subscriber to actually extract meaningful information from the camera. As of now, the whiter an object is, the more heat it has.
+To run the camera: gz sim thermal_camera.sdf
 
 Attempting to make a listener, running into this error.
 ![image](https://github.com/user-attachments/assets/925259c5-e06a-4f19-bc1d-fb424be36102)
@@ -85,11 +90,11 @@ Week 12 (3/27 - 4/3)
 Got thermal_camera subscriber working...
 ![image](https://github.com/user-attachments/assets/4eed7920-40fa-400e-a27a-54404122af07)
 The data has no useful meaning right now, but am working on finding a way to make use of it.
-
+To get the subscriber working: gz topic -e -n 1 -t /thermal_camera
 
 Week 13 (4/3 - 4/10) 
 
-* ![image](https://github.com/user-attachments/assets/2fba60f6-9cb8-4ae1-8506-9c1f01a75b7c)
+![image](https://github.com/user-attachments/assets/2fba60f6-9cb8-4ae1-8506-9c1f01a75b7c)
 Attempting to publish gazebo topic data to ros2, will read sensor data from rviz.
 
 Natalie and Nguyen are doing the same thing for a LIDAR camera, so will ask them how they did it.
