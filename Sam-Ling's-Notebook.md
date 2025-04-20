@@ -97,6 +97,7 @@ Week 13 (4/3 - 4/10)
 ![image](https://github.com/user-attachments/assets/2fba60f6-9cb8-4ae1-8506-9c1f01a75b7c)
 Attempting to publish gazebo topic data to ros2, will read sensor data from rviz.
 
+To open RVIZ2: ros2 run rviz2 rviz2
 Natalie and Nguyen are doing the same thing for a LIDAR camera, so will ask them how they did it.
 
 Week 14 (4/10 - 4/17)
