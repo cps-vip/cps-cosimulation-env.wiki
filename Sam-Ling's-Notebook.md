@@ -19,33 +19,50 @@ Moved from humble --> jazzy
 
 Week 4 (1/30 - 2/6) 
 Beginning to do mission research on how device models may malfunction in the real world.
-Reading over relevant peer reviewed articles.
+Reading over relevant articles/research.
+
+https://www.energy-robotics.com/post/the-future-of-substation-inspection-harnessing-the-power-of-robots-and-ai
+
+https://electra.cigre.org/311-august-2020/technical-brochures/application-of-robotics-in-substations.html
+
 
 Week 5 (2/6 - 2/13)
 
 Continued to research use cases, specifically LIDAR, optical sensors, and heat sensors.
 Reviewed the paper midterm draft, made some slight modifications to the NAV/Sensors section.
 
+https://eprijournal.com/robots-take-on-tough-tasks-in-transmission-and-distribution/
+
+https://newsroom.axis.com/en-us/blog/electrical-substations-thermal-imaging
+
+
+
 Week 6 (2/13 - 2/20)
 
 We decided to begin finding out how to implement the sensors in simulation. We will start with heat sensors and see what progress is made 
-from there. During class we reviewed the project structure to make sure everyone had a good understanding of what is going on.
-Figuring out where to start from here.
+from there. 
+
+During class we reviewed the project structure to make sure everyone had a good understanding of what is going on, the meeting was good for understanding how each piece of the VIP will fit together in the long run.
+
+Figuring out where to start from here, the overall goal of the VIP is finally starting to make sense now.
 
 Week 7 (2/20 - 2/27)
 
 Researching how to actually implement the heat sensor in Gazebo. Found this tutorial:
-![image](https://github.com/user-attachments/assets/2224a362-1bac-404b-ba70-88f20bd24887)
-. It requires that we already have a model so I will begin implementing the robot in the team's github repo.
+![image](https://github.com/user-attachments/assets/2224a362-1bac-404b-ba70-88f20bd24887).
+It requires that we already have a model so I will begin implementing the robot in the team's github repo (Rick is working on this part).
 USE JOSEPH'S APPENDIX/NOTEBOOK for setup help.
+
 
 Week 8 (2/27 - 3/6)
 Got github setup in VSCodium.
 ![image](https://github.com/user-attachments/assets/68fea42f-9716-406b-afc7-b0f567b4550f).
-Making sure ROS is correctly installed in the VM, I can now begin implementing the heat sensor in Gazebo.
+
+Made sure ROS is correctly installed in the VM, I can now begin implementing the heat sensor in Gazebo.
 Gazebo tutorial: https://gazebosim.org/api/sensors/6/thermalcameraigngazebo.html
 
 Week 9 (3/6 - 3/13)
+We already have an environment sdf with a robot in it, so the plan now is to get a working heat sensor on the robot here.
 
 Got the electrical substation running on the VM.
 ![image](https://github.com/user-attachments/assets/cf78db26-57cc-419b-a2f8-178f94f28fd0)
@@ -65,13 +82,9 @@ Attempting to make a listener, running into this error.
 
 Week 12 (3/27 - 4/3)
 
-
 Got thermal_camera subscriber working...
 ![image](https://github.com/user-attachments/assets/4eed7920-40fa-400e-a27a-54404122af07)
 The data has no useful meaning right now, but am working on finding a way to make use of it.
-
-
-
 
 
 Week 13 (4/3 - 4/10) 
