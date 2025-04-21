@@ -240,6 +240,27 @@ Met in a virtual meeting and discussed finishing up the midterm paper submitted 
 We primarily worked on the midterm presentation, completed it, and delivered it on Thursday.
 
 
+## Week of 2/24 – 3/1
 
+This week was a bit slow for me due to a busy schedule with other classes and project deadlines. While I didn’t make any direct progress on the codebase, I stayed engaged during our team meeting and made sure to review what the rest of the device team had been working on. I also touched base to understand where the API integration work stood, and started planning how I could assist once my schedule cleared up.
 
+## Week of 3/2 – 3/8
+Due to midterms, I wasn’t able to work hands-on with the project. However, I helped organize shared documentation and attended meetings to provide feedback on ongoing transformer research. I also revisited DNP3 documentation to better understand how we’ll structure device inputs and outputs.
 
+## Week of 3/9 – 3/15 (Spring Break)
+Over spring break, we didn’t have any team meetings, but I did take a bit of time to look over the DNP3 database structures and revisited the documentation that Kaden had shared earlier. I also synced with the device team group chat to check in on our pacing for the semester. Planning to be more active once classes resume.
+
+## Week of 3/16 – 3/22
+This week I reviewed transformer concepts, particularly current transformers and multi-ratio CTs. I contributed to discussions around device behavior and helped clarify how we differentiate between CTs and VTs in our modeling. I also provided input on documentation cleanup.
+
+## Week of 3/23 – 3/29
+We worked on preparing our midterm presentation this week. I helped refine the content for the slides, specifically around the device section, and supported the visual layout for clarity. I also gave feedback during practice runs to help with presentation flow and technical clarity.
+
+## Week of 3/30 – 4/5
+I worked with the team on refining the API diagram and verifying device-to-network data interactions. I also assisted in reviewing transformer-related definitions to ensure our final documentation and diagrams were accurate.
+
+## Week of 4/6 – 4/12
+Our focus this week was on the final presentation. I helped prepare slides related to the device sub-team’s progress and reviewed technical content to make sure it aligned with what we built over the semester. I contributed to the visual design and layout, and helped with dry runs to finalize the flow.
+
+## Week of 4/13 – 4/19
+This week we focused on writing and finalizing the final paper. I contributed to editing and organizing the device team’s section, especially content related to transformer modeling and device integration. I also helped cross-check earlier documentation to ensure consistency across the writeup.
