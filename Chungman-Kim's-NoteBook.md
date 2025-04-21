@@ -1,4 +1,19 @@
+# Week 13
+**TASK**
+
+- [x] Final paper
+
+**During Team Meeting**
+- Device team will take introduction of final paper
+
+**During Class meeting**
+- DID final presentation. 
+
+**Final Paper**
+
+
 ***
+
 # Week 12
 **TASK**
 
