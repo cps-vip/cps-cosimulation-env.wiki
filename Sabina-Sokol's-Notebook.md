@@ -1240,5 +1240,15 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 * Presented at the Undergraduate Research Symposium with Joseph and Safiy and it went really well! I'm excited for the feedback
 * Presented VIP final presentation, main feedback was just excitement about all the pieces coming together and now assembling everything into one cohesive simulation and system
 
+# Week 16
+## 4/21/25 - Individual
+* Joseph made the Spring 2025 Final Paper document in Overleaf
+* Revised Robot Design section to include update on current progress and future work
+* Added screenshot of robot cad from interior and exterior view
+![image](https://github.com/user-attachments/assets/12226b24-b6aa-4de5-a06c-7392bbe4b91d)
+
+* picked up motor drivers from CRB 426A
+* need to bug Elliot again about finalizing all parts orders before we leave for the summer
+
 
 [Back to Top](#Spring-2024)
