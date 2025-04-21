@@ -10,6 +10,14 @@
 - DID final presentation. 
 
 **Final Paper**
+
+
+![Screenshot 2025-04-21 at 2 25 08 PM](https://github.com/user-attachments/assets/30944dad-d7af-4f8e-a16e-160f4bdd52cc)
+![Screenshot 2025-04-21 at 2 25 17 PM](https://github.com/user-attachments/assets/e43e39e3-b6d8-4bec-b983-0e52d235c25a)
+
+
+![Screenshot 2025-04-21 at 2 24 32 PM](https://github.com/user-attachments/assets/06a81ab2-910b-4c91-ad09-a8ba0c2d48c8)
+
 ![Screenshot 2025-04-21 at 2 22 48 PM](https://github.com/user-attachments/assets/44d9be10-3d0f-4a38-af0a-5775de9369f8)
 
 
