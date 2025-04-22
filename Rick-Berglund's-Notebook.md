@@ -42,6 +42,8 @@ Week 10 (3/6 - 3/13)
 ![Screenshot 2025-04-03 162059](https://github.com/user-attachments/assets/b6cd423e-505c-4a9a-8fcf-e4c8c65e0143)
 ![Screenshot 2025-04-03 162126](https://github.com/user-attachments/assets/2622d2fb-2b5b-4f97-9add-c0f0fdc5e4fb)
 - Need to make sure to put the proper version (in this case jazzy).
+TODO:
+- continue heat sensor implementation search
 
 Week 11 (3/13 - 3/20)
 - Spring break not much progress.
@@ -53,10 +55,15 @@ Instead, use this command:
 ![Screenshot 2025-04-03 162514](https://github.com/user-attachments/assets/bf529560-95f2-4bf9-a200-a3e594b28aca)
 - The UI for the heat sensor looks like
 ![Screenshot 2025-04-03 162708](https://github.com/user-attachments/assets/b0435a1b-6721-4762-97c4-a38726e32182)
+TODO:
+- begin to look into how to put into physical environment of substation
 
 Week 13 (3/27 - 4/3)
 - I began to look into how to actually put the heat sensor into what we already have in the GitHub.
 ![image](https://github.com/user-attachments/assets/c0124ccd-2425-4f8d-a92e-9359fadfe4fb)
+TODO:
+- work on attaching heat sensor to robot
+- figure out how to gather inputs and read them
 
 Week 14 (4/3 - 4/10)
 - Try using example thermal camera sdf into the physical environment sdf in the github.
