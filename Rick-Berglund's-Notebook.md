@@ -42,7 +42,8 @@ Week 10 (3/6 - 3/13)
 ![Screenshot 2025-04-03 162059](https://github.com/user-attachments/assets/b6cd423e-505c-4a9a-8fcf-e4c8c65e0143)
 ![Screenshot 2025-04-03 162126](https://github.com/user-attachments/assets/2622d2fb-2b5b-4f97-9add-c0f0fdc5e4fb)
 - Need to make sure to put the proper version (in this case jazzy).
-TODO:
+
+### TODO:
 - continue heat sensor implementation search
 
 Week 11 (3/13 - 3/20)
@@ -55,13 +56,15 @@ Instead, use this command:
 ![Screenshot 2025-04-03 162514](https://github.com/user-attachments/assets/bf529560-95f2-4bf9-a200-a3e594b28aca)
 - The UI for the heat sensor looks like
 ![Screenshot 2025-04-03 162708](https://github.com/user-attachments/assets/b0435a1b-6721-4762-97c4-a38726e32182)
-TODO:
+
+### TODO:
 - begin to look into how to put into physical environment of substation
 
 Week 13 (3/27 - 4/3)
 - I began to look into how to actually put the heat sensor into what we already have in the GitHub.
 ![image](https://github.com/user-attachments/assets/c0124ccd-2425-4f8d-a92e-9359fadfe4fb)
-TODO:
+
+### TODO:
 - work on attaching heat sensor to robot
 - figure out how to gather inputs and read them
 
@@ -72,7 +75,8 @@ Week 14 (4/3 - 4/10)
 ![image](https://github.com/user-attachments/assets/410ad4c5-6ac1-410a-89ab-a430a4dec05c)
 - Final presentation is due next week, so I have to start thinking about edits to make
 - Sam was also able to get a heat sensor and listener working, so hopefully I can be able to add that heat sensor onto what we already have and then take in data
-TODO:
+
+### TODO:
 - final presentation
 - fixing environment
 - finding best heat sensor model
@@ -80,7 +84,8 @@ TODO:
 Week 15 (4/10-4/17)
 - Was very busy with 3 exams, so I wasn't able to make much progress with the enviro/heat sensor
 - Added information to our final presentation on the heat sensor progress and possible future steps
-TODO:
+
+### TODO:
 - work on final paper
 
 
