@@ -1,4 +1,16 @@
 # Spring 2025
+## Week: 2/25/25 - 3/2/25
+### To Do List:
+* Work on Midterm presentation
+* Fix simulator
+
+This week we had our midterm presentation so that main goal for the week was to finish up the slides for that and also record our slides since we are all virtual members. My assignment was to do the first tasks slide and then also record that. Here were the tasks I was working on:
+1. Task 1 - Co-simulation Scenario Design:
+Write framework code for specific error scenarios based on a device to ensure that HELICS can react to it.
+Add to current HELICS federate and integrate with other files
+2. Task 2 - Implement Real Time Data Monitoring
+Enable live time data visualization and data recording for analysis within the co-simulation environment.
+
 ## Week: 2/18/25 - 2/23/25
 ### To Do List:
 * Meet on Saturday to determine next steps
