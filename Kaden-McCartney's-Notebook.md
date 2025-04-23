@@ -5,6 +5,8 @@
 
 Final paper: https://www.overleaf.com/project/67a67658b1b60e082fb6efc2
 
+I pushed my existing work attempting to get the Python callbacks working to the repo at this branch: https://github.com/cps-vip/dnp3-example/tree/callback_not_working
+
 ## 04/14 - 04/20
 - [x] Finish final presentation
 - [x] Start work on final paper
