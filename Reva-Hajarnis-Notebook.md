@@ -23,9 +23,9 @@ from datetime import datetime
 
 This would create a sample output for the logs looking something like this:
 
-[Time 180] Voltage dip (below standard)
-[Time 240] Voltage anomaly (statistical deviation)
-[Time 300] Severe overvoltage! Potential fault.
+    [Time 180] Voltage dip (below standard)
+    [Time 240] Voltage anomaly (statistical deviation)
+    [Time 300] Severe overvoltage! Potential fault.
 
 ## Week 3/25/25 - 3/30/25
 ### To Do List:
