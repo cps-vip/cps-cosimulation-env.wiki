@@ -6,6 +6,7 @@
 This week I started to look through the code we already had and tried to use the past research and papers that we had looked through in other semesters to work out some code for logging fault detection without any logic tied to it yet.
 
 This is what I began with:
+
   `faults = detect_fault(load, last_load, currentA, currentB, currentC, voltage)
 
    if faults:
