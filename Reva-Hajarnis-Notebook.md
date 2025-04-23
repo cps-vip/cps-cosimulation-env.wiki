@@ -7,13 +7,13 @@ This week I started to look through the code we already had and tried to use the
 
 This is what I began with:
 
-  `faults = detect_fault(load, last_load, currentA, currentB, currentC, voltage)
+    faults = detect_fault(load, last_load, currentA, currentB, currentC, voltage)
 
-   if faults:
+    if faults:
 
     with open("fault_log.txt", "a") as f:
 
-        f.write(f"[Time {current_time}] Faults Detected: {faults}\n")`
+        f.write(f"[Time {current_time}] Faults Detected: {faults}\n")
 
 ## Week: 1/21/25 - 1/26/25
 ### To Do List:
