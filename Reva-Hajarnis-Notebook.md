@@ -1,4 +1,39 @@
 # Spring 2025
+## Week: 2/4/25 - 2/9/25
+### To Do List:
+* Continue working out logic to simulate fault detection.
+* Organize a meeting with advisors or rest of the team to be caught up.
+
+Our sub team has been feeling out of the loop on the rest of the team's progress lately because none of us are in person nor can we make the virtual meeting on Fridays, so we want to figure out a way to communicate with everyone else rather than just Discord.
+
+I continued working on fault detection however I did not run my previous code because this was simply placed in the `Monitoring_simulator.py` file without anything else. Instead I used the research from last semester to find thresholds for the fault detection and wrote this code for the simualator:
+
+    def detect_fault(total_load, previous_load, currentA, currentB, currentC, voltage):
+
+        faults = []
+
+        # Sudden load change
+
+        if abs(total_load - previous_load) / max(previous_load, 1) > 0.5:
+
+            faults.append("Sudden load change (>50%)")
+
+        # Current imbalance (simple L-L or L-G fault detection)
+
+        imbalance = max(abs(currentA - currentB), abs(currentB - currentC), abs(currentC - currentA))
+
+        if imbalance > 100:  # Customize threshold
+
+            faults.append("Phase current imbalance")
+
+        # Voltage abnormality
+
+        if abs(voltage) < 0.8 or abs(voltage) > 1.2:  # per-unit voltage range
+
+            faults.append("Voltage out of range")
+
+        return faults
+
 ## Week: 1/28/25 - 2/2/25
 ### To Do List:
 * Begin working out logic to simulate fault detection.
