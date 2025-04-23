@@ -339,9 +339,7 @@ Creating a Screen Recording of Launching QEMU to Access CPS-Cosimulation: A Demo
 
 This screen recording serves as a visual demonstration of how to successfully launch QEMU on a macOS system in order to access the CPS-co-simulation environment. The goal is to verify and showcase that the simulation setup is fully operational on a Mac device, offering a practical reference for users who may be setting this up for the first time or encountering system-specific issues.
 
-Creating a Screen Recording of Launching QEMU to Access CPS-Cosimulation: A Demonstration for macOS Users
-
-This screen recording serves as a visual demonstration of how to successfully launch QEMU on a macOS system in order to access the CPS-co-simulation environment. The goal is to verify and showcase that the simulation setup is fully operational on a Mac device, offering a practical reference for users who may be setting this up for the first time or encountering system-specific issues.
+<img width="466" alt="image" src="https://github.com/user-attachments/assets/de5bdf20-32bf-4ecb-83a9-3698b889887b" />
 
 ## Week 16 
 
