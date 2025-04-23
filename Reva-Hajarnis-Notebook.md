@@ -1,4 +1,19 @@
 # Spring 2025
+## Week: 2/11/25 - 2/16/25
+### To Do List:
+* Implement simulator into federate.
+* Have a meeting with advisors to discuss better communication
+* Fix simulator file
+* Work on Midterm paper
+
+This week we had a meeting with the device modeling sub team advisor on 2/15/25 and got some advice on where to go for the Monitoring sub team as well as how we can stay up to date with the in person members. Here are some of the notes from the meeting:
+* look into anomaly detection
+* receive values from fault creation from grid lab d and check if they fall out of a range of values which means it is a fault
+* ros helics figured out how to get grid lab d to model the faults
+* fix helics federate
+
+Following the meeting, as a sub team we just worked on finishing the midterm paper and adding in our research that we completed for the first half of the semester as well as finishing the conclusion section which is what we were tasked with. We did not have any technical progress this week due to the paper.
+
 ## Week: 2/4/25 - 2/9/25
 ### To Do List:
 * Continue working out logic to simulate fault detection.
