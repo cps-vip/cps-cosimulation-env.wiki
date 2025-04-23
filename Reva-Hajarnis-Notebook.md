@@ -3,8 +3,9 @@
 ### To Do List:
 * Work on the final presentation and record slides
 * Compile progress across the sub team to update slides
+* Final paper
 
-This week we met as a sub team and compiled our progress in terms of technical work. Ethan and I sent over the code we worked on regarding fault detection and anomaly detection to see if we could combine our progress and get our code to run in the cosimulation. One thing that I want to work on in the future is figuring out how to pull the simulated faults from grid lab-d and run the threshold logic on those faults.
+This week we met as a sub team and compiled our progress in terms of technical work. Ethan and I sent over the code we worked on regarding fault detection and anomaly detection to see if we could combine our progress and get our code to run in the cosimulation. One thing that I want to work on in the future is figuring out how to pull the simulated faults from grid lab-d and run the threshold logic on those faults. We also began working on the final paper which is due next since classes are now over.
 
 ## Week: 4/1/25 - 4/6/25
 ### To Do List:
