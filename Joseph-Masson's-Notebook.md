@@ -1,3 +1,7 @@
+# Virtual Machine Resources
+[CPS Virtual Machine](https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm)
+[CPS VM Resources](https://github.com/cps-vip/helics-dockerfiles)
+
 # Table of Contents
 
 - [Spring 2024](#Spring-2024)
