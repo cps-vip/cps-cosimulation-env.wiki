@@ -1,4 +1,16 @@
 # Spring 2025
+## Week: 1/28/25 - 2/2/25
+### To Do List:
+* Begin working out logic to simulate fault detection.
+
+This week I started to look through the code we already had and tried to use the past research and papers that we had looked through in other semesters to work out some code for logging fault detection without any logic tied to it yet.
+
+This is what I began with:
+`faults = detect_fault(load, last_load, currentA, currentB, currentC, voltage)
+if faults:
+    with open("fault_log.txt", "a") as f:
+        f.write(f"[Time {current_time}] Faults Detected: {faults}\n")`
+
 ## Week: 1/21/25 - 1/26/25
 ### To Do List:
 * Discuss next steps with Ethan and Dhruv
