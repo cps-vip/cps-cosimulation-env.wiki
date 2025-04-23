@@ -1,5 +1,6 @@
 # Virtual Machine Resources
 [CPS Virtual Machine](https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm)
+
 [CPS VM Resources](https://github.com/cps-vip/helics-dockerfiles)
 
 # Table of Contents
@@ -693,6 +694,14 @@ Went in to lecture today - shared my progress. Worked more on getting the HELICS
 **4/18/2025** Missed the sub team meeting this morning (which possibly never took place). Hopefully the paper document is released soon and I can update my portion!
 
 ## Week 16 (4/24)
+
+**4/21/2025** Resent the relevant paper file to the sub team. Did a quick sweep of the virtual machine section, I think I will rewrite the entire thing to make it more clear the different updates made to our Dockerfile.
+
+**4/22/2025** I spent time today rewriting my paper section. It flows a lot better and is more clear for new readers.
+
+<img width="495" alt="Screenshot 2025-04-23 at 9 32 35 AM" src="https://github.com/user-attachments/assets/6bab9c41-a3ee-494f-b5bd-5c8962fc89c0" />
+
+**4/24/2025** Reviewed and revised my section, then the entire paper before submission. Looks good!
 
 
 
