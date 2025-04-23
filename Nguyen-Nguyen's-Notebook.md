@@ -175,11 +175,33 @@ Sub-Team Meeting
 * Promise Elliot to get some sort of navigation by next week meeting
 
 
-### Week 13 (March 31 - April 6 2025)
+### Week 13 (April 7 - April 13 2025)
+
+Team Meeting:
+* Discuss progress with Robot Design Sub-Team
+* Try to test with the electrical substation given by physical environment sub-team
+   * Gazebo was really laggy due to the sheer amount of object in the substation so we couldn't test.
 
 Individual Time:
 * Implemented SLAM toolbox. To run type: `ros2 launch slam_toolbox online_async_launch.py slam_params_file:=./NAV2/config/mapper_params_online_async.yaml use_sim_time:=true`  (I will write launch file for convenience later)
 * Make rviz2 and keyboard launch file for convenience
 
+### Week 14 (April 14 - April 20 2025)
+
+Individual Time:
+* Work on the final presentation for Spring 2025
+* Added the current progress on NAV2 and the ROS2 package that we used (SLAM, Lidar, ROS2 Control)
+
+Team Meeting:
+* Final Presentation
+
+### Week 15 (April 21 - April 27 2025)
+
+Individual Time:
+* Work on the final paper for Spring 2025
+* Added the current progress on NAV2 and the ROS2 package that we used (SLAM, Lidar, ROS2 Control)
+
+Team Meeting:
+* No team meeting
 
 
