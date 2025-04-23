@@ -8,6 +8,7 @@
 - [Spring 2024](#Spring-2024)
 - [Fall 2024](#Fall-2024)
 - [Spring 2025](#Spring-2025)
+- [Virtual Machine - Spr2025](#Virtual-Machine-Spr2025)
 - [Appendix](#Appendix)
 
 
@@ -461,6 +462,8 @@ Highlight - improvements to ros_gz
 
 I'll be handling finishing off Mission 1's Gazebo integration with Safiy and Shrayes will handle the onboarding for now. Once we have a new Jira, we can digitize this as well. We also want to start switching over to our standard containers, so I think I'll take time next week to go ahead and start with that so I can test the NAV2 demo for Natalie.
 
+# Virtual-Machine-Spr2025
+
 ## Week 4 (1/30)
 
 **1/27/2025** My first goal is to get the new VM working on my machine from Sabina.
@@ -701,7 +704,7 @@ Went in to lecture today - shared my progress. Worked more on getting the HELICS
 
 <img width="495" alt="Screenshot 2025-04-23 at 9 32 35 AM" src="https://github.com/user-attachments/assets/6bab9c41-a3ee-494f-b5bd-5c8962fc89c0" />
 
-**4/24/2025** Reviewed and revised my section, then the entire paper before submission. Looks good!
+**4/24/2025** Reviewed and revised my section, then the entire paper before submission. Looks good! I cleaned up my notebook a little bit to make sure that my formatting was complete. I made sure my checklists were all marked off and I will add a section to the table of contents where I started maintaining the virtual machine for easy access. I added the important links to access the VM to the top and I will mark the appendix with deprecation notes.
 
 
 
