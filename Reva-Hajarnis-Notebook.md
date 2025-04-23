@@ -1,4 +1,32 @@
 # Spring 2025
+## Week: 4/1/25 - 4/6/25
+### To Do List:
+* Find a better way to log faults
+
+This week I wanted to figure out a better way or a written function to log faults instead of just having the timestamp conditional and the log faults addition in the federate. I tried seeing if I could just make a python function to do this instead, the only setback was that I didn't know where to put this or how to integrate it with the other files.
+
+Here is what I started to look at:
+
+import os
+from datetime import datetime
+
+    def log_faults(faults, time_step=None):
+        if not faults:
+            return
+
+        with open(FAULT_LOG_FILE, "a") as log_file:
+            for fault in faults:
+                timestamp = f"Time {time_step}" if time_step is not None else datetime.now().isoformat()
+                log_entry = f"[{timestamp}] {fault}\n"
+                print(log_entry.strip())  # Optional: Console debug
+                log_file.write(log_entry)
+
+This would create a sample output for the logs looking something like this:
+
+[Time 180] Voltage dip (below standard)
+[Time 240] Voltage anomaly (statistical deviation)
+[Time 300] Severe overvoltage! Potential fault.
+
 ## Week 3/25/25 - 3/30/25
 ### To Do List:
 * Potentially work on timestamp information for fault detection
