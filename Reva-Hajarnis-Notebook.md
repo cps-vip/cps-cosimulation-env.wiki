@@ -1,4 +1,7 @@
 # Spring 2025
+## Week 3/18/25 - 3/23/25
+Spring Break! We had no meetings this week.
+
 ## Week: 3/11/25 - 3/16/25
 ### To Do List:
 * Add anomaly detection to the simulator file
