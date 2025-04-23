@@ -306,9 +306,46 @@ _ Defense Failures -->  Technolgy Indeqaucies , technology Bypasses --> Secuirty
 
 
 
+## Week 12 -13
+ For task 3 I want to make it possible to write Python functions that act as callbacks when the device receives new data. Basically, I'm building the ability for the system to react in Python when something comes in from the field.
 
+When a DNP3 device (like an outstation or master) receives a new value or command, it needs to know what to do. Right now, the code just logs it. But in the real world, it should actually act on that information.
 
+In C, this is done using function pointers passed to the DNP3
 
+<img width="1154" alt="image" src="https://github.com/user-attachments/assets/ca285ddd-8bae-45b9-802a-a8b562f37799" />
+
+I’m handling the Master, I’m working with the read handler instead of the control handler.
+
+My goal:
+Let Python functions handle these events instead of C functions.
+
+To do that, I need to:
+
+Create C extension methods that allow Python to set callback functions.
+These must be set before creating the Outstation or Master object (because the C struct is created during that process).
+That means I’ll need to write a Python class that holds these handlers and pass it as a parameter to the Outstation/Master constructor.
+So, I’ll be building this out for the Master side, using dnp3_read_handler_t.
+
+Example functions that I’ll expose to Python:
+
+handle_binary_input
+handle_octet_string
+handle_string_attr
+
+## Week 15
+
+Creating a Screen Recording of Launching QEMU to Access CPS-Cosimulation: A Demonstration for macOS Users
+
+This screen recording serves as a visual demonstration of how to successfully launch QEMU on a macOS system in order to access the CPS-co-simulation environment. The goal is to verify and showcase that the simulation setup is fully operational on a Mac device, offering a practical reference for users who may be setting this up for the first time or encountering system-specific issues.
+
+Creating a Screen Recording of Launching QEMU to Access CPS-Cosimulation: A Demonstration for macOS Users
+
+This screen recording serves as a visual demonstration of how to successfully launch QEMU on a macOS system in order to access the CPS-co-simulation environment. The goal is to verify and showcase that the simulation setup is fully operational on a Mac device, offering a practical reference for users who may be setting this up for the first time or encountering system-specific issues.
+
+## Week 16 
+
+Working with MAria and Changmin for mo portion of my Final Paper
 
 
 
