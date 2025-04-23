@@ -1,4 +1,22 @@
 # Spring 2025
+## Week: 2/18/25 - 2/23/25
+### To Do List:
+* Meet on Saturday to determine next steps
+* Send federate out to the rest of the team so they can work from there
+* Fix simulator file
+* Finish midterm paper
+
+This week we met on Saturday so that I could get Dhruv and Ethan caught up on my Helics federate progress. I also wanted to add the code I wrote from 2-3 weeks ago into the federate to implement the logging functionality for the fault detection:
+
+    voltage_history.append(current_voltage)
+    faults = analyze_voltage(voltage_history, current_time)
+
+    if faults:
+        for fault in faults:
+            print(fault)
+            with open("fault_log.txt", "a") as f:
+               f.write(fault + "\n")
+
 ## Week: 2/11/25 - 2/16/25
 ### To Do List:
 * Implement simulator into federate.
