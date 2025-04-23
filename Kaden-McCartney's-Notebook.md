@@ -8,9 +8,9 @@ Final paper: https://www.overleaf.com/project/67a67658b1b60e082fb6efc2
 I pushed my existing work attempting to get the Python callbacks working to the repo at this branch: https://github.com/cps-vip/dnp3-example/tree/callback_not_working
 
 Sorry for the poor audio quality, but here are some videos to help explain the current progress.
-QEMU VM + dnp3-example guide: https://youtu.be/SfDIqouPzRE
-Explanation of c_api_example: https://youtu.be/PnenFxppkgs
-Current c_api_example issue: https://youtu.be/egK3IAOdUaE
+* QEMU VM + dnp3-example guide: https://youtu.be/SfDIqouPzRE
+* Explanation of c_api_example: https://youtu.be/PnenFxppkgs
+* Current c_api_example issue: https://youtu.be/egK3IAOdUaE
 
 ## 04/14 - 04/20
 - [x] Finish final presentation
