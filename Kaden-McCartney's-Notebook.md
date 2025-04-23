@@ -1,7 +1,13 @@
 # Spring 2025
+## 04/21 - 04/27
+- [x] Finish final paper
+- [ ] Make a guide for next semester
+
+Final paper: https://www.overleaf.com/project/67a67658b1b60e082fb6efc2
+
 ## 04/14 - 04/20
 - [x] Finish final presentation
-- [ ] Start work on final paper
+- [x] Start work on final paper
 - [x] Peer evals
 
 Final presentation slides: https://docs.google.com/presentation/d/1inUh7Owz4n2c59d4-hSA0mpdCEPt4-Qzhgzp9YmLKJw/edit
