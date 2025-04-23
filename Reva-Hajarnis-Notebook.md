@@ -1,4 +1,21 @@
 # Spring 2025
+## Week: 3/11/25 - 3/16/25
+### To Do List:
+* Add anomaly detection to the simulator file
+
+Now that I have a skeleton or outline of the fault detection logic regarding the parameter thresholds for current and voltage swells or dips, I wanted to add some logic that would detect anomalies in the substation. This required me to go back into the papers we were looking through last semester as background research.
+
+Here is some of the baseline code:
+      if len(baseline_data) >= 3:
+            mean = statistics.mean(baseline_data)
+            stdev = statistics.stdev(baseline_data)
+            lower_bound = mean - 2 * stdev
+            upper_bound = mean + 2 * stdev
+   
+            if current_pos < lower_bound or current_pos > upper_bound:
+                current_faults.append("Voltage anomaly (statistical deviation)")
+
+
 ## Week: 3/4/25 - 3/9/25
 ### To Do List:
 * Fix simulator file
