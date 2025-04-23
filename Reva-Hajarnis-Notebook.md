@@ -1,4 +1,16 @@
 # Spring 2025
+## Week 3/25/25 - 3/30/25
+### To Do List:
+* Potentially work on timestamp information for fault detection
+* Continue working on simulator and seeing what else to add
+
+I wanted to see if for the logging portion of the fault detection I could somehow simulate the timestamp or add a feature to display the timestamp. I ran into some issues when figuring out where to place the following code:
+
+    if time_step is not None:
+            current_faults = [f"[Time {time_step}] {fault}" for fault in current_faults]
+
+I wasn't sure if this code should be in the simulator file or the Helics federate considering that the Helics federate has the other data logging code.
+
 ## Week 3/18/25 - 3/23/25
 Spring Break! We had no meetings this week.
 
