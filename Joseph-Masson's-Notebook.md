@@ -490,7 +490,7 @@ Here's my task list for the next week/week and a half:
 - [x] Include a Gazebo Fortress installation to the container **Complete 2/13**
 - [x] Publish new container to GHCR (will need Safiy's notes on this) **Complete 2/14**
 
-Milestone 2 (more updates below):
+Milestone 2 (**Updated Milestone Tasks in Later Entry**):
 - [ ] Iterate on container and add NAV2 installations
 - [ ] Republish to GHCR
 
@@ -548,7 +548,7 @@ Milestone 2:
 - [x] Republish to GHCR **Complete 4/2**
 - [x] Write installation guide in Notebook with commands and resources (don't forget GHCR auth) **Complete 4/3 - see package page/README**
 - [x] Open issue for HELICS command failure in building image **Complete 4/2**
-- [ ] Resolve issue with HELICS command failure
+- [x] Resolve issue with HELICS command failure **Complete 4/7**
 
 **3/4/2025** I started with Natalie's notebook to find the correct NAV2 information. Here is the documentation for installation. https://docs.nav2.org/getting_started/index.html#installation
 
