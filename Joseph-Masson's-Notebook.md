@@ -496,7 +496,7 @@ Milestone 2 (**Updated Milestone Tasks in Later Entry**):
 
 Going to start taking a closer look Monday!
 
-## Week 6 (2/13)a
+## Week 6 (2/13)
 
 **2/10/2025** I cloned Safiy's repo and ran ```docker build``` on my own system. Unsurprisingly, it takes a long time to download all the different files (Ubuntu, HELICS) and build them. Safiy's Dockerfile is notably different from what DeDockify spat out for Sabina's, either her Dockerfile was really different or that tool did not do well with our containers. I also needed to a little work to clean my Docker storage - it was clogged and stopped the build from working. Total build time was 15 minutes.
 
@@ -710,7 +710,9 @@ Went in to lecture today - shared my progress. Worked more on getting the HELICS
 
 # Appendix
 
-## CPS Setup Guide (as of September 2024)
+## CPS Setup Guide
+
+**Deprecated April 2025. Utilize the new VM at the top of the notebook and skip steps 1-3. Complete step 4 and then move on to the tutorials**
 
 1. Install a ROS2 Desktop VM via Docker. It’s available at https://hub.docker.com/r/tiryoh/ros2-desktop-vnc. You should browse the tags for “humble” and grab the most recent one. Install, run the image, and open the port to access the VM’s interface in your web browser. Everything else for this tutorial should be done in the VM using the Terminator or VSCodium apps, with Firefox as a web browser.
 2. Install ROS2 Humble following this tutorial: https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html. I can’t remember if it is already installed or not, but you should run all the steps to verify. If you get the talker/listener at the end of the guide to work, that’s perfect.
