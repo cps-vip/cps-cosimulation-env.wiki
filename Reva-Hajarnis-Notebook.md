@@ -1,4 +1,35 @@
 # Spring 2025
+## Week: 3/4/25 - 3/9/25
+### To Do List:
+* Fix simulator file
+
+The main goal for this week was to add more to the `Monitoring_simulator.py` file to see if I could fully implement the fault detection logic and thresholds as we discussed in the meeting 2 weeks ago with our advisor. That way I could then see if we could connect with the ROS/Helics team to work on implementing the simulated gridlab-d faults.
+
+Here is some code I changed up and added:
+    import statistics
+
+    def analyze_voltage(data, time_step=None):
+        current_faults = []
+    
+        standard_min = 0.95
+        standard_max = 1.05
+        absolute_min = 0.90
+        absolute_max = 1.10
+
+        current_pos = data[-1]
+        baseline_data = data[:-1] if len(data) > 1 else data
+
+        # Threshold-based checks
+        if current_pos < standard_min:
+            current_faults.append("Voltage dip (below standard)")
+        elif current_pos > standard_max:
+            current_faults.append("Voltage swell (above standard)")
+    
+        if current_pos < absolute_min:
+            current_faults.append("Severe undervoltage! Potential fault.")
+        elif current_pos > absolute_max:
+            current_faults.append("Severe overvoltage! Potential fault.")
+
 ## Week: 2/25/25 - 3/2/25
 ### To Do List:
 * Work on Midterm presentation
