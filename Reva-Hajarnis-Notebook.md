@@ -6,6 +6,7 @@
 Now that I have a skeleton or outline of the fault detection logic regarding the parameter thresholds for current and voltage swells or dips, I wanted to add some logic that would detect anomalies in the substation. This required me to go back into the papers we were looking through last semester as background research.
 
 Here is some of the baseline code:
+
       if len(baseline_data) >= 3:
             mean = statistics.mean(baseline_data)
             stdev = statistics.stdev(baseline_data)
