@@ -752,17 +752,78 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 - 3. Research and Implement Anomaly Detection Procedures: Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
 
 **To Do List:**
-- Begin researching and updating the existing HELICS federate, work on expanding knowledge on anomaly detection through more research, and optimize a base for monitoring.py file.
+- Begin researching and updating the existing HELICS federate, work on expanding knowledge on anomaly detection through more research, and optimize a base for Monitoring_simulator.py file.
 
 
 # March 4, 2025 - March 9, 2025
 **Notes**:
-* 
+* Worked on altering some portions of Reva's Monitoring_simulator.py. Specifically, I want to add a parameter for thresholds checking (not implemented yet but should be simple) into the HELICS Federate (I will probably base it off standard voltage rates).
+
+**My Changes**:
+
+``` python
+import statistics
+
+def analyze_voltage(data, thresholds, key="<name_of_key>", time_step=None):
+    current_faults = []
+
+    current_pos = data[-1]
+    baseline_data = data[:-1] if len(data) > 1 else data
+
+    # Fetch thresholds
+    try:
+        threshold = thresholds[key]
+        st_Min = threshold.get("minVal", 110.0)
+        st_Max = threshold.get("maxVal", 130.0)
+
+        # define absolute limits as ±5% of the midpoint
+        midpoint = (st_Max + st_Min) / 2
+        buff_O = 0.05 * midpoint
+        absolute_min = st_Min - buff_O
+        absolute_max = st_Max + buff_O
+
+    except KeyError:
+        print(f"[WARNING] Thresholds not found for: {key}")
+        st_Min = 110.0
+        st_Max = 130.0
+        midpointVal = (st_Max + st_Min) / 2
+        buff_O = 0.05 * midpointVal
+        absolute_min = st_Min - buff_O
+        absolute_max = st_Max + buff_O
+
+    # Threshold-based checks
+    if current_pos < st_Min:
+        current_faults.append("Voltage dip (below standard)")
+    elif current_pos > st_Max:
+        current_faults.append("Voltage swell (above standard)")
+
+    if current_pos < absolute_min:
+        current_faults.append("Severe undervoltage! Potential fault.")
+    elif current_pos > absolute_max:
+        current_faults.append("Severe overvoltage! Potential fault.")
+
+    return current_faults
+```
+* This is just a simplistic change which should work when I can actually pass in the thresholds as a param and look for the key in my Federate.
+
+* An example of attempting to input in the future when I add the thresholds portion to the federate.
+```javascript
+  "testThresholds": {
+    "<name_of_key>": {
+      "<minpart>": <val>,
+      "<maxpart>": <val>
+    }
+  }
+
+dataVal = [119.5, 120.4, 118.8, 131.8, 134.7, 109.9, 108.9, 121.4, 111.0, 110.5, 130.0]
+faultVal = analyze_voltage(dataVal, thresholds, key = <name_of_key>)
+print(faultVal)
+```
+* The mock test would include several normal, near high threshold, above max thresholds, and more. This would allow me to essentially test the functionality to derive if the thresholds are causing issues. Another thing was Reva had it in per-unit standards (I believe, nominal Volt = 120V, min = min/120 = 0.xxxx). I changed mine to simulate the data in real voltage units.
 
 **To Do List**:
-* 
-
-
+* Continue working on skeleton structure of Monitoring.py.
+* Get to progressing HELICS Fed soon.
 
 # March 11, 2025 - March 16, 2025
 **Notes**:
@@ -778,7 +839,7 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 - Week of Spring Break and we did not meet.
 
 **To Do List**:
-* 
+* Nothing as of this week since its break!
 
 
 
@@ -930,6 +991,7 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 * Primarily worked on final research paper and final presentation, due on April 16-24th 2025 by 11:59 PM.
 
 * I specifically contributed to the final presentation by updating the monitoring subteam goals since we made progress.
+
 **My Contributions**:
 1. Enhance current HELICS Federate:
 * Continue to improve HELICS federate to support instantaneous fault analysis by expanding the active subscription to include currents and individual voltage levels of each phase to broaden fault detection standards.
