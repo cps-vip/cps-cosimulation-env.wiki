@@ -766,7 +766,7 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 * Worked on altering some portions of Reva's Monitoring_simulator.py. Specifically, I want to add a parameter for thresholds checking (not implemented yet but should be simple) into the HELICS Federate (I will probably base it off standard voltage rates).
 
 **My Changes**:
-
+* I will most likely set the minpart and maxpart to be 110.0 and 130.0 for simplicity (not said in my example but wanted to inform).
 ``` python
 import statistics
 
@@ -779,14 +779,14 @@ def analyze_voltage(data, thresholds, key="<name_of_key>", time_step=None):
     # Fetch thresholds
     try:
         threshold = thresholds[key]
-        st_Min = threshold.get("minVal", 110.0)
-        st_Max = threshold.get("maxVal", 130.0)
+        st_Min = threshold.get("<minpart>", 110.0)
+        st_Max = threshold.get("<maxpart>", 130.0)
 
         # define absolute limits as ±5% of the midpoint
         midpoint = (st_Max + st_Min) / 2
         buff_O = 0.05 * midpoint
-        absolute_min = st_Min - buff_O
-        absolute_max = st_Max + buff_O
+        abs_Min = st_Min - buff_O
+        abs_Max = st_Max + buff_O
 
     except KeyError:
         print(f"[WARNING] Thresholds not found for: {key}")
@@ -794,8 +794,8 @@ def analyze_voltage(data, thresholds, key="<name_of_key>", time_step=None):
         st_Max = 130.0
         midpointVal = (st_Max + st_Min) / 2
         buff_O = 0.05 * midpointVal
-        absolute_min = st_Min - buff_O
-        absolute_max = st_Max + buff_O
+        abs_Min = st_Min - buff_O
+        abs_Max = st_Max + buff_O
 
     # Threshold-based checks
     if current_pos < st_Min:
@@ -803,9 +803,9 @@ def analyze_voltage(data, thresholds, key="<name_of_key>", time_step=None):
     elif current_pos > st_Max:
         current_faults.append("Voltage swell (above standard)")
 
-    if current_pos < absolute_min:
+    if current_pos < abs_Min:
         current_faults.append("Severe undervoltage! Potential fault.")
-    elif current_pos > absolute_max:
+    elif current_pos > abs_Max:
         current_faults.append("Severe overvoltage! Potential fault.")
 
     return current_faults
@@ -825,7 +825,7 @@ dataVal = [119.5, 120.4, 118.8, 131.8, 134.7, 109.9, 108.9, 121.4, 111.0, 110.5,
 faultVal = analyze_voltage(dataVal, thresholds, key = <name_of_key>)
 print(faultVal)
 ```
-* The mock test would include several normal, near high threshold, above max thresholds, and more. This would allow me to essentially test the functionality to derive if the thresholds are causing issues. Another thing was Reva had it in per-unit standards (I believe, nominal Volt = 120V, min = min/120 = 0.xxxx). I changed mine to simulate the data in real voltage units. Also, I will most likely set the min and max to be 110 and 130 for simplicity (not said in my example but wanted to inform).
+* The mock test would include several normal, near high threshold, above max thresholds, and more. This would allow me to essentially test the functionality to derive if the thresholds are causing issues. Another thing was Reva had it in per-unit standards (I believe, nominal Volt = 120V, min = min/120 = 0.xxxx). I changed mine to simulate the data in real voltage units.
 
 **To Do List**:
 * Continue working on skeleton structure of Monitoring.py.
