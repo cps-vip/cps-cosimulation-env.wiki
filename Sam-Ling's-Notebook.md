@@ -123,6 +123,8 @@ I'll try getting the camera into RVIZ2 if I am able to find some time in between
 Week 15 (4/17 - 4/24)
 
 Mainly worked on adding to the final paper. Helped with a short section about the heat sensors that Rick and I have been working on this semester.
+
+
 ![image](https://github.com/user-attachments/assets/fca66f79-58dd-4f0b-bb84-d9f856220155)
 ![image](https://github.com/user-attachments/assets/281b484c-48dc-4911-8f41-e319f4021459)
 
