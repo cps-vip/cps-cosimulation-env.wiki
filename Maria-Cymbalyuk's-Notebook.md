@@ -1,8 +1,9 @@
 **4/21/2025-4/27/2025**
 
-- [ ] Final Paper
+- [X] Final Paper
 
 We are working on the final paper for this semester! Fairly similar to the final presentation. However, sources need to be referenced.
+Our final paper is complete! I referenced the sources I used earlier in the notebook. I discussed my device progress and the API writeup for the devices.
 
 **4/14/2025-4/20/2025**
 
