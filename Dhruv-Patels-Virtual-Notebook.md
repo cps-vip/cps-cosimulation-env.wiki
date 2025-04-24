@@ -1030,8 +1030,9 @@ pca_Fin = pca_Mod.fit_transform(matrix)
 # April 15, 2025 - April 24, 2025
 **Notes**:
 * Primarily worked on final research paper and final presentation, due on April 16-24th 2025 by 11:59 PM.
-
 * I specifically contributed to the final presentation by updating the monitoring subteam goals since we made progress.
+* I specifically contributed to the final paper by including progress in the Potential Faults within Simulations section I wrote and conclusion.
+
 
 **My Contributions**:
 1. Enhance current HELICS Federate:
@@ -1045,8 +1046,6 @@ pca_Fin = pca_Mod.fit_transform(matrix)
 3. Research and Implement Anomaly Detection Procedures: 
 * Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
 * Incorporate standard deviation based anomaly detections to pinpoint abnormal and unexpected trends.
-
-* I specifically contributed to the final paper by including progress in the Potential Faults within Simulations section I wrote and conclusion.
 
 **My Contributions**:
 * Progressing on these core principles, we plan to leverage statistical and machine learning algorithms to monitor sensor data and identify deviations indicating evolving faults continuously. We also aim to develop a comprehensive fault mechanism that uses real-time measurements captured by physical models to network traffic patterns. The focus of our implementation will be fault detection integration, communication protocol resilience, and real-time monitoring.
