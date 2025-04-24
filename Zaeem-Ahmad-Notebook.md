@@ -260,7 +260,8 @@ We worked on preparing our midterm presentation this week. I helped refine the c
 I worked with the team on refining the API diagram and verifying device-to-network data interactions. I also assisted in reviewing transformer-related definitions to ensure our final documentation and diagrams were accurate.
 
 ## Week of 4/6 – 4/12
-Our focus this week was on the final presentation. I helped prepare slides related to the device sub-team’s progress and reviewed technical content to make sure it aligned with what we built over the semester. I contributed to the visual design and layout, and helped with dry runs to finalize the flow.
+Our focus this week was on the final presentation. I helped prepare slides related to the device sub-team’s progress and reviewed technical content to make sure it aligned with what we built over the semester. I contributed to the visual design and layout, and helped with dry runs to finalize the flow. Started researching for the final paper.
 
 ## Week of 4/13 – 4/19
-This week we focused on writing and finalizing the final paper. I contributed to editing and organizing the device team’s section, especially content related to transformer modeling and device integration. I also helped cross-check earlier documentation to ensure consistency across the writeup.
+This week, I contributed to the research paper as part of the Device Modeling team. My work focused on refining and writing content that explains the role of substation devices in our co-simulation framework. I helped draft and structure sections covering the classification of transformers, the function of sensor devices, and the broader goals of integrating monitoring and communication protocols. I also assisted in summarizing relevant case studies, including the 2003 Northeast Blackout, to highlight the importance of real-time fault detection and system resilience. This contribution was aimed at improving the clarity and cohesion of our section and ensuring it aligns with the overall objectives of the project.
+
