@@ -639,11 +639,11 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 **Supervised approach**:
 *  Method relies on labeled datasets (both normal and anomalous events are pre-identified) to train the models. Classical techniques like Support Vector Machines, Decision Trees, and Random Forests are used to learn patterns from historical data. Afterward, the models should be capable to classify new data into 2 distinct categories: Normal, Abnormal.
 
-Semi-supervised Approach:
-Methods address how labeled data for anomalies are scarce by exclusively modeling normal behaviors. Once a model of this state is established, the deviations from it will serve as an indicator for anomalies (techniques include ARIMA or Support Vector Regression, and distance strategies to assess prediction errors, computing an anomaly score).
+**Semi-supervised Approach**:
+* Methods address how labeled data for anomalies are scarce by exclusively modeling normal behaviors. Once a model of this state is established, the deviations from it will serve as an indicator for anomalies (techniques include ARIMA or Support Vector Regression, and distance strategies to assess prediction errors, computing an anomaly score).
 
-Unsupervised Approach:
-Methods mainly useful when there isn’t any labeled data. Specifically, this approach uses clustering, statistical analysis, to detect anomalies based on the inherent structure of the data. Essentially, it looks for clusters or patterns that are different from the majority to indicate issues.
+**Unsupervised Approach**:
+* Methods mainly useful when there isn’t any labeled data. Specifically, this approach uses clustering, statistical analysis, to detect anomalies based on the inherent structure of the data. Essentially, it looks for clusters or patterns that are different from the majority to indicate issues.
 
 **Source**:
 * [A survey of anomaly detection methods for power grids](https://link.springer.com/article/10.1007/s10207-023-00720-z#Tab2)
