@@ -462,21 +462,111 @@ I had to use the "sudo" function to remove the malformed file list which was not
 <img width="482" alt="Screenshot 2025-04-24 at 01 35 42" src="https://github.com/user-attachments/assets/282b36cb-ceef-41ff-9731-8b85f931e2cb" />
 
 ## Week 7 (2/27 - 3/5)
+### 2/27
+1. We presented out midterm presentation today and it was my first day back in class after my surgery.
+2. We got some feedback about the order of our slides and how the mission statement was supposed to be in the beginning not in the middle of the deck.
+3. Will also gave us helpful notes and tips on new ideas (SROS and NAV2 integration) into the docker image. 
+
+### 2/28
+1. Not a lot of people showed up for the subteam meeting since we were mainly working on the slides and midterm paper. 
+2. We gave updates over discord and i scheduled some time with Joseph to figure out the docker issues that i was having. 
+3. Planning on meeting with Joseph in the next couple of days and do some more research about SDFs. 
+
+
+### 3/4
+1. I got some help from Joseph in debugging the issues i was running into while trying to run gazebo on my laptop.
+2. We figured out the gazebo issue was a dependency issue and that the GAZEBO_MODEL_PATH variable did not exist so we had to add that. We also had to tweak the installation of ROS2 and a couple other packages to prevent version conflicts. 
+<img width="922" alt="Screenshot 2025-04-24 at 14 14 28" src="https://github.com/user-attachments/assets/2efb1d3e-b275-46b7-a478-6d614e2a8b3a" />
+3. The other issue that I was having was not having enough space on my laptop to download the image because I was running images from 2-3 years ago (CS 2110 and previous CPS images)
+4. To fix this i ran ```bash docker system prune --all --volumes ``` to remove all the unused docker images and then pulled the image again which got it working
 
 ## Week 8 (3/6 - 3/13)
+### 3/6
+1. Met with Joseph again to prepare the NAV2 container for integration.
+2. I reviewed Natalies notebook on NAV2 information and installation procedures.
+3. Also documented notes on NAV2 documentation and tutorials here 
+https://docs.google.com/document/d/1r32Ms777325XkXB4RCAaM5LcxMpUcukzDY6dZfuDoa8/edit?usp=sharing
+
+### 3/9
+1. Followed the steps at the link to install ROS2 and NAV https://docs.ros.org/
+<img width="741" alt="Screenshot 2025-04-24 at 17 19 32" src="https://github.com/user-attachments/assets/48974a39-e102-4b2b-9d01-8de7c7494cb0" />
+en/rolling/Installation/Ubuntu-Install-Debs.html
+2. I was able to succesfully install ROS2 rolling onto the UBUNTU VM.
+<img width="737" alt="Screenshot 2025-04-24 at 17 22 13" src="https://github.com/user-attachments/assets/99dc604f-7753-49a4-9eeb-2a99d75b7268" />
+3. TODO:
+- Run ROS2 Rolling and validate integration with GAZEBO
+- Try to run NAV2 and validate
+- Have some visuals and run programs to start building physical environment
 
 ## Week 9 (3/14 - 3/23)
 SPRING BREAK
 
-## Week 10 (3/24 - 4/2)
+## Week 10 (3/24 – 4/2)
+
+### 3/24
+- Hit “unable to locate package ros-humble-navigation2” on Ubuntu  (noble)  
+- Discovered our `/etc/apt/sources.list.d/ros2.list` was still pointing at **jammy** removed it and re-added the ROS 2 repo for **noble** over HTTP  
+- Ran `sudo apt update` and confirmed no nav2 binaries exist for Rolling/Humble on noble
+<img width="713" alt="Screenshot 2025-04-24 at 17 46 19" src="https://github.com/user-attachments/assets/44192c13-8338-43b2-8da3-355568ba7a47" />
+<img width="726" alt="Screenshot 2025-04-24 at 17 46 39" src="https://github.com/user-attachments/assets/80569a23-4c4f-4b38-8523-0724950be3dd" />
+a
+### 3/26
+- Switched to building Navigation2 from source in `~/nav2_ws/src/navigation2`  
+- `colcon build` failed in `nav_2d_msgs` with **ModuleNotFoundError: em** → installed `python3-empy` system-wide, but our venv still couldn’t see it  
+- Fixed venv permissions (`sudo chown -R $USER /software/venv`) and ran `pip install empy` inside the activated venv
+<img width="730" alt="Screenshot 2025-04-24 at 17 46 56" src="https://github.com/user-attachments/assets/6fb4f715-7221-4d0b-b37e-57c4e318623c" />
+
+### 3/29
+- Next error: **ModuleNotFoundError: lark** from `rosidl_parser`  
+- Installed `lark-parser` into the venv via `sudo /software/venv/bin/pip install lark-parser`  
+- Re-ran `colcon build --symlink-install`, nav2 packages generated correctly this time
 
 ## Week 11 (4/3 - 4/9)
+### 4/4 
+TODO
+- Parameterize simulation setup (spawn poses, model scales, launch arguments)  
+- Automate orchestration & fault injection scheduling  
+- Develop visualization & telemetry dashboard  
+- Integrate user control interfaces 
+- Scale to additional federates and robotic agents  
+- Finalize documentation, tutorials, and FAQs  
+- Plan next-semester roadmap and assign milestones  
+
 
 ## Week 12 (4/3 - 4/9)
 
+### 4/4
+1. Joseph shared our recent progress during the subteam meeting on Discord. He linked the repository we've been using to adjust the VM to the package page, so the documentation is now visible and up to date. The README.md from the repo syncs directly to the container page here: https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm. I’m planning to open a new branch soon to start exploring HELICS-GLD syncing.
+
+
+
 ## Week 13 (4/10 - 4/16)
 
+### 4/11
+### 4/13
+1. Wrapped up editing my VIP presentation slides and added audio to the slides since I wont be able to make it. 
+<img width="477" alt="Screenshot 2025-04-24 at 18 00 27" src="https://github.com/user-attachments/assets/add74d4c-0bdc-4e48-b9a6-2c449f9acd83" />
+<img width="467" alt="Screenshot 2025-04-24 at 18 00 44" src="https://github.com/user-attachments/assets/f9171ae4-6f4b-44cf-8b47-945ccade4c11" />
+
+
+### 4/15
+1. Submitted the final slide deck to canvas
+
 ## Week 14 (4/17 - 4/24)
+
+### 4/17
+1. I was not able to attend the presentation due to a test in another class at the same time, but received feedback from Physical Environment team.
+** Implement automated health-check scripts for federates  
+** Add a telemetry dashboard for real-time monitoring  
+** Expand logging to include QoS acknowledgments  
+
+### 4/18
+1. Decided to not attend meeting as the only progress we needed to work on our final paper. 
+2. Began drafting the Past, Current, and Future progress sections in our document template. 
+3. Scheduled a sync with Physical Environment team to coordinate future semester tasks.
+
+### 4/24
+1. Submitted FINAL PAPER!
 
 
 
