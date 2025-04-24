@@ -360,3 +360,37 @@ To-do
 - [x] Learn how to define a robot's size and stuff
 - [x] Watch at least 2 youtube videos before Monday detailing high-level ros stuff and understand the context of inputs/outputs to nav2, how we can interface through python, and what further considerations we need for robot integration that I'm ignorant of currently.
 - [ ] Give more links to ordering people for batteries on amazon??
+
+## Week 15
+
+- April 14, 2025
+  - Attempted to get code to compile in platformio for microros jazzy but it's a bit harder than plug and play
+  - Some of the code is unfortunately specific to the platform, such as RP2040 or ESP32 etc., so it is not as simple as writing arduino code. 
+  - I'll need to learn whatever API to use for the teensy 4.1 that we have
+
+- April 15, 2025
+  - Updated the presentation to include notes on the new microros additions and CAD changes
+  - Printed a few more TPU tires, waiting on more printer availability to print the slightly-updated new tire cores
+
+- April 17, 2025
+  - Final presentation and I also watched the undergraduate presentations at the exhibition hall
+  - Feedback that we have all the pieces we need now and just need to link everything together. Next semester we will get the robot built, get a full simulation of a simplified power grid and the actual robot driving around using nav2
+    - Working microros code should be straightforward once I look through the documentation for the specific platform a bit more
+
+To-do
+- [ ] Update microros code for teensy 4.1
+- [ ] Print more wheels with updated design
+- [ ] Receive all parts and bearings and print remaining parts
+- [ ] Update purchase links for batteries and required connectors 
+
+- April 19, 2025
+  - Sent Sabina updated purchasing links for batteries and connectors
+  - Got a 2-pack of 2200 mAh batteries and enough connectors to either run one motor on each (with one battery dedicated to the electronics too) or single battery running everything 
+    - We may want to get a battery charger and circuitry to sound an alarm if the batteries are running low and safely shut down the robot before that happens. Maybe even get voltage level read into the robot so we can monitor it
+
+To-do
+- [ ] Update microros code for teensy 4.1
+- [ ] Print more wheels with updated design
+- [ ] Receive all parts and bearings and print remaining parts
+- [x] Update purchase links for batteries and required connectors 
+- [ ] Get battery charger and maybe supporting circuits for low battery shutdown and analog read into the teensy
