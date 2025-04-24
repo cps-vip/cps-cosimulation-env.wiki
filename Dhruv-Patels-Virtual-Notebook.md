@@ -645,6 +645,9 @@ Methods address how labeled data for anomalies are scarce by exclusively modelin
 Unsupervised Approach:
 Methods mainly useful when there isn’t any labeled data. Specifically, this approach uses clustering, statistical analysis, to detect anomalies based on the inherent structure of the data. Essentially, it looks for clusters or patterns that are different from the majority to indicate issues.
 
+**Source**:
+* [A survey of anomaly detection methods for power grids](https://link.springer.com/article/10.1007/s10207-023-00720-z#Tab2)
+
 **To Do List**:
 * Continue working through the paper "A survey of anomaly detection methods for power grids" by Srinidhi Madabhushi and Rinku Dewri.
 * Attempt to develop a skeleton python file of the concepts referenced in the paper.
@@ -679,25 +682,46 @@ Methods mainly useful when there isn’t any labeled data. Specifically, this ap
 ```
 ```
     Output:
-    Anomaly Prediction Labels: [ 1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1 -1  1  1  1  1
+    Anomaly Prediction Labels: [ 1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
     1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
     1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
-    1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
+    1  1  1  1  1 -1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
     1  1  1  1 -1 -1 -1]
+    Indices of Detected Anomalies: [77 100 101 102]
 ```
 * This just generates sensor data to simulate normal behavior then injects abnormal points. The model predicts which instances deviate from the normal standard.
 * The paper also reviewed historical attacks like the Stuxnet work attack and explained how anomalies can manifest in real scenarios. It also explored how coordinated manipulations using IoT can disturb grid balance.
+* Some of the future challenges mentioned in this paper were:
+- Real-Time Detection: Essentially the want to balance speed with accuracy.
+- Concept Drift: To adapt the models to an evolving grid with unpredictable and progressing behavior.
+- Limited Data: Means what it's labeled as.  
+
 **To Do List**:
-* 
+* Continue researching papers on anomaly detection. Another one I found was "Anomaly Detection in Power Grids via Context-Agnostic Learning" so I most likely will just start on that next.
 
 
 # February 11, 2025 - February 16, 2025
 **Notes**:
-* 
+* Primarily worked through the paper "Anomaly Detection in Power Grids via Context-Agnostic Learning" by SangWoo Park and Amritanshu Pandey.
+
+**Break Down of Paper**:
+* The paper specifically focuses on real-time anomaly detection in power grids using SCADA (Supervisory Control and Data Acquisition) values or data. The authors primarily introduce an algorithm GridCAL which is supposed to address the limitations of the previous methods used. Essentially, it is supposed to transform real-time power flow measurements into context-agnostic values. This would enable the analysis of measurements across multiple grid context, it also allows us to derive a statistical model to serve as a foundation for fault/anomaly detection.
+* It dives into how network topology processors (NTPs) are essential for real-time grid monitoring and contingency analysis. NTPs outputs are sensitive to measurement errors which causes divergence and deteriorates grid reliability. They go into how the existing approaches like applying statistical models to data have limitations like a high false positive rate because they ignore the dynamic contexts. The main idea is GridCAL which would model the grid as a time-varying graph G(τ), edges should change with topology, nodes need to stay as is. It will essentially help reduce false positives and handle anomalies.
+
+**Algorithms**:
+
+<img width="406" alt="Screenshot 2025-04-24 at 3 41 36 PM" src="https://github.com/user-attachments/assets/f874c8b2-7aa8-47b8-9da7-b478b6e6c349" />
+
+* The image above is algo 2.
+* Algo 1: would compute the graph distances between the current and historical studies, and assigns weights to historical data based on resemblance to current grid.
+* Algo 2: applies the context-agnostic mapping to the current and historical data, computes the weighted mean (μi) and standard deviation (σi) for each sensor, flags anomalies if deviation exceeds the threshold.
+* Their test cases used is the Polish power grid (with 2383 buses and 2896 lines). Essentially, they found out that GridCAL outperforms prior methods in detecting topology errors, and reduces false positives by normalizing the data to a baseline.
+
+**Source**:
+* [Anomaly Detection in Power Grids via Context-Agnostic Learning] (https://arxiv.org/abs/2404.07898)
 
 **To Do List**:
-* 
-
+* Meet with Ethan, Reva, and instructor Samuel Litchfield to address issues in team progression. 
 
 # February 18, 2025 - February 23, 2025
 **Overview**: 
@@ -717,9 +741,13 @@ Methods mainly useful when there isn’t any labeled data. Specifically, this ap
 **To Do List:**
 - Work on dividing up midterm presentation and fulfill my part.
 
+
+
 # February 25, 2025 - March 2, 2025
-- I was tasked to revise the goals for the monitoring subteam (since we conducted a meeting to expedite our progress):
-- My contribution:
+**Notes**:
+*I was tasked to revise the goals for the monitoring subteam (since we conducted a meeting to expedite our progress):
+
+**My contribution**:
 - 1. Integrate Fault Detection Modules: Continue to improve HELICS federate, ensure smooth interaction with GridLAB-D for fault modeling, and ensure physical variables are received and processed correctly for faults.
 - 2. Develop Threshold-Based Fault Detection System: Implement a fault detection system that identifies and documents expected voltage and ranges for normal operations. Implement logic to compare values against inflated and minute thresholds.
 - 3. Research and Implement Anomaly Detection Procedures: Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
@@ -728,12 +756,15 @@ Methods mainly useful when there isn’t any labeled data. Specifically, this ap
 - Begin researching and updating the existing HELICS federate.
 
 
+
 # March 4, 2025 - March 9, 2025
 **Notes**:
 * 
 
 **To Do List**:
 * 
+
+
 
 # March 11, 2025 - March 16, 2025
 **Notes**:
@@ -750,6 +781,8 @@ Methods mainly useful when there isn’t any labeled data. Specifically, this ap
 
 **To Do List**:
 * 
+
+
 
 # March 25, 2025 - March 30, 2025
 **Notes**:
@@ -822,10 +855,10 @@ Methods mainly useful when there isn’t any labeled data. Specifically, this ap
     }
   ],
 
-  "thresholds": {
-    "Monitoring/transmission_voltage": {
-      "min": 110.0,
-      "max": 130.0
+  "testThresholds": {
+    "Monitor_volt": {
+      "minVal": 110.0,
+      "maxVal": 130.0
     }
  }
 
@@ -834,24 +867,81 @@ Methods mainly useful when there isn’t any labeled data. Specifically, this ap
 
 * Image depicts voltage fluctuations, sag, and interruptions. It just serves as a visual reference to the goal of including the thresholds portion. Essentially if we have a variation, interruption, or overvoltage, then the system alters us by triggering a warning.
 * Essentially, this would just allow me to compare each received value to a valid range and if the mag falls outside of it the it would likely flag it (or trigger warning).
-**General voltage ranges**: [North American Voltage Ranges](https://quick220.com/pages/north-american-voltage-ranges#:~:text=120%20and%20240%20Volts,5%20percent%20under%20ideal%20conditions.)
+
+**General voltage ranges**: 
+* [North American Voltage Ranges](https://quick220.com/pages/north-american-voltage-ranges#:~:text=120%20and%20240%20Volts,5%20percent%20under%20ideal%20conditions.)
 
 **To Do List**:
-* Continue to see if I can derive improvements to the HELICS Federate.
+* Continue to see if I can derive improvements to the HELICS Federate, want to see how to add more granular logging for anomaly or fault detection.
 
 
 # April 8, 2025 - April 13, 2025
 **Notes**:
-* 
+* Established roles for the final paper. Specifically, the monitoring subteam was assigned the conclusion portion. However, we made some progress throughout the semester and so I am most likely going to update the Potential Faults within Substations portion.
+* Worked on adding granularity to the logging for anomaly or fault detection portion of the federate.
+```javascript
+{
+  "coreInit": "--federates=1",
+  "coreName": "Monitoring Federate",
+  "coreType": "zmq",
+  "name": "Monitoring",
+  "offset": 0,
+  "period": 60,
+  "timeDelta": 1,
+  "logfile": "output.log",
+  "log_level": "warning",
+  "uninterruptible": true,
+
+  "publications": [
+    {
+      "key": "Monitoring/transmission_voltage",
+      "type": "complex",
+      "global": true
+    }
+  ],
+
+  "subscriptions": [
+    {
+      "key": "IEEE_123_feeder_0/totalLoad",
+      "type": "complex",
+      "required": true
+    }
+  ],
+
+  "testThresholds": {
+    "Monitor_volt": {
+      "minVal": 110.0,
+      "maxVal": 130.0
+    }
+  },
+
+    "diagLog": {
+     "enable": true,
+     "log_faults_or_anomaly": true,
+     "log_violations": true
+}
+```
 
 **To Do List**:
-* 
+* Work on updating the Potential Faults within Substations portion for the final paper.
+* Add or alter portions of the conclusion for the final paper.
 
 
 # April 15, 2025 - April 24, 2025
 **Notes**:
-* 
+* Primarily worked on final research paper due on April 24th 2025 by 11:59 PM.
+* I specifically contributed to the final paper by including progress in the Potential Faults within Simulations section I wrote and conclusion.
+
+**My Contributions**:
+* Progressing on these core principles, we plan to leverage statistical and machine learning algorithms to monitor sensor data and identify deviations indicating evolving faults continuously. We also aim to develop a comprehensive fault mechanism that uses real-time measurements captured by physical models to network traffic patterns. The focus of our implementation will be fault detection integration, communication protocol resilience, and real-time monitoring.
+    
+* Communication Protocol Resilience: We aim to develop robust communication channels to maintain data integrity during fault conditions and facilitate secure data exchange during critical periods. Specifically, we plan to represent how fault information transmits throughout the hierarchy. Additionally, this step is crucial for understanding how effectively fault information can be transmitted and used. Progressing on these core goals, we also aim to incorporate cryptographic algorithms and real-time intrusion detection. This enhancement would enable proactive monitoring of data flows and permit rapid isolation and negation of detected intrusions and anomalies.
+    
+* Real-Time Monitoring: Building on the lessons from the 2012 India Blackout, we aim to focus on monitoring voltage levels and power flow throughout our grid in real-time. For real-time data monitoring and advanced anomaly detection, we plan to analyze time series data from key variables, facilitating the identification of faults in real time. Moreover, we plan on including the ability to seamlessly track power exchanges, load balancing mechanisms, and control systems for voltage supervision. In addition, we aim to incorporate machine learning models to analyze evolving data patterns and leverage historical data to allow for continuous calibration of our thresholds. As a result, it would enable swift interventions to minimize the risk of surging failures.
+
+* In summary, our co-simulation environment enables effective modeling of current communication applications and serves as an outlet for fault detection and cybersecurity, ultimately enhancing the power grid.
 
 **To Do List**:
-* 
+* Finished my sections of the final paper, so the only thing left is to have a good summer!
+
 
