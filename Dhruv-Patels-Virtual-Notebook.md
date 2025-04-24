@@ -819,7 +819,7 @@ dataVal = [119.5, 120.4, 118.8, 131.8, 134.7, 109.9, 108.9, 121.4, 111.0, 110.5,
 faultVal = analyze_voltage(dataVal, thresholds, key = <name_of_key>)
 print(faultVal)
 ```
-* The mock test would include several normal, near high threshold, above max thresholds, and more. This would allow me to essentially test the functionality to derive if the thresholds are causing issues. Another thing was Reva had it in per-unit standards (I believe, nominal Volt = 120V, min = min/120 = 0.xxxx). I changed mine to simulate the data in real voltage units.
+* The mock test would include several normal, near high threshold, above max thresholds, and more. This would allow me to essentially test the functionality to derive if the thresholds are causing issues. Another thing was Reva had it in per-unit standards (I believe, nominal Volt = 120V, min = min/120 = 0.xxxx). I changed mine to simulate the data in real voltage units. Also, I will most likely set the min and max to be 110 and 130 for simplicity (not said in my example but wanted to inform).
 
 **To Do List**:
 * Continue working on skeleton structure of Monitoring.py.
@@ -827,11 +827,20 @@ print(faultVal)
 
 # March 11, 2025 - March 16, 2025
 **Notes**:
-* 
+* Wasn't really able to do much coding this week since I had exams. Instead, I just working through the paper "Enhanced Anomaly-Based Fault Detection System in Electrical Power Grids" by Wisam Elmasry and Mohammed Wadi.
+
+**General Notes**:
+* The paper just introduces an approach to detecting faults in electrical power grids using anomaly detection techniques.
+* There is a critical need for early and accurate fault detection in electrical power grids, and existing methods aren't working to the full capacity in real-world applications. It also highlights similar problems to the paper I've read before. Specifically, its data scarcity and system complexity that is an issue.
+* They are trying to propose a system that leverages advanced preprocessing and optimization standards to enhance performance.
+* "Noise is another face of outliers in data. The noise in data is a set of rare samples that fall far away from the majority of data. There is no precise way to identify noise in general. But with the help of the concept of noise explained above, some statistical methods can be utilized to find out noise candidates. One of the well-known noise filtering methods is the interquartile range (IQR)" [1]. Essentially, they use the IQR method to filter out outliers.
+
+**Source**:
+[1] W. Elmasry and M. Wadi, “Enhanced anomaly‐based fault detection system in electrical power grids,” _Wiley_, Feb. 14, 2022. [Online]. Available: https://onlinelibrary.wiley.com/doi/10.1155/2022/1870136
+* [Enhanced anomaly‐based fault detection system in electrical power grids](https://onlinelibrary.wiley.com/doi/10.1155/2022/1870136)
 
 **To Do List**:
-* 
-
+* Week of Spring Break and so nothing planned so far.
 
 
 # March 18, 2025 - March 23, 2025
@@ -840,15 +849,28 @@ print(faultVal)
 
 **To Do List**:
 * Nothing as of this week since its break!
-
+* Try to complete the paper "Enhanced Anomaly-Based Fault Detection System in Electrical Power Grids".
 
 
 # March 25, 2025 - March 30, 2025
 **Notes**:
-* 
+* Continued and finished the paper "Enhanced Anomaly-Based Fault Detection System in Electrical Power Grids".
+
+**General Notes**:
+
+<img width="532" alt="Screenshot 2025-04-24 at 4 44 34 PM" src="https://github.com/user-attachments/assets/26281dac-bf00-4d01-afc9-7214e12191f3" />
+
+* The PSO or particle swarm optimization based algorithm is essentially used for hyperparameter tuning. Specifically, it just simulates a swarm of particles that move through the hyperparameter space to find the optimal config that maximizes model precision. Some key characteristics of it are: 
+* Inertia weight: It essentially controls the impact of the velocities used previously.
+* Number of Particles + Iterations: It essentially determines the depth of the search.
+* Swarm dynamics is basically how the candidate solutions explore the space. The update mechanism is the movement of the particles.
+
+<img width="327" alt="Screenshot 2025-04-24 at 4 52 06 PM" src="https://github.com/user-attachments/assets/be4acd62-5646-4126-ba63-3c1df4657548" />
+
+* This image is just a representation of the Receiver Operating Characteristic (ROC) curves of the used models. Essentially, the ROC curves are for the two main models used for anomaly detection: One-Class Support Vector Machine (OC-SVM) and the Principal Component Analysis (PCA). Essentially, the ROC curves display the trade-off between false and true positive ratings across multiple thresholds. OC-SVM has higher TPR at lower FPRs, and so it handles balancing the detection of true anomalies while minimizing the false positives. While PCA performs generally worse as it is a reconstruction-error based method (less robust for fault/anomaly detections).
 
 **To Do List**:
-* 
+* Work on updating HELICS Federate with threshold logging (what I did previously).
 
 
 # April 1, 2025 - April 6, 2025
@@ -883,7 +905,7 @@ print(faultVal)
 }
 
 ```
-* Can potentially update the Federate to include thresholds as a simple fault detection mech. Generally optimal to keep voltage levels within 5% of nominal voltage. Ex: Nominal voltage at service is 120V, then the normal range would be 114V to 126V, but I just set a hard line for testing.
+* Can potentially update the Federate to include thresholds (wanted to get to this and now getting to it) as a simple fault detection mech. Generally optimal to keep voltage levels within 5% of nominal voltage. Ex: Nominal voltage at service is 120V, then the normal range would be 114V to 126V, but I just set a hard line for testing.
 
 ``` javascript
 {
