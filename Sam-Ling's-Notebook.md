@@ -126,6 +126,6 @@ Mainly worked on adding to the final paper. Helped with a short section about th
 
 
 ![image](https://github.com/user-attachments/assets/fca66f79-58dd-4f0b-bb84-d9f856220155)
-![image](https://github.com/user-attachments/assets/281b484c-48dc-4911-8f41-e319f4021459)
+![image](https://github.com/user-attachments/assets/7216051c-d230-46ba-a521-baa4b93f2f3b)
 
 
