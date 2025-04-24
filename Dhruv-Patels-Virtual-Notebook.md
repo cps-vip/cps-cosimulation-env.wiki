@@ -623,7 +623,7 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 **Notes**:
 * Primarily worked through the paper "A survey of anomaly detection methods for power grids" by Srinidhi Madabhushi and Rinku Dewri.
 
-**Break Down of Paper**:
+**General Notes**:
 * The paper specifically focuses on categorizing detection methods and their specific applications in the power grid. It references challenges and gaps within the research as well (analyzing over 190 research articles to provide a review).
 * Papers general structure starts with methodology, then background info, then in-depth review of past attacks and underlying impacts.
 
@@ -697,14 +697,14 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 - Limited Data: Means what it's labeled as.  
 
 **To Do List**:
-* Continue researching papers on anomaly detection. Another one I found was "Anomaly Detection in Power Grids via Context-Agnostic Learning" so I most likely will just start on that next.
+* Continue researching papers on anomaly detection. Another one I found was "Anomaly Detection in Power Grids via Context-Agnostic Learning". I most likely will just start on that next.
 
 
 # February 11, 2025 - February 16, 2025
 **Notes**:
 * Primarily worked through the paper "Anomaly Detection in Power Grids via Context-Agnostic Learning" by SangWoo Park and Amritanshu Pandey.
 
-**Break Down of Paper**:
+**General Notes**:
 * The paper specifically focuses on real-time anomaly detection in power grids using SCADA (Supervisory Control and Data Acquisition) values or data. The authors primarily introduce an algorithm GridCAL which is supposed to address the limitations of the previous methods used. Essentially, it is supposed to transform real-time power flow measurements into context-agnostic values. This would enable the analysis of measurements across multiple grid context, it also allows us to derive a statistical model to serve as a foundation for fault/anomaly detection.
 * It dives into how network topology processors (NTPs) are essential for real-time grid monitoring and contingency analysis. NTPs outputs are sensitive to measurement errors which causes divergence and deteriorates grid reliability. They go into how the existing approaches like applying statistical models to data have limitations like a high false positive rate because they ignore the dynamic contexts. The main idea is GridCAL which would model the grid as a time-varying graph G(τ), edges should change with topology, nodes need to stay as is. It will essentially help reduce false positives and handle anomalies.
 
@@ -726,16 +726,22 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 # February 18, 2025 - February 23, 2025
 **Overview**: 
 * Conducted a subteam realignment meeting with Ethan, Reva, and our instructor Samuel Litchfield. We honed in on the issues with the standstill the monitoring subteam faced and developed options to resolve it while paving lanes to advance development.
+
 **Meeting Notes**:
+
 * Fault injection modules in test set up, do rough threshold comparison, then literature survey in anomaly detection for variables. Protection relays look over currents.
+
 **Additional Notes from Reva**:
+
 * 1. look into anomaly detection
 * 2. receive values from fault creation from grid lab d and check if they fall out of a range of values which means it is a fault
 * 3. ros helics figured out how to get grid lab d to model the faults
 * 4. fix helics federate
 
 * I also contributed to the conclusion section of our midterm research paper.
+
 **My contribution**:
+
 * This progress sets the groundwork for future enhancements in our power grid resilience by leveraging optimal communication protocols. As we continue, we plan to explore and enhance compatibility with various grid simulation tools and expand the fault detection capacity to strengthen response mechanisms.
 
 **To Do List:**
@@ -744,7 +750,7 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 
 # February 25, 2025 - March 2, 2025
 **Notes**:
-*I was tasked to revise the goals for the monitoring subteam (since we conducted a meeting to expedite our progress):
+* I was tasked to revise the goals for the monitoring subteam (since we conducted a meeting to expedite our progress):
 
 **My contribution**:
 - 1. Integrate Fault Detection Modules: Continue to improve HELICS federate, ensure smooth interaction with GridLAB-D for fault modeling, and ensure physical variables are received and processed correctly for faults.
@@ -868,6 +874,19 @@ print(faultVal)
 <img width="327" alt="Screenshot 2025-04-24 at 4 52 06 PM" src="https://github.com/user-attachments/assets/be4acd62-5646-4126-ba63-3c1df4657548" />
 
 * This image is just a representation of the Receiver Operating Characteristic (ROC) curves of the used models. Essentially, the ROC curves are for the two main models used for anomaly detection: One-Class Support Vector Machine (OC-SVM) and the Principal Component Analysis (PCA). Essentially, the ROC curves display the trade-off between false and true positive ratings across multiple thresholds. OC-SVM has higher TPR at lower FPRs, and so it handles balancing the detection of true anomalies while minimizing the false positives. While PCA performs generally worse as it is a reconstruction-error based method (less robust for fault/anomaly detections).
+
+My attempt to recreate a skeleton of OC-SVM and PCA
+``` python
+from sklearn.svm import OneClassSVM
+from sklearn.decomposition import PCA
+
+oC_SVM = OneClassSVM('rbf', nu = 0.1)
+oC_SVM.fit(subset_T)
+an_fault_scores = oC_SVM.decision_function(subset_E)
+
+pca_Mod = PCA(n_components = 2)
+pca_Fin = pca_Mod.fit_transform(matrix)
+```
 
 **To Do List**:
 * Work on updating HELICS Federate with threshold logging (what I did previously).
