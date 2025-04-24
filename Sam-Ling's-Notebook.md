@@ -112,7 +112,7 @@ To open RVIZ2: ros2 run rviz2 rviz2
 
 Natalie and Nguyen are doing the same thing for a LIDAR camera, so will ask them how they did it.
 
-TODO: Get heat sensor data into RVIZ2
+###TODO: Get heat sensor data into RVIZ2
 
 Week 14 (4/10 - 4/17)
 Final week of VIP, last week was very busy with other classes so didn't make too much progress on getting the thermal camera into RVIZ2.
