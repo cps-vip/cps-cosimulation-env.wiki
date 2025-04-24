@@ -444,7 +444,40 @@ I had to use the "sudo" function to remove the malformed file list which was not
 
 ## Week 6 (2/20 - 2/26)
 ### 2/21 
-1. During this subteam meeting we discussed progress again and setbacks. All the notes were taken on the weekly agenda. 
+1. We had our subteam meeting today where we went over progress and started distributing tasks for our upcoming presentation. I talked with Joseph about Docker issues and not being able to run the container on my laptop (maybe configuration issues) - more to diagnose. We also talked about NAV2 installations and how to set it up in Ubuntu. We also started plannign the topic structure for out fault detection component. 
+
+### 2/22
+1. I was able to successfully download and run the Docker container on my laptop. The next issue I have to deal with is working the ros_helics.gz files (has integration framework which connects ROS2 and HELICS). My goal is to extract and test the contents within the Docker environment. This is also how I got Gazebo running. Still working through some issues with dependencies and paths. 
+<img width="1512" alt="Screenshot 2025-04-24 at 00 20 21" src="https://github.com/user-attachments/assets/39903e77-c32a-4992-8fff-a3f73baba64b" />
+2. I was able to build and launch the docker container which contains ROS2, HELICS, NAV2.
+![Screenshot 2025-04-24 at 01 32 28](https://github.com/user-attachments/assets/9df1ab04-986f-4467-8fea-ced86a0d4bb7)
+
+### 2/23
+1. I mainly used today to work on the slides for the midterm presentation. 
+2. Attached below are the screenshots of the slides that i worked on - Physical Environments and Next steps
+3. I was not able to make as much progress as I hoped to regarding SDFs and creating a custom SDF to test robots in a simulation, but will try to have a demo before the final presentation 
+
+<img width="461" alt="Screenshot 2025-04-24 at 01 35 55" src="https://github.com/user-attachments/assets/04ff2c24-3531-4040-acb1-f5130fb25209" />
+
+<img width="482" alt="Screenshot 2025-04-24 at 01 35 42" src="https://github.com/user-attachments/assets/282b36cb-ceef-41ff-9731-8b85f931e2cb" />
+
+## Week 7 (2/27 - 3/5)
+
+## Week 8 (3/6 - 3/13)
+
+## Week 9 (3/14 - 3/23)
+SPRING BREAK
+
+## Week 10 (3/24 - 4/2)
+
+## Week 11 (4/3 - 4/9)
+
+## Week 12 (4/3 - 4/9)
+
+## Week 13 (4/10 - 4/16)
+
+## Week 14 (4/17 - 4/24)
+
 
 
 
