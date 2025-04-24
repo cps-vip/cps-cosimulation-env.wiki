@@ -596,41 +596,67 @@ This approach to fault detection aligns with our framework using HELICS and Grid
     - Finish final paper and note book for feedback and continue preparing for finals.
 
 
-# January 7 2025 - January 12 2025
+# January 7, 2025 - January 12, 2025
 - First meeting of the semester and so I reached out to team members to discuss the plan moving forward. Currently, the monitoring team is at a standstill as I've done research on the faults but haven't worked on establishing a log. Simple log implementation can be derived via a log template in Notion, which contains fields to document the co-simulation environments efficiency and points of weakness.
 - Essentially, we discussed the research conducted last semester and made points to improve our contributions this semester.
 - A application resembling LettuceMeet was used to establish additional meeting times for this semester. The team finalized on Friday; however, Fridays are difficult for me as I have work.
-- To Do List:
-- Discuss Kickoff presentation and assign roles and slides to each member of monitoring subteam.
 
-# January 14 2025 - January 19 2025
+**To Do List:**
+* Discuss Kickoff presentation and assign roles and slides to each member of monitoring subteam.
+
+# January 14, 2025 - January 19, 2025
 - We ended up finalizing the subteams this week and afterward we discussed the project (while briefing new team members).
 - Discussed Kickoff presentation and how to address the slides that require alterations. Specifically, I updated the goals portion of the monitoring subteam to include our progression on the HELICS federate file.
 - I was unable to record a video for my portion as I fell ill, and it was difficult to talk. I informed the VIP lead via Discord of my problems.
-- To Do List:
-- Discuss steps moving forward with Ethan and Reva.
-# January 21 2025 - January 26 2025
+
+**To Do List:**
+* Discuss steps moving forward with Ethan and Reva.
+
+# January 21, 2025 - January 26, 2025
 - Planned to communicate steps moving forward with Ethan and Reva. Currently, the monitoring subteam is at a standstill and I'd like to discuss the next steps to continue progression. Specifically, we need to provide steps on what needs to be covered and who is responsible, provide a description of the next priority alongside the dependencies or receive external input. I plan to aid in the development of the HELICS federate this semester.
-- To Do List:
-- Establish private meeting with Reva and Ethan to discuss progress on HELICS federate and what to target next.
+
+**To Do List:**
+* Establish private meeting with Reva and Ethan to discuss progress on HELICS federate and what to target next.
 
 
-# January 28 2025 - February 2 2025
-- Going to paste in after refining.
+# January 28, 2025 - February 2, 2025
+**Notes**:
+* Primarily worked through the paper "A survey of anomaly detection methods for power grids" by Srinidhi Madabhushi and Rinku Dewri.
+
+**Break Down of Paper**:
+* The paper specifically focuses on categorizing detection methods and their specific applications in the power grid. It references challenges and gaps within the research as well (analyzing over 190 research articles to provide a review).
+* Papers general structure starts with methodology, then background info, then in-depth review of past attacks and underlying impacts.
+<img width="382" alt="Screenshot 2025-04-24 at 1 54 30 PM" src="https://github.com/user-attachments/assets/593b35f3-8f03-49a4-b514-4f8e69eb54a0" />
+* General depiction of the physical layer of our ideal power grids. This image essentially allows me to understand how anomalies can occur at any stage by breaking down the physical assembly line into key components (From data breaches in the control centers to defective sensors). Also, physical anomalies like transformer damage and line tripping could occur.
+<img width="373" alt="Screenshot 2025-04-24 at 1 59 47 PM" src="https://github.com/user-attachments/assets/523f6dcb-9c31-423a-85a2-a3573155e4f4" />
+* This image illustrates the spectrum of attacks that could occur (Physical, Cyber, and Human attacks), also underlines the need for anomaly detection techniques that can identify various fault or anomaly origins.
 
 
 
-# February 4 2025 - February 9 2025
-- Going to paste in after refining.
+
+**To Do List**:
+* Continue working through the paper "A survey of anomaly detection methods for power grids" by Srinidhi Madabhushi and Rinku Dewri.
+* Attempt to develop a skeleton python file of the concepts referenced in the paper.
 
 
 
-# February 11 2025 - February 16 2025
-- Going to paste in after refining.
+# February 4, 2025 - February 9, 2025
+**Notes**:
+* 
+
+**To Do List**:
+* 
 
 
+# February 11, 2025 - February 16, 2025
+**Notes**:
+* 
 
-# February 18 2025 - February 23 2025
+**To Do List**:
+* 
+
+
+# February 18, 2025 - February 23, 2025
 - Overview: 
 - Conducted a subteam realignment meeting with Ethan, Reva, and our instructor Samuel Litchfield. We honed in on the issues with the standstill the monitoring subteam faced and developed options to resolve it while paving lanes to advance development.
 - Meeting Notes:
@@ -645,15 +671,72 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 - This is my work:
 - This progress sets the groundwork for future enhancements in our power grid resilience by leveraging optimal communication protocols. As we continue, we plan to explore and enhance compatibility with various grid simulation tools and expand the fault detection capacity to strengthen response mechanisms.
 
-- To Do List:
+**To Do List:**
 - Work on dividing up midterm presentation and fulfill my part.
 
-# February 25 2025 - March 2 2025
+# February 25, 2025 - March 2, 2025
 - I was tasked to revise the goals for the monitoring subteam (since we conducted a meeting to expedite our progress):
 - My contribution:
 - 1. Integrate Fault Detection Modules: Continue to improve HELICS federate, ensure smooth interaction with GridLAB-D for fault modeling, and ensure physical variables are received and processed correctly for faults.
 - 2. Develop Threshold-Based Fault Detection System: Implement a fault detection system that identifies and documents expected voltage and ranges for normal operations. Implement logic to compare values against inflated and minute thresholds.
 - 3. Research and Implement Anomaly Detection Procedures: Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
 
-- To Do List:
+**To Do List:**
 - Begin researching and updating the existing HELICS federate.
+
+
+# March 4, 2025 - March 9, 2025
+**Notes**:
+* 
+
+**To Do List**:
+* 
+
+# March 11, 2025 - March 16, 2025
+**Notes**:
+* 
+
+**To Do List**:
+* 
+
+
+
+# March 18, 2025 - March 23, 2025
+**Notes**:
+- Week of Spring Break and we did not meet.
+
+**To Do List**:
+* 
+
+# March 25, 2025 - March 30, 2025
+**Notes**:
+* 
+
+**To Do List**:
+* 
+
+
+# April 1, 2025 - April 6, 2025
+**Notes**:
+* 
+
+
+**To Do List**:
+* 
+
+
+# April 8, 2025 - April 13, 2025
+**Notes**:
+* 
+
+**To Do List**:
+* 
+
+
+# April 15, 2025 - April 24, 2025
+**Notes**:
+* 
+
+**To Do List**:
+* 
+
