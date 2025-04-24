@@ -718,7 +718,7 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 * Their test cases used is the Polish power grid (with 2383 buses and 2896 lines). Essentially, they found out that GridCAL outperforms prior methods in detecting topology errors, and reduces false positives by normalizing the data to a baseline.
 
 **Source**:
-* [Anomaly Detection in Power Grids via Context-Agnostic Learning] (https://arxiv.org/abs/2404.07898)
+* [Anomaly Detection in Power Grids via Context-Agnostic Learning](https://arxiv.org/abs/2404.07898)
 
 **To Do List**:
 * Meet with Ethan, Reva, and instructor Samuel Litchfield to address issues in team progression. 
@@ -729,10 +729,10 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 **Meeting Notes**:
 * Fault injection modules in test set up, do rough threshold comparison, then literature survey in anomaly detection for variables. Protection relays look over currents.
 **Additional Notes from Reva**:
-* look into anomaly detection
-* receive values from fault creation from grid lab d and check if they fall out of a range of values which means it is a fault
-* ros helics figured out how to get grid lab d to model the faults
-* fix helics federate
+* 1. look into anomaly detection
+* 2. receive values from fault creation from grid lab d and check if they fall out of a range of values which means it is a fault
+* 3. ros helics figured out how to get grid lab d to model the faults
+* 4. fix helics federate
 
 * I also contributed to the conclusion section of our midterm research paper.
 **My contribution**:
@@ -740,7 +740,6 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 
 **To Do List:**
 - Work on dividing up midterm presentation and fulfill my part.
-
 
 
 # February 25, 2025 - March 2, 2025
@@ -753,8 +752,7 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 - 3. Research and Implement Anomaly Detection Procedures: Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
 
 **To Do List:**
-- Begin researching and updating the existing HELICS federate.
-
+- Begin researching and updating the existing HELICS federate, work on expanding knowledge on anomaly detection through more research, and optimize a base for monitoring.py file.
 
 
 # March 4, 2025 - March 9, 2025
@@ -929,7 +927,22 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 
 # April 15, 2025 - April 24, 2025
 **Notes**:
-* Primarily worked on final research paper due on April 24th 2025 by 11:59 PM.
+* Primarily worked on final research paper and final presentation, due on April 16-24th 2025 by 11:59 PM.
+
+* I specifically contributed to the final presentation by updating the monitoring subteam goals since we made progress.
+**My Contributions**:
+1. Enhance current HELICS Federate:
+* Continue to improve HELICS federate to support instantaneous fault analysis by expanding the active subscription to include currents and individual voltage levels of each phase to broaden fault detection standards.
+
+2. Develop Threshold-Based Fault Detection System: 
+* Integrate output in CSV format for enhanced logging and visualization.
+* Add intensity/severity levels to classify faults and assign by rank.
+* Expand logic to allow for frequency deviation or current analysis.
+
+3. Research and Implement Anomaly Detection Procedures: 
+* Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
+* Incorporate standard deviation based anomaly detections to pinpoint abnormal and unexpected trends.
+
 * I specifically contributed to the final paper by including progress in the Potential Faults within Simulations section I wrote and conclusion.
 
 **My Contributions**:
