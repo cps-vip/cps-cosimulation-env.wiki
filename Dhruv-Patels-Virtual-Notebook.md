@@ -626,24 +626,67 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 **Break Down of Paper**:
 * The paper specifically focuses on categorizing detection methods and their specific applications in the power grid. It references challenges and gaps within the research as well (analyzing over 190 research articles to provide a review).
 * Papers general structure starts with methodology, then background info, then in-depth review of past attacks and underlying impacts.
+
 <img width="382" alt="Screenshot 2025-04-24 at 1 54 30 PM" src="https://github.com/user-attachments/assets/593b35f3-8f03-49a4-b514-4f8e69eb54a0" />
+
 * General depiction of the physical layer of our ideal power grids. This image essentially allows me to understand how anomalies can occur at any stage by breaking down the physical assembly line into key components (From data breaches in the control centers to defective sensors). Also, physical anomalies like transformer damage and line tripping could occur.
+
 <img width="373" alt="Screenshot 2025-04-24 at 1 59 47 PM" src="https://github.com/user-attachments/assets/523f6dcb-9c31-423a-85a2-a3573155e4f4" />
+
 * This image illustrates the spectrum of attacks that could occur (Physical, Cyber, and Human attacks), also underlines the need for anomaly detection techniques that can identify various fault or anomaly origins.
+* Anomaly Detection: identifies data patterns that deviate from expected outcomes or behaviors. The detection areas are at the field-level (physical pieces of technology), network-level (communication systems), and centralized (control centers). There are also three main classes to the techniques. 
 
+**Supervised approach**:
+*  Method relies on labeled datasets (both normal and anomalous events are pre-identified) to train the models. Classical techniques like Support Vector Machines, Decision Trees, and Random Forests are used to learn patterns from historical data. Afterward, the models should be capable to classify new data into 2 distinct categories: Normal, Abnormal.
 
+Semi-supervised Approach:
+Methods address how labeled data for anomalies are scarce by exclusively modeling normal behaviors. Once a model of this state is established, the deviations from it will serve as an indicator for anomalies (techniques include ARIMA or Support Vector Regression, and distance strategies to assess prediction errors, computing an anomaly score).
 
+Unsupervised Approach:
+Methods mainly useful when there isn’t any labeled data. Specifically, this approach uses clustering, statistical analysis, to detect anomalies based on the inherent structure of the data. Essentially, it looks for clusters or patterns that are different from the majority to indicate issues.
 
 **To Do List**:
 * Continue working through the paper "A survey of anomaly detection methods for power grids" by Srinidhi Madabhushi and Rinku Dewri.
 * Attempt to develop a skeleton python file of the concepts referenced in the paper.
 
 
-
 # February 4, 2025 - February 9, 2025
 **Notes**:
-* 
+* Attempted to develop a skeleton python file to demonstrate the unsupervised anomaly detection approach. Specifically, it uses the Isolation Forrest algorithm.  
+```python
+    import numpy as np
+    from sklearn.ensemble import IsolationForest
 
+    data_normal = np.random.rand(100, 2)
+
+    data_anom = np.array([[1.5, 1.5], [1.7, 1.6], [1.6, 1.8]])
+
+    data = np.concatenate((data_normal, data_anom), axis=0)
+    
+    detector = IsolationForest(contamination=0.03, random_state=42)
+    
+    detector.fit(data)
+    
+    # Predict anomaly labels: 1 (normal) and -1 (anomaly)
+    predictions = detector.predict(data)
+    anomaly_indices = np.where(predictions == -1)[0]  
+    
+    # Output the prediction labels for all data points
+    print("Anomaly Prediction Labels:", predictions)
+    
+    # List the positions of the outliers or anomalies
+    print("Indices of Detected Anomalies:", anomaly_indices)
+```
+```
+    Output:
+    Anomaly Prediction Labels: [ 1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1 -1  1  1  1  1
+    1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
+    1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
+    1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1
+    1  1  1  1 -1 -1 -1]
+```
+* This just generates sensor data to simulate normal behavior then injects abnormal points. The model predicts which instances deviate from the normal standard.
+* The paper also reviewed historical attacks like the Stuxnet work attack and explained how anomalies can manifest in real scenarios. It also explored how coordinated manipulations using IoT can disturb grid balance.
 **To Do List**:
 * 
 
@@ -657,19 +700,19 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 
 
 # February 18, 2025 - February 23, 2025
-- Overview: 
-- Conducted a subteam realignment meeting with Ethan, Reva, and our instructor Samuel Litchfield. We honed in on the issues with the standstill the monitoring subteam faced and developed options to resolve it while paving lanes to advance development.
-- Meeting Notes:
-- Fault injection modules in test set up, do rough threshold comparison, then literature survey in anomaly detection for variables. Protection relays look over currents.
-- Additional Notes from Reva:
-- look into anomaly detection
-- receive values from fault creation from grid lab d and check if they fall out of a range of values which means it is a fault
-- ros helics figured out how to get grid lab d to model the faults
-- fix helics federate
+**Overview**: 
+* Conducted a subteam realignment meeting with Ethan, Reva, and our instructor Samuel Litchfield. We honed in on the issues with the standstill the monitoring subteam faced and developed options to resolve it while paving lanes to advance development.
+**Meeting Notes**:
+* Fault injection modules in test set up, do rough threshold comparison, then literature survey in anomaly detection for variables. Protection relays look over currents.
+**Additional Notes from Reva**:
+* look into anomaly detection
+* receive values from fault creation from grid lab d and check if they fall out of a range of values which means it is a fault
+* ros helics figured out how to get grid lab d to model the faults
+* fix helics federate
 
-- I also contributed to the conclusion section of our midterm research paper.
-- This is my work:
-- This progress sets the groundwork for future enhancements in our power grid resilience by leveraging optimal communication protocols. As we continue, we plan to explore and enhance compatibility with various grid simulation tools and expand the fault detection capacity to strengthen response mechanisms.
+* I also contributed to the conclusion section of our midterm research paper.
+**My contribution**:
+* This progress sets the groundwork for future enhancements in our power grid resilience by leveraging optimal communication protocols. As we continue, we plan to explore and enhance compatibility with various grid simulation tools and expand the fault detection capacity to strengthen response mechanisms.
 
 **To Do List:**
 - Work on dividing up midterm presentation and fulfill my part.
@@ -718,11 +761,83 @@ This approach to fault detection aligns with our framework using HELICS and Grid
 
 # April 1, 2025 - April 6, 2025
 **Notes**:
-* 
+* Reviewed the HELICS Federate:
+```javascript
+{
+    "coreInit": "--federates=1",
+    "coreName": "Monitoring Federate",
+    "coreType": "zmq",
+    "name": "Monitoring",
+    "offset": 0,
+    "period": 60,
+    "timeDelta": 1,
+    "logfile": "output.log",
+    "log_level": "warning",
+    "uninterruptible": true,
+    "publications": [
+        {
+        "key": "Monitoring/transmission_voltage",
+        "type": "complex",
+        "global": true
+         }
+    ],
+    "subscriptions": [
+        {
+        "key": "IEEE_123_feeder_0/totalLoad",
+        "type": "complex",
+        "required": true
+        }
+    ]
+}
 
+```
+* Can potentially update the Federate to include thresholds as a simple fault detection mech. Generally optimal to keep voltage levels within 5% of nominal voltage. Ex: Nominal voltage at service is 120V, then the normal range would be 114V to 126V, but I just set a hard line for testing.
+
+``` javascript
+{
+  "coreInit": "--federates=1",
+  "coreName": "Monitoring Federate",
+  "coreType": "zmq",
+  "name": "Monitoring",
+  "offset": 0,
+  "period": 60,
+  "timeDelta": 1,
+  "logfile": "output.log",
+  "log_level": "warning",
+  "uninterruptible": true,
+
+  "publications": [
+    {
+      "key": "Monitoring/transmission_voltage",
+      "type": "complex",
+      "global": true
+    }
+  ],
+
+  "subscriptions": [
+    {
+      "key": "IEEE_123_feeder_0/totalLoad",
+      "type": "complex",
+      "required": true
+    }
+  ],
+
+  "thresholds": {
+    "Monitoring/transmission_voltage": {
+      "min": 110.0,
+      "max": 130.0
+    }
+ }
+
+```
+<img width="521" alt="Screenshot 2025-04-24 at 2 53 19 PM" src="https://github.com/user-attachments/assets/9e7001bb-6ac5-4a64-b8c2-dff1e6a38057" />
+
+* Image depicts voltage fluctuations, sag, and interruptions. It just serves as a visual reference to the goal of including the thresholds portion. Essentially if we have a variation, interruption, or overvoltage, then the system alters us by triggering a warning.
+* Essentially, this would just allow me to compare each received value to a valid range and if the mag falls outside of it the it would likely flag it (or trigger warning).
+**General voltage ranges**: [North American Voltage Ranges](https://quick220.com/pages/north-american-voltage-ranges#:~:text=120%20and%20240%20Volts,5%20percent%20under%20ideal%20conditions.)
 
 **To Do List**:
-* 
+* Continue to see if I can derive improvements to the HELICS Federate.
 
 
 # April 8, 2025 - April 13, 2025
