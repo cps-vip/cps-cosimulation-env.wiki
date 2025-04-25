@@ -74,7 +74,7 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
     * Not too much progress. I've been working on getting Docker to work and download the Rolling VM. Learned that Sam and Will are going to be out next week, so we'll have a guest lecture.
 
 * 4th subteam meeting on Friday, 2/7
-    *
+    * Normal team updates - we need to start the midterm paper soon.
 
 * Individual time
     * Tried downloading Rolling. Docker decided to update itself instead. [insert screenshot]
@@ -94,23 +94,59 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
 
 ## Week 7 (2/17 - 2/21)
 * 6th meeting on Thursday, 2/20
-
+    * We did a little overview highlighting the way all the components work together - we should probably do this again next semester for the new kids. It was pretty helpful for me too.
+        * Highlights: Everything is connected by HELICS, Gridlab-D is what alerts a fault, ROS controls the robot, Gazebo simulates everything visually, and NAV builds on sensing and SLAM to help the robot autonomously move around
 * 5th subteam meeting on Friday, 2/21
-
+    * Prepping for the midterm presentation 
 * Individual time
     * Updated the verbiage on the Nodes & Sensors part of the midterm paper to reflect that we're looking into solving the compatibility issues by updating ROS and Gazebo.
     * Updated the Mission and Trajectory part of the midterm paper to reflect the research we're probing into.
     * Been so busy. Another exam hell week is next week 😨
 
 ## Week 8 (2/24 - 2/28)
+* 7th meeting on Thursday, 2/27
+    * Our midterm presentation! Presented Mission & Navigation slides
+    * Received feedback to put the Mission Goal slide first to orient our audience (remember for next time)
+
+* 6th subteam meeting on Friday, 2/28
+    * Normal updates again - going to work on adding a LiDAR to Joseph's moving robot demo
+
+* Individual time 
+    * Updated the midterm presentation slides
+    [INSERT HERE]
 
 ## Week 9 (3/3 - 3/7)
+* 8th meeting on Thursday 3/6
+    * Slow day
+    * Worked more on adding the LiDAR
+
+* 7th subteam meeting on Friday, 3/7
+    * Meeting ended up cancelled - my update was that I finished adding a LiDAR onto the moving_robot SDF that Joseph made
+    * Hoping to work more over Spring break
+
+* Individual time
+    * Used [this tutorial](https://reifxsolutions.com/hjn-add-lidar-sensor/) to add a LiDAR sensor the moving_robot demo robot in Gazebo
+    [INSERT IMAGE HERE]
 
 ## Week 10 (3/10 - 3/14)
+* Spring break! 🌷🌱🌧️ 
+    * Unfortunately trying to troubleshoot the LiDAR sensor - it doesn't stay attached the the robot when the robot moves (it stays at the origin)
+    * TODO: Fix that ^
 
 ## Week 11 (3/17 - 3/21)
+* 9th meeting on Thursday 3/20
+    * Quick updates on break progress
+    * Nguyen suggests building a completely new robot instead for a more robust system - the sdf file is not very extendable
+    * We're going to work on getting a LiDAR first, and then worry about NAV2
+
+* 8th subteam meeting on Friday, 3/21
+    * Meeting cancelled again... updated everyone in the Discord that we're working on a working LiDAR
+
+* Individual time
+    * Got swamped by a massive project again...progress will probably be pushed to April
 
 ## Week 12 (3/24 - 3/28)
+
 
 ## Week 13 (3/31 - 4/4)
 
