@@ -119,6 +119,8 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
 * 8th meeting on Thursday 3/6
     * Slow day
     * Worked more on adding the LiDAR
+    * Nguyen suggests switching to the URDF style of building the robot instead of just extending Joseph's moving robot demo
+        * This would be more flexible, but I don't want to undo Joseph's work
 
 * 7th subteam meeting on Friday, 3/7
     * Meeting ended up cancelled - my update was that I finished adding a LiDAR onto the moving_robot SDF that Joseph made
@@ -129,26 +131,70 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
     [INSERT IMAGE HERE]
 
 ## Week 10 (3/10 - 3/14)
+* 9th meeting on Thursday 3/13
+    * Slow day again, most people didn't show up since Spring Break is next week
+    * Worked more on adding the LiDAR
+
+* 8th subteam meeting on Friday, 3/15
+    * Meeting ended up cancelled due to Spring break...will hopefully work a little bit on LiDAR testing
+
+* Individual time
+    * Used [this tutorial](https://reifxsolutions.com/hjn-add-lidar-sensor/) to add a LiDAR sensor the moving_robot demo robot in Gazebo
+    [INSERT IMAGE HERE]
+
+## Week 11 (3/17 - 3/21)
 * Spring break! 🌷🌱🌧️ 
     * Unfortunately trying to troubleshoot the LiDAR sensor - it doesn't stay attached the the robot when the robot moves (it stays at the origin)
     * TODO: Fix that ^
 
-## Week 11 (3/17 - 3/21)
-* 9th meeting on Thursday 3/20
-    * Quick updates on break progress
-    * Nguyen suggests building a completely new robot instead for a more robust system - the sdf file is not very extendable
+## Week 12 (3/24 - 3/28)
+* 10th meeting on Thursday 3/27
+    * Quick updates on break progress - not many
     * We're going to work on getting a LiDAR first, and then worry about NAV2
 
-* 8th subteam meeting on Friday, 3/21
+* 9th subteam meeting on Friday, 3/28
     * Meeting cancelled again... updated everyone in the Discord that we're working on a working LiDAR
 
 * Individual time
     * Got swamped by a massive project again...progress will probably be pushed to April
 
-## Week 12 (3/24 - 3/28)
-
-
 ## Week 13 (3/31 - 4/4)
+* 11th meeting on Thursday 4/3
+    * Elliot and Sabina would like the full Navigation done in time for when the robot is built (probably next semester)
+    * Nguyen and I are going to start from scratch in URDF-style instead of continuing to try to edit Joseph's moving robot demo
+
+* 9th subteam meeting on Friday, 4/4
+    * Nguyen forked a [repo](https://github.com/zealzel/articubot_one/tree/main/config) and started a Github branch with the model robot (https://github.com/cps-vip/NAV2).
+
+* Individual time
+    * Read through the codebase for the articubot_one and started watching tutorials from [Articulated Robotics](https://www.youtube.com/@ArticulatedRobotics), specifically [this SLAM-related one](https://www.youtube.com/watch?v=ZaiA3hWaRzE) and [this navigation-related one](https://www.youtube.com/watch?v=jkoGkAd0GYk)
+
+## Week 14 (4/7 - 4/11)
+* 12th meeting on Thursday 4/10
+    * Quick updates on progress - Nguyen has built out a moving robot in URDF-format and a sample world
+    * I'm working on SLAM and navigation - luckily [Nguyen has already set up a package to help facilitate SLAM](https://github.com/cps-vip/NAV2/commit/ba1436d17593a57386d213ff18a6d78ee27fa03f)
+    * Elliot and Sabina seem more pleased
+    * Additionally, we have our final presentation next Wednesday - need to prepare for that
+
+* 11th subteam meeting on Friday, 4/11
+    * Showed my demo of the articubot_one navigating to a goal position using NAV2 and slam_toolbox
+    * Reminder - final presentation next Wendesday
+
+* Individual time
+    * Successfully created and saved cost maps of Nguyen's example world following [this tutorial](https://www.youtube.com/watch?v=ZaiA3hWaRzE)
+        * [GitHub pull request](https://github.com/cps-vip/NAV2/commit/1dca37fb870c8bc89145cbebb6a3f19cb767c77b) with all map sets
+   * Successfully integrated the autonomous navigation using NAV2
+        * Set up twist_mux.yaml, which handles how the robot chooses movement (prioritizes controller input over navigation)
+        * To run:
+            ``` # Terminal 1
+            colcon build --packages-select NAV2
+            source install/setup.bash
+            ros2 run twist_mux twist_mux --ros-args --params-file NAV2/config/twist_mux.yaml -r cmd_vel_out:=diff_cont/cmd_vel_unstamped 
+            ```
+
+## Week 15 (4/14 - 4/18)
+
+## Week 16 (4/21 - 4/25)
 
 # **Fall 2024 Notebook**
 
