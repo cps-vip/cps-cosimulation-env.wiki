@@ -186,8 +186,8 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
    * Successfully integrated the autonomous navigation using NAV2
         * Set up twist_mux.yaml, which handles how the robot chooses movement (prioritizes controller input over navigation)
         * To run:
-            ``` # Terminal 1
-            colcon build --packages-select NAV2
+            * Terminal 1
+            ```colcon build --packages-select NAV2
             source install/setup.bash
             ros2 run twist_mux twist_mux --ros-args --params-file NAV2/config/twist_mux.yaml -r cmd_vel_out:=diff_cont/cmd_vel_unstamped 
             ```
