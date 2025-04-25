@@ -57,6 +57,8 @@ spring break, no device modeling team meeting
 * Haven't had much time to work on anything recently, as I was away for a week for Collegiate Club Fencing Championships.
 
 ## Week 14: 4/10-4/17
+* Final presentation on 4/17
+* Introduced the device modeling subteam during the presentation and the purpose of the VIP
 
 ## Week 15: 4/17-4/24
 * Wrote up the DNP3 APIs for devices portion for the final research paper, including information from the DNP3 Protocol Primer
