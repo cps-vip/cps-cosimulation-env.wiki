@@ -15,8 +15,15 @@ https://www.dpstele.com/dnp3/index.php
 <img width="678" alt="Screenshot 2025-01-30 at 2 54 56 PM" src="https://github.com/user-attachments/assets/ee0b2061-5a5b-4a92-9c1f-396d881a4cf5" />
 
 ## Week 4: 1/30-2/6
+* Got familiar with the existing device models that the device modeling subteam has already completed
+* Poked around Github to read through the implementation and thinking about what I can do to add to them
+* Thinking about writing test cases for existing models (but there's no way to actually run the tests...)
 
 ## Week 5: 2/6-2/13
+* Discussed with my subteam what can be done at the moment
+* Device modeling should be completed by the end of the semester, Maria and Chungman already working on the rest of the device models
+* Looked into encryption for the existing device models
+
 
 ## Week 6: 2/13-2/20
 * Research paper draft due 2/20
@@ -25,13 +32,17 @@ https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf
 https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38d.pdf
 
 ## Week 7: 2/20-2/27
-
+* Discussed with Kaden and Sam the usefulness of encrypting device data and how to go about implementation
+* Kaden suggested looking into disk encryption for the data at rest rather than AES encryption
 
 ## Week 8: 2/27-3/6
-
+* Researched into disk encryption and how it would be implemented to secure data at rest
+* https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-111.pdf
+* Disk encryption would be very hard to implement at this stage of the design process, but can be looked into in the future
 
 ## Week 9: 3/6-3/13
 * Kaden and I had a conversation about the DNP3 integration into the device models, and explored the documentation together to gain a better understanding of how our teams could work together to implement it. 
+* https://docs.stepfunc.io/dnp3/1.6.0/rust/dnp3/app/enum.Variation.html
 
 ## Week 10: 3/13-3/20
 spring break, no device modeling team meeting
@@ -44,7 +55,7 @@ spring break, no device modeling team meeting
 * Outlined which variations should be assigned for each device data point
 
 ## Week 13: 4/3-4/10
-* Haven't had much time to work on anything recently, as I was away for a week for Collegiate Club Fencing Championships
+* Haven't had much time to work on anything recently, as I was away for a week for Collegiate Club Fencing Championships.
 
 ## Week 14: 4/10-4/17
 
