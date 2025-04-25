@@ -111,6 +111,9 @@ https://gazebosim.org/docs/all/ros_installation/
 * was previously attempting to use moving_robot model from a previous tutorial to run slam on the substation world, now trying to use turtlebot3 with some issues
 * looking through the specified launch files in the turtlebot's directory for issues
 
+* added a slide to presentation detailing simulated environment and plans for future
+* presentation went will, next semester should be full of good progress
+
 TODO starting next semester:
 * get slam working on the substation environment
       * get moving robot working with nav2, lidar sensor
