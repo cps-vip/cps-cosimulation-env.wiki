@@ -178,23 +178,58 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
 
 * 11th subteam meeting on Friday, 4/11
     * Showed my demo of the articubot_one navigating to a goal position using NAV2 and slam_toolbox
-    * Reminder - final presentation next Wendesday
+         * [Demo video](https://drive.google.com/drive/folders/1rMWjwdcB0EJ9KtvHgcBBBTOwB3cXYLKx)
+    * Reminder - final presentation next Wednesday
 
 * Individual time
     * Successfully created and saved cost maps of Nguyen's example world following [this tutorial](https://www.youtube.com/watch?v=ZaiA3hWaRzE)
         * [GitHub pull request](https://github.com/cps-vip/NAV2/commit/1dca37fb870c8bc89145cbebb6a3f19cb767c77b) with all map sets
    * Successfully integrated the autonomous navigation using NAV2
+        * [GitHub pull request](https://github.com/cps-vip/NAV2/commit/8808268f654015806a3a4ed6c5bfa377e3993358) with navigation
         * Set up twist_mux.yaml, which handles how the robot chooses movement (prioritizes controller input over navigation)
-        * To run:
-            * Terminal 1
-            ```colcon build --packages-select NAV2
+        * To run from NAV2/src:
+            * Terminal 1 (run the twist_mux)
+            ```
+            colcon build --packages-select NAV2
             source install/setup.bash
             ros2 run twist_mux twist_mux --ros-args --params-file NAV2/config/twist_mux.yaml -r cmd_vel_out:=diff_cont/cmd_vel_unstamped 
             ```
+            * Terminal 2 (set up the simulation)
+            ```
+            source install/setup.bash
+            ros2 launch NAV2 launch_sim.launch.py 
+            ```
+            * Terminal 3 (run slam_toolbox)
+            ```
+            source install/setup.bash
+            ros2 launch slam_toolbox online_async_launch.py slam_params_file:=NAV2/config/mapper_params_online_async.yaml use_sim_time:=true
+            ```
+            * Terminal 4 (run NAV2)
+            ```
+            source install/setup.bash
+            ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True
+            ```
+            * To navigate the robot, open RVIZ and select 2D goal pose at the top bar. Click on the final location and direction you want your robot to be in. 
 
 ## Week 15 (4/14 - 4/18)
+* 13th meeting on Thursday 4/17
+    * Presented the introductory slides of our final presentation
+    * Had to leave early due to a final exam that was on the other side of campus
+    * Heard it went well from Mission & Navigation team though!
+
+* 12th subteam meeting on Friday, 4/18
+    * Seems to have been cancelled - will work on final paper (due next Thursday)
+
+* Individual time
+    * Created slides for the final presentation
+   [INSERT slides + link]
 
 ## Week 16 (4/21 - 4/25)
+Done for the semester! I think we got a decent bit done 😄 
+
+* Individual time
+    * Re-wrote the Mission & Navigation portions of the final paper
+[insert screenshot + link]
 
 # **Fall 2024 Notebook**
 
