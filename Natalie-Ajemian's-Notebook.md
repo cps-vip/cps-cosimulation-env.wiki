@@ -113,7 +113,7 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
 
 * Individual time 
     * Updated the [midterm presentation slides](https://docs.google.com/presentation/d/1hdbZNywJf9e-BuYja6x6Ta9NyvKpsg233z5GEBgqqJk/)
-    ![](https://drive.google.com/uc?export=view&id=12GY9IGa5u_U_Vuh6rEvhzRFA-j5Bu4gu)
+    * ![](https://drive.google.com/uc?export=view&id=12GY9IGa5u_U_Vuh6rEvhzRFA-j5Bu4gu)
 
 ## Week 9 (3/3 - 3/7)
 * 8th meeting on Thursday 3/6
@@ -165,6 +165,9 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
 
 * 9th subteam meeting on Friday, 4/4
     * Nguyen forked a [repo](https://github.com/zealzel/articubot_one/tree/main/config) and started a Github branch with the model robot (https://github.com/cps-vip/NAV2).
+    * This is the hopeful final code structure:
+    * ![](https://drive.google.com/uc?export=view&id=1EIJu7jF4xIQyKZjPmZc_wibeMMThej1Z)
+    
 
 * Individual time
     * Read through the codebase for the articubot_one and started watching tutorials from [Articulated Robotics](https://www.youtube.com/@ArticulatedRobotics), specifically [this SLAM-related one](https://www.youtube.com/watch?v=ZaiA3hWaRzE) and [this navigation-related one](https://www.youtube.com/watch?v=jkoGkAd0GYk)
@@ -178,8 +181,10 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
 
 * 11th subteam meeting on Friday, 4/11
     * Showed my demo of the articubot_one navigating to a goal position using NAV2 and slam_toolbox
-         * [Demo video](https://drive.google.com/drive/folders/1rMWjwdcB0EJ9KtvHgcBBBTOwB3cXYLKx)
+        * [Demo video](https://drive.google.com/drive/folders/1rMWjwdcB0EJ9KtvHgcBBBTOwB3cXYLKx)
     * Reminder - final presentation next Wednesday
+    * Navigation Diagram:
+    * ![](https://drive.google.com/uc?export=view&id=16Zz72n4LPzx78zp9a-mqzYP9KZNgsJ9R)
 
 * Individual time
     * Successfully created and saved cost maps of Nguyen's example world following [this tutorial](https://www.youtube.com/watch?v=ZaiA3hWaRzE)
