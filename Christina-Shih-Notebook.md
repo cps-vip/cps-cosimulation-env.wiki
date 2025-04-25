@@ -24,7 +24,6 @@ https://www.dpstele.com/dnp3/index.php
 * Device modeling should be completed by the end of the semester, Maria and Chungman already working on the rest of the device models
 * Looked into encryption for the existing device models
 
-
 ## Week 6: 2/13-2/20
 * Research paper draft due 2/20
 * Researched AES-GCM-256 encryption for device models specifically, and why AES-GCM-256 should be used over other methods of encryption. Found that it is best for securing large amounts of traffic while ensuring that overhead is minimized, a
