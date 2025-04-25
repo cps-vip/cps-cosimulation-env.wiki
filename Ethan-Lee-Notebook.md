@@ -51,5 +51,35 @@
 # 12/1/24
 * Researched case study on the 2003 Northeast Blackout.
 * Added details about how monitoring substations and power grid and our work could be beneficial in cases such as the 2003 Northeast Blackout as well as recent events such as the Cuban blackout.
-
-
+# 1/9/25
+* Finalized sub-teams with new members.
+* Discussed how to move forward on our intro presentation.
+# 1/16/25
+* Created sub-team goal slides, specifically with future goals
+# 1/25/25
+* Had a sub team meeting with Dhruv and Reva. We discussed our next steps moving forward because we have been at a standstill.
+* We are also discussing times that we should discuss our ideas with our instructors.
+# 1/30/25 - 2/13/25
+* Still discussing details on how to progress on our goals.
+# 2/20/25
+* Meeting with our instructor this week.
+* Goals:
+* Develop Threshold-Based Fault Detection System: Implement a fault detection system that identifies and documents expected voltage and ranges for normal operations. Implement logic to compare values against inflated and minute thresholds.
+Research and Implement Anomaly Detection Procedures: Research existing scholarly papers on anomaly detection algorithms while implementing a baseline comparison by calculating and comparing historical averages to flag deviations.
+# 2/20/25
+* Worked on starting a new python file, detecting out of range values.
+<img width="833" alt="image" src="https://github.com/user-attachments/assets/f00418c0-e5a4-4bb9-9306-691197a9f6bc" />
+# 2/27/25
+* Still looking at progress on what other details that I should add to my class.
+# 3/3/25 - 3/16/25
+Due to a lot of exams, I was not able to work on my files that much.
+# 3/17/25 - 3/27/25
+# 4/1/25
+* Continued to work on the anomaly threat detection file
+<img width="717" alt="image" src="https://github.com/user-attachments/assets/84139762-193e-4d1f-a9cd-b2defb85e123" />
+# 3/10/25
+* Checked if we could make any additions to the HELICS federate which Dhruv and Reva working on.
+# 3/17/25
+* Finished implementing my python class, which takes into account statistics such as mean and standard deviations of voltage levels.
+<img width="855" alt="image" src="https://github.com/user-attachments/assets/5638e7f5-b065-4aa6-941f-f3da81730950" />
+* Worked on final presentation as well as final paper.
