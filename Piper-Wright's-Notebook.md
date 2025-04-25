@@ -1,13 +1,16 @@
 ## Week 16: April 21 - 25
 - [X] Work on my part of the final paper.
+
 I added to my part of the final paper and added two new sources. 
 
 ## Week 15: April 14 - 18
 - [X] Work on my slides of the final presentation
+
 I worked on my slides for the final presentation. In our subteam meeting we discussed the final paper, and I'm going to be editing the same section I did last time, background for networking. 
 
 ## Week 14: April 7 - April 11
 - [ ] Make binary_input_transaction work in outstation.py and run_fork_outstation.py so that I know how to do the rest. 
+
 I added some code to outstation.py and run_fork_outstation.py to include binary_input_transaction. 
 <img width="892" alt="Screenshot 2025-04-15 at 2 55 50 PM" src="https://github.com/user-attachments/assets/6d809c4f-95ad-4ff4-b002-592070ea6098" />
 <img width="413" alt="Screenshot 2025-04-15 at 3 04 47 PM" src="https://github.com/user-attachments/assets/6d720af4-00a7-44ff-beac-f439572d8ddf" />
