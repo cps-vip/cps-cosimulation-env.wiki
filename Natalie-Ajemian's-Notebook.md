@@ -77,7 +77,7 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
     * Normal team updates - we need to start the midterm paper soon.
 
 * Individual time
-    * Tried downloading Rolling. Docker decided to update itself instead. [insert screenshot]
+    * Tried downloading Rolling. Docker decided to update itself instead. 
     * Finally got ROS2 Rolling VM downloaded.
 
 ## Week 6 (2/10 - 2/14)
@@ -112,8 +112,8 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
     * Normal updates again - going to work on adding a LiDAR to Joseph's moving robot demo
 
 * Individual time 
-    * Updated the midterm presentation slides
-    [INSERT HERE]
+    * Updated the [midterm presentation slides](https://docs.google.com/presentation/d/1hdbZNywJf9e-BuYja6x6Ta9NyvKpsg233z5GEBgqqJk/)
+    ![](https://drive.google.com/uc?export=view&id=12GY9IGa5u_U_Vuh6rEvhzRFA-j5Bu4gu)
 
 ## Week 9 (3/3 - 3/7)
 * 8th meeting on Thursday 3/6
@@ -123,12 +123,11 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
         * This would be more flexible, but I don't want to undo Joseph's work
 
 * 7th subteam meeting on Friday, 3/7
-    * Meeting ended up cancelled - my update was that I finished adding a LiDAR onto the moving_robot SDF that Joseph made
+    * Meeting ended up cancelled - my update was that I've been adding a LiDAR onto the moving_robot SDF that Joseph made
     * Hoping to work more over Spring break
 
 * Individual time
     * Used [this tutorial](https://reifxsolutions.com/hjn-add-lidar-sensor/) to add a LiDAR sensor the moving_robot demo robot in Gazebo
-    [INSERT IMAGE HERE]
 
 ## Week 10 (3/10 - 3/14)
 * 9th meeting on Thursday 3/13
@@ -136,11 +135,12 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
     * Worked more on adding the LiDAR
 
 * 8th subteam meeting on Friday, 3/15
-    * Meeting ended up cancelled due to Spring break...will hopefully work a little bit on LiDAR testing
+    * Meeting cancelled due to Spring break...will hopefully work a little bit on LiDAR testing
 
 * Individual time
-    * Used [this tutorial](https://reifxsolutions.com/hjn-add-lidar-sensor/) to add a LiDAR sensor the moving_robot demo robot in Gazebo
-    [INSERT IMAGE HERE]
+    * Continued [this tutorial](https://reifxsolutions.com/hjn-add-lidar-sensor/)
+    * ![](https://drive.google.com/uc?export=view&id=1lnJW3kb-4T0n6_CeklyMIDipCpqfqmHh)
+    * Finished adding physical LiDAR to moving robot - will check next week
 
 ## Week 11 (3/17 - 3/21)
 * Spring break! 🌷🌱🌧️ 
@@ -221,15 +221,15 @@ Note: This week has felt like a month. Everything has been a bit hectic, so wasn
     * Seems to have been cancelled - will work on final paper (due next Thursday)
 
 * Individual time
-    * Created slides for the final presentation
-   [INSERT slides + link]
+    * Created and updated [navigation slides](https://docs.google.com/presentation/d/1ddxE07qYfW7EK70bBELvLa5x9e1aV21Vk7MLk-zzLYg/) for the final presentation
+    ![](https://drive.google.com/uc?export=view&id=1WjkHS1IKRq9lKmN4_7zAfG7-Ry6COgNt)
 
 ## Week 16 (4/21 - 4/25)
 Done for the semester! I think we got a decent bit done 😄 
 
 * Individual time
-    * Re-wrote the Mission & Navigation portions of the final paper
-[insert screenshot + link]
+    * Re-wrote the Mission & Navigation portions of the [Spring 2025 final paper](https://drive.google.com/file/d/1Hp6qOuqOfLagbvq4_LrLlnVI8XmyBFO4/view?usp=drive_link)
+    ![](https://drive.google.com/uc?export=view&id=1DVk_a8qtup06tv5ac9r7u9ds1R1vIfOs)
 
 # **Fall 2024 Notebook**
 
