@@ -4,102 +4,67 @@ Worked on presentation
 -consolidated all security slides so that they're officially under SROS. 
 #  4/1-4/8
 Big SROS breakthrough - here's the official guide to installing SROS onto our machine 
-hard” session. Works on my MacBook Pro + Docker Desktop; same flow will run on any host that has normal Docker privileges.)
+1. **Complete walkthrough (host → container → push)**  
 
-1. Install / sanity-check Docker on the host
+   ```bash
+   # 1-A · Verify Docker on host
+   docker --version
+   docker run hello-world
 bash
 Copy
-docker --version            # already had Docker Desktop, so skipped apt-install
-docker run hello-world      # sanity check – prints the happy whale message
-2. Clone the team repo & switch to SSH remote
-bash
-Copy
+# 1-B · Clone repo with SSH
 git clone git@github.com:cps-vip/gazebo-physical-env.git
 cd gazebo-physical-env
-git remote set-url origin git@github.com:cps-vip/gazebo-physical-env.git   # HTTPS → SSH
-(SSH key was already in ~/.ssh/id_ed25519, added the pub key to GitHub → Settings → SSH keys.)
-
-3. Drop a Dockerfile in the repo root
+git remote set-url origin git@github.com:cps-vip/gazebo-physical-env.git
 Dockerfile
 Copy
-# ROS 2 Humble (Ubuntu 22.04)
+# 1-C · Dockerfile (place in repo root and build)
 FROM ros:humble
-
-# add SROS2 + demo nodes for quick tests
 RUN apt-get update && apt-get install -y --no-install-recommends \
       ros-humble-sros2 \
       ros-humble-demo-nodes-cpp \
     && rm -rf /var/lib/apt/lists/*
-
-# always source ROS inside a bash shell
 SHELL ["/bin/bash", "-c"]
 RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc
-
-# copy project code
 WORKDIR /root/ros-ws
 COPY . /root/ros-ws
-
-# build any local packages (colcon tolerates empty src/)
 RUN . /opt/ros/humble/setup.bash && colcon build --symlink-install || echo "no build"
-
 CMD ["/bin/bash"]
-Build it:
-
 bash
 Copy
 docker build -t gazebo-humble-sros .
-4. Fire up the container
-bash
-Copy
 docker run -it --name sros_box gazebo-humble-sros bash
-Inside:
-
-bash
-Copy
 source /opt/ros/humble/setup.bash
-ros2 security --help        # confirms sros2 CLI is present
-5. One-time keystore + enclaves
+ros2 security --help          # SROS2 CLI present
 bash
 Copy
+# 1-D · Keystore + enclaves (inside container, one-time)
 ros2 security create_keystore /root/keystores/demo_keys
-
-# every node gets its own absolute enclave
-ros2 security create_enclave /root/keystores/demo_keys /talker
-ros2 security create_enclave /root/keystores/demo_keys /listener
-6. Environment vars for secure-only mode
+ros2 security create_enclave  /root/keystores/demo_keys /talker
+ros2 security create_enclave  /root/keystores/demo_keys /listener
 bash
 Copy
+# 1-E · Secure-only env vars
 export ROS_SECURITY_ENABLE=true
 export ROS_SECURITY_STRATEGY=Enforce
 export ROS_SECURITY_KEYSTORE=/root/keystores/demo_keys
-I tossed those three lines into ~/.bashrc inside the container for convenience.
-
-7. Quick smoke test — talker / listener
-Shell 1 (still inside sros_box):
-
 bash
 Copy
-ros2 run demo_nodes_cpp talker   --ros-args --enclave /talker
-Shell 2 (new terminal → docker exec -it sros_box bash):
-
-bash
-Copy
+# 1-F · Smoke test
+# shell 1
+ros2 run demo_nodes_cpp talker --ros-args --enclave /talker
+# shell 2 (docker exec …)
 source /opt/ros/humble/setup.bash
 export ROS_SECURITY_ENABLE=true
 export ROS_SECURITY_STRATEGY=Enforce
 export ROS_SECURITY_KEYSTORE=/root/keystores/demo_keys
 ros2 run demo_nodes_cpp listener --ros-args --enclave /listener
-Listener happily dumps “I heard ‘Hello World’ on /chatter” → proof that DDS traffic is encrypted/authenticated.
-Take away the --enclave flag or the env-vars and comms die as expected.
-
-8. Commit + push (SSH)
 bash
 Copy
+# 1-G · Commit & push via SSH
 git add Dockerfile
 git commit -m "Dockerfile: ROS 2 Humble + SROS2 + demo nodes"
-git push origin main          # uses my SSH key – no PAT needed
-(If write perms ever scream 403, fork → PR, or ask the org owner to add me as collaborator.)
-
+git push origin main          # needs collaborator rights or fork → PR
 
 #  3/25-4/1
 #  3/18-3/25
