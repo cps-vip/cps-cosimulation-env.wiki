@@ -1,5 +1,17 @@
-# 2/18-2/25
 
+#  4/8-4/15
+Worked on presentation
+-consolidated all security slides so that they're officially under SROS. 
+#  4/1-4/8
+Big SROS breakthrough - here's the official guide to installing SROS onto our machine 
+#  3/25-4/1
+#  3/18-3/25
+Spring Break - no updates. 
+#  3/11-3/18
+Hell week w/ finals - no updates. 
+#  3/4-3/11
+Troubleshooting w/ Fast & Cyclone DDS. Had been using Fast DDS which led to some issues. 
+#  2/25-3/4
 I spent this week troubleshooting and configuring Wireshark to capture ROS 2 traffic. Here’s a summary of what happened:
 
 Permission Issues and wireshark Group
