@@ -28,27 +28,28 @@ git remote set-url origin git@github.com:cps-vip/gazebo-physical-env.git
 ### 3. Creating the Dockerfile to install SROS2
 
 ```dockerfile
-# ROS 2 Humble (Ubuntu 22.04)
-FROM ros:humble
+# ROS 2 Jazzy (Ubuntu 24.04)
+FROM ros:jazzy
 
 # Install SROS2 and example nodes
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    ros-humble-sros2 \
-    ros-humble-demo-nodes-cpp \
+    ros-jazzy-sros2 \
+    ros-jazzy-demo-nodes-cpp \
   && rm -rf /var/lib/apt/lists/*
 
 # Always source ROS setup in new bash shells
 SHELL ["/bin/bash", "-c"]
-RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc
+RUN echo "source /opt/ros/jazzy/setup.bash" >> /root/.bashrc
 
 # Copy the project files into the container
 WORKDIR /root/ros-ws
 COPY . /root/ros-ws
 
 # Build any packages in the workspace (safe if empty)
-RUN . /opt/ros/humble/setup.bash && colcon build --symlink-install || echo "no build"
+RUN . /opt/ros/jazzy/setup.bash && colcon build --symlink-install || echo "no build"
 
 CMD ["/bin/bash"]
+
 ```
 
 Build the Docker image:
