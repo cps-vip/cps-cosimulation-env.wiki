@@ -2,6 +2,8 @@
 #  4/8-4/15
 Worked on presentation
 -consolidated all security slides so that they're officially under SROS. 
+-Re-worked some stuff in the slide
+-Set new goals for next semester: set up actual auth controls within Gazebo environment before testing on the physical robot
 #  4/1-4/8
 ## SROS-2 Setup for ROS 2 Humble with Docker (April 2025)
 
