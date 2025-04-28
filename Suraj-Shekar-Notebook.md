@@ -532,17 +532,13 @@ TODO
 - Finalize documentation, tutorials, and FAQs  
 - Plan next-semester roadmap and assign milestones  
 
-
-## Week 12 (4/3 - 4/9)
-
-### 4/4
+### 4/11
 1. Joseph shared our recent progress during the subteam meeting on Discord. He linked the repository we've been using to adjust the VM to the package page, so the documentation is now visible and up to date. The README.md from the repo syncs directly to the container page here: https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm. I’m planning to open a new branch soon to start exploring HELICS-GLD syncing.
 
+### 4/12
+1. Started working on the slides for the final presentation. 
+2. Start to update slides with SDF and Physical Environment information.
 
-
-## Week 13 (4/10 - 4/16)
-
-### 4/11
 ### 4/13
 1. Wrapped up editing my VIP presentation slides and added audio to the slides since I wont be able to make it. 
 <img width="477" alt="Screenshot 2025-04-24 at 18 00 27" src="https://github.com/user-attachments/assets/add74d4c-0bdc-4e48-b9a6-2c449f9acd83" />
@@ -552,7 +548,8 @@ TODO
 ### 4/15
 1. Submitted the final slide deck to canvas
 
-## Week 14 (4/17 - 4/24)
+
+## Week 12 (4/17 - 4/24)
 
 ### 4/17
 1. I was not able to attend the presentation due to a test in another class at the same time, but received feedback from Physical Environment team.
@@ -561,7 +558,7 @@ TODO
 ** Expand logging to include QoS acknowledgments  
 
 ### 4/18
-1. Decided to not attend meeting as the only progress we needed to work on our final paper. 
+1. Decided to not postpone meeting as the only progress we needed to work on our final paper. 
 2. Began drafting the Past, Current, and Future progress sections in our document template. 
 3. Scheduled a sync with Physical Environment team to coordinate future semester tasks.
 
