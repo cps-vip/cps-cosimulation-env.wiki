@@ -3,68 +3,131 @@
 Worked on presentation
 -consolidated all security slides so that they're officially under SROS. 
 #  4/1-4/8
-Big SROS breakthrough - here's the official guide to installing SROS onto our machine 
-1. **Complete walkthrough (host → container → push)**  
+## SROS-2 Setup for ROS 2 Humble with Docker (April 2025)
 
-   ```bash
-   # 1-A · Verify Docker on host
-   docker --version
-   docker run hello-world
-bash
-Copy
-# 1-B · Clone repo with SSH
+*(Personal notes — real steps from setting this up, not AI filler.)*
+
+---
+
+### 1. Making sure Docker is running
+
+```bash
+docker --version
+docker run hello-world
+```
+
+---
+
+### 2. Cloning the repo with SSH and setting it up
+
+```bash
 git clone git@github.com:cps-vip/gazebo-physical-env.git
 cd gazebo-physical-env
 git remote set-url origin git@github.com:cps-vip/gazebo-physical-env.git
-Dockerfile
-Copy
-# 1-C · Dockerfile (place in repo root and build)
+```
+*Using SSH key from `~/.ssh/id_ed25519`, public key added to GitHub Settings → SSH keys.*
+
+---
+
+### 3. Creating the Dockerfile to install SROS2
+
+```dockerfile
+# ROS 2 Humble (Ubuntu 22.04)
 FROM ros:humble
+
+# Install SROS2 and example nodes
 RUN apt-get update && apt-get install -y --no-install-recommends \
-      ros-humble-sros2 \
-      ros-humble-demo-nodes-cpp \
-    && rm -rf /var/lib/apt/lists/*
+    ros-humble-sros2 \
+    ros-humble-demo-nodes-cpp \
+  && rm -rf /var/lib/apt/lists/*
+
+# Always source ROS setup in new bash shells
 SHELL ["/bin/bash", "-c"]
 RUN echo "source /opt/ros/humble/setup.bash" >> /root/.bashrc
+
+# Copy the project files into the container
 WORKDIR /root/ros-ws
 COPY . /root/ros-ws
+
+# Build any packages in the workspace (safe if empty)
 RUN . /opt/ros/humble/setup.bash && colcon build --symlink-install || echo "no build"
+
 CMD ["/bin/bash"]
-bash
-Copy
+```
+
+Build the Docker image:
+
+```bash
 docker build -t gazebo-humble-sros .
+```
+
+---
+
+### 4. Running the container and making sure SROS is available
+
+```bash
 docker run -it --name sros_box gazebo-humble-sros bash
 source /opt/ros/humble/setup.bash
-ros2 security --help          # SROS2 CLI present
-bash
-Copy
-# 1-D · Keystore + enclaves (inside container, one-time)
+ros2 security --help
+```
+
+---
+
+### 5. Setting up the keystore and enclaves inside the container
+
+```bash
 ros2 security create_keystore /root/keystores/demo_keys
-ros2 security create_enclave  /root/keystores/demo_keys /talker
-ros2 security create_enclave  /root/keystores/demo_keys /listener
-bash
-Copy
-# 1-E · Secure-only env vars
+
+ros2 security create_enclave /root/keystores/demo_keys /talker
+ros2 security create_enclave /root/keystores/demo_keys /listener
+```
+
+---
+
+### 6. Setting the environment variables to enforce security
+
+```bash
 export ROS_SECURITY_ENABLE=true
 export ROS_SECURITY_STRATEGY=Enforce
 export ROS_SECURITY_KEYSTORE=/root/keystores/demo_keys
-bash
-Copy
-# 1-F · Smoke test
-# shell 1
+```
+*I added these to `~/.bashrc` inside the container so I don't have to reset them manually.*
+
+---
+
+### 7. Testing if secure communication works
+
+First shell (already inside `sros_box`):
+
+```bash
 ros2 run demo_nodes_cpp talker --ros-args --enclave /talker
-# shell 2 (docker exec …)
+```
+
+Second shell (open a new terminal on the host, then exec into the container):
+
+```bash
+docker exec -it sros_box bash
 source /opt/ros/humble/setup.bash
 export ROS_SECURITY_ENABLE=true
 export ROS_SECURITY_STRATEGY=Enforce
 export ROS_SECURITY_KEYSTORE=/root/keystores/demo_keys
 ros2 run demo_nodes_cpp listener --ros-args --enclave /listener
-bash
-Copy
-# 1-G · Commit & push via SSH
+```
+
+If everything is correct, the listener prints chatter messages.  
+If the security settings are missing or wrong, communication fails — which is what we want.
+
+---
+
+### 8. Committing and pushing everything back to GitHub
+
+```bash
 git add Dockerfile
-git commit -m "Dockerfile: ROS 2 Humble + SROS2 + demo nodes"
-git push origin main          # needs collaborator rights or fork → PR
+git commit -m "Added Dockerfile with ROS 2 Humble + SROS2 secure setup"
+git push origin main
+```
+*Pushing over SSH, if you get a 403 error - ask for collaborator access.*
+
 
 #  3/25-4/1
 #  3/18-3/25
