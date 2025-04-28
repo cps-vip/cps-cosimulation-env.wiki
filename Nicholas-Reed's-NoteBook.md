@@ -300,4 +300,5 @@ int main(int argc, char *argv[]) {
 
 ### Week of 04/20/2025
 * Not that much happened this week besides working on the final paper. Our primary goal was to condense the paper since it was getting close to being 10 pages long. 
-* I made some contributions to the "integrating DNP3" subsection of the paper. 
+* I made some contributions to the "integrating DNP3" subsection of the paper, but otherwise focused on condensing the content in the paper. 
+* I also got my peer evaluations done and requested another permit for VIP. I accidentally requested a permit for the 1 credit VIP bit I need one for 2 credits.   
