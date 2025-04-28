@@ -133,6 +133,45 @@ Spring Break - no updates.
 Hell week w/ finals - no updates. 
 #  3/4-3/11
 Troubleshooting w/ Fast & Cyclone DDS. Had been using Fast DDS which led to some issues. 
+
+### Fast DDS Issues
+
+By default, **Fast DDS** (`rmw_fastrtps_cpp`) is what ROS 2 uses unless you explicitly set something else.
+
+- Nodes couldn't discover each other reliably 
+- Setting up SROS2 (with security enforced) made everything even worse — nodes refused to talk after enabling encryption.
+- Error messages about "inconsistent GUID prefixes"
+- Wireshark showed discovery traffic (`RTPS` packets) but barely any real data after.
+
+---
+
+### Cyclone DDS
+
+Switched to the middleware to **Cyclone DDS** (`rmw_cyclonedds_cpp`).
+
+Cyclone handles networking way more reliably in containerized environments - so it plays nicer with SROS
+
+What I did to fix it:
+
+1. Install Cyclone DDS:
+
+```bash
+apt-get update
+apt-get install -y ros-jazzy-rmw-cyclonedds-cpp
+```
+
+2. Then, in my container (or add to `.bashrc`), force ROS 2 to use Cyclone:
+
+```bash
+export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+```
+
+3. After doing that:
+   - Talker and listener nodes discovered each other instantly.
+   - SROS2 security handshake actually completed properly.
+   - Wireshark showed full secure communication happening normally
+
+
 #  2/25-3/4
 I spent this week troubleshooting and configuring Wireshark to capture ROS 2 traffic. Here’s a summary of what happened:
 
