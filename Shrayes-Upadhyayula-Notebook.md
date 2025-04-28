@@ -5,10 +5,6 @@ Worked on presentation
 #  4/1-4/8
 ## SROS-2 Setup for ROS 2 Humble with Docker (April 2025)
 
-*(Personal notes — real steps from setting this up, not AI filler.)*
-
----
-
 ### 1. Making sure Docker is running
 
 ```bash
