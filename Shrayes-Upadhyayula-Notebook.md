@@ -129,10 +129,11 @@ git push origin main
 
 
 #  3/25-4/1
+Basically spent most of my time creating the guide and troubleshooting what's on the week's entry above here ^. 
 #  3/18-3/25
 Spring Break - no updates. 
 #  3/11-3/18
-Hell week w/ finals - no updates. 
+Hell week w/ midterms - no updates. 
 #  3/4-3/11
 Troubleshooting w/ Fast & Cyclone DDS. Had been using Fast DDS which led to some issues. 
 
