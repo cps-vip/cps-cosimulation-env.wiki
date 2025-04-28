@@ -205,13 +205,13 @@ sudo apt install tshark
 
 Next, captured Capturing ROS 2 Traffic
 ROS 2 uses UDP ports 7400 (discovery) and 7401-7500 (data). In Wireshark, we used filters:
-# Discovery only
+### Discovery only
 udp.port == 7400
 
-# Data only
+### Data only
 udp.port >= 7401 && udp.port <= 7500
 
-# All ROS 2 traffic
+### All ROS 2 traffic
 udp.port >= 7400 && udp.port <= 7500
 Verified that discovery packets appear with destination IP 239.255.0.1 on port 7400.
 
