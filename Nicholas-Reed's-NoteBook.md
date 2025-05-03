@@ -302,3 +302,7 @@ int main(int argc, char *argv[]) {
 * Not that much happened this week besides working on the final paper. Our primary goal was to condense the paper since it was getting close to being 10 pages long. 
 * I made some contributions to the "integrating DNP3" subsection of the paper, but otherwise focused on condensing the content in the paper. 
 * I also got my peer evaluations done and requested another permit for VIP. I accidentally requested a permit for the 1 credit VIP bit I need one for 2 credits.   
+* To-Do:
+- [ ] Meet with the rest of the team and discuss solutions to the python extension module. (Will have to wait until next semester)
+- [X] Work on the final presentation slides
+- [X] Begin working on the Final Paper. 
