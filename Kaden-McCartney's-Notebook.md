@@ -1,3 +1,9 @@
+# Fall 2025
+## 08/18 - 08/24
+- [ ] Set up dev environment (again)
+
+Since I changed my OS (Arch -> CachyOS), I set up my dev environment again.
+
 # Spring 2025
 ## 04/21 - 04/27
 - [x] Finish final paper
