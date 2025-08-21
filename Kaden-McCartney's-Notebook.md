@@ -2,7 +2,7 @@
 ## 08/18 - 08/24
 - [ ] Set up dev environment (again)
 
-Since I changed my OS (Arch -> CachyOS), I set up my dev environment again. This was simply pulling down the two repos (this one, cps-cosimulation-env) and the dpn3-example repo and running the steps in the README. However, I found out that a newer version of Python messed up the c_api_example due to updates of how the Python egg is built.
+Since I changed my OS (Arch -> CachyOS), I set up my dev environment again. This should've been as simple as pulling down the two repos (this one, cps-cosimulation-env, and the dpn3-example repo) and running the steps in the README. However, I found out that a newer version of Python messed up the c_api_example due to updates of how the Python egg is built.
 
 I could fix this example, and I likely will next week, but there is a deeper problem with the project that I have described in previous notebook entries - calling Python from the dnp3 C API in a thread-safe way. As such, I think it may be worth re-thinking our approach to DNP3 integration.
 
