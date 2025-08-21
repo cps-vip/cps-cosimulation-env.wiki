@@ -2,6 +2,7 @@
   * [Spring 2024](#Spring-2024)
   * [Fall 2024](#Fall-2024)
   * [Spring 2025](#Spring-2025)
+  * [Fall 2025] (#Fall-2025)
 
 ***
 
@@ -1250,5 +1251,12 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 * picked up motor drivers from CRB 426A
 * need to bug Elliot again about finalizing all parts orders before we leave for the summer
 
+# Fall-2025
+
+# Week 1
+## 8/21/25 - Class Meeting
+* Joined remote first meeting via Discord
+* Submitted Welcome Quiz and Subteam quizzes
+* Reached out to Sam and Will a few days ago on discussing the end goal for my Senior Design product
 
 [Back to Top](#Spring-2024)
