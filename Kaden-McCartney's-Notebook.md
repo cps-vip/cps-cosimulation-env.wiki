@@ -18,7 +18,7 @@ Idea 2 would be my personally preferred approach, but that comes out of a selfis
 
 Idea 3 is what I'm leaning towards for now, but I also have significant sunk-cost bias there. We wouldn't have to rewrite anything, but we still have the very sketchy base of calling Python from C in a Rust runtime. I think the only situation in which this approach is justifiable is if using one of the no-gil versions of Python fixes the issue.
 
-I will do some more research on how actual substations implement DNP3 before making a decision.
+I will consult the instructors and do some more research on how actual substations implement DNP3 before making a decision.
 
 # Spring 2025
 ## 04/21 - 04/27
