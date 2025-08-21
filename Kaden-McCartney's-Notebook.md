@@ -4,7 +4,18 @@
 
 Since I changed my OS (Arch -> CachyOS), I set up my dev environment again. This was simply pulling down the two repos (this one, cps-cosimulation-env) and the dpn3-example repo and running the steps in the README. However, I found out that a newer version of Python messed up the c_api_example due to updates of how the Python egg is built.
 
-I could fix this example, and I likely will next week, but there is a deeper problem with the project that I have described in previous notebook entries - calling Python from the dnp3 C API in a thread-safe way. As such, I think it may be worth re-thinking how we do the simulation.
+I could fix this example, and I likely will next week, but there is a deeper problem with the project that I have described in previous notebook entries - calling Python from the dnp3 C API in a thread-safe way. As such, I think it may be worth re-thinking our approach to DNP3 integration.
+
+The three obvious ideas are:
+1. Rewrite everything in Rust (abandon C and Python)
+2. Rewrite device models in C (abandon Python integration)
+3. Try a more creative method of calling Python from C (async? Cython?) and hope it works
+
+Idea 1 is the obvious solution. I don't know Rust, so I would be spending the rest of my time in the VIP learning Rust, but this is likely the correct long-term approach for the project.
+
+Idea 2 would be my personally preferred approach, but that comes out of a selfish reason - I like C. As far as the bigger picture, C is an unsafe language, and thus inappropriate if our goal is to create a simulation of a "secure" substation. However, a counterargument is that real-world substations probably use C despite its many pitfalls, so it wouldn't be that inaccurate of a model.
+
+Idea 3 is what I'm leaning towards for now, but I also have some sunk-cost bias there. We wouldn't have to rewrite anything, but we still have the very sketchy base of C calling Python from a Rust runtime. I think the only situation in which this approach is justifiable is if using one of the no-gil versions of Python fixes the issue.
 
 # Spring 2025
 ## 04/21 - 04/27
