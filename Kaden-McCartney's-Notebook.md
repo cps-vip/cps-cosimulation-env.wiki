@@ -4,7 +4,7 @@
 
 Since I changed my OS (Arch -> CachyOS), I set up my dev environment again. This was simply pulling down the two repos (this one, cps-cosimulation-env) and the dpn3-example repo and running the steps in the README. However, I found out that a newer version of Python messed up the c_api_example due to updates of how the Python egg is built.
 
-TODO: As such, I revamped the build system to build wheels instead (newer format than egg), and use a pyproject.toml instead of setup.py.
+I could fix this example, and I likely will next week, but there is a deeper problem with the project that I have described in previous notebook entries - calling Python from the dnp3 C API in a thread-safe way. As such, I think it may be worth re-thinking how we do the simulation.
 
 # Spring 2025
 ## 04/21 - 04/27
