@@ -2,7 +2,9 @@
 ## 08/18 - 08/24
 - [ ] Set up dev environment (again)
 
-Since I changed my OS (Arch -> CachyOS), I set up my dev environment again.
+Since I changed my OS (Arch -> CachyOS), I set up my dev environment again. This was simply pulling down the two repos (this one, cps-cosimulation-env) and the dpn3-example repo and running the steps in the README. However, I found out that a newer version of Python messed up the c_api_example due to updates of how the Python egg is built.
+
+TODO: As such, I revamped the build system to build wheels instead (newer format than egg), and use a pyproject.toml instead of setup.py.
 
 # Spring 2025
 ## 04/21 - 04/27
