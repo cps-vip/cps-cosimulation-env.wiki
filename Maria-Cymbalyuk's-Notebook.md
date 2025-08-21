@@ -44,6 +44,7 @@ Thanksgiving Break!
 **8/25/2025-8/31/2025**
 
 
+
 **8/18/2025-8/24/2025**
 
 We went over class logistics and what the class is about. We went over the different teams, as well.
