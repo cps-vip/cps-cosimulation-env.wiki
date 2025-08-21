@@ -2,6 +2,7 @@
 
 
 **11/24/2025-11/30/2025**
+
 Thanksgiving Break!
 
 **11/17/2025-11/23/2025**
@@ -44,6 +45,7 @@ Thanksgiving Break!
 
 
 **8/18/2025-8/24/2025**
+
 We went over class logistics and what the class is about. We went over the different teams, as well.
 Testbeds and resources to perform experiments.
 
