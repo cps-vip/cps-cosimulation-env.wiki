@@ -1259,4 +1259,16 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 * Submitted Welcome Quiz and Subteam quizzes
 * Reached out to Sam and Will a few days ago on discussing the end goal for my Senior Design product
 
+# Week 2
+## 8/26/25 - Meeting with Sam and Will
+* Discussed realistic timeline for building and debugging an autonomous robot as planned, and it would require 20 hours of work per week minimum, which is not something I have the bandwidth for this semester
+* Unfortunately because I do need to have something done for the senior design expo this semester, I will try to come up with a smaller scope project that is still relevant to the robot, preferably security/assurance related based on my research interests
+* Confirmed Elliot dropped off all delivered parts to Will's office at GTRI
+* Idea: bootloader on microcontroller (STM32) in Rust -> will talk to Will on Thursday
+
+## 8/28/25 - Class Meeting
+* Reviewed basics of co-simulation, project goals, etc.
+* Broke up into teams
+* Set up team meeting time via when2meet: 
+
 [Back to Top](#Spring-2024)
