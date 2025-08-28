@@ -1,3 +1,8 @@
+# Fall 2025
+## Week 2
+
+
+
 # Spring 2025
 ## Week 1
 * 1st meeting on Thursday, 1/9
