@@ -1,6 +1,7 @@
 # Fall 2025
 ## 08/25 - 08/31
 - [ ] Start on kickoff presentation
+- [ ] First subteam meeting
 
 ## 08/18 - 08/24
 - [x] Set up dev environment (again)
