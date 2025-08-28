@@ -1,11 +1,11 @@
 # Fall 2025
 ## Week 2
 We went through overall introduction to the power grid system
-> Transmission --> done via PyPower
-> Substation --> done via 
-> Distribution --> done via Grid lab D
-> Broker --> responsible for managing all three above.
-> Communication --> Helicks
+- Transmission --> done via PyPower
+- Substation --> done via 
+- Distribution --> done via Grid lab D
+- Broker --> responsible for managing all three above.
+- Communication --> Helicks
 
 
 
