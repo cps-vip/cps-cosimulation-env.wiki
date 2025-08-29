@@ -43,6 +43,11 @@ Thanksgiving Break!
 
 **8/25/2025-8/31/2025**
 
+It was our second meeting and we were in person this time. We went over federates, the simulation, etc (so on a surface level, how everything operated). We have two new members for the device modeling team, which is exciting! We decided to meet at 1:30 PM on Fridays but this may change in the future/may meet in even smaller groups since we have so many members. 
+
+We are going to begin working on the kickoff presentation, where we present where we are starting and where we are hoping to head towards. It seems we are starting to move in the direction of physical device security, which we will get some information on that. 
+
+Also, this past summer I interned at a law office and became fairly interested in law. I asked if there was any sort of law research I could do in terms of cybersecurity, etc. Sam told me that there are regulations I can look into for cybersecurity (like security compliance). He told me about NERC CIP, which is the "mandatory Critical Infrastructure Protection reliability standards set by the North American Electric Reliability Corporation (NERC) to secure the North American bulk electric system (BES) from cybersecurity risks". I am going to start looking into that and see what goes on!
 
 
 **8/18/2025-8/24/2025**
