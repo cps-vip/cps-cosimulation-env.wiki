@@ -52,7 +52,10 @@ We are going to begin working on the kickoff presentation, where we present wher
 
 Also, this past summer I interned at a law office and became fairly interested in law. I asked if there was any sort of law research I could do in terms of cybersecurity, etc. Sam told me that there are regulations I can look into for cybersecurity (like security compliance). He told me about NERC CIP, which is the "mandatory Critical Infrastructure Protection reliability standards set by the North American Electric Reliability Corporation (NERC) to secure the North American bulk electric system (BES) from cybersecurity risks". I am going to start looking into that and see what goes on!
 
-We also had our first meeting as a team over discord. We discussed what slides we were going to fill out and work on. We also met with Sam over discord to talk about the security aspect of the devices. He told use there are network protocols that are inherently not very secure (like DNP3 and MODBUS). We may want to start identifying secure OT protocols. We should try to aim for a robust network stack. He also showed us a feeder protection relay (has a network protocol), which is used in substations. 
+We also had our first meeting as a team over discord. We discussed what slides we were going to fill out and work on. We also met with Sam over discord to talk about the security aspect of the devices. He told use there are network protocols that are inherently not very secure (like DNP3 and MODBUS). We may want to start identifying secure OT protocols. We should try to aim for a robust network stack. He also showed us a feeder protection relay (has a network protocol), which is used in substations.
+
+This is the feeder protection relay: https://selinc.com/products/751/docs/
+Kaden also provided a cool resource: https://github.com/hslatman/awesome-industrial-control-system-security
 
 
 **8/18/2025-8/24/2025**
