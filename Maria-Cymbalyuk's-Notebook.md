@@ -55,6 +55,7 @@ Also, this past summer I interned at a law office and became fairly interested i
 We also had our first meeting as a team over discord. We discussed what slides we were going to fill out and work on. We also met with Sam over discord to talk about the security aspect of the devices. He told use there are network protocols that are inherently not very secure (like DNP3 and MODBUS). We may want to start identifying secure OT protocols. We should try to aim for a robust network stack. He also showed us a feeder protection relay (has a network protocol), which is used in substations.
 
 This is the feeder protection relay: https://selinc.com/products/751/docs/
+
 Kaden also provided a cool resource: https://github.com/hslatman/awesome-industrial-control-system-security
 
 
