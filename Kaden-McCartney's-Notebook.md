@@ -1,7 +1,7 @@
 # Fall 2025
 ## 09/01 - 09/07
-- [ ] Finish kickoff presentation
-- [ ] Start researching Python free-threading feature
+- [x] Finish kickoff presentation
+- [x] Start researching Python free-threading feature
 
 I mentioned two notebook entries ago that new versions of something (Python or setuptools) had broken the c-api-example build system. I managed to get it working again ([commit](https://github.com/cps-vip/dnp3-example/commit/fc98291678fc6649ed8e29c411c07d3a42ad0572)), but that's only a temporary fix. If I can get the free-threading to work, I'll transition to using [scikit-build-core](https://github.com/scikit-build/scikit-build-core), which is meant for the type of building our project does (with CMake). 
 
