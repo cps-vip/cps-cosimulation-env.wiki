@@ -7,7 +7,7 @@ I mentioned two notebook entries ago that new versions of something (Python or s
 
 I also plan on using uv as much as possible. One benefit is it makes creating a virtual environment with a free-threaded Python version very simple: `uv venv --python 3.14t`. 
 
-My next step is to try getting the bug fixed with [Python free-threading](https://py-free-threading.github.io/). I'm no longer able to replicate the deadlocks I was getting, but that isn't free-threading specific (seems to be a newer version of Python in general). Now, I just get segfaults on the PyObject_CallNoArgs call. I tried adding a Py_BEGIN_CRITICAL_SECTION around the call, but for some reason it segfaults on that also, specifically in _PyCriticalSection_BeginMutex. See the stack trace below.
+My next step is to try getting the bug fixed with [Python free-threading](https://py-free-threading.github.io/). I'm no longer able to replicate the deadlocks I was getting, but that isn't free-threading specific (seems to be a newer version of Python in general). Now, I just get segfaults on the PyObject_CallNoArgs call. I tried adding a [Py_BEGIN_CRITICAL_SECTION](https://docs.python.org/3.13/c-api/init.html#python-critical-section-api) around the call, but for some reason it segfaults on that also, specifically in _PyCriticalSection_BeginMutex. See the stack trace below.
 
 ```bash
 $ gdb -args python -Xgil=0 run.py
