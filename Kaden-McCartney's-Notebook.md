@@ -9,7 +9,11 @@ I also plan on using uv as much as possible. One benefit is it makes creating a 
 
 My next step is to try getting the bug fixed with [Python free-threading](https://py-free-threading.github.io/). I'm no longer able to replicate the deadlocks I was getting, but that isn't free-threading specific (seems to be a newer version of Python in general). Now, I just get segfaults on the PyObject_CallNoArgs call. I tried adding a Py_BEGIN_CRITICAL_SECTION around the call, but for some reason it segfaults on that also, specifically in _PyCriticalSection_BeginMutex.
 
-Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works.
+<img width="1475" height="350" alt="image" src="https://github.com/user-attachments/assets/232f2493-ff4c-4a30-9b21-c089a0a915a5" />
+
+Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works. I also figured out how to turn off optimizations when building the extension module: `CFLAGS="-O0 -g3" python -m build`.
+
+
 
 ## 08/25 - 08/31
 - [x] Start on kickoff presentation
