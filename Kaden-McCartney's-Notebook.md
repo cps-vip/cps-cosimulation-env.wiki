@@ -3,7 +3,9 @@
 - [ ] Finish kickoff presentation
 - [ ] Start researching Python free-threading feature
 
-I mentioned two notebook entries ago that new versions of something (Python or setuptools) had broken the c-api-example build system. I managed to get it working again (just flattened a directory structure), but that's only a temporary fix. If I can get the free-threading to work, I'll transition to using [scikit-build-core](https://github.com/scikit-build/scikit-build-core), which is meant for the type of building our project does (with CMake).
+I mentioned two notebook entries ago that new versions of something (Python or setuptools) had broken the c-api-example build system. I managed to get it working again (just flattened a directory structure), but that's only a temporary fix. If I can get the free-threading to work, I'll transition to using [scikit-build-core](https://github.com/scikit-build/scikit-build-core), which is meant for the type of building our project does (with CMake). 
+
+I also plan on using uv as much as possible. One benefit is it makes creating a virtual environment with a free-threaded Python version very simple: `uv venv --python 3.14t`. 
 
 [Python free-threading resource](https://py-free-threading.github.io/)
 
