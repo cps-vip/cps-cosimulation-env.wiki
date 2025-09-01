@@ -3,6 +3,8 @@
 - [ ] Finish kickoff presentation
 - [ ] Start researching Python free-threading feature
 
+[Python free-threading resource](https://py-free-threading.github.io/)
+
 ## 08/25 - 08/31
 - [x] Start on kickoff presentation
 - [x] First subteam meeting
