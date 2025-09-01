@@ -1,7 +1,13 @@
 # Fall 2025
 ## 08/25 - 08/31
-- [ ] Start on kickoff presentation
-- [ ] First subteam meeting
+- [x] Start on kickoff presentation
+- [x] First subteam meeting
+
+In class, we broke into subteams. There are only two new people, and most people from previous semesters stayed. We also set up a subteam meeting time, 1:30 PM on Fridays. For that meeting, my mic was broken, so I didn't go over anything technical yet. We just broke up the kickoff presentation slides between team members. I assigned myself to make a slide explaining the problem described in my previous notebook entry.
+
+After that, a few of the device modeling members (including me) had a meeting with Sam about doing cybersecurity in the project. He mentioned two avenues: 1. network protocol security, 2. device firmware security. Since I'm on the networking team, I'll probably be doing the network protocol security at some point (since our [DNP3 library has TLS support](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/tls)). I'm also interested in the firmware security though, and Sam mentioned a common device that we might want to look at: an [SEL-751 Feeder Protection Relay](https://selinc.com/products/751).
+
+I tried finding some firmware that we could reverse engineer, but I didn't find any. I tried expanding my search to *any* SCADA device firmware, but I wasn't able to find any. I did find this useful resource though: [awesome-industrial-control-system-security](https://github.com/hslatman/awesome-industrial-control-system-security).
 
 ## 08/18 - 08/24
 - [x] Set up dev environment (again)
