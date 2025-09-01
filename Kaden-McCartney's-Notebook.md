@@ -7,13 +7,17 @@ I mentioned two notebook entries ago that new versions of something (Python or s
 
 I also plan on using uv as much as possible. One benefit is it makes creating a virtual environment with a free-threaded Python version very simple: `uv venv --python 3.14t`. 
 
-[Python free-threading resource](https://py-free-threading.github.io/)
+My next step is to try getting the bug fixed with [Python free-threading](https://py-free-threading.github.io/). I'm no longer able to replicate the deadlocks I was getting, but that isn't free-threading specific (seems to be a newer version of Python in general). Now, I just get segfaults on the PyObject_CallNoArgs call. I tried adding a Py_BEGIN_CRITICAL_SECTION around the call, but for some reason it segfaults on that also, specifically in _PyCriticalSection_BeginMutex.
+
+Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works.
 
 ## 08/25 - 08/31
 - [x] Start on kickoff presentation
 - [x] First subteam meeting
 
-In class, we broke into subteams. There are only two new people, and most people from previous semesters stayed. We also set up a subteam meeting time, 1:30 PM on Fridays. For that meeting, my mic was broken, so I didn't go over anything technical yet. We just broke up the kickoff presentation slides between team members. I assigned myself to make a slide explaining the problem described in my previous notebook entry.
+In class, we broke into subteams. There are only two new people, and most people from previous semesters stayed. We also set up a subteam meeting time, 1:30 PM on Fridays. I talked to Sam after class about direction for the bug described in my previous notebook entry. He agreed with my assessment: first, try getting free-threading to work, then fall back to writing the callbacks in C while working on a more permanent solution.
+
+For the Discord meeting, my mic was broken, so I didn't go over anything technical yet. We just broke up the kickoff presentation slides between team members. I assigned myself to make a slide explaining the problem described in my previous notebook entry.
 
 After that, a few of the device modeling members (including me) had a meeting with Sam about doing cybersecurity in the project. He mentioned two avenues: 1. network protocol security, 2. device firmware security. Since I'm on the networking team, I'll probably be doing the network protocol security at some point (since our [DNP3 library has TLS support](https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/tls)). I'm also interested in the firmware security though, and Sam mentioned a common device that we might want to look at: an [SEL-751 Feeder Protection Relay](https://selinc.com/products/751).
 
