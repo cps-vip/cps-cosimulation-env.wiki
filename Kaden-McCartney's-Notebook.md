@@ -7,13 +7,51 @@ I mentioned two notebook entries ago that new versions of something (Python or s
 
 I also plan on using uv as much as possible. One benefit is it makes creating a virtual environment with a free-threaded Python version very simple: `uv venv --python 3.14t`. 
 
-My next step is to try getting the bug fixed with [Python free-threading](https://py-free-threading.github.io/). I'm no longer able to replicate the deadlocks I was getting, but that isn't free-threading specific (seems to be a newer version of Python in general). Now, I just get segfaults on the PyObject_CallNoArgs call. I tried adding a Py_BEGIN_CRITICAL_SECTION around the call, but for some reason it segfaults on that also, specifically in _PyCriticalSection_BeginMutex.
+My next step is to try getting the bug fixed with [Python free-threading](https://py-free-threading.github.io/). I'm no longer able to replicate the deadlocks I was getting, but that isn't free-threading specific (seems to be a newer version of Python in general). Now, I just get segfaults on the PyObject_CallNoArgs call. I tried adding a Py_BEGIN_CRITICAL_SECTION around the call, but for some reason it segfaults on that also, specifically in _PyCriticalSection_BeginMutex. See the stack trace below.
 
-<img width="1475" height="350" alt="image" src="https://github.com/user-attachments/assets/232f2493-ff4c-4a30-9b21-c089a0a915a5" />
+```bash
+$ gdb -args python -Xgil=0 run.py
+(gdb) r
+Starting program: /home/steel/git/dnp3-example/c_api_example/venv/bin/python -Xgil=0 run.py
 
-Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works. I also figured out how to turn off optimizations when building the extension module: `CFLAGS="-O0 -g3" python -m build`.
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.archlinux.org>
+  <https://debuginfod.cachyos.org>
+Enable debuginfod for this session? (y or [n]) y
+Debuginfod has been enabled.
+To make this setting permanent, add 'set debuginfod enabled on' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/libthread_db.so.1".
+[Detaching after fork from child process 545610]
+[New Thread 0x7ffff6fff6c0 (LWP 545611)]
+[New Thread 0x7ffff6dfe6c0 (LWP 545612)]
+[New Thread 0x7ffff6bfd6c0 (LWP 545614)]
+[New Thread 0x7ffff69fc6c0 (LWP 545615)]
+[New Thread 0x7ffff67fb6c0 (LWP 545616)]
+[New Thread 0x7ffff65fa6c0 (LWP 545617)]
+[New Thread 0x7ffff63f96c0 (LWP 545618)]
+[New Thread 0x7ffff61f86c0 (LWP 545621)]
+Ptr is: 0x22520b6bc00
+Calling callback
 
+Thread 2 "tokio-runtime-w" received signal SIGSEGV, Segmentation fault.
+[Switching to Thread 0x7ffff6fff6c0 (LWP 545611)]
+_PyCriticalSection_BeginMutex (m=<optimized out>, c=<optimized out>)
+    at ./Include/internal/pycore_critical_section.h:103
+warning: 103	./Include/internal/pycore_critical_section.h: No such file or directory
+(gdb) bt
+#0  _PyCriticalSection_BeginMutex (m=<optimized out>, c=<optimized out>)
+    at ./Include/internal/pycore_critical_section.h:103
+#1  _PyCriticalSection_Begin (c=<optimized out>, op=<optimized out>)
+    at ./Include/internal/pycore_critical_section.h:115
+#2  PyCriticalSection_Begin (c=<optimized out>, op=<optimized out>) at Python/critical_section.c:129
+#3  0x00007ffff7e798b0 in internal_binary_input_callback (info=..., it=0x7ffff6ff3bd0, arg=0x0)
+    at src/dnp3/master.c:25
+#4  0x00007ffff710e78c in dnp3_ffi::handler::<impl dnp3::master::read_handler::ReadHandler for dnp3_ffi::ffi::ReadHandler>::handle_binary_input ()
+...
+```
 
+Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works. I also figured out how to turn off optimizations when building the extension module, which makes debugging easier: `CFLAGS="-O0 -g3" python -m build`.
 
 ## 08/25 - 08/31
 - [x] Start on kickoff presentation
