@@ -1,4 +1,8 @@
 # Fall 2025
+## 09/01 - 09/07
+- [ ] Finish kickoff presentation
+- [ ] Start researching Python free-threading feature
+
 ## 08/25 - 08/31
 - [x] Start on kickoff presentation
 - [x] First subteam meeting
