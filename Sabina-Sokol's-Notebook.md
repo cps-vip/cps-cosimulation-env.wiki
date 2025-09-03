@@ -1269,6 +1269,28 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 ## 8/28/25 - Class Meeting
 * Reviewed basics of co-simulation, project goals, etc.
 * Broke up into teams
-* Set up team meeting time via when2meet: 
+* Set up team meeting time via when2meet: Wednesdays at 12:00 - 12:30 pm on Discord
+
+# Week 3
+## 09/02/25 - Individual
+* Downloaded rust and setup up the rust-analyzer lsp in neovim
+* Bookmarked offline rust book and began going through tutorials
+
+<img width="1250" height="1246" alt="image" src="https://github.com/user-attachments/assets/d4f7f1ad-9141-47c1-aec2-ecb1783cc42a" />
+<img width="2878" height="1574" alt="image" src="https://github.com/user-attachments/assets/356c3b21-ce6a-41f1-9c47-d355dae21143" />
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/04f286e2-5865-4ca0-bd94-2d0a1d03859b" />
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/17c40653-7f70-445c-8368-f40ce0d5ad96" />
+
+## 09/03/25 - Team Meeting & Individual
+* Met on Discord with team to explain kickoff presentation guidelines to newcomers and explain tasking for this semester
+* Added secure bootloader slides
+
+<img width="1874" height="1040" alt="image" src="https://github.com/user-attachments/assets/b858be1d-11eb-47d0-936e-c3d6a74e1835" />
+<img width="1864" height="1042" alt="image" src="https://github.com/user-attachments/assets/14889312-4af8-4a15-a84e-75b84b1b4a34" />
+<img width="1856" height="1048" alt="image" src="https://github.com/user-attachments/assets/f5ec2e20-d59f-48b6-92be-2fe82403d770" />
+<img width="1858" height="1042" alt="image" src="https://github.com/user-attachments/assets/ad154355-da52-42df-85e5-f97119df8db8" />
+<img width="1854" height="1044" alt="image" src="https://github.com/user-attachments/assets/70d772e2-ec53-4c86-af7e-829c5b392193" />
+
+* Will get boards from Will tomorrow and figure out what machine to develop on
 
 [Back to Top](#Spring-2024)
