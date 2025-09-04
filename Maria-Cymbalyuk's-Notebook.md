@@ -39,7 +39,7 @@ Thanksgiving Break!
 
 
 **9/1/2025-9/7/2025**
-
+current research in industrial systems/network security secure protocols
 
 **8/25/2025-8/31/2025**
 
