@@ -36,10 +36,11 @@ Thanksgiving Break!
 
 
 **9/8/2025-9/14/2025**
-
+current research in industrial systems/network security secure protocols
+look at threat model/researching best OT practices/how everything "slots" together/possible designs for a substation (so know what devices we need etc)
 
 **9/1/2025-9/7/2025**
-current research in industrial systems/network security secure protocols
+
 
 **8/25/2025-8/31/2025**
 
