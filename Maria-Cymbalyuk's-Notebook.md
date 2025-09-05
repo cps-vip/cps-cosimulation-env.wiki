@@ -43,9 +43,9 @@ Thanksgiving Break!
 - [ ] Begin looking at NERC CIP (regulations, laws, etc)
 - [ ] Inventory devices
 - [ ] Find basic design of substation 
-- [ ] begin preliminary research into industrial systems and network security secure protocols
-      - [ ] How physical device connects with "computer" to produce signals, etc
-      - [ ] From that, determine vulnerabilities and how attackers use that vulnerability
+- [ ] Begin preliminary research into industrial systems and network security secure protocols
+- [ ] How physical device connects with "computer" to produce signals, etc
+- [ ] From that, determine vulnerabilities and how attackers use that vulnerability
 
 I worked on the kickoff presentation and added portions concerning the new security angle we want to tackle with the devices. I also added how we want to synthesize with the networking team concerning the DNP3 protocol and we may want to make new devices/add complexity as we move forward. Anyway, we finished the presentation and presented it! The instructors were happy with our presentation.
 
