@@ -53,6 +53,12 @@ warning: 103	./Include/internal/pycore_critical_section.h: No such file or direc
 
 Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works. I also figured out how to turn off optimizations when building the extension module, which makes debugging easier: `CFLAGS="-O0 -g3" python -m build`.
 
+At our subteam meeting, we worked out tasking:
+* Piper - working on outstation database methods
+* Alex - continuing HELICS work, looking at the free-threading issue
+* Jude - getting a Docker container with x86-64 emulation instead of qemu
+* Bermet - looking at the free-threading issue
+
 ## 08/25 - 08/31
 - [x] Start on kickoff presentation
 - [x] First subteam meeting
