@@ -51,7 +51,7 @@ warning: 103	./Include/internal/pycore_critical_section.h: No such file or direc
 ...
 ```
 
-Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works. I also figured out how to turn off optimizations when building the extension module, which makes debugging easier: `CFLAGS="-O0 -g3" python -m build`.
+Revisiting the code after the summer, I'm hopeful I can get something working. I think Py_BEGIN_CRITICAL_SECTION should be very effective at stopping deadlocks, so if I figure out this segfault, there might be a chance it works. I also figured out how to turn off optimizations when building the extension module, which makes debugging easier: `CFLAGS="-O0 -g3" python -m build`. My current work is on [this branch](https://github.com/cps-vip/dnp3-example/tree/callback_not_working).
 
 At our subteam meeting, we worked out tasking:
 * Piper - working on outstation database methods
