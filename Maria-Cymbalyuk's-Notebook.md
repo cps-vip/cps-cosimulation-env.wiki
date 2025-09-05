@@ -36,11 +36,18 @@ Thanksgiving Break!
 
 
 **9/8/2025-9/14/2025**
-current research in industrial systems/network security secure protocols
-look at threat model/researching best OT practices/how everything "slots" together/possible designs for a substation (so know what devices we need etc)
+
 
 **9/1/2025-9/7/2025**
+- [X] Kickoff Presentation
+- [ ] Begin looking at NERC CIP (regulations, laws, etc)
+- [ ] Find basic design of substation 
+- [ ] How physical device connects with "computer" to produce signals, etc
+- [ ] From that, determine vulnerabilities and how attackers use that vulnerability
 
+I worked on the kickoff presentation and added portions concerning the new security angle we want to tackle with the devices. I also added how we want to synthesize with the networking team concerning the DNP3 protocol and we may want to make new devices/add complexity as we move forward. Anyway, we finished the presentation and presented it! The instructors were happy with our presentation.
+
+We discussed after the presentation where to go. We will look at current research in industrial systems and network security secure protocols. We also want to look at threat models and research best OT practices, as well as how everyting "slots" together. Sam said to not be super nitpicky with substation designs and just generally choose one. That way, we can "choose" one and slot devices in and see how everything operates together. Once we have the bigger picture, we can begin working on the security aspect of the substation simulation.
 
 **8/25/2025-8/31/2025**
 
