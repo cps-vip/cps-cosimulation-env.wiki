@@ -1,4 +1,30 @@
 # Fall 2025
+
+
+## Week 3
+Worked on goals for the networking team to work on this semester.
+With new cybersecurity team we decided to work on what our "Threat Objectives" are
+The reason we do this is because we do not have luxury to protect substation with every portable threats
+Out LONG-TERM goals for this semester:
+1) Accurately model all communication within a substation
+
+2) Model inter-substation and inter-protocol communication
+
+3) Research substation network security
+
+4) Develop novel security approaches
+
+Out SHORT-TERM goals for this semester:
+
+1) Design and implement DNP3 outstation API in cosimulation repository
+
+2) Architect network structure within substation
+
+3) Integrate communication with HELICS
+
+4) Work with device modeling team to accurately model behavior of Master
+
+
 ## Week 2
 We went through overall introduction to the power grid system
 - Transmission --> done via PyPower
