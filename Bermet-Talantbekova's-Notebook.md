@@ -1,5 +1,11 @@
 # Fall 2025
 
+## Week 4
+Me and Alex with help of Kaden are worked on figuring out the segfaulting issue with the extension module.
+ https://github.com/cps-vip/dnp3-example/tree/callback_not_working
+
+We followed the steps for the README in the c_api_example/dnp3-module directory in a Linux VM.
+
 
 ## Week 3
 Worked on goals for the networking team to work on this semester.
