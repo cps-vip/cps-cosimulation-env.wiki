@@ -9,7 +9,7 @@
 ### 8/28/2025
 * First in-person meeting and went over the project goals, some basics, etc. 
 * Learnt about GridLabD, ROS, HELICS and how each component works. 
-* Briefly discussed about man-in-the-middle attacks.
+* Briefly discussed about man-in-the-middle attacks and how to improve encryption. 
 * Scheduled for weekly ROS/HELICS sub-team meetings: Wednesday 12.30 pm on Discord.
 
 ## Week Three
@@ -19,4 +19,4 @@
 * Reviewed the slides for kickoff presentation.
 
 ### 9/4/2025
-* Did the kickoff presentation in class. 
+* Did the kickoff presentation in class; I talked about the General Logistics for our sub-team.
