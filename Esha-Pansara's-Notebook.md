@@ -18,7 +18,7 @@
 * Decided what sub-task group I want to work in: Navigation 
 
 ### 9/3/2025 - Individual
-* Reviewed the slides for kickoff presentation.
+* Reviewed the slides for kickoff presentation and prepared my part.
 
 ### 9/4/2025 - Class Meeting
 * Did the kickoff presentation in class; I talked about the General Logistics for our sub-team.
