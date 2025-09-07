@@ -1,4 +1,8 @@
 # Fall 2025
+## 09/08 - 09/14
+- [ ] Work on free-threading
+
+
 ## 09/01 - 09/07
 - [x] Finish kickoff presentation
 - [x] Start researching Python free-threading feature
