@@ -7,9 +7,9 @@
 
 ## Week Two
 ### 8/28/2025
-* First in-person meeting and went over the project goals, some basics, etc. 
-* Learnt about GridLabD, ROS, HELICS and how each component works. 
-* Briefly discussed about man-in-the-middle attacks and how to improve encryption. 
+* First in-person meeting and went over the project goals, some basics, met team members, etc. 
+* Learnt about GridLabD, ROS, HELICS and how each of them help in building the robot. 
+* Briefly discussed about man-in-the-middle attacks and the lack of encryption for the project. 
 * Scheduled for weekly ROS/HELICS sub-team meetings: Wednesday 12.30 pm on Discord.
 
 ## Week Three
