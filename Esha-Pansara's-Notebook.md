@@ -1,3 +1,3 @@
-## Fall 2025
+# Fall 2025
 
-# Week One 
+## Week One 
