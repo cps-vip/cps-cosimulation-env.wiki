@@ -36,7 +36,21 @@ Thanksgiving Break!
 
 
 **9/8/2025-9/14/2025**
+- [X] Kickoff Presentation
+- [ ] Begin looking at NERC CIP (regulations, laws, etc)
+- [ ] Inventory devices
+- [X] Find basic design of substation 
+- [ ] Begin preliminary research into industrial systems and network security secure protocols
+- [ ] How physical device connects with "computer" to produce signals, etc
+- [ ] From that, determine vulnerabilities and how attackers use that vulnerability
+<img width="1499" height="1365" alt="image" src="https://github.com/user-attachments/assets/2cda2fc6-8a41-41af-8298-894fc3ffa165" />
+<img width="638" height="479" alt="image" src="https://github.com/user-attachments/assets/61394ee8-da7b-4c4e-a114-3b5ccbd2915c" />
+<img width="2560" height="1398" alt="image" src="https://github.com/user-attachments/assets/b612ff8b-b8f1-4ca8-8497-d434bdc6c554" />
+<img width="1750" height="858" alt="image" src="https://github.com/user-attachments/assets/7e343e6b-f7d2-4a9d-9261-08b2ccb09075" />
 
+I think with what we are trying to do, we should probably choose a standard outdoor distribution or transmission substation layout. With that, we could have a clear framework for our devices. We now need to define the communication and sensing flow (like physical sensor (current/voltage) to transformer/measurement device to RTU or IED to SCADA master via DNP3 or IEC 61850). We should probably also include elements like PMU data capture for real time measurements with timestamps and GPS sync (maybe if we go advanced). 
+
+So it seems we may need sensors/measurement units (CTs/PTs, PMUs), RTUs/IEDs handling DNP3 messages interfaces, communication infrastructure and SCADA master/simulation host where devices connect.
 
 **9/1/2025-9/7/2025**
 - [X] Kickoff Presentation
