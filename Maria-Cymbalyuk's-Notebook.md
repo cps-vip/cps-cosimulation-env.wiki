@@ -52,6 +52,40 @@ I think with what we are trying to do, we should probably choose a standard outd
 
 So it seems we may need sensors/measurement units (CTs/PTs, PMUs), RTUs/IEDs handling DNP3 messages interfaces, communication infrastructure and SCADA master/simulation host where devices connect.
 
+To begin figuring out communication and sensing flow (physical to measurement devices then RTU/IED, then to SCADA masters through DNP3 or IEC), I am going to look at some research.
+
+The first part that I found is PMU and synchrophasor foundations.
+Phasor Measurement Unit - https://en.wikipedia.org/wiki/Phasor_measurement_unit
+A PMU estimates both the magnitude and phase angle of electrical quantities (like voltage or current) using a common time source—typically GPS or IEEE 1588—for synchronization.
+
+These synchronized measurements, known as synchrophasors, allow comparability of data from different points in the grid in real time which is important for stability analysis and detecting attacks.
+
+Sensing Path Integration: Map PMUs as data generating nodes that go into our RTU/IED layer or directly to a PDC, then onward to the SCADA master.
+
+Threat Modeling Use-Cases: We can simulate attacks like spoofed time stamps, replay attacks of phasor data, or latency introduction—assess detection via synchronized anomaly detection.
+
+Simulation & Tooling: We can Incorporate open-source PDC tools (like openPDC) to take PMU-style data and analyze within our network simulation environment.
+
+
+Phasor Measurement Unit - https://www.researchgate.net/publication/380721840_PHASOR_MEASUREMENT_UNIT_An_Overview
+PMUs are implemented via digital signal processors (DSPs) that digitize analog waveforms using ADCs.
+
+The exact same-time sampling across systems is enforced using a GPS-synchronized phase-locked oscillator, achieving high precision.
+
+Functionality-wise, a PMU can be a standalone device or embedded within protective relays or other substation equipment.
+
+Flexibility in Device Placement
+The option to embed PMU functions within IEDs or relays allows for realistic simulation of how new devices slot into a substation architecture, which gives us flexibility.
+
+Data Structure for Threat Modeling
+Time-stamped phasor data structure creates the basis for anomaly detection, spoofed timestamp attacks, or replaying threats.
+
+PMU - https://www.sciencedirect.com/science/article/pii/S2590123024018024 (more info on PMUs)
+
+I also found OpenPDC and FNET. OpenPDC is a protocol that doesn't support DNP3 inherently. However, OpenPDC is an open source software framework that collects, time aligns, archives and redistributes synchorphasor data from PMUs. FNET is a wide area frequency monitoring network which demonstrates a scalable, low cost PMU like deployment. 
+
+A PMU could be nice to have in our simulation because it gives huge visibility of the grid. It makes this simulation more realistic and possibly more interesting for security research. I plan to bring it up to Sam.
+
 **9/1/2025-9/7/2025**
 - [X] Kickoff Presentation
 - [ ] Begin looking at NERC CIP (regulations, laws, etc)
