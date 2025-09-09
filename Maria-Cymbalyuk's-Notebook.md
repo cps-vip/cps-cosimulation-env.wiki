@@ -70,13 +70,13 @@ Phasor Measurement Unit - https://www.researchgate.net/publication/380721840_PHA
 
 PMUs are implemented via digital signal processors (DSPs) that digitize analog waveforms using ADCs.
 
-The exact same-time sampling across systems is enforced using a GPS-synchronized phase-locked oscillator, achieving high precision.
+The exact same time sampling across systems is enforced using a GPS-synchronized phase-locked oscillator, giving us high precision.
 
 Functionality wise, a PMU can be a standalone device or embedded within protective relays or other substation equipment.
 
 The option to embed PMU functions within IEDs or relays allows for realistic simulation of how new devices slot into a substation architecture, which gives us flexibility.
 
-Time-stamped phasor data structure creates the basis for anomaly detection, spoofed timestamp attacks, or replaying threats.
+Time stamped phasor data structure creates the foundation for anomaly detection, spoofed timestamp attacks, etc.
 
 PMU - https://www.sciencedirect.com/science/article/pii/S2590123024018024 (more info on PMUs)
 
