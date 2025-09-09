@@ -55,6 +55,7 @@ So it seems we may need sensors/measurement units (CTs/PTs, PMUs), RTUs/IEDs han
 To begin figuring out communication and sensing flow (physical to measurement devices then RTU/IED, then to SCADA masters through DNP3 or IEC), I am going to look at some research.
 
 The first part that I found is PMU and synchrophasor foundations.
+
 Phasor Measurement Unit - https://en.wikipedia.org/wiki/Phasor_measurement_unit
 
 A PMU estimates both the magnitude and phase angle of electrical quantities (like voltage or current) using a common time source—typically GPS or IEEE 1588—for synchronization.
