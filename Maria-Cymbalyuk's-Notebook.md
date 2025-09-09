@@ -56,6 +56,7 @@ To begin figuring out communication and sensing flow (physical to measurement de
 
 The first part that I found is PMU and synchrophasor foundations.
 Phasor Measurement Unit - https://en.wikipedia.org/wiki/Phasor_measurement_unit
+
 A PMU estimates both the magnitude and phase angle of electrical quantities (like voltage or current) using a common time source—typically GPS or IEEE 1588—for synchronization.
 
 These synchronized measurements, known as synchrophasors, allow comparability of data from different points in the grid in real time which is important for stability analysis and detecting attacks.
@@ -68,6 +69,7 @@ Simulation & Tooling: We can Incorporate open-source PDC tools (like openPDC) to
 
 
 Phasor Measurement Unit - https://www.researchgate.net/publication/380721840_PHASOR_MEASUREMENT_UNIT_An_Overview
+
 PMUs are implemented via digital signal processors (DSPs) that digitize analog waveforms using ADCs.
 
 The exact same-time sampling across systems is enforced using a GPS-synchronized phase-locked oscillator, achieving high precision.
