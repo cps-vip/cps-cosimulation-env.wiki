@@ -58,15 +58,12 @@ The first part that I found is PMU and synchrophasor foundations.
 
 Phasor Measurement Unit - https://en.wikipedia.org/wiki/Phasor_measurement_unit
 
-A PMU estimates both the magnitude and phase angle of electrical quantities (like voltage or current) using a common time source—typically GPS or IEEE 1588—for synchronization.
+A PMU estimates both the magnitude and phase angle of electrical quantities (like voltage or current) using a common time source, like GPS or IEEE 1588,for synchronization.
 
-These synchronized measurements, known as synchrophasors, allow comparability of data from different points in the grid in real time which is important for stability analysis and detecting attacks.
+These synchronized measurements, also called synchrophasors, allow comparability of data from different points in the grid in real time which is important for stability analysis and detecting attacks.
 
-Sensing Path Integration: Map PMUs as data generating nodes that go into our RTU/IED layer or directly to a PDC, then onward to the SCADA master.
-
-Threat Modeling Use-Cases: We can simulate attacks like spoofed time stamps, replay attacks of phasor data, or latency introduction—assess detection via synchronized anomaly detection.
-
-Simulation & Tooling: We can Incorporate open-source PDC tools (like openPDC) to take PMU-style data and analyze within our network simulation environment.
+We can map PMUs as data generating nodes that go into our RTU/IED layer or directly to a PDC, then onward to the SCADA master.
+We can simulate attacks like spoofed time stamps, replay attacks of phasor data, or latency introduction—assess detection via synchronized anomaly detection. We can Incorporate open-source PDC tools (like openPDC) to take PMU-style data and analyze within our network simulation environment.
 
 
 Phasor Measurement Unit - https://www.researchgate.net/publication/380721840_PHASOR_MEASUREMENT_UNIT_An_Overview
@@ -75,12 +72,10 @@ PMUs are implemented via digital signal processors (DSPs) that digitize analog w
 
 The exact same-time sampling across systems is enforced using a GPS-synchronized phase-locked oscillator, achieving high precision.
 
-Functionality-wise, a PMU can be a standalone device or embedded within protective relays or other substation equipment.
+Functionality wise, a PMU can be a standalone device or embedded within protective relays or other substation equipment.
 
-Flexibility in Device Placement
 The option to embed PMU functions within IEDs or relays allows for realistic simulation of how new devices slot into a substation architecture, which gives us flexibility.
 
-Data Structure for Threat Modeling
 Time-stamped phasor data structure creates the basis for anomaly detection, spoofed timestamp attacks, or replaying threats.
 
 PMU - https://www.sciencedirect.com/science/article/pii/S2590123024018024 (more info on PMUs)
