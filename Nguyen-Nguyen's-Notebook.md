@@ -39,9 +39,7 @@ Individual Time
 * Meet with Natalie and Same (Jan 29 2025)
     * Install Docker
         * Just search for the latest docker on google and install
-    * Install ROS2
-        * Run: `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy`
-    * Run Docker with ROS2
+    * Install and Run ROS Jazzy with Docker
         * Open docker and go to images tab. Run your docker through the play button
         * <img src="https://github.com/user-attachments/assets/29a4562d-392a-47f1-857c-a1962eee052d" width=600 height=300>
         * Type this in cmd: `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy`
