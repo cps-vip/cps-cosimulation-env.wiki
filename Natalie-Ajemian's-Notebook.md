@@ -1,3 +1,128 @@
+# **Fall 2025 Notebook**
+## Week 1 (8/18 - 8/22)
+* 1st meeting on Thursday, 8/21
+    *   
+* Personal time
+    *
+
+## Week 2 (8/25 - 8/29)
+* 2nd meeting on Thursday, 8/28
+    *  
+* Personal time
+    *
+
+## Week 3 (9/1 - 9/5)
+* 3rd meeting on Thursday, 9/4
+    *   
+* 1st subteam meeting on Wednesday, 9/3
+    *  
+* Personal time
+    *
+
+## Week 4 (9/8 - 9/12)
+* 4th meeting on Thursday, 9/11
+    *   
+* 2nd subteam meeting on Wednesday, 9/10
+    *  
+* Personal time
+    *
+
+## Week 5 (9/15 - 9/19)
+* 5th meeting on Thursday, 9/18
+    *   
+* 3rd subteam meeting on Wednesday, 9/17
+    *  
+* Personal time
+    *
+
+## Week 6 (9/22 - 9/26)
+* 6th meeting on Thursday, 9/25
+    *   
+* 4th subteam meeting on Wednesday, 9/24
+    *  
+* Personal time
+    *
+
+## Week 7 (9/29 - 10/3)
+* 7th meeting on Thursday, 10/2
+    *   
+* 5th subteam meeting on Wednesday, 10/1
+    *  
+* Personal time
+    *
+
+## Week 8 (10/6 - 10/10)
+* 8th meeting on Thursday, 10/9
+    *   
+* 6th subteam meeting on Wednesday, 10/8
+    *  
+* Personal time
+    *
+
+## Week 9 (10/13 - 10/17)
+* 9th meeting on Thursday, 10/16
+    *   
+* 7th subteam meeting on Wednesday, 10/15
+    *  
+* Personal time
+    *
+
+## Week 10 (10/20 - 10/24)
+* 10th meeting on Thursday, 10/23
+    *   
+* 8th subteam meeting on Wednesday, 10/22
+    *  
+* Personal time
+    *
+
+## Week 11 (10/27 - 10/31)
+* 11th meeting on Thursday, 10/30
+    *   
+* 9th subteam meeting on Wednesday, 10/29
+    *  
+* Personal time
+    *
+
+## Week 12 (11/3 - 11/7)
+* 12th meeting on Thursday, 11/6
+    *   
+* 10th subteam meeting on Wednesday, 11/5
+    *  
+* Personal time
+    *
+
+## Week 13 (11/10 - 11/14)
+* 13th meeting on Thursday, 11/13
+    *   
+* 11th subteam meeting on Wednesday, 11/12
+    *  
+* Personal time
+    *
+
+## Week 14 (11/17 - 11/21)
+* 14th meeting on Thursday, 11/20
+    *   
+* 12th subteam meeting on Wednesday, 11/19
+    *  
+* Personal time
+    *
+
+## Week 15 (11/24 - 11/28)
+* 15th meeting on Thursday, 11/27
+    *   
+* 13th subteam meeting on Wednesday, 11/26
+    *  
+* Personal time
+    *
+
+## Week 16 (12/1 - 12/5)
+* 16th meeting on Thursday, 12/4
+    *   
+* 14th subteam meeting on Wednesday, 12/3
+    *  
+* Personal time
+    *
+
 # **Spring 2025 Notebook**
 
 ## Week 1 (1/6 - 1/10)
