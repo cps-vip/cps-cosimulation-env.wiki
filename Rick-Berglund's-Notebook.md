@@ -88,6 +88,33 @@ Week 15 (4/10-4/17)
 ### TODO:
 - work on final paper
 
+# Semester 2 Fall 2025
+Week 1 (8/21-8/28)
+- Get reacquainted with VIP, try and make sense of next steps
+- Figured out who is in my subteam, and what our goals may be (mission nav?, building the robot?, fault??)
+
+### TODO:
+- review past semester's work
+- Kickoff Presen!
+
+Week 2 (8/28-9/4)
+- Got on VC and chat with members of subteam (Natalie, Nguyen, Sam, Calvin, ...)
+- Worked on cutting down on the kickoff presentation, including deciding future goals
+- narrowed down that I will be working not as much on sensors but just a MVP of a complete mission
+
+### TODO:
+- review past work on fault detection
+- understand how to send information to our robot where a fault is detected
+- look into this for documentation on ros2, helics, gridlab-d integration: https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57
+
+Week 3 (9/4-9/11)
+- Review Safiys notebook and work on faults: https://github.com/cps-vip/cps-cosimulation-env/wiki/Safiy-Malik-Notebook
+- Multiple exams this week so not much progress :(
+
+### TODO:
+- make sense of Safiy's work
+- learn more about gridlab-d
+
 
 
 
