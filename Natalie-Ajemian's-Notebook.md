@@ -1,31 +1,41 @@
 # **Fall 2025 Notebook**
 ## Week 1 (8/18 - 8/22)
 * 1st meeting on Thursday, 8/21
-    *   
+    * Reviewed the main purpose and structure of this VIP.
 * Personal time
-    *
+    * Submitted welcome quiz
 
 ## Week 2 (8/25 - 8/29)
 * 2nd meeting on Thursday, 8/28
-    *  
+    * I have a time conflict this semester, though it seems like this meeting was spent deciding subteams and setting up a recurring subteam meeting.
+    * Announcement that the kick-off slides will be presented next meeting.
 * Personal time
-    *
+    * Reviewed and organized past semester's final paper to briefly refresh my memory of Nodes and Sensors.
 
 ## Week 3 (9/1 - 9/5)
 * 3rd meeting on Thursday, 9/4
-    *   
+    * Successful presentation! Theoretically, my recorded audio worked.
 * 1st subteam meeting on Wednesday, 9/3
-    *  
+    *  Discussed kick-off presentation slides with subteam. 
+    * I am now on the "Navigation and Fault Detection Integration" team. We will be working towards completing the mission of sending our robot a location to navigate to via code, and then letting the robot autonomously navigate there.
+    * Slightly worried that this is going to be a big deal.
+
 * Personal time
-    *
+    * Worked on consolidating the Physical Environment, Navigation & Mission, and Fault Detection slides from last year into a cohesive section.
+    * Recorded an explanation of the current system architecture for our robot's navigation.
+    * View here: [2025 Fall Kickoff Presentation](https://docs.google.com/presentation/d/1AfLQCoEsSWya-ijexZXji08dCzMAt7tRtzshbHBrUPk/edit?usp=sharing)
 
 ## Week 4 (9/8 - 9/12)
 * 4th meeting on Thursday, 9/11
     *   
 * 2nd subteam meeting on Wednesday, 9/10
-    *  
+    * Discussed how we will onboard new kids. We recommended Joseph Masson's appendix for installing the current version of everything, but it may not be fully updated.
+    * Nguyen suggested watching the NAV2 videos again. I will probably rewatch those to get back in the swing of things. I may also try re-attempting everything from my notebook from last semester just to ensure things still work correctly.
+    * Additionally, notebook evaluation is due tomorrow at 3pm.
 * Personal time
-    *
+    * Updated my notebook to reflect the past 3 weeks.
+    * Reviewed the following videos from last semester to refamiliarize myself with NAV.
+    * Attempted to create a sub-subteam meeting since more than half of us are remote this semester. Currently, there are literally no times that we all are free. I will continue working on this.
 
 ## Week 5 (9/15 - 9/19)
 * 5th meeting on Thursday, 9/18
