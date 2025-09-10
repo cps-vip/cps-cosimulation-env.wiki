@@ -44,7 +44,7 @@ Individual Time
     * Run Docker with ROS2
         * Open docker and go to images tab. Run your docker through the play button
         * <img src="https://github.com/user-attachments/assets/29a4562d-392a-47f1-857c-a1962eee052d" width=600 height=300>
-        * Type this in cmd: `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:humble`
+        * Type this in cmd: `docker run -p 6080:80 --shm-size=512m tiryoh/ros2-desktop-vnc:jazzy`
         * <img src="https://github.com/user-attachments/assets/a31d3f7a-0e53-4aa8-96f7-3964e27168d3" width=600 height=300>
         * Then type this in browser: http://127.0.0.1:6080/
     * Install Gazebo
