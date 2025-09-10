@@ -1,3 +1,4 @@
+# Spring 2025
 ### Week 1 (Jan 6 2025 - Jan 12 2025)
 
 Team meeting (Jan 9 2025)
@@ -203,3 +204,46 @@ Team Meeting:
 * No team meeting
 
 
+
+***
+
+***
+
+# FALL 2025
+
+### Week 1 (18 August - 24 August)
+
+Team meeting:
+* VIP Introduction presentation
+
+### Week 2 (25 August - 31 August)
+
+Team meeting:
+* New member introduction
+* Discuss this semester's goal and plan
+   * Navigation sub-team merge with fault detection
+   * Implement way point navigate of NAV2 in code this semester
+   * Read over last semester fault detection progress since there is no returning member that worked on it
+* Discuss Kick-off presentation
+
+Individual time:
+* Work on Kick-off presentation
+  * Merge NAV
+
+### Week 3 (1 September - 7 September)
+Team meeting:
+* Kick-off meeting
+* Discuss with Will about continue with Navigation team or switching to security: I will try to do both
+
+Individual time:
+* Look over last semester code to re-familiarize with ROS.
+
+### Week 4 (8 September - 14 September)
+
+Team meeting:
+* Give resources and help new member learn ROS and our current progress
+* To be continue
+
+Individual meeting:
+* read over NAV2 library to figure out how to implement way point navigation
+* To be continue
