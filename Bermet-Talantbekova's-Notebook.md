@@ -1,5 +1,12 @@
 # Fall 2025
 
+##Week 4
+Kaden and I worked on duplicating the set fault problem with Python Threading on virtual env
+<img width="1048" height="516" alt="image" src="https://github.com/user-attachments/assets/3d38e359-2fe2-4a20-af3f-6b03415d291b" />
+<img width="755" height="376" alt="image" src="https://github.com/user-attachments/assets/9c88bcbd-5b84-4123-9202-9b5c0375b383" />
+
+
+
 ## Week 4
 Me and Alex with help of Kaden are worked on figuring out the segfaulting issue with the extension module.
  https://github.com/cps-vip/dnp3-example/tree/callback_not_working
