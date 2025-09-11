@@ -1,3 +1,19 @@
+# Week 3
+## At class Meeting
+- [x] Had Kickoff presentation
+
+## SubTeam Meeting
+Device sub team set up 3 tasks for this week
+- Inventory out current Device model : For me 
+- Find basic / board outline of Substation architecture : All of our sub team
+- Current research in industrial systems and network security : All of our sub team secure protocols
+
+Task Board [Link](https://docs.google.com/document/d/1rt7V-mQ0SyRYZ4e-tqxHLTiPGvwz7ZiRfgg3_sYByHk/edit?tab=t.0#heading=h.ihj0w9ixcsit)
+## 
+
+***
+
+
 # Week 13
 **TASK**
 
