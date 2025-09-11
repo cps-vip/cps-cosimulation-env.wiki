@@ -15,8 +15,17 @@
 ## Week Three
 ### 9/3/2025 - Team Meeting
 * Met on Discord to discuss team's semester goals and kickoff presentation guidelines.
-* Joined the Navigation team
+* Discussed various sub-teams within ROS/HELICS team and decided to join the Navigation & Fault Detection Integration team.
+* Talked about the navigation concerns and what we need to address and achieve this semester. 
 
 ### 9/4/2025 - Class Meeting
 * Reviewed the slides for kickoff presentation and prepared my part.
-* Did the kickoff presentation with ROS/HELICS team and discussed about past work and the goals for this semester.
+* Did the kickoff presentation with ROS/HELICS team where I presented the General Logistics for our team's project work.
+* Also discussed about past work and the goals for this semester after receiving feedback from the instructors.
+
+## Week Four
+### 9/10/2025 - Team Meeting
+* Discussed what new members can start working on/looking at to familiarize themselves with the current project. 
+* Started to familiarize myself with ROS2 using documentation/tutorial videos shared by Nguyen. 
+* Decided to pull down Docker image from container registry by next week so that we can start working on the project ASAP.
+* As a starting point, new members were advised to pinpoint a location and map it to the Gazebo simulation.
