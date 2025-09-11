@@ -11,8 +11,26 @@ Device sub team set up 3 tasks for this week
 Task Board [Link](https://docs.google.com/document/d/1rt7V-mQ0SyRYZ4e-tqxHLTiPGvwz7ZiRfgg3_sYByHk/edit?tab=t.0#heading=h.ihj0w9ixcsit)
 
 ## Task
-- [x] Inventory [link](https://www.notion.so/Device-Modeling-Inventory-26b7bca6603280a69ad4eca2885ccb16?source=copy_link) 
-- [x]  Outline of Substation Architecture 
+### Inventory
+- [x] [link](https://www.notion.so/Device-Modeling-Inventory-26b7bca6603280a69ad4eca2885ccb16?source=copy_link) 
+###  Outline of Substation Architecture 
+- [x] 
+[text](https://en.wikipedia.org/wiki/Substation)
+
+#### **Type of Substations**
+Substation serve at least one of the following purpose
+1. Increase the voltage produced by Power generation, using step up transformer 
+2. Interconnection of different power grids
+3. Reducing Voltage
+4. Coverting AC to DC
+
+#### **Example of Substation**
+1. Transmission Substation
+2. Distribution Substation
+3. Collector Substation
+4. Converter Substations
+5. Switching Station
+
 
 ***
 
