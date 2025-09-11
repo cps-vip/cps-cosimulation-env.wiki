@@ -1,6 +1,6 @@
 ### Fall 2025
 
-#Week 4 Sep 8 - 12
+# Week 4 Sep 8 - 12
 
 # Week 3 Sep 1 - 5
 [X] Look over my past entries and start working on exposing database update methods
