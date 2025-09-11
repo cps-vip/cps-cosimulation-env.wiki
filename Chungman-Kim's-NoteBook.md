@@ -9,7 +9,9 @@ Device sub team set up 3 tasks for this week
 - Current research in industrial systems and network security : All of our sub team secure protocols
 
 Task Board [Link](https://docs.google.com/document/d/1rt7V-mQ0SyRYZ4e-tqxHLTiPGvwz7ZiRfgg3_sYByHk/edit?tab=t.0#heading=h.ihj0w9ixcsit)
-## 
+
+## Task
+- [x] Inventory [link](https://www.notion.so/Device-Modeling-Inventory-26b7bca6603280a69ad4eca2885ccb16?source=copy_link) 
 
 ***
 
