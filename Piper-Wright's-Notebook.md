@@ -2,17 +2,17 @@
 
 #Week 4 Sep 8 - 12
 
-#Week 3 Sep 1 - 5
+# Week 3 Sep 1 - 5
 [X] Look over my past entries and start working on exposing database update methods
 
 We had the kickoff presentation. I worked on the "Networking Subteam Tasks" slide. I didn't have to change much, as our tasks are basically the same. I removed the task about DNP3 documentation because that's one that we finished last semester. We have added a Security subteam, and that was part of the kickoff presentation. 
 My next task will be continuing with what I was working on last semester, which is exposing the database update methods in outstation.c in c_api_example. First I need to look back over my past entries and look at the code to remember what I was working on and what I need to be doing next. 
 
-#Week 2 Aug 25 - 29
+# Week 2 Aug 25 - 29
 We had a presentation and then broke into our teams. There was a discussion about dropping the monitoring team and adding a security team. On Friday at 1:30, we had our device modeling meeting. We spoke about the kickoff presentation and divided the slides. I have the "Networking Subteam Tasks" slide. There was also a separate meeting to discuss the new security team but I did not attend that. 
 
 
-#Week 1 Aug 18 - 22
+# Week 1 Aug 18 - 22
 
 We had the intro meeting, with a small lesson about substations. 
 
