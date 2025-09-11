@@ -1,3 +1,28 @@
+# New Semester
+
+# August - 9/4
+* Unfortunately have a time conflict this semester and will not be able to make the subteam meetings
+* I am on the navigation and fault detection team with Nguyen, Esha, Natalie, Rick, and Sam
+* I am interested in the fault detection side of things so my goal will be to look through Safiy's work and see if I can get some kind of 
+output in the fault detection that can connect to nav2 and ros
+
+# 9/4 - 9/11
+* Looking through Joseph's documentation of the standardized vm, mine is a bit different right now but as long as it works
+I don't feel a large need to make the shift over, will always be in mind if I run into issues
+* Looking through fault detection documentation, realize I have never used GridLabD, will look into it
+
+* Okay nevermind since I need GridLabD I will just use the full cps vm we have.
+
+<img width="1715" height="205" alt="image" src="https://github.com/user-attachments/assets/d59aa4eb-6620-4881-a489-0788ee42dbd3" />
+* off to a good start
+
+
+
+
+
+
+
+
 # 1/9 - 1/23
 * Mostly setup, joined discord and github, went over the goals of the project
 * Looked through general plans for this semester
