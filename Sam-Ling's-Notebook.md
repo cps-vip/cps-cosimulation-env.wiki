@@ -137,6 +137,7 @@ Figure out next steps, review kickoff presentation from last semester.
 Week 2: Hopped on a call with subteam to figure stuff out. Worked on what needs to be cut/included for this years kickoff presentation.
 Decided that we will put sensors on hold and try to get a mission working.
 Also decided that I will help out a bit with the physical robot subteam.
+Given this link to look at: https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57
 
 ### TODO: Reach out to Sabina to ask about physical robot tasks. Review previous work on fault detection (Safiy's notebook).
 
