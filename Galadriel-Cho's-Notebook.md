@@ -16,6 +16,11 @@
 - Discussed potential security threats (need for encryption, protection from Man-in-the-Middle attacks)
 - Designated to the security team
 - Downloaded the [Docker container](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc) and setup the environment in accordance to the [ROS2 Docs](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
+
+Ran into some issues with mismatched sources (ROS vs ROS2) when trying to run sudo apt upgrade (or update).
+<img width="1798" height="119" alt="image" src="https://github.com/user-attachments/assets/9f1ce1ea-148f-4459-837c-2de91fa078b1" />
+I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, which fixed the issue and allowed me to upgrade my ROS2 packages.
+
 - Worked through the talker-listener demo listed in the docs
 
 <img width="959" height="472" alt="Screenshot 2025-09-11 113704" src="https://github.com/user-attachments/assets/d7ec2156-92c6-43b9-a662-9bea1cf2c4f6" />
