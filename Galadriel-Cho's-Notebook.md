@@ -14,7 +14,11 @@
 - Learned about the Device Modeling team's past work and goals for the semester
 - Presented with the ROS/HELICS team on past work and goals for the semester
 - Discussed potential security threats (need for encryption, protection from Man-in-the-Middle attacks)
-- Designated to the security team
+- Joined the security team
+- Watched an [introductory ROS video](https://www.youtube.com/watch?v=KAASuA3_4eg&list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&index=1)
+- Learned about the ROS network and the Pub/Sub model of topics and messages between nodes.
+- Learned about services, parameters, remapping, launching, packages, workspaces, and Quality of Service (QoS)
+
 - Downloaded the [Docker container](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc) and setup the environment in accordance to the [ROS2 Docs](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
 
 Ran into some issues with mismatched sources (ROS vs ROS2) when trying to run sudo apt upgrade (or update).
@@ -24,5 +28,4 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 - Worked through the talker-listener demo listed in the docs
 
 <img width="959" height="472" alt="Screenshot 2025-09-11 113704" src="https://github.com/user-attachments/assets/d7ec2156-92c6-43b9-a662-9bea1cf2c4f6" />
-- Watched [introductory ROS video](https://www.youtube.com/watch?v=KAASuA3_4eg&list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&index=1). Learned about the ROS network and the Pub/Sub model of topics and messages between nodes.
-- Learned about services, parameters, remapping, launching, packages, workspaces, and Quality of Service (QoS)
+
