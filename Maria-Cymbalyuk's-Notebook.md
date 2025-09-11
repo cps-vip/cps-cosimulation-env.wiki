@@ -42,6 +42,7 @@ Thanksgiving Break!
 Chungman brought up the fact that we have multiple types of substations (transmission, distribution, etc). We determined last meeting to focus on the distribution substation. However, Sam may want us to make a substation for transmission (PyPower) and distribution (GridLabD). We were told that distribution could have more interesting cybersecurity concepts.
 
 Link for types of substation as well as diagram too - https://en.wikipedia.org/wiki/Substation
+
 This is more info on the PMU - https://en.wikipedia.org/wiki/Phasor_measurement_unit
 
 We discussed the PMU and it would be rough to implement...A hard project. Our simulations don't model the waveform itself (takes too much computational power). So, what does it mean for the time scale to use a PMU at a small scale versus a big time scale (like hours). Also, we need to ask what needs to be modeled in our simulation to make a PMU work. Also, just generally, what things in the grid would be using PMUs.
