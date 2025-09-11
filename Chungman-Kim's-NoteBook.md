@@ -26,7 +26,7 @@ Substation serve at least one of the following purpose
 
 #### **Example of Substation**
 ##### 1. Transmission Substation [link](https://electranet.com.au/safety/transmission-substations/)
-<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/9c22d403-e051-41d8-9cf7-0add7811b904" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/9c22d403-e051-41d8-9cf7-0add7811b904" />
 
 ##### 2. Distribution Substation [link](https://www.sciencedirect.com/topics/engineering/distribution-substation)
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/80307777-9b3b-4551-9066-3da769283ed4" />
