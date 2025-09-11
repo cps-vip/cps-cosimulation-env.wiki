@@ -16,16 +16,24 @@
 ### 9/3/2025 - Team Meeting
 * Met on Discord to discuss team's semester goals and kickoff presentation guidelines.
 * Discussed various sub-teams within ROS/HELICS team and decided to join the Navigation & Fault Detection Integration team.
-* Talked about the navigation concerns and what we need to address and achieve this semester. 
+* Talked about the goal for navigation team which is to send the robot a location to navigate to using the code and let the robot autonomously navigate there. 
+
+### Personal Time
+* Reviewed the slides for kickoff presentation and prepared my part.
 
 ### 9/4/2025 - Class Meeting
-* Reviewed the slides for kickoff presentation and prepared my part.
 * Did the kickoff presentation with ROS/HELICS team where I presented the General Logistics for our team's project work.
 * Also discussed about past work and the goals for this semester after receiving feedback from the instructors.
+* Link to the presentation: [2025 Kickoff Presentation](https://docs.google.com/presentation/d/1AfLQCoEsSWya-ijexZXji08dCzMAt7tRtzshbHBrUPk/edit?slide=id.g327fc273903_0_0#slide=id.g327fc273903_0_0)
 
 ## Week Four
 ### 9/10/2025 - Team Meeting
 * Discussed what new members can start working on/looking at to familiarize themselves with the current project. 
-* Started to familiarize myself with ROS2 using documentation/tutorial videos shared by Nguyen. 
+* Started to familiarize myself with ROS2 using documentation/tutorial videos shared by Nguyen. I will try to look at them before next week so that it is easier to pick up from there. Link to the videos: [ROS tutorial](https://www.youtube.com/playlist?list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni)
 * Decided to pull down Docker image from container registry by next week so that we can start working on the project ASAP.
 * As a starting point, new members were advised to pinpoint a location and map it to the Gazebo simulation.
+* Lastly, notebook evaluation is due tomorrow.
+
+### Personal Time
+* Reviewed few ROS tutorial videos to familiarize myself with it.
+* Completed the Notebook self-evaluation assignment.
