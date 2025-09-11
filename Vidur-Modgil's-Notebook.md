@@ -531,13 +531,17 @@ Sam ran the model on GTRI servers, so all that's left for next semester is analy
 
 # Fall 2025
 ## August
-8/18–8/24
+### 8/18–8/24
 
 I focused on organizing results and background material into slides for the upcoming presentation, outlining the motivation, data-generation plan, and initial GCN architecture. I also reviewed the current codebase to confirm what remains before running a first full experiment on the PACE cluster. The immediate goal is to finalize the presentation and prepare for cluster-based training.
 
-8/25–8/31
+### 8/25–8/31
 
 I refined the presentation deck, adding preliminary figures and a clear roadmap. I also planned the steps required to launch dataset generation on PACE—such as writing job scripts and arranging storage—though the actual configuration is still pending. Since cluster access is available, my goals for september are as follows:
 - [ ] test cluster access
 - [ ] get a preliminary test run on the cluster
 - [ ] get a full run on the cluster
+
+## September
+### 9/1-9/8
+I didnt make much progress this week since I was preparing for an interview.
