@@ -1,17 +1,18 @@
 # 2025 FALL Week 3
 ## At class Meeting
-- [x] Had Kickoff presentation
+- [x] Had Kickoff presentation [link](https://docs.google.com/presentation/d/1T-Q0t8YLdoDOw-8hNiewXtLhhwVjK0E2/edit?slide=id.p2#slide=id.p2)
 
 ## SubTeam Meeting
 Device sub team set up 3 tasks for this week
 - Inventory out current Device model : For me 
-- Find basic / board outline of Substation architecture : All of our sub team
+- Find basic / broad outline of Substation architecture : All of our sub team
 - Current research in industrial systems and network security : All of our sub team secure protocols
 
 Task Board [Link](https://docs.google.com/document/d/1rt7V-mQ0SyRYZ4e-tqxHLTiPGvwz7ZiRfgg3_sYByHk/edit?tab=t.0#heading=h.ihj0w9ixcsit)
 
 ## Task
 - [x] Inventory [link](https://www.notion.so/Device-Modeling-Inventory-26b7bca6603280a69ad4eca2885ccb16?source=copy_link) 
+- [x]  Outline of Substation Architecture 
 
 ***
 
