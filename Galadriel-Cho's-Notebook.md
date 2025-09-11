@@ -18,4 +18,4 @@
 - Downloaded the [Docker container](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc) and setup the environment in accordance to the [ROS2 Docs](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
 - Worked through the talker-listener demo listed in the docs
 
-<img width="959" height="474" alt="Screenshot 2025-09-11 113443" src="https://github.com/user-attachments/assets/77bcb6d9-cfcb-49c2-8f2b-8bd1bc647b6a" />
+<img width="959" height="472" alt="Screenshot 2025-09-11 113704" src="https://github.com/user-attachments/assets/d7ec2156-92c6-43b9-a662-9bea1cf2c4f6" />
