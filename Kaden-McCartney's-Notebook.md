@@ -2,6 +2,7 @@
 ## 09/08 - 09/14
 - [ ] Work on free-threading
 
+I had an exam and projects this week, so I wasn't able to do any technical work. At our Thursday meeting, I helped the team members with pulling the new changes to the dnp3-example repo.
 
 ## 09/01 - 09/07
 - [x] Finish kickoff presentation
