@@ -24,3 +24,5 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 - Worked through the talker-listener demo listed in the docs
 
 <img width="959" height="472" alt="Screenshot 2025-09-11 113704" src="https://github.com/user-attachments/assets/d7ec2156-92c6-43b9-a662-9bea1cf2c4f6" />
+- Watched [introductory ROS video](https://www.youtube.com/watch?v=KAASuA3_4eg&list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&index=1). Learned about the ROS network and the Pub/Sub model of topics and messages between nodes.
+- Learned about services, parameters, remapping, launching, packages, workspaces, and Quality of Service (QoS)
