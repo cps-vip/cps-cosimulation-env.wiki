@@ -2,7 +2,9 @@
 ## 09/08 - 09/14
 - [ ] Work on free-threading
 
-I had an exam and projects this week, so I wasn't able to do any technical work. At our Thursday meeting, I helped the team members with pulling the new changes to the dnp3-example repo.
+I had an exam and projects this week, so I wasn't able to do any technical work. At our Thursday meeting, I helped the team members with pulling the new changes to the dnp3-example repo. We also decided to have the networking team meeting at 2:00 PM on Friday, and I will go to the 1:30 meeting as a representative for the networking team.
+
+At the Friday meeting, Maria mentioned [openPDC](https://github.com/GridProtectionAlliance/openPDC), a featureful data concentrator. I found that openPDC does support dnp3 (see [Dnp3Adapters.XML](https://github.com/GridProtectionAlliance/openPDC/blob/master/Source/Dependencies/GSF/Dnp3Adapters.XML)). I'm not sure how useful this is at the moment, but it could be useful in the future if we want to integrate other protocols (e.g., openPDC also supports Modbus and IEC-61850, which are other protocols we were initially looking at).
 
 ## 09/01 - 09/07
 - [x] Finish kickoff presentation
