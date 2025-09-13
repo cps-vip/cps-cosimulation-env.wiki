@@ -37,3 +37,5 @@
 ### Personal Time
 * Reviewed few ROS tutorial videos to familiarize myself with it.
 * Completed the Notebook self-evaluation assignment.
+
+### Class Meeting
