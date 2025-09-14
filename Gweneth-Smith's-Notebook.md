@@ -6,4 +6,4 @@ First in person meeting and recapped the work and mission that has been complete
 ## Week Three - 9/4/2025
 Had our first sub-team meeting and discussed various sub-teams within the ROS/HELICS team. I joined the security sub-team, and we discussed the various security concerns and test we want to address, especially for ROS. Mentioned primary concerns with man in the middle attacks and potential attackers sneaking in commands over time. During the thursday meeting, we presented our kickoff presentation, and I presented the background info on why our research is necessary. Started to familarize myself with ROS outside of the meetings so I can start on security ASAP.
 This is the slide I was tasked with presenting.
-<img width="1292" height="724" alt="Welcome Presentation Slide" src="https://github.com/user-attachments/assets/c8c3ea2c-5591-44e0-8281-6e17e4cc6aad" />
+<img width="1000" height="500" alt="Welcome Presentation Slide" src="https://github.com/user-attachments/assets/c8c3ea2c-5591-44e0-8281-6e17e4cc6aad" />
