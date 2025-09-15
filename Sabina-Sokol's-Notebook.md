@@ -1293,4 +1293,62 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 
 * Will get boards from Will tomorrow and figure out what machine to develop on
 
+## 09/04/25 - Class Meeting
+* Presented Kickoff Presentation
+* Overall, Will and Sam said this was the best kickoff presentation they've seen from our team because it clearly highlighted what the short term and long term goals were, what the milestones are, and how each subteam is working towards the milestones
+* Will meet with Lanterman tomorrow to discuss further logistics with the shift in my senior design proposal
+
+## 09/05/25 - Individual & Advisor Meeting
+* Met with Lanterman @ 6:00 pm over Zoom
+* Basically Lanterman anticipated the downscope but is weary of shifting towards the bootloader idea because it's more software based and uses a predefined piece of hardware (STM32H7) instead of building/designing the hardware myself
+* New goal for this semester is to assemble robot and have it drive around in a pre-programmed pattern, so that eliminates the stress of getting the LIDAR to work and just focuses on getting the PID loop with the encoder signal and PWM for motor drivers working, which seems a lot more doable
+* Updated Will on new project plan over Slack
+
+# Week 4
+## 09/09/25 - Team Meeting
+* Gave status update on new goal for robot design this semester
+* Asked Shrayes and Nguyen (subteam leads) to provide updates on their progress
+* Nguyen sent out links to the container registry where the latest Docker image with ROS, HELICS, GLD, and Gazebo + link to tutorial video series on ROS for new people onboarding
+
+Team Meeting Recap:
+
+New members: 
+please review ROS2 documentation/tutorial videos + pull down Docker image from container registry (links provided by Nguyen above) before our team meeting next week
+
+Security Subteam: working on latest Docker image
+Shrayes is reviewing previous work on MITM within ROS, will begin replicating attacks soon
+
+Robot Design:
+Sabina is 3D printing and ordering missing components this week
+
+Navigation and Fault Detection Integration: working on Docker image with ROS2 Jazzy, NAV2, and Gazebo only
+Nguyen is looking at setting waypoints via code instead of GUI
+
+Everyone:
+fill out notebook self-evaluation (due at 3:00 pm tomorrow!)
+
+## 09/10/25 - Individual & Class Meeting
+* Brought my TPU/PLA (stolen from Elliot) and previously delivered robot parts from Will's office to the hardware lab at GTRI
+* Verified CAD by using calibers to measure encoder holes (2.87 mm in diameter, so the original estimate of 3.4 mm holes in the encoder mount are fine)
+* Printed 2 encoder mounts and 4 shaft couplers
+* Verified that we have the right batteries we need (2500 mah, 12V, yellow connectors)
+
+<img width="473" height="398" alt="Screenshot 2025-09-15 at 1 58 40 PM" src="https://github.com/user-attachments/assets/218d11a2-ce7e-4826-a8fb-6b9138b37cf4" />
+
+* Couldn't print the bearing mounts yet because we apparently didn't buy bearings last semester and they need to be embedded in the mounts (need to pause during printing to place and then continue)
+* Asked Will to put in an order for 5 mm x 19mm x 6 mm bearings: https://www.amazon.com/uxcell-635-2RS-Bearing-5x19x6mm-Bearings/dp/B07T1BQXWJ/ref=sr_1_3?crid=2PIEY9Z9X6BUG&dib=eyJ2IjoiMSJ9.cxUyN0ym-YfpNvK0y8DT2qqIUl7Nv6wSpamb9ygtQ2RcCJiLZHAyl5nViMNQxC_bZ5joX-9MYpwvhDsSqpf4cgrlTZ2mUy7C5pauhcf_Zqtu8_m0TLi-i9BG1VsoAiVPbejR00s_tUAuSlKx67NMik5Ksf1ytCJ2PHQhkAVv7kj5MicecaiXi2_tvpOBT3RG4fCHa4_zRCPeafkjxClWOK1vx2B1RZ4LXtLPfX1gE9U.YGHmq5kcRZU69u-vvWXbLUzrO-cwCYLx9b5QT3bCoZQ&dib_tag=se&keywords=635%2Bball%2Bbearings%2B5%2Bmm%2Bid%2B19%2Bmm%2Bod&qid=1757605279&sprefix=635%2Bball%2Bbearings%2B5%2Bmm%2Bid%2B19%2Bmm%2Bod%2Caps%2C90&sr=8-3&th=1
+
+<img width="1077" height="548" alt="Screenshot 2025-09-15 at 2 00 37 PM" src="https://github.com/user-attachments/assets/c2c4cf6f-cc29-4b32-9501-bf799659980c" />
+
+* Also realized we only have one rotary encoder right now so I also asked Will to order another one: https://www.amazon.com/Taiss-Incremental-Encoder-Voltage-Warranty%EF%BC%89600P/dp/B07MX1SYXB/ref=sr_1_3?crid=1C5CB7WHLYGH9&dib=eyJ2IjoiMSJ9.a4yzCI-CnKGmzqtXsgDFPRrYqDd_VrU2OWJLVEuSyc_ZKf6SVRtBPf14lay9wUC_vwY-pXHFX62CRJ7vEYpO1P0xVeO6u4YXulWP3KXJDDhHbZni8MtE_YcMOuSWCgcg4e3dCaxnfpnKm1EaE4t8jPR0_SWVmLWjX1-15gEAZM3YRmMOEWy9yC4KPy6XselFjXW4H_KXrqCdH3SB2GAchtoVkFqLXG_cjMhfsH1o7PeTMnL4vPCT_yRx7cYIg70RvDzXxduY65vgCn_UM3uC2X34Va6cd4G4AbLO_jti-xzSfwO3WoAjRxKmsPEXpgf22DuhIqIxmPpWFOJq-JUmc3vkUZsYq1E2fv8B6q-g2Qw.mI5yVXPv18zeO345P7UkKzo2ftojPDiageLAoBJqWTg&dib_tag=se&keywords=rotary%2Bencoder&qid=1738008682&s=industrial&sprefix=rotary%2Be%2Cindustrial%2C93&sr=1-3&th=1
+
+<img width="1120" height="495" alt="Screenshot 2025-09-15 at 2 01 34 PM" src="https://github.com/user-attachments/assets/3db5f4f1-6495-445c-be81-a9af46c8998f" />
+
+* Brainstormed with Shrayes about how to create our own test range for robot communication and MITM attacks that he wants to do
+* Will will bring in a router (https://shop.netgate.com/products/1100-pfsense?srsltid=AfmBOopeKdRDSJvsjrjFZ6jvFUEHu-IY-MZpd-5SeFyiP8fenLRyrD_L) and switch into class next week for us to play around with
+
+## 09/11/25 - Individual 
+* Picked up encoder mounts and shaft couplers
+
+
 [Back to Top](#Spring-2024)
