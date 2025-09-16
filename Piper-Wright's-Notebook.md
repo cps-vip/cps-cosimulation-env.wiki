@@ -1,6 +1,7 @@
 ### Fall 2025
 
 # Week 4 Sep 8 - 12
+In the main meeting Kayden helped me to get python updated for my files. We had a very short subteam meeting and did not discuss much. 
 
 # Week 3 Sep 1 - 5
 - [X] Look over my past entries and start working on exposing database update methods
