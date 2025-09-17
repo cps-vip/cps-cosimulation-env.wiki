@@ -48,3 +48,8 @@
 ## Week Five
 ### 9/16/2025 - Personal Time
 * Watched ROS tutorials and understood how URDF helps in describing robots.
+
+### 9/17/2025 - Team meeting
+* Discussed in detail each member's progress and what they need to complete by the class meeting. 
+* Set up Docker and successfully pulled the CPS VIP Docker image.
+* Tried exploring inside the container but didn’t understand much; I might need some time and help to get comfortable with it. 
