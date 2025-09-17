@@ -1350,5 +1350,66 @@ fill out notebook self-evaluation (due at 3:00 pm tomorrow!)
 ## 09/11/25 - Individual 
 * Picked up encoder mounts and shaft couplers
 
+# Week 5
+## 09/17/25 - Individual & Team Meeting
+* started looking into control theory and how to write/tune a PID loop with our teensy 4.1 and taiss e38s6 600 p/r 24g rotary encoder
+
+basics of what will happen:
+* encoder produces two quadrature signals, A/B, which you can derive position or velocity from with counts or counts/sec respectively
+* our encoder is 600 P/R, so it generates 600 distinct electrical pulses for every single full 360-degree rotation of its shaft. this is a pretty high resolution, meaning that it allows for finer control and more accurate measurements of rotational speed, angle, and linear displacement, which is what we want
+* Teensy has hardware quadrature support and libraries to read channels
+* teensy will convert counts to speed in terms of counts per second or RPM, and this will be used as the feedback for the control loop that outputs a motor command
+* the controller output will be mapped to a PWM duty between 0 and the max PWM value and that will be sent to the motor driver
+
+key notes:
+* absolutely need a logic level shifter because the encoder operates at minimum 5V and teensy is 3.3V
+* taiss e38s6 600 p/r 24g rotary encoder connection: white = A phase, Green = B phase, red = power +, black = V0 ； Note: AB two -phase outputs must not be connected directly to VCC, otherwise, they will burn the output transistor.
+* will use QuadEncoder lib for Teensy 4.x; https://github.com/mjs513/Teensy-4.x-Quad-Encoder-Library
+* mapping for encoder channels:
+<img width="670" height="356" alt="Screenshot 2025-09-17 at 11 40 31 AM" src="https://github.com/user-attachments/assets/3ff8a191-e703-4d41-b62b-43ed7d1771df" />
+
+important things about PI controller:
+* Kp is proportional gain, which is how strongly the controller reacts to the current errors, which is the setpoint/desired speed - measured speed. So if Kp is too low, then the motor responds sluggishly and if it's too high, then the motor oscillates or vibrates. It's basically a gas pedal pressure proportional to how far off speed you are
+* Ki is integral gain, which fixes the steady-state error by accumulating past error over time. So if the motor always runs a little slower than requested due to friction or load, then Ki keeps adding correction until it eliminates that offset. If Ki is too high, then motors will oscillate or overshoot. Should implement "clamp" to prevent wind up
+* since encoder is 600 P/R, if we count both edges of A/B channels, that's 4x decoding, or 2400 C/R
+* basic equation `u = Kp * error + Ki * integral` -> if u is positive, then motor needs to spin forward, if u is negative, then motor needs to spin backward, |u| dictates PWM duty cycle
+* PWM pin will set how much voltage/duty cycle the motor gets (0 - 100%)
+* DIR pin will set which way motor spins, so you don't need to generate negative PWM values because you can just flip the DIR pin
+* Teensy has 8-bit resolution, so expects 0-255 (255 is MAX_PWM) analog values
+
+basic `u -> PWM + DIR` conversion:
+```
+bool forward = (u >= 0);
+float pwmVal = fabs(u);
+if (pwmVal > MAX_PWM) pwmVal = MAX_PWM;
+
+digitalWrite(DIR_PIN, forward ? HIGH : LOW); // tells driver forward/backward
+analogWrite(PWM_PIN, (int)pwmVal); // sets duty cycle (speed/torque)
+```
+* motor driver I'm using: https://www.amazon.com/BTS7960-H-bridge-Double-Current-Diagnostic/dp/B09W8VV6RH/ref=asc_df_B09W8VV6RH?mcid=aa72d19144b63918b0cbcfa1b2515dfe&tag=hyprod-20&linkCode=df0&hvadid=693682316786&hvpos=&hvnetw=g&hvrand=11308185165746754937&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010927&hvtargid=pla-1661476277222&psc=1
+* okay so with this BTS7960 module, I need to give PWM directly to RPWM and LPWM (forward and reverse rotation), so new code will look like this:
+```float pwmVal = fabs(u);
+if (pwmVal > MAX_PWM) pwmVal = MAX_PWM;
+
+if (u >= 0) {
+  analogWrite(RPWM, (int)pwmVal); // forward
+  analogWrite(LPWM, 0);
+} else {
+  analogWrite(RPWM, 0); // backward
+  analogWrite(LPWM, (int)pwmVal);
+}
+```
+* have R_EN and L_EN pins that must be driven HIGH to let module accept PWM, can permanently tie HIGH to VCC or use code (probably saferyes in case I need to disable the driver)
+* to make this a PID control loop, p responds to how far you are from the target, i responds to how long you've been off target, and d (derviative) responds to how fast you're moving toward/away from target
+* derivative is useful to prevent overshooting and oscillations, so it's the rate of error change, `u = Kp * error + Ki * integral + Kd * derivative` now
+
+Plan to tune:
+* start with Ki = 0, Kd = 0, and increase Kp until motor responds quickly but oscillates a little
+* add Kd to dampen the oscillation
+* add Ki to reduce residual error
+
+Team Meeting
+* all newcomers have gone through at least some of the ROS videos, all have or will pull down and build Docker image from container registry
+* will debug any Docker issues tomorrow during in class meeting
 
 [Back to Top](#Spring-2024)
