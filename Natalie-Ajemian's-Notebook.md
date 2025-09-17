@@ -4,6 +4,7 @@
     * Reviewed the main purpose and structure of this VIP.
 * Personal time
     * Submitted welcome quiz
+    * Slightly worried for this semester since the time conflict means I'm remote.
 
 ## Week 2 (8/25 - 8/29)
 * 2nd meeting on Thursday, 8/28
@@ -18,7 +19,7 @@
 * 1st subteam meeting on Wednesday, 9/3
     *  Discussed kick-off presentation slides with subteam. 
     * I am now on the "Navigation and Fault Detection Integration" team. We will be working towards completing the mission of sending our robot a location to navigate to via code, and then letting the robot autonomously navigate there.
-    * Slightly worried that this is going to be a big deal.
+    * Slightly worried that this is going to be a bigger ordeal than it seems.
 
 * Personal time
     * Worked on consolidating the Physical Environment, Navigation & Mission, and Fault Detection slides from last year into a cohesive section.
@@ -40,10 +41,13 @@
 ## Week 5 (9/15 - 9/19)
 * 5th meeting on Thursday, 9/18
     *   
+
 * 3rd subteam meeting on Wednesday, 9/17
-    *  
+    * Few updates (some of the new kids are having difficulties pulling the new image down).
+    * I should probably make an updated version of Joseph's onboarding stuff.
+
 * Personal time
-    *
+    * Had 3 exams this week and was absolutely swamped.
 
 ## Week 6 (9/22 - 9/26)
 * 6th meeting on Thursday, 9/25
