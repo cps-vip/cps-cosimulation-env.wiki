@@ -11,5 +11,6 @@
 * Working on learning ROS using YouTube tutorial. 
 * Learnt about how to use LIDAR in ROS including LIDAR simulation in Gazebo
 * Downloaded Docker and pulled down docker image from container registry
-<img width="1080" height="570" alt="image" src="https://github.com/user-attachments/assets/2e5b719a-23ed-4ce0-9834-2d1e0379dcc3" />
-<img width="1166" height="501" alt="image" src="https://github.com/user-attachments/assets/4ffaf7a1-07bf-4c24-abfa-c5a6fb2871f1" />
+<img width="1080" height="570" alt="image" src="https://github.com/user-attachments/assets/2e5b719a-23ed-4ce0-9834-2d1e0379dcc3" / width="50%">
+<img width="1166" height="501" alt="image" src="https://github.com/user-attachments/assets/4ffaf7a1-07bf-4c24-abfa-c5a6fb2871f1" / width="50%">
+* attended weekly ROS/HELICS meeting online
