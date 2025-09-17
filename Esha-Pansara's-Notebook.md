@@ -23,6 +23,9 @@
 
 ### 9/4/2025 - Class Meeting
 * Did the kickoff presentation with ROS/HELICS team where I presented the General Logistics for our team's project work.
+![Screenshot of ROS/HELICS presentation](https://github.com/user-attachments/assets/8b65b055-3c2d-45f8-93ab-a8d5854260fb)
+
+
 * Also discussed about past work and the goals for this semester after receiving feedback from the instructors.
 * Link to the presentation: [2025 Kickoff Presentation](https://docs.google.com/presentation/d/1AfLQCoEsSWya-ijexZXji08dCzMAt7tRtzshbHBrUPk/edit?slide=id.g327fc273903_0_0#slide=id.g327fc273903_0_0)
 
