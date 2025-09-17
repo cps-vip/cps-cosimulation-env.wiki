@@ -1408,8 +1408,20 @@ Plan to tune:
 * add Kd to dampen the oscillation
 * add Ki to reduce residual error
 
+Useful Links for Future:
+* German site that uses encoder: https://www.tastronik.com/2022/04/programming-optical-encoder-rotary.html
+* Someone on Arduino forum about troubleshooting specific encoder: https://forum.arduino.cc/t/fyi-interfacing-e38s6g5-600b-g24n-600p-r-rotary-encoder/1057892
+* Reddit post about getting data from encoder to RPi: https://www.reddit.com/r/raspberry_pi/comments/18is44q/nonsense_data_from_rotary_encoder/
+* Same post as above but on circuits site: https://forum.allaboutcircuits.com/threads/nonsense-data-from-rotary-encoder-on-rpi-4b.197863/
+* Arduino encoder library: https://github.com/PaulStoffregen/Encoder
+* Someone's example code on rotary encoder: https://github.com/buxtronix/arduino/tree/master/libraries/Rotary
+* Random forum on rotary encoders: http://www.buxtronix.net/2011/10/rotary-encoders-done-properly.html
+* Someone's AutoPID library for Arduino: https://ryand.io/AutoPID/
+* Reddit rant on encoder experience with Teensy 4.1: https://www.reddit.com/r/arduino/comments/1lflaq2/pid_control_experiences_with_a_teensy_41/
+
 Team Meeting
 * all newcomers have gone through at least some of the ROS videos, all have or will pull down and build Docker image from container registry
 * will debug any Docker issues tomorrow during in class meeting
+
 
 [Back to Top](#Spring-2024)
