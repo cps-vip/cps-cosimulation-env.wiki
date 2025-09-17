@@ -8,4 +8,4 @@ Had our first sub-team meeting and discussed various sub-teams within the ROS/HE
 This is the slide I was tasked with presenting.
 <img width="1000" height="500" alt="Welcome Presentation Slide" src="https://github.com/user-attachments/assets/c8c3ea2c-5591-44e0-8281-6e17e4cc6aad" />
 ## Week Four - 9/11/2025
-During the second sub-team meeting, we discussed in detail the tasks of each member, and I started on my task of watching the ROS tutorial videos and getting the docker image working. The complete playlist is https://youtube.com/playlist?list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&si=UeIONITkxkBy3_NT
+During the second sub-team meeting, we discussed in detail the tasks of each member, and I started on my task of watching the ROS tutorial videos and getting the docker image working. The complete playlist is https://youtube.com/playlist?list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&si=UeIONITkxkBy3_NT However when it comes to setting up the docker package, I can't seem to figure it out,  nor do I know exactly what questions to ask for troubleshooting, so I will be asking for help in the next in-person meeting.
