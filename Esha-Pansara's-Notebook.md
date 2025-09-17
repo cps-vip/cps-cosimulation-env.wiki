@@ -42,3 +42,9 @@
 * Completed the Notebook self-evaluation assignment.
 
 ### Class Meeting
+* Continued watching ROS videos. 
+* Went over Joseph's notebook for VM and software install. 
+
+## Week Five
+### 9/16/2025 - Personal Time
+* Watched ROS tutorials and understood how URDF helps in describing robots.
