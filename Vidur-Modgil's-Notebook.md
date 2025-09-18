@@ -545,3 +545,5 @@ I refined the presentation deck, adding preliminary figures and a clear roadmap.
 ## September
 ### 9/9-9/16
 I didnt make much progress this week since I was preparing for an interview.
+### 9/17-9/24
+I am going through the PACE documentation to figure out how to connect to the cluster.
