@@ -51,6 +51,6 @@
 
 ### 9/17/2025 - Team meeting
 * Discussed in detail each member's progress and what they need to complete by the class meeting. 
-* Set up Docker and successfully pulled the CPS VIP Docker image. Initially ran into some issues, but they were resolved after retrying.
+* Set up Docker and successfully pulled the CPS VIP Docker image. Initially ran into some issues, but they were resolved after retrying. This is what I used to pull it: [Joseph's Notebook](https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm)
 * Tried exploring inside the container but didn’t understand much; I might need some time and help to get comfortable with it. 
 ![Docker](https://github.com/user-attachments/assets/d6e02ce4-1043-4119-8aa0-287a0ce29512)
