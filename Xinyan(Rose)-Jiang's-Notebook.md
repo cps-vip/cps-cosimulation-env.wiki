@@ -13,4 +13,5 @@
 * Downloaded Docker and pulled down docker image from container registry
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/2e5b719a-23ed-4ce0-9834-2d1e0379dcc3" />  
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/4ffaf7a1-07bf-4c24-abfa-c5a6fb2871f1" />  
- attended weekly ROS/HELICS meeting online
+* attended weekly ROS/HELICS meeting online
+* continued working on studying LiDar confidence levels and calculation
