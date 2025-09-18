@@ -1,6 +1,9 @@
 # Fall 2025
 
-## Week 4
+## Week 6
+Today I worked with the c_api_example/dnp3-module to understand how the fault handling works. I tried to set up the fault dump, but the module did not behave as expected. The current problem seems to be with how the fault is being triggered or logged, and I need to trace the flow to see where it breaks. The next step will be to check the module configuration and review the debug logs to pinpoint the root cause of the fault.
+
+## Week 5
 Kaden and I worked on duplicating the set fault problem with Python Threading on virtual env
 <img width="1048" height="516" alt="image" src="https://github.com/user-attachments/assets/3d38e359-2fe2-4a20-af3f-6b03415d291b" />
 <img width="755" height="376" alt="image" src="https://github.com/user-attachments/assets/9c88bcbd-5b84-4123-9202-9b5c0375b383" />
