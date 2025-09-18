@@ -21,3 +21,7 @@ Power Substations are filled with large and very expensive equipment. A power ut
 https://3phaseassociates.com/basics-of-designing-power-substations/)
 
 ![image](https://i0.wp.com/3phaseassociates.com/wp-content/uploads/2019/06/GIS-combined.png?w=1420&ssl=1)
+
+**Fall 2025 Week 4 (9/15-9/19)**
+
+
