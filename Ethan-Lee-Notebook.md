@@ -91,11 +91,12 @@ Due to a lot of exams, I was not able to work on my files that much.
 Goals:
 1. Develop or standardize secure OT Communication frameworks: Replace insecure protocols (DNP3, Modbus) with a secure alternative.
 2. Design a plan for defense and threat monitoring: Research and find the infrastructure to secure OT devices.
-Task 1 - Research OT (operational technology) best practices and current landscape:
+
+* Task 1 - Research OT (operational technology) best practices and current landscape:
 Grab documentation on industry based practices and what is used in OT now.
-Task 2 - Understand devices in the substation and their security posture:
+* Task 2 - Understand devices in the substation and their security posture:
 Identify OT devices, and assess and evaluate their risks and potential threat vectors.
-Task 3 - Research and understand the holistic connection between Feeder Protection Relays (SEL-751)
+* Task 3 - Research and understand the holistic connection between Feeder Protection Relays (SEL-751)
 Identify features, supported protocols, and its role in substations.
 
 # 9/8/25
