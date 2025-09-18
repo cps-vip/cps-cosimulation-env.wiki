@@ -30,4 +30,5 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 <img width="959" height="472" alt="Screenshot 2025-09-11 113704" src="https://github.com/user-attachments/assets/d7ec2156-92c6-43b9-a662-9bea1cf2c4f6" />
 
 ## Week 4 - 09/11/25
-- Learned about how Denial of Service, Man in the Middle, and MAC Flooding is performed through ARP Poisoning Attacks through this a[rticle](https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf).
+- Completed ["Getting Ready to Build Robots with ROS series"](https://www.youtube.com/watch?v=BcjHyhV0kIs&list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&index=7) by Articulated Robotics
+- Learned about how Denial of Service, Man in the Middle, and MAC Flooding is performed through ARP Poisoning Attacks through this [article](https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf).
