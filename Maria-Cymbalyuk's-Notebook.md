@@ -33,9 +33,9 @@ Thanksgiving Break!
 
 
 **9/15/2025-9/21/2025**
-- [ ] Determine what kind of substation we are modeling
+- [X] Determine what kind of substation we are modeling
 - [ ] Write out in pure English api diagram
-- [ ] Look more at PMU/RTU
+- [X] Look more at PMU/RTU
 - [ ] Look at NERC CIP (regulations, laws, etc)
 - [ ] Continue research into industrial systems and network security secure protocols
 
