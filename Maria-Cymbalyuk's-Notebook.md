@@ -103,6 +103,8 @@ I also found OpenPDC and FNET. OpenPDC is a protocol that doesn't support DNP3 i
 
 A PMU could be nice to have in our simulation because it gives huge visibility of the grid. It makes this simulation more realistic and possibly more interesting for security research. I plan to bring it up to Sam.
 
+There was also the mention of an RTU and I wanted to discuss it. Also look more into it.
+
 **9/1/2025-9/7/2025**
 - [X] Kickoff Presentation
 - [ ] Begin looking at NERC CIP (regulations, laws, etc)
