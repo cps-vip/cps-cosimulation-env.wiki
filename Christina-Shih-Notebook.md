@@ -63,3 +63,21 @@ spring break, no device modeling team meeting
 ## Week 15: 4/17-4/24
 * Wrote up the DNP3 APIs for devices portion for the final research paper, including information from the DNP3 Protocol Primer
  https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf
+
+# Fall 2025
+## Week 1: 8/20-8/27
+* As this was the last week of my internship, I was unable to attend class.
+
+## Week 2: 8/27-9/3
+* Team prepared for the kickoff presentation, I decided to switch from the Devices team to the Security team.
+
+## Week 3: 9/3-9/10
+* Started doing research into network security, looking into common vulnerabilities in DNP3 and the Sel-751 relay device & how it can be implemented in our existing device models.
+* DNP3 vulnerabilities: https://ieeexplore.ieee.org/document/9850291
+* SEL751: https://www.mdpi.com/1996-1073/18/17/4691?
+
+## Week 4: 9/10-9/17
+* Continuing research into DNP3, security team decided to start doing research into vulnerabilities in existing device models. I am looking into the bay level devices, specifically the switchgear and bay controller. Talked to the device modeling team and they said the device models aren't based off of any specific device versions, so have just been doing general research into the devices used in real-world substations.
+* Switchgear:
+* * https://library.e.abb.com/public/cad573a9299c439db36c27d7953d8c55/1TGD082018B0201%20Low%20Voltage%20Switchgear%20cyber%20security%20aspects_white%20paper.pdf?x-sign=6YLeWdCYw1WvhhYZqef7DFUHM8MtEPwy1u9y2uv0DqsRBxbc94LaBvU2tgaulxd%2f
+* * Key takeaways: controlling authorization is extremely important (no default credentials), minimize open ports that the switchgear is allowed to communicate on, use an allowlist instead of a blocklist.
