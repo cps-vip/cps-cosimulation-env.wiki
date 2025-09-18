@@ -20,5 +20,5 @@
 * attended weekly meeting and found out that I had the wrong docker container
 * learnt about Linux basic knowledge and fundamental commands
 * successfully ran the correct docker container and obtained the image. 
-<img width="500" height="824" alt="image" src="https://github.com/user-attachments/assets/90872f55-2231-4391-8008-4795384a7647" />
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/90872f55-2231-4391-8008-4795384a7647" />
 
