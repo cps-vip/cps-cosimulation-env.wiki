@@ -51,7 +51,15 @@ We then talked about RTUs. RTUs could be useful...and we need to look into it mo
 
 We have to keep researching RTUs and see other existing software that simulates the substation. We need to ask Sam about distribution/transmission or combination of both. And also ask about OpenPDC during this meeting. And even bring up a PMU...
 
+We discussed a lot with Sam. With the PMU, we need a higher time fidelity. It is possible to do this in GridLabD through its "dynamic mode". A PMU could be implemented further down the line, once we have the foundation figured out. If we were to do a PMU, we would have to find a specific model of PMU, what it is capable of, what it needs, and we would have to find a firmware update image of it. PMUs give more detail. They look at the distortion and allows us to find faults easier.
 
+We asked him about a transmission vs a distribution substation. Sam said we could do a gateway in between but the main idea is distribution for now, to make it simple. 
+
+We also are going to begin building/looking into the RTU/data concentrator as well. It serves as a command point with the rest of the network. Sam said it would be great to implement.
+
+The networking team is writing a generic DNP3 stack/library for the devices
+
+A simple RTU model could be the outstation and serves as the master for all the devices downstream. Since the substation setup is inherently complicated, we need to determine what devices we ACTUALLY need. Our next step is to find a small substation example, the idea being "just these devices".
 
 
 **9/8/2025-9/14/2025**
