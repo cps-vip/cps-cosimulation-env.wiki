@@ -22,6 +22,7 @@ https://3phaseassociates.com/basics-of-designing-power-substations/)
 
 ![image](https://i0.wp.com/3phaseassociates.com/wp-content/uploads/2019/06/GIS-combined.png?w=1420&ssl=1)
 
-**Fall 2025 Week 4 (9/15-9/19)**
+**Fall 2025 Week 5 (9/15-9/19)**
 
 
+[Software of Substation article](https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html)
