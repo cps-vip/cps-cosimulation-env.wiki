@@ -115,6 +115,14 @@ Week 3 (9/4-9/11)
 - make sense of Safiy's work
 - learn more about gridlab-d
 
+Week 4 (9/11-9/18)
+- `docker run -p 6080:80 --security-opt seccomp=unconfined --shm-size=512m helics-image-ros` used this command to try and build docker image, it seems to have problems with ROS version, ROS2 solution?
+- Got acclimated with ROS again after long break, looked over video series for ROS2: https://www.youtube.com/watch?v=HJAE5Pk8Nyw&t=4664s
+
+### TODO:
+- try and inject some faults and see fault detection in action
+- learn more gridlab-d and about mission
+
 
 
 
