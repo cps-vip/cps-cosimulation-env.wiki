@@ -1,3 +1,30 @@
+# Week 4
+## What I did this week
+- set up the Co-simulation again
+<img width="1385" height="845" alt="Screenshot 2025-09-18 at 2 32 05 PM" src="https://github.com/user-attachments/assets/98ebf7b5-0063-4e5b-a555-2a0b2f461737" />
+
+- Used Docker to run the official GridLAB-D image (gridlabd/master).
+- Cloned the PNNL Taxonomy Feeders repository (standard U.S. distribution feeder models).
+- Selected R1-12.47-1.glm as a test case.
+
+STEP for run gradLAB-D in docker
+- Install Docker Desktop for Mac and sign in (docker login).
+In terminal type 
+`docker pull gridlabd/master`
+`docker run --platform linux/amd64 -it --rm gridlabd/master gridlabd --version`
+| Using --platform linux/amd64 silences the Apple-Silicon warning.
+
+- Go to whatever your cosimulation folder in mine 
+`cd /Users/chungmankim/Documents/GitHub/cps-cosimulation-env`
+- from there clone the feeder from git
+`git clone https://github.com/gridlab-d/Taxonomy_Feeders.git`
+- move into the Taxonomy_Feeders folder that you just cloned it
+- Pick a feeder (we’ll use R1-12.47-1.glm as an example).
+- now mount this feeder to docker
+`docker run --platform linux/amd64 -it --rm \
+  -v "$PWD:/models" -w /models \
+  gridlabd/master gridlabd R1-12.47-1.glm`
+
 # 2025 FALL Week 3
 ## At class Meeting
 - [x] Had Kickoff presentation [link](https://docs.google.com/presentation/d/1T-Q0t8YLdoDOw-8hNiewXtLhhwVjK0E2/edit?slide=id.p2#slide=id.p2)
