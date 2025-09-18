@@ -49,6 +49,9 @@ We discussed the PMU and it would be rough to implement...A hard project. Our si
 
 We then talked about RTUs. RTUs could be useful...and we need to look into it more as well.
 
+We have to keep researching RTUs and see other existing software that simulates the substation. We need to ask Sam about distribution/transmission or combination of both. And also ask about OpenPDC during this meeting. And even bring up a PMU...
+
+
 
 
 **9/8/2025-9/14/2025**
