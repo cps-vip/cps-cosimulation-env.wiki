@@ -88,9 +88,22 @@ Due to a lot of exams, I was not able to work on my files that much.
 * Met new group members and created a new security sub team.
 # 8/25/25
 * Helped create new goals and sub tasks for the security group in the kickoff presentation.
+Goals:
+1. Develop or standardize secure OT Communication frameworks: Replace insecure protocols (DNP3, Modbus) with a secure alternative.
+2. Design a plan for defense and threat monitoring: Research and find the infrastructure to secure OT devices.
+Task 1 - Research OT (operational technology) best practices and current landscape:
+Grab documentation on industry based practices and what is used in OT now.
+Task 2 - Understand devices in the substation and their security posture:
+Identify OT devices, and assess and evaluate their risks and potential threat vectors.
+Task 3 - Research and understand the holistic connection between Feeder Protection Relays (SEL-751)
+Identify features, supported protocols, and its role in substations.
+
 # 9/8/25
-Researched over SEL 751 Feeder Protection Relay and compiled notes on its functions, protocols, threat points.
-Found a paper on a some limitations of feeder protection relay
+* Researched over SEL 751 Feeder Protection Relay and compiled notes on its functions, protocols, threat points.
+* Found a paper on a some limitations of feeder protection relay
 [https://www.mdpi.com/1996-1073/18/17/4691](https://www.mdpi.com/1996-1073/18/17/4691?)
+notes: https://docs.google.com/document/d/1q1pWh-YTWBZ43YD6-COKcXT_38rmU3HZdF4v82rdtiE/edit?usp=sharing
+
 # 9/15/25
-Researching over the Hitachi Current transformer CA (230 - 800 kV).
+* Researching over the Hitachi Current transformer CA (230 - 800 kV).
+* Working on finding threat vulnerabilities and such.
