@@ -26,5 +26,42 @@ https://3phaseassociates.com/basics-of-designing-power-substations/)
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/bbccf043-9da5-4346-8240-339b7caa401f" />
 
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/33471abe-556f-48c3-a60c-db2a77630a7e" />
+Traditional protocols (DNP3, MODBUS, proprietary)
+
+Most of the early protocols in the electrical automation industry were proprietary protocols developed by device manufacturers. Although proprietary protocols work especially well with devices from the same manufacturer, lack of interoperability – along with vendor dependency – pushed electrical companies toward standard and open-source protocols. Today, device manufacturers have adopted popular standard protocols. As a result, proprietary protocols have been almost completely phased out from the industry. Like other protocols, substation automation communication protocols have evolved along with communication infrastructure improvement. Unlike slow and error-prone older protocols, newer protocols can deal with different communication mediums, recover from communication sever failures and deliver information in a more robust way.
+
+Although older protocols such as MODBUS are still used in substation automation, most of the systems have already adopted protocols like DNP3 (North America) and IEC 60870 (Europe) as their de facto default protocol.
+
+In addition to the set of rules, control headers and error recovery mechanism, traditional protocols also define the structure of a “point list.” A point list is the list of all data points the communication parties want to exchange as well as additional information such as point address and point type. The point list is defined during the configuration of a communication instance and will be deployed in the devices that will use that communication instance.
+
+The most deployed protocol architecture in substation automation industry is the Master-Slave (server-client) architecture where one or several devices called slave (or server) are polled by a master (client) device or software in some predefined intervals. In some protocols, slaves can also initiate the communication to send information to the master using a mechanism called “unsolicited response.”
+
+Although traditional protocols require more time and effort during configuration and commissioning, they are popular in the automation industry because they are easy to understand, configure and troubleshoot. 
+
+IEC 61850
+
+Faster and more reliable network infrastructure opened the possibility of implementing higher-level protocols that make the task of configuration, commissioning and testing easier – even though the protocol itself is more complex. These newer protocols tend to move from an IT-oriented paradigm to an OT-oriented paradigm where users focus mostly on “what” a device should do rather than “how” it should do it.
+
+In the early 1990s, parallel efforts were started to develop an object-oriented protocol that focuses more on the actual functions and information of a device, rather than low-level implementation detail such as register addresses and data type.
+
+As utilities tried to move toward vendor-agnostic solutions, interoperability was another main force behind new protocol developments. New protocols should make sure devices from different vendors would be able to exchange information with the least amount of configuration.
+
+The IEC 61850 standard was accepted by most of the utilities as a modern protocol that can address the shortcoming of traditional protocols. Unlike older protocols, IEC 61850 is more a suite of standards that address different aspects of a modern substation, rather than just a communication protocol. It defines in detail a standard model for each function in a substation plus the communication standards to support such a model as well the methods on how the map this model into the lower level communication. IEC 61850 also addresses necessary hardware requirements for a substation-grade device and defines a communication language that can be used to exchange a substation or a device model.
+
+Although traditional protection systems tend to be completely separated from the automation and control system – and are still relying on dedicated hardwire signals between CTs and PTs and relays– IEC 61850 presents a system model where protection data points could be exchanged on a shared Ethernet link. It implements necessary measures to make sure this information will be delivered in a deterministic way within a redefined period of time.
+
+GOOSE and sample values concepts in IEC 61850, define the object models and communication criteria that can be used to exchange protection information (e.g. voltage, current, breaker status) over a dedicated ethernet link called process bus (in less than 4 ms to comply with protection system time constraints). This reduces the amount of wiring in a protection system because all the wires between CTs, PTs and protection relays can now be merged into one ethernet cable.
+
+IEC 61850 also includes testing methods a user can refer to during the commissioning or maintenance phase of a project to make sure all devices are functioning according to the requirement of the project – and to isolate problems during a troubleshooting session.
+
+Physical communication: Modem, serial, copper ethernet , fiber, radio, cellular 
+Being connected to a substation and retrieving vital information from remote devices has always been a challenge for system designers. Not all the substations are of the same size or importance. Many substations are in remote areas where communication could be the biggest challenge when it comes to monitoring a substation.
+
+Early remote monitoring started by using modems on telephones or leased lines. At the time when most of the devices in the field had very limited communication capabilities, these methods of communication were sufficient for most situations. Initial efforts were made using a gateway device in the field that would concentrate information it was receiving from serial devices and send that information to a master station using a modem based on a predefined time schedule. Concentrating information would improve the communication (and reduce the cost) as sending data points in one burst would reduce the communication time – as compared to sending small data packets from different devices over a longer period of time.
+
+In modern substations, most devices communicate via ethernet links. Data from different devices is sent to the control centers via various communication mediums. Utilities generally prefer to install their own inter-sub communication infrastructure using fiber-optic links or radio mesh systems but in some cases, especially in remote areas or smaller substations, using cellular modems becomes more practical.  
+
+Although using a public infrastructure such as cellular networks can reduce maintenance costs, it also raises concerns about security and availability. 
 
 [Software of Substation article](https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html)
