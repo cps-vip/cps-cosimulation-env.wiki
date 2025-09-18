@@ -21,9 +21,9 @@ In terminal type
 - move into the Taxonomy_Feeders folder that you just cloned it
 - Pick a feeder (we’ll use R1-12.47-1.glm as an example).
 - now mount this feeder to docker
-`docker run --platform linux/amd64 -it --rm \
+``docker run --platform linux/amd64 -it --rm \
   -v "$PWD:/models" -w /models \
-  gridlabd/master gridlabd R1-12.47-1.glm`
+  gridlabd/master gridlabd R1-12.47-1.glm``
 
 # 2025 FALL Week 3
 ## At class Meeting
