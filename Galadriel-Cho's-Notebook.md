@@ -32,3 +32,5 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 ## Week 4 - 09/11/25
 - Completed ["Getting Ready to Build Robots with ROS series"](https://www.youtube.com/watch?v=BcjHyhV0kIs&list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&index=7) by Articulated Robotics
 - Learned about how Denial of Service, Man in the Middle, and MAC Flooding is performed through ARP Poisoning Attacks through this [article](https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf).
+- Completed ROS tutorial [playlist](https://www.youtube.com/playlist?list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni)
+- Learned about Gazebo, LIDAR, depth cameras, SLAM
