@@ -83,6 +83,7 @@ Due to a lot of exams, I was not able to work on my files that much.
 * Finished implementing my python class, which takes into account statistics such as mean and standard deviations of voltage levels.
 <img width="855" alt="image" src="https://github.com/user-attachments/assets/5638e7f5-b065-4aa6-941f-f3da81730950" />
 * Worked on final presentation as well as final paper.
+
 # 8/18/25
 * Met new group members and created a new security sub team.
 # 8/25/25
