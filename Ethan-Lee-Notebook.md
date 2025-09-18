@@ -91,5 +91,6 @@ Due to a lot of exams, I was not able to work on my files that much.
 # 9/8/25
 Researched over SEL 751 Feeder Protection Relay and compiled notes on its functions, protocols, threat points.
 Found a paper on a some limitations of feeder protection relay
+[https://www.mdpi.com/1996-1073/18/17/4691](https://www.mdpi.com/1996-1073/18/17/4691?)
 # 9/15/25
 Researching over the Hitachi Current transformer CA (230 - 800 kV).
