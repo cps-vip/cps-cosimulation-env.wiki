@@ -24,6 +24,6 @@ https://3phaseassociates.com/basics-of-designing-power-substations/)
 
 **Fall 2025 Week 5 (9/15-9/19)**
 
-![f](https://www.eaton.com/content/dam/eaton/products/utility-and-grid-solutions/grid-automation-systems/smp-gateway-automation-platform/substation-automation.jpg.transform/default-desktop/image.jpg)
+[alt](https://www.eaton.com/content/dam/eaton/products/utility-and-grid-solutions/grid-automation-systems/smp-gateway-automation-platform/substation-automation.jpg.transform/default-desktop/image.jpg)
 
 [Software of Substation article](https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html)
