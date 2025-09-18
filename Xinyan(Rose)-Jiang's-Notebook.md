@@ -15,3 +15,10 @@
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/4ffaf7a1-07bf-4c24-abfa-c5a6fb2871f1" />  
 * attended weekly ROS/HELICS meeting online
 * continued working on studying LiDar confidence levels and calculation
+
+### WEEK5
+* attended weekly meeting and found out that I had the wrong docker container
+* learnt about Linux basic knowledge and fundamental commands
+* successfully ran the correct docker container and obtained the image. 
+<img width="500" height="824" alt="image" src="https://github.com/user-attachments/assets/90872f55-2231-4391-8008-4795384a7647" />
+
