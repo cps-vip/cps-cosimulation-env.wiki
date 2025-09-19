@@ -33,6 +33,13 @@ Thanksgiving Break!
 - [ ] Small Substation Example
 - [ ] Research RTU
 - [ ] Look at NERC CIP (regulations, laws, etc)
+- [ ] Write callbacks
+
+We will find a small substation example that has the "barest bones" of what we need to implement. Also, huge win! The networking team has made great progress. Once they finish the wrappers, we can start integrating DNP3. The device modeling team should start writing callbacks. Just a highlevel design. The system should be capable of getting requests from the master and routing them appropriately. The callback interface is still in the works but probably should be a table of functions? The master through a library will invoke functions through this interface. We also may need to decide how the interface will expose these functions. Each function in the callback table (which is all in the website below), will be responsible for handling specific datapoints/operations requested by the master. The list of operations has quite a bit but it is standardized. We need to review and implement logic for each supported operation. All this logic can be implemented in Python!
+
+
+https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls
+
 
 **9/15/2025-9/21/2025**
 - [X] Determine what kind of substation we are modeling
