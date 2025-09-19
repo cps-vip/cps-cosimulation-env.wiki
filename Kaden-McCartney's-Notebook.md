@@ -66,7 +66,7 @@ Well, in a very unlucky coincidence, it turns out that the code from that video 
 
 Some of the issues still remain though with logging. As mentioned in [this](https://github.com/cps-vip/cps-cosimulation-env/wiki/Kaden-McCartney's-Notebook#outstanding-issues) notebook entry, trying to use the logger in client_state_on_change still doesn't work (deadlocks). This may be the actual situation where free-threading is useful, since I believe this one may be a logic-based deadlock (rather than a Python version issue like with the binary input callback).
 
-Our Thursday meeting was uneventful. At our Friday meeting, I let the team know of my progress. There wasn't any other news, and Jude wasn't there to give an update on the Docker work.
+Our Thursday meeting was uneventful. At our Friday meeting, I let the team know of my progress. There wasn't any other news, and Jude wasn't there to give an update on the Docker work. After the meeting, I fixed the problem in Piper's branch ([commit](https://github.com/cps-vip/dnp3-example/commit/c596a50cf0290dbce57a1171e4ca33db43c87c30)) related to a null pointer dereference. Now, we have an example of making an update to the outstation's database, and the master station seeing the update.
 
 **TLDR;** Python 3.14 fixed the biggest issue, no free-threading necessary. Some logging issues still remain though.
 
