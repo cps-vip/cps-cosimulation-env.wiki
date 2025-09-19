@@ -66,7 +66,7 @@ Well, in a very unlucky coincidence, it turns out that the code from that video 
 
 Some of the issues still remain though with logging. As mentioned in [this](https://github.com/cps-vip/cps-cosimulation-env/wiki/Kaden-McCartney's-Notebook#outstanding-issues) notebook entry, trying to use the logger in client_state_on_change still doesn't work (deadlocks). This may be the actual situation where free-threading is useful, since I believe this one may be a logic-based deadlock (rather than a Python version issue like with the binary input callback).
 
-TLDR: Python 3.14 fixed the biggest issue, no free-threading necessary. Some logging issues still remain though.
+**TLDR;** Python 3.14 fixed the biggest issue, no free-threading necessary. Some logging issues still remain though.
 
 ## 09/08 - 09/14
 - [ ] Work on free-threading
