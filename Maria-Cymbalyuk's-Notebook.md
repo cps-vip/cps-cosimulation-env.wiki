@@ -60,6 +60,7 @@ We also are going to begin building/looking into the RTU/data concentrator as we
 The networking team is writing a generic DNP3 stack/library for the devices
 
 A simple RTU model could be the outstation and serves as the master for all the devices downstream. Since the substation setup is inherently complicated, we need to determine what devices we ACTUALLY need. Our next step is to find a small substation example, the idea being "just these devices".
+<img width="482" height="450" alt="bettervip" src="https://github.com/user-attachments/assets/30abea79-19e5-47b3-90d8-7c458053ab62" />
 
 
 **9/8/2025-9/14/2025**
