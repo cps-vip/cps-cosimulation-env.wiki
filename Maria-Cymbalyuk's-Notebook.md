@@ -30,12 +30,14 @@ Thanksgiving Break!
 
 
 **9/22/2025-9/28/2025**
-
+- [ ] Small Substation Example
+- [ ] Research RTU
+- [ ] Look at NERC CIP (regulations, laws, etc)
 
 **9/15/2025-9/21/2025**
 - [X] Determine what kind of substation we are modeling
 - [ ] Write out in pure English api diagram
-- [X] Look more at PMU/RTU
+- [X] Look more at PMU and discuss RTU/PMU
 - [ ] Look at NERC CIP (regulations, laws, etc)
 - [ ] Continue research into industrial systems and network security secure protocols
 
