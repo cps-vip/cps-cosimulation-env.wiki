@@ -35,5 +35,5 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 - Completed ROS tutorial [playlist](https://www.youtube.com/playlist?list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni)
 - Learned about Gazebo, LIDAR, depth cameras, SLAM
 
-## Week 4 - 09/18/25
+## Week 5 - 09/18/25
 - Learned the basics of UNIX terminal during class
