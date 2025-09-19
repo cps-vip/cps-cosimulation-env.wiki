@@ -1,3 +1,29 @@
+# Fall 2025
+
+# Week 4
+### Tasks:
+- [ ] Learn more about Python free threading
+* I’m trying to look more into the back-trace of the SIGSEV error. Its a problem with the Py_BEGIN_CRITICAL_SECTION() call and I can't tell if the error is from improper usage or something else with free threaded python.
+
+# Week 3
+### Tasks:
+- [x] Get qemu environment setup for c_api example
+* We presented the Kickoff presentation.
+* In the sub-team meeting I decided to try to look into the free threading with Kaden and Bermet.
+
+# Week 2
+### Tasks:
+- [x] Kickoff Presentation
+* In the subteam meeting we divided up slides. I am working on the HELICS integration slide which is fairly similar to where the final presentation from last semester left off.
+* Found a [pdf](https://www.rd.usda.gov/files/UEP_Bulletin_1724E-300.pdf) for designing substations. It is outdated, but gives a lot of basics.
+* Need to look more into simulation of substations. I’ve seen a lot of examples of the IEEE 4 node system in gridlabd, but gridlabd doesn’t
+
+# Week 1
+Introduction for new members and welcoming back returning members.
+
+
+# Spring 2025 
+
 # Week 4
 _1/27/2025-2/2/2025_
 Working on a python script to create the JSON Files. So far the program creates a correctly formatted JSON file and allows you to pull publications from other files found in src (I need to add in the distribution and transmission files as well). The mapping from publications to subscriptions is a little weird and does not allow custom input and needs to be made more flexible for the different types of subscriptions. [Python Script](https://github.com/cps-vip/cps-cosimulation-env/blob/helics-integration/device_modeling/helicsJSONmaker.py)
@@ -22,8 +48,8 @@ Covered more details on the cosim and began working on kickoff presentation. I a
 _1/6/2025-1/12/2024_
 Introduction to the cosimulation and how it works
 
-#2025
 
+# 2025
 
 # Week 15:
 _11/28/24-12/4/24_
