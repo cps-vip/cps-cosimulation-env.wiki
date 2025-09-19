@@ -1,4 +1,73 @@
 # Fall 2025
+## 09/15 - 09/21
+- [x] Work on free-threading
+
+Warning - This notebook entry is a bit all over the place, partly because I was switching between different tests very rapidly and updating the entry while doing this. I'll have a TLDR at the end.
+
+Since I was segfaulting on Py_BEGIN_CRITICAL_SECTION, I figured there was something fundamentally wrong with what I was doing. As such, I created a new project without any of the dnp3 baggage to try to get free-threading working. As expected, even a barebones version of the project was segfaulting with Py_BEGIN_CRITICAL_SECTION. After that, I tried going back to a regular Python threading build, and here I realized something deeper was wrong - I couldn't even get things working using the GIL. Here's what the simplest test code looks like:
+
+```C
+PyObject *global_binary_input_callback = NULL;
+
+void internal_binary_input_callback() {
+    PyGILState_STATE gstate;
+    gstate = PyGILState_Ensure();
+    printf("Acquired GIL!\n");
+
+    PyObject_CallNoArgs(global_binary_input_callback);
+
+    PyGILState_Release(gstate);
+}
+
+static PyObject* add_binary_input_callback(PyObject *self, PyObject *args) {
+    if (!PyArg_ParseTuple(args, "O", &global_binary_input_callback)) {
+        return 0;
+    }
+
+    global_self = self;
+
+    if (!PyCallable_Check(global_binary_input_callback)) {
+        return 0;
+    }
+    Py_RETURN_NONE;
+}
+
+void *thread_func(void *arg) {
+    internal_binary_input_callback();
+    pthread_exit(NULL);
+}
+
+pthread_t tids[100];
+static PyObject* start_master(PyObject *self, PyObject *args) {
+    pthread_mutex_init(&lock, NULL);
+    for (int i = 0; i < 100; i++) {
+        pthread_create(&tids[i], NULL, thread_func, NULL);
+    }
+    Py_RETURN_NONE;
+}
+
+static PyObject* stop_master(PyObject *self, PyObject *args) {
+    for (int i = 0; i < 100; i++) {
+        pthread_join(tids[i], NULL);
+    }
+    Py_RETURN_NONE;
+}
+```
+
+Yet for some reason, the call to PyGILState_Ensure() never finished on any of the threads! So, I went searching online for deadlocks related to PyGILState_Ensure, and I found [this comment](https://github.com/python/cpython/issues/96071#issuecomment-1220310272). The difference from that example and my code is Py_BEGIN_ALLOW_THREADS and Py_END_ALLOW_THREADS. And somehow, adding these in start_master and end_master fixed the problem. According to the [documentation](https://docs.python.org/3/c-api/init.html#releasing-the-gil-from-extension-code), Py_BEGIN_ALLOW_THREADS is used before blocking I/O that doesn't access Python objects, which I guess pthread_create and pthread_join fall under. 
+
+But... I don't know if this is particularly helpful for the real project since the threads are created by the Tokio runtime.
+
+After that, I went back to experimenting with free-threading. In a rather baffling case of bad naming, you still need to call PyGILState_Ensure when the GIL is disabled ([link](https://docs.python.org/3/howto/free-threading-extensions.html#thread-state-and-gil-apis)). That fixed the Py_BEGIN_CRITICAL_SECTION segfaulting, and the test was working properly.
+
+Naturally, I tried applying this to the (callback_not_working branch)[https://github.com/cps-vip/dnp3-example/tree/callback_not_working], and to my surprise, it worked! However, this confused me a lot... now that I reverted to using PyGILState_Ensure, this is effectively the same code I used for [this video](https://www.youtube.com/watch?v=egK3IAOdUaE). So why work now?
+
+Well, in a very unlucky coincidence, it turns out that the code from that video would've worked perfectly fine if I had written it a couple months later... Python 3.14 fixed whatever issue was causing the segfaulting and deadlocks. The exact same code segfaults on Python 3.13. I could've saved the last few weeks of work if I had just tried the same code with a newer Python version.
+
+Some of the issues still remain though with logging. As mentioned in [this](https://github.com/cps-vip/cps-cosimulation-env/wiki/Kaden-McCartney's-Notebook#outstanding-issues) notebook entry, trying to use the logger in client_state_on_change still doesn't work (deadlocks). This may be the actual situation where free-threading is useful, since I believe this one may be a logic-based deadlock (rather than a Python version issue like with the binary input callback).
+
+TLDR: Python 3.14 fixed the biggest issue, no free-threading necessary. Some logging issues still remain though.
+
 ## 09/08 - 09/14
 - [ ] Work on free-threading
 
