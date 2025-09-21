@@ -228,7 +228,7 @@ Team meeting:
 
 Individual time:
 * Work on Kick-off presentation
-  * Merge NAV
+  * Merge NAV team with fault dectection team
 
 ### Week 3 (1 September - 7 September)
 Team meeting:
@@ -244,6 +244,14 @@ Team meeting:
 * Give resources and help new member learn ROS and our current progress
 * To be continue
 
-Individual meeting:
-* read over NAV2 library to figure out how to implement way point navigation
-* To be continue
+Individual time:
+* re-familiarize myself with ROS and HELICS by looking through the code and rerun the NAV2 program from last year
+* read through NAV2 Library to figure out how to implement way-point navigation
+
+### Week 5 (15 September - 21 September)
+
+Team meeting:
+* Nothing worth noting
+
+Individual time:
+* Looking in move_base library to publish pose goal to NAV2
