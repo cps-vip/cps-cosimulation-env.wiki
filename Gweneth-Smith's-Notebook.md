@@ -9,3 +9,9 @@ This is the slide I was tasked with presenting.
 <img width="1000" height="500" alt="Welcome Presentation Slide" src="https://github.com/user-attachments/assets/c8c3ea2c-5591-44e0-8281-6e17e4cc6aad" />
 ## Week Four - 9/11/2025
 During the second sub-team meeting, we discussed in detail the tasks of each member, and I started on my task of watching the ROS tutorial videos and getting the docker image working. The complete playlist is https://youtube.com/playlist?list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&si=UeIONITkxkBy3_NT However when it comes to setting up the docker package, I can't seem to figure it out,  nor do I know exactly what questions to ask for troubleshooting, so I will be asking for help in the next in-person meeting.
+## Week Five - 9/18/2025
+I was able to figure out some of my docker image issues, but for some reason, I'm still having problems, so I will try to schedule a meeting with someone outside of normal meetings to get my image up and running.
+<img width="872" height="432" alt="Docker image issues" src="https://github.com/user-attachments/assets/54e682ee-7b5d-4932-ac86-df2b49a923fa" />
+We learned a good bit about how to navigate in Linux, which was very helpful and adds a lot of important context.
+I also read through some articles provided by Shrayes on security in ROS to better be prepared for when I finally get the docker image running:
+https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf
