@@ -12,6 +12,6 @@ During the second sub-team meeting, we discussed in detail the tasks of each mem
 ## Week Five - 9/18/2025
 I was able to figure out some of my docker image issues, but for some reason, I'm still having problems, so I will try to schedule a meeting with someone outside of normal meetings to get my image up and running.
 <img width="872" height="432" alt="Docker image issues" src="https://github.com/user-attachments/assets/54e682ee-7b5d-4932-ac86-df2b49a923fa" />
-We learned a good bit about how to navigate in Linux, which was very helpful and adds a lot of important context.
-I also read through some articles provided by Shrayes on security in ROS to better be prepared for when I finally get the docker image running:
+We also learned a good bit about how to navigate in Linux, which was very helpful and adds a lot of important context.
+Lastly, I read through some articles provided by Shrayes on security in ROS to better be prepared for when I finally get the docker image running:
 https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf
