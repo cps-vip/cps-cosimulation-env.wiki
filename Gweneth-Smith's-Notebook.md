@@ -15,3 +15,4 @@ I was able to figure out some of my docker image issues, but for some reason, I'
 We also learned a good bit about how to navigate in Linux, which was very helpful and adds a lot of important context.
 Lastly, I read through some articles provided by Shrayes on security in ROS to better be prepared for when I finally get the docker image running:
 https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf
+## Week Six - 9/25/2025
