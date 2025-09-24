@@ -6,7 +6,7 @@ I'll be very busy with other classes this week and the next, so I'm not going to
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/d276f098-ba8a-4b1e-8f0b-3ba99f32cbb9" />
 
-Definitely looking forward to Jude finishing the Docker image.
+Once Jude finishes the Docker image, the rest of the team should be able to move a lot faster. Also, I plan on replacing the very inefficient `python -m build` with `uv build`, which is significantly faster in my testing.
 
 ## 09/15 - 09/21
 - [x] Work on free-threading
