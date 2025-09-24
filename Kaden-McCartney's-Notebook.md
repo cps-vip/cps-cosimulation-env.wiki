@@ -1,4 +1,13 @@
 # Fall 2025
+## 09/22 - 09/28
+- [ ] Support teammates
+
+I'll be very busy with other classes this week and the next, so I'm not going to be able to make much technical progress. For an assignment in another class (any project worked, but I conveniently already had the Debian image for this VIP), I measured the time to build dnp3-example (specifically [this commit](https://github.com/cps-vip/dnp3-example/commit/fc98291678fc6649ed8e29c411c07d3a42ad0572)) in different environments.
+
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/d276f098-ba8a-4b1e-8f0b-3ba99f32cbb9" />
+
+Definitely looking forward to Jude finishing the Docker image.
+
 ## 09/15 - 09/21
 - [x] Work on free-threading
 
