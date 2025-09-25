@@ -6,9 +6,13 @@
 I found the method to test if my dnp3_binary_input_transaction wrapper method works, but it turns out I was already using it from last semester.
 <img width="952" height="125" alt="Screenshot 2025-09-16 at 2 28 42 PM" src="https://github.com/user-attachments/assets/fbddf7e0-7333-4c07-af24-5fda3d1cd950" />
 I tried to print the result here:
+
 <img width="741" height="496" alt="Screenshot 2025-09-25 at 11 19 17 AM" src="https://github.com/user-attachments/assets/1d90577f-1bb4-4b9f-b328-6e6d373affcf" />
+
 but it's not working and I'm not sure why. 
+
 <img width="674" height="289" alt="Screenshot 2025-09-25 at 11 20 11 AM" src="https://github.com/user-attachments/assets/eee7373c-8bb2-4857-884d-9e1fa378d6a1" />
+
 The print methods from the dnp3_binary_input_transaction wrapper method show but not the ones from the binary_transaction method. 
 
 
