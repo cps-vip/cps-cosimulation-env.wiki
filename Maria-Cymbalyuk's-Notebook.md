@@ -30,7 +30,7 @@ Thanksgiving Break!
 
 
 **9/22/2025-9/28/2025**
-- [ ] Small Substation Example
+- [X] Small Substation Example
 - [ ] Research RTU
 - [ ] Look at NERC CIP (regulations, laws, etc)
 - [ ] Write callbacks
@@ -39,6 +39,17 @@ We will find a small substation example that has the "barest bones" of what we n
 
 
 https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls
+
+After some research, I have some idea of what we can do to make the "bare bones substation". I am thinking of having
+- 1 binary input called breakerClosed (index 0)
+- 1 analog input called feederAmps (index 0)
+- 1 binary output we can control called breakerCmd (index 0) through Group12Var1 (latch on/off)
+And possibly optionally, make 1 analog output through Group41? If I am understanding correctly, we can do the master library go to wrappers (routes request, grp/var/index) and then to python callbacks (logic and update, point values and returns). 
+The "breakerClosed" is read only feedback to the master where True means breaker is closed. This will be updated internally when a control succeeds
+The "feederAmps" will be read only measurement (like amps). We can hold a float and the let the read path expose it.
+The "breakerCmd" is the command object the master sends. The select validates (no state change). The operate or directOperate does the action. Value 1 is latch on which makes the breakerClosed = True, value 0 is latch off where the breakerClosed = False. With the analog output, we can set a target instead of doing just on and off.
+
+
 
 
 **9/15/2025-9/21/2025**
