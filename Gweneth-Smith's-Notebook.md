@@ -17,5 +17,5 @@ Lastly, I read through some articles provided by Shrayes on security in ROS to b
 https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf
 ## Week Six - 9/25/2025
 In the VIP meeting, we did the wireshark exercise and determined how to identify pretty reasonably a cyber-physical system based off the pattern of which devices are speaking to each other, and the frequency/size of data being sent. Learned a good bit about addresses and how devices tend to communicate on a local network in the process of learning how to generally start investigating a network.
-<img width="2560" height="1464" alt="WireShark" src="https://github.com/user-attachments/assets/dd312e5f-aa5c-4c2c-99f0-fd5f2a1bf9ea" />
+<img width="800" height="500" alt="WireShark" src="https://github.com/user-attachments/assets/dd312e5f-aa5c-4c2c-99f0-fd5f2a1bf9ea" />
 
