@@ -1,12 +1,41 @@
 # Fall 2025
-## 09/22 - 09/28
-- [ ] Support teammates
+## 09/29 - 10/05
+- [ ] Work on midterm paper
 
-I'll be very busy with other classes this week and the next, so I'm not going to be able to make much technical progress. For an assignment in another class (any project worked, but I conveniently already had the Debian image for this VIP), I measured the time to build dnp3-example (specifically [this commit](https://github.com/cps-vip/dnp3-example/commit/fc98291678fc6649ed8e29c411c07d3a42ad0572)) in different environments.
+## 09/22 - 09/28
+- [x] Work on improving the build system
+
+For an assignment in another class (any project worked, but I conveniently already had the Debian image for this VIP), I measured the time to build dnp3-example (specifically [this commit](https://github.com/cps-vip/dnp3-example/commit/fc98291678fc6649ed8e29c411c07d3a42ad0572)) in different environments.
 
 <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/d276f098-ba8a-4b1e-8f0b-3ba99f32cbb9" />
 
-Once Jude finishes the Docker image, the rest of the team should be able to move a lot faster. Also, I plan on replacing `python -m build` with `uv build`, which is significantly faster in my testing.
+Once Jude finishes the Docker image, the rest of the team should be able to move a lot faster. To further support this, I have ported from setuptools to uv and scikit-build-core (commit). uv is the newest Python virtual environment solution on the block and runs extremely fast compared to the default Python tooling. uv is a replacement for pip, so any pip commands become `uv pip ...`. scikit-build-core is the build backend - that is the system building the extension module - and will replace the [current backend, setuptools](https://github.com/cps-vip/dnp3-example/blob/fc98291678fc6649ed8e29c411c07d3a42ad0572/c_api_example/dnp3-module/pyproject.toml). Currently, sci-kit-learn is the only available option for use with uv, as the [uv documentation](https://docs.astral.sh/uv/concepts/projects/init/#projects-with-extension-modules) states the following:
+
+> Creating a project with an extension module requires choosing an alternative build system. uv supports creating projects with the following build systems that support building extension modules:
+> * [maturin](https://www.maturin.rs/) for projects with Rust
+> * [scikit-build-core](https://github.com/scikit-build/scikit-build-core) for projects with C, C++, FORTRAN, Cython
+
+Conveniently, scikit-build-core integrates with CMake, which is already being used to bring in the dnp3 Rust library. To use this new build system, the interface remains the exact same:
+
+```bash
+./install_module.sh
+
+source venv/bin/activate
+
+python run.py
+
+# To test everything worked, look at simulation.log
+cat simulation.log
+```
+
+If you want to see the final build outputs (as opposed to only seeing that the module installed), run `uv build` in the dnp3-module directory. The sdist and wheel files will be in the `dist` directory. For those unfamiliar with Python wheels, they are just special zip files that Python recognizes as an importable module. The sdist is a tar of all the source files used to make the module, and doesn't have any use for our project. We don't easily see these file with `./install_module.sh`, but if you look carefully at the end of the output of the command, you'll notice "Created dnp3-1.0.0-cp314-cp314-linux_x86_64.whl." Since `uv build` doesn't respect the build-dir specified in pyproject.toml (which is used to cache the dnp3 library), we use `uv pip install` instead, which creates the wheel somewhere in uv's cache instead of in a nice dist directory like `uv build`.
+
+Some technical notes:
+* libdnp3_ffi.so is copied into the wheel by a CMake install command at the bottom of the CMakeLists.txt. This manual copy was the best way I could find of including the .so in the wheel. To facilitate proper linking with this, I set the runtime path for the master/outstation/tcpserver binaries to $ORIGIN, which is the current directory.
+* The CMAKE_BUILD_TYPE can be changed to Release when we integrate DNP3 with the cosimulation repo.
+* CMAKE_EXPORT_COMPILE_COMMANDS is set to generate compile_commands.json in the build directory, which gives LSPs the info they need.
+* As mentioned above, the build directory is necessary to avoid reinstalling the dnp3 library every time. To see what I mean, just run `uv build` multiple times, and you will notice a lot of downloading. If you run `uv pip install --verbose .` multiple times, you will only see the downloading on the first run. 
+* scikit-build-core uses ninja instead of make by default.
 
 ## 09/15 - 09/21
 - [x] Work on free-threading
