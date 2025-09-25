@@ -16,6 +16,6 @@ We also learned a good bit about how to navigate in Linux, which was very helpfu
 Lastly, I read through some articles provided by Shrayes on security in ROS to better be prepared for when I finally get the docker image running:
 https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf
 ## Week Six - 9/25/2025
-In the VIP meeting, we did the wireshark exercise and determined how to identify pretty reasonably a cyber-physical system based off the pattern of which devices are speaking to each other, and the frequency/size of data being sent. Learned a good bit about addresses and how devices tend to communicate on a local network in the process of learning how to generally start investigating a network.
+I first downloaded wireshark at https://www.wireshark.org/download.html and the in the VIP meeting for this week, we did a really neat wireshark exercise and determined how to identify pretty reasonably a cyber-physical system based off the pattern of which devices are speaking to each other, and the frequency/size of data being sent. Learned a good bit about addresses and how devices tend to communicate on a local network in the process of learning how to generally start investigating a network.
 <img width="800" height="500" alt="WireShark" src="https://github.com/user-attachments/assets/dd312e5f-aa5c-4c2c-99f0-fd5f2a1bf9ea" />
 
