@@ -38,4 +38,4 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 ## Week 5 - 09/18/25
 - Learned the basics of UNIX terminal during class
 - Downloaded and set up Wireshark
-- Read "Security on ROS: analyzing and exploiting vulnerabilities of ROS-based systems" by Teixeira, Maurell, Drews-Jr
+- Read "Security on ROS: analyzing and exploiting vulnerabilities of ROS-based systems" by Teixeira, Maurell, Drews-Jr and learned about how an ARP Poisoning MITM attack can compromise the confidentiality, integrity, and availability of a ROS system's data
