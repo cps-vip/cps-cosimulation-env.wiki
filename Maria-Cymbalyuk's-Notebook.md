@@ -44,8 +44,8 @@ After some research, I have some idea of what we can do to make the "bare bones 
 - 1 binary input called breakerClosed (index 0)
 - 1 analog input called feederAmps (index 0)
 - 1 binary output we can control called breakerCmd (index 0) through Group12Var1 (latch on/off)
-And possibly optionally, make 1 analog output through Group41? If I am understanding correctly, we can do the master library go to wrappers (routes request, grp/var/index) and then to python callbacks (logic and update, point values and returns). 
 
+And possibly optionally, make 1 analog output through Group41? If I am understanding correctly, we can do the master library go to wrappers (routes request, grp/var/index) and then to python callbacks (logic and update, point values and returns). 
 The "breakerClosed" is read only feedback to the master where True means breaker is closed. This will be updated internally when a control succeeds
 The "feederAmps" will be read only measurement (like amps). We can hold a float and the let the read path expose it.
 The "breakerCmd" is the command object the master sends. The select validates (no state change). The operate or directOperate does the action. Value 1 is latch on which makes the breakerClosed = True, value 0 is latch off where the breakerClosed = False. With the analog output, we can set a target instead of doing just on and off.
