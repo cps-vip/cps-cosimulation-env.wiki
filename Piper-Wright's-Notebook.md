@@ -1,10 +1,13 @@
 #####   Fall 2025
+# Week 6 Sep 22 - 26
+
 
 # Week 5 Sep 15 - 19
 <img width="952" height="125" alt="Screenshot 2025-09-16 at 2 28 42 PM" src="https://github.com/user-attachments/assets/fbddf7e0-7333-4c07-af24-5fda3d1cd950" />
 
 
 # Week 4 Sep 8 - 12
+- [X] Work on error
 In the main meeting Kayden helped me to get python updated for my files. In class, Kayden and I also discussed what I need to do next, which is finding a method in the dnp3.h file that I can use to access the database (like read values), so that I can check if the python wrapper functions I made last semester are working. We had a very short subteam meeting and did not discuss much. 
 
 # Week 3 Sep 1 - 5
