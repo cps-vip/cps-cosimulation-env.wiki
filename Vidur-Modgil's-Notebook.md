@@ -546,4 +546,9 @@ I refined the presentation deck, adding preliminary figures and a clear roadmap.
 ### 9/9-9/16
 I didnt make much progress this week since I was preparing for an interview.
 ### 9/17-9/24
-I am going through the PACE documentation to figure out how to connect to the cluster.
+I am going through the PACE documentation to figure out how to connect to the cluster. To be thorough, I will document the steps that I used to get onto PACE here:
+1. ```shell
+ssh vmodgil3@ login-ice.pace.gatech.edu,
+```
+1. Since we don't want to run compute-intensive jobs on the login node, we can request a node using slurm: ```salloc --time=01:00:00 --ntasks=1``` We do not specify a node, since pace allocates us one according to our needs. If you want a specific compute node (ie cpu, gpu), you can view this info using ```sinfo -N -l```. This will list nodes with their allocations as well as wheter its a cpu/gpu node.
+1. Since the repo is public, you can just directly clone it intoour environment.
