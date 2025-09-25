@@ -552,3 +552,5 @@ I am going through the PACE documentation to figure out how to connect to the cl
 
 1. Since we don't want to run compute-intensive jobs on the login node, we can request a node using slurm: ```salloc --time=01:00:00 --ntasks=1``` We do not specify a node, since pace allocates us one according to our needs. If you want a specific compute node (ie cpu, gpu), you can view this info using ```sinfo -N -l```. This will list nodes with their allocations as well as wheter its a cpu/gpu node.
 1. Since the repo is public, you can just directly clone it intoour environment.
+
+I still need to figure out the appropriate way to get a python package manager onto a node. Maybe I should just zip the required packages up and scoop it onto a pace node?
