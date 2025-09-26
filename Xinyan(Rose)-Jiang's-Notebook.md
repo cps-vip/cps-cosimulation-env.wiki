@@ -22,3 +22,9 @@
 * successfully ran the correct docker container and obtained the image. 
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/90872f55-2231-4391-8008-4795384a7647" />
 
+### WEEK6
+* Continued reading research papers regarding Lidar. 
+* Participated in weekly subteam meeting, and updated my progress on learning Lidar. 
+* Installed Wireshark prior to the Thursday class session. 
+* Learnt about how to use wireshark to study network traffic using a sample data of packet cap. 
+
