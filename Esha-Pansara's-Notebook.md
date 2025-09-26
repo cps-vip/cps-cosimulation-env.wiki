@@ -69,3 +69,6 @@
 * Learned how to identify source/destination IPs, ports, and different types of traffic.
 * Here are the images: ![Wireshark exercise](https://github.com/user-attachments/assets/a1973e93-6e51-4c45-9c06-160cae097f72)
 ![Wireshark exercise](https://github.com/user-attachments/assets/25d52a72-3110-4f59-a7e6-66d5eb2f80f4)
+
+### 9/25/2025 - Personal Time
+* I was advised to replicate the work from last semester to get familiar with how the navigation works, using the documentation and [Natalie](https://github.com/cps-vip/cps-cosimulation-env/wiki/Natalie-Ajemian's-Notebook) and [Ngyuyen's](https://github.com/cps-vip/cps-cosimulation-env/wiki/Nguyen-Nguyen's-Notebook) notebooks.
