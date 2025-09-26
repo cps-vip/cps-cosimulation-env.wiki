@@ -37,6 +37,15 @@ Some technical notes:
 * As mentioned above, the build directory is necessary to avoid reinstalling the dnp3 library every time. To see what I mean, just run `uv build` multiple times, and you will notice a lot of downloading. If you run `uv pip install --verbose .` multiple times, you will only see the downloading on the first run. 
 * scikit-build-core uses ninja instead of make by default.
 
+Our Thursday meeting was taken up by a Wireshark walkthrough. At the Friday meeting, we discussed the midterm paper. The roles are the following:
+* I'm updating our technical progress in the "Integrating DNP3" section
+* Alex is creating a diagram to add to that section
+* Piper will write the text to explain that diagram
+* Bermet will rewrite parts of the "Substation Network Architecture" section to talk about future TLS integration
+* Jude will update the executive summary
+
+Also, Alex mentioned he wasn't having the same logging issues I was having (mentioned in the previous entry) with client_state_on_change. He was totally right - somehow, I forgot to test the code with free-threading enabled. Now there are no known issues with integration!!! We have a working example of calling outstation functionality from Python in Piper's branch (showing a database transaction), a working example of a callback written in Python (in the now outdated name "callback-not-working" branch), and a much faster build system in main. It's all coming together finally!
+
 ## 09/15 - 09/21
 - [x] Work on free-threading
 
