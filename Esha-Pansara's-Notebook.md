@@ -64,9 +64,9 @@
 * Discussed about each other's progress and what the newcomers should start looking at. 
 
 ### 9/25/2025 - Class meeting
-* Opened and analyzed a packet capture (pcap) file using Wireshark.  
-* Discussed network connections, protocols, and how to interpret packet details.  
-* Learned how to identify source/destination IPs, ports, and different types of traffic.
+* Installed Wireshark from https://www.wireshark.org/download.html and then opened and analyzed a packet capture (pcap) file using Wireshark.  
+* Discussed network connections, and how to interpret packet details.  
+* Learned how to identify which devices are communicating to each other, the size of data being sent, how devices communicate on local network, etc.
 * Here are the images: ![Wireshark exercise](https://github.com/user-attachments/assets/a1973e93-6e51-4c45-9c06-160cae097f72)
 ![Wireshark exercise](https://github.com/user-attachments/assets/25d52a72-3110-4f59-a7e6-66d5eb2f80f4)
 
