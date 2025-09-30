@@ -20,19 +20,21 @@ TlsServerConfig {
     private_key_path: "server_key.pem",   
     peer_cert_path: "client_ca.pem"  // for mutual auth. 
 }. 
-Security Features:  
+Security Features:    
 
-Supports TLS 1.2 and TLS 1.3
-Configurable cipher suites
-Optional mutual certificate authentication
-Certificate chain verification
-Implementation Flow:
+- Supports TLS 1.2 and TLS 1.3
+- Configurable cipher suites
+- Optional mutual certificate authentication
+- Certificate chain verification
 
-Load server certificate and private key
-Optionally configure client CA for mutual auth
-Create TLS server configuration
-Apply to outstation connection
-Outstation now accepts only TLS-secured connections
+
+Implementation Flow:  
+
+1) Load server certificate and private key
+2) Optionally configure client CA for mutual auth
+3) Create TLS server configuration
+4) Apply to outstation connection
+5) Outstation now accepts only TLS-secured connections. 
 Key Benefit: Provides transport-layer encryption that secures the entire DNP3 session, not just application data.
 
 ## Week 6
