@@ -1,5 +1,39 @@
 # Fall 2025
 
+## Week 7 
+
+his documentation page explains how to configure a DNP3 outstation to act as a TLS server, enabling secure encrypted communications between masters and outstations.
+
+Key Configuration Notes
+
+Core Requirements:
+
+Must create a TlsServerConfig object
+Need X.509 certificate and private key files (PEM format)
+Can enable mutual authentication (client certificate verification)
+Server Configuration:
+
+text
+TlsServerConfig {
+    certificate_path: "server_cert.pem",
+    private_key_path: "server_key.pem", 
+    peer_cert_path: "client_ca.pem"  // for mutual auth
+}
+Security Features:
+
+Supports TLS 1.2 and TLS 1.3
+Configurable cipher suites
+Optional mutual certificate authentication
+Certificate chain verification
+Implementation Flow:
+
+Load server certificate and private key
+Optionally configure client CA for mutual auth
+Create TLS server configuration
+Apply to outstation connection
+Outstation now accepts only TLS-secured connections
+Key Benefit: Provides transport-layer encryption that secures the entire DNP3 session, not just application data.
+
 ## Week 6
 Today I worked with the c_api_example/dnp3-module to understand how the fault handling works. I tried to set up the fault dump, but the module did not behave as expected. The current problem seems to be with how the fault is being triggered or logged, and I need to trace the flow to see where it breaks. The next step will be to check the module configuration and review the debug logs to pinpoint the root cause of the fault.
 
