@@ -15,12 +15,12 @@ Core Requirements:
 - Server Configuration:
 
 text
-TlsServerConfig {
-    certificate_path: "server_cert.pem",
-    private_key_path: "server_key.pem", 
-    peer_cert_path: "client_ca.pem"  // for mutual auth
-}
-Security Features:
+TlsServerConfig {  
+    certificate_path: "server_cert.pem",  
+    private_key_path: "server_key.pem",   
+    peer_cert_path: "client_ca.pem"  // for mutual auth. 
+}. 
+Security Features:  
 
 Supports TLS 1.2 and TLS 1.3
 Configurable cipher suites
