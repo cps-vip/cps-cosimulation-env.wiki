@@ -2,16 +2,17 @@
 
 ## Week 7 
 
-his documentation page explains how to configure a DNP3 outstation to act as a TLS server, enabling secure encrypted communications between masters and outstations.
+https://www.overleaf.com/9167837843pcxktnzrqdsg#c007bd 
 
-Key Configuration Notes
+This link  how to configure a DNP3 outstation to act as a TLS server, enabling secure encrypted communications between masters and outstations.
+
 
 Core Requirements:
 
-Must create a TlsServerConfig object
-Need X.509 certificate and private key files (PEM format)
-Can enable mutual authentication (client certificate verification)
-Server Configuration:
+- Must create a TlsServerConfig object
+- Need X.509 certificate and private key files (PEM format)
+- Can enable mutual authentication (client certificate verification)
+- Server Configuration:
 
 text
 TlsServerConfig {
