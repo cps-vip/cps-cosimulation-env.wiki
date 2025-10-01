@@ -1,3 +1,13 @@
+# Week 6
+- task [x] : Midterm paper
+
+***
+# Week 5
+## This week
+- Researched about PMU (phasor measurement unit)
+
+***
+
 # Week 4
 ## What I did this week
 - set up the Co-simulation again
@@ -28,6 +38,7 @@ In terminal type
 <img width="1567" height="817" alt="Screenshot 2025-09-18 at 3 26 10 PM" src="https://github.com/user-attachments/assets/50a823a0-54e9-4bc4-adfe-873d6b973790" />
 <img width="1567" height="817" alt="Screenshot 2025-09-18 at 3 26 01 PM" src="https://github.com/user-attachments/assets/5c09d375-5881-4854-ae7b-d5566f01027d" />
 
+***
 
 
 # 2025 FALL Week 3
