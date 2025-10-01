@@ -1,5 +1,7 @@
 # Week 6
 - task [x] : Midterm paper
+<img width="429" height="568" alt="Screenshot 2025-10-01 at 2 00 11 PM" src="https://github.com/user-attachments/assets/79d56790-8a1d-43c7-aff6-f14a48451bf8" />
+<img width="436" height="70" alt="Screenshot 2025-10-01 at 2 00 16 PM" src="https://github.com/user-attachments/assets/58b61580-6a30-4240-80c7-e147cccc40e3" />
 
 ***
 # Week 5
