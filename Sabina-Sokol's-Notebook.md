@@ -1423,5 +1423,32 @@ Team Meeting
 * all newcomers have gone through at least some of the ROS videos, all have or will pull down and build Docker image from container registry
 * will debug any Docker issues tomorrow during in class meeting
 
+## 09/18/25 - Individual & Class Meeting
+* I was flying out during class time so I pinged Will to remind him to order the bearings and encoder and also asked him to bring the router and switch for Shrayes
+
+# Week 6
+## 09/24/25 - Individual & Team Meeting
+* Received confirmation from Will that parts were ordered and shipped
+* It's midterm season so not all of progress was made this past week
+* Met with Gwen at 4:00 pm in PG1 to help her troubleshoot her Docker issues on Windows
+> * She was getting a "docker not found" error when attempting to run "docker --version" in the terminal
+> * We confirmed her Docker and Docker Desktop installation with the official documentation: https://docs.docker.com/desktop/setup/install/windows-install/
+> * We confirmed she had WSL2
+> * We realized that she needed run her docker commands from "Command Prompt", not Terminal (wrapper for Powershell)
+> * Confirmed she could open Docker Desktop
+> * She created her personal access token for GHCR
+> * Pulled down latest docker container (Joseph's from laster semester) from the registry: https://github.com/orgs/cps-vip/packages with `docker pull ghcr.io/cps-vip/cps-vip-vm:latest`
+> * I later got a message on Discord from her with an error indicating an architecture issue, so I suggested trying to pull down one of the later images
+
+## 09/25/25 - Class Meeting
+* Participated in the lab led by Will to discover what kind of network we were looking at in Wireshark
+* key takeaways:
+> * Having a networking configuration where a bunch of devices/IP talk to a multicast device/IP who then directs traffic to other devices/IP is a common cyber physical system network structure
+> * Communication was over UDP because in a CPS, real-time (or as close to it as possible) transmissions are critical and establishing TCP sessions between each device with the error checking, etc. hinder communication in a way that isn't desirable because it's more important to have the most up-to-date information most of the time rather than assurance that all data is received all of the time but not necessarily in the most timely manner as with TCP
+
+## 09/27/25 - Individual
+* Completed Chapters 4, 5, and 6 of the Rust book
+* I now have a better grasp of the borrow checker as well as how awesome result types
+* I'm still at the stage where I believe Rust is magical and I feel superior to 99% of computer majors just for learning it and coding strictly in my nvim/zellij (tmux but rust-based so it's better) setup
 
 [Back to Top](#Spring-2024)
