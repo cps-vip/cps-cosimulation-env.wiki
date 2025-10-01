@@ -6,6 +6,42 @@
 ## This week
 - Researched about PMU (phasor measurement unit)
 
+### AC, frequency, and synchronization
+Why does frequency exist?
+- Traditional generators have a rotor (magnet/electromagnet) spinning inside a stator coil.
+- As N/S poles sweep past the coils, magnetic flux changes periodically, inducing AC voltage (Faraday’s law).
+- The number of oscillations per second is frequency (US: 60 Hz, Europe: 50 Hz).
+### Frequency = a shared clock
+- All grid resources must operate at the same frequency to remain synchronized.
+- Supply–demand imbalance nudges generator speed → frequency deviates (key real-time signal).
+- Relation to phase angle:
+$$f = \frac{1}{2\pi} \frac{d\theta}{dt}$$ 
+- Frequency is “how fast the phase angle changes.”
+
+### Phasors and voltage angle (θ)
+#### What’s a phasor?
+- Think of a 60 Hz AC voltage as a spinning arrow.
+- The arrow’s length = how strong the voltage is (RMS size).
+- The arrow’s direction (how far it’s turned) = the voltage angle (θ).
+- Instead of drawing the full wavy sine curve in time, we just keep this one arrow
+- Why do this? Because one arrow is much easier to compare and calculate with than a whole wavy line.
+#### What does voltage angle (θ) mean?
+- It tells you how “early” or “late” that spinning arrow is compared to a reference.
+- Example: 120 V ∠ −10° means “same 120 V strength, but it’s 10 degrees behind the reference.”
+#### Angle difference
+- What operators actually watch is the difference between two places: δ = θ₁ − θ₂
+- Bigger δ → more active power tends to flow along the line between those places.
+- If δ ≈ 0° (and the line is mostly inductive, voltages similar), very little active power flows.
+#### How do we measure angles at different substations fairly?
+-We must compare the same instant in time.
+-PMUs use GPS/PTP so clocks are synced; then we can compare arrows directly.
+
+### Why larger δ ⇒ larger active power P
+- Larger angle separation → larger voltage vector difference → more current → bigger in-phase component → larger P.
+
+### Possible project suggestion for device team?
+- implementing small PMU each transmission substitution and detect any abnormal measurement and trigger to isolate that bus
+
 ***
 
 # Week 4
