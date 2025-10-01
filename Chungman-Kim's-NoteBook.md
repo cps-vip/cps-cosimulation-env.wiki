@@ -40,7 +40,7 @@ $$f = \frac{1}{2\pi} \frac{d\theta}{dt}$$
 - Larger angle separation → larger voltage vector difference → more current → bigger in-phase component → larger P.
 
 ### Possible project suggestion for device team?
-- implementing small PMU each transmission substitution and detect any abnormal measurement and trigger to isolate that bus
+- Deploy PMUs at transmission substations to collect synchronized phasor data, then use corridor angle-difference, frequency, and residual-based checks to detect anomalies and isolate the bad measurement channel.
 
 ***
 
