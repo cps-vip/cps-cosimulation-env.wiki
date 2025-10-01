@@ -18,4 +18,5 @@ https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20W
 ## Week Six - 9/25/2025
 I first downloaded wireshark at https://www.wireshark.org/download.html and the in the VIP meeting for this week, we did a really neat wireshark exercise and determined how to identify pretty reasonably a cyber-physical system based off the pattern of which devices are speaking to each other, and the frequency/size of data being sent. Learned a good bit about addresses and how devices tend to communicate on a local network in the process of learning how to generally start investigating a network.
 <img width="800" height="500" alt="WireShark" src="https://github.com/user-attachments/assets/dd312e5f-aa5c-4c2c-99f0-fd5f2a1bf9ea" />
-
+I also scheduled a meeting with Sabina outside the normal times to get docker help, currently the issue is the file isn't working for my version of windows.
+## Week Seven - 10/2/2025
