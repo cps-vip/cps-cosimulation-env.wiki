@@ -1550,5 +1550,202 @@ Encoder B ---> Teensy pin 3
 Encoder VCC ---> 5 V (encoder outputs are NPN open-collector, add external pull-up resistors from each output (A, B) to 3.3 V (Teensy logic))
 Encoder GND ---> Teensy GND
 ```
+* I talked to Elliot for feedback and he said:
+"So I think you might want the angular velocity to be the control signal and output, that way you can just tell it to go to a certain speed and not have overflow issues. Later you can wrap it in another pid loop to control position if you want. And then you’ll damp the acceleration and velocity, so like limit the max speed and the motor power to not blow anything up"
+* so the new workflow is reads encoder → computes RPM → filters it → ramps the commanded RPM → runs a PI controller on RPM → limits/saturates/slew-limits a signed PWM value → writes PWM to BTS7960, which will ensure that the robot doesn't try to accelerate too quickly and prevents overflow issues when writing new PWM values
+* to this, I need to keep track of the last count and last speed
+* I also want a simple state machine so I can move forward and back and forth autonomously so I don't have to input commands serially, so that will determine the target speed depending on whether we want to go forward, backward, idle, or stop/done
+* then we'll have a ramped speed to slow go up to the target speed so that we don't accelerate too quickly
+* the PI loop with compare the ramped speed to the actual speed and adjust the PWM 
+* the motor driver will get the PWM and direction
+* once the encoder delta equals the target counts it stops and goes to the DONE state which just keeps repeating
+
+```
+// ==============================
+// Teensy 4.1 Motor Control Example
+// Encoder + BTS7960 + PI Speed Control + Ping-Pong State Machine with Wait
+// ==============================
+
+// ----- Encoder setup -----
+volatile long encoderCount = 0;   // global encoder count
+int lastA = 0;
+
+#define ENCODER_A 2   // encoder channel A
+#define ENCODER_B 3   // encoder channel B
+
+// 600 P/R * 4X decode = 2400 counts per revolution
+const long COUNTS_PER_REV = 2400;
+
+// ----- Motor driver pins -----
+#define RPWM 5
+#define LPWM 6
+
+// ----- PI controller -----
+float Kp = 0.5;    // proportional gain
+float Ki = 0.05;   // integral gain
+
+float targetSpeed = 0;   // desired speed in counts/sec
+float actualSpeed = 0;   // measured speed
+float integral = 0;
+
+unsigned long lastSpeedTime = 0;
+long lastCount = 0;
+
+// ----- State machine -----
+enum State { IDLE, FORWARD, BACKWARD, WAIT };
+State currentState = IDLE;
+
+long startCounts = 0;
+long targetCounts = 0;
+int moveSpeed = 1500;   // counts/sec target speed
+int accelLimit = 200;   // max accel (counts/sec per update)
+
+// ramped version of target speed
+float rampedSpeed = 0;
+
+// Ping-pong settings
+const int moveRevs = 5;   // number of revs each way
+const long moveCounts = moveRevs * COUNTS_PER_REV;
+const unsigned long waitTime = 2000; // wait at ends (ms)
+
+unsigned long waitStartTime = 0;
+
+// ==============================
+// ENCODER ISR
+// ==============================
+void encoderISR() {
+  int A = digitalReadFast(ENCODER_A);
+  int B = digitalReadFast(ENCODER_B);
+
+  if (A != lastA) {
+    if (A == B) encoderCount++;
+    else encoderCount--;
+  }
+  lastA = A;
+}
+
+// ==============================
+// MOTOR OUTPUT
+// ==============================
+void setMotorPWM(int pwm) {
+  pwm = constrain(pwm, -255, 255);
+
+  if (pwm >= 0) {
+    analogWrite(RPWM, pwm);
+    analogWrite(LPWM, 0);
+  } else {
+    analogWrite(RPWM, 0);
+    analogWrite(LPWM, -pwm);
+  }
+}
+
+// ==============================
+// SPEED CONTROL (PI)
+// ==============================
+void updateSpeedControl() {
+  unsigned long now = millis();
+  if (now - lastSpeedTime >= 20) { // 50 Hz update
+    long count = encoderCount;
+    long delta = count - lastCount;
+    lastCount = count;
+
+    actualSpeed = (float)delta * 1000.0 / (now - lastSpeedTime); // counts/sec
+    lastSpeedTime = now;
+
+    // ---- Acceleration ramp limiter ----
+    if (targetSpeed > rampedSpeed) {
+      rampedSpeed += accelLimit;
+      if (rampedSpeed > targetSpeed) rampedSpeed = targetSpeed;
+    } else if (targetSpeed < rampedSpeed) {
+      rampedSpeed -= accelLimit;
+      if (rampedSpeed < targetSpeed) rampedSpeed = targetSpeed;
+    }
+
+    // ---- PI control ----
+    float error = rampedSpeed - actualSpeed;
+    integral += error * (0.02);   // 20 ms loop
+    float output = Kp * error + Ki * integral;
+
+    int pwmOut = (int)constrain(output, -255, 255);
+    setMotorPWM(pwmOut);
+  }
+}
+
+void startMove(State dir, long counts) {
+  startCounts = encoderCount;
+  targetCounts = counts;
+  currentState = dir;
+}
+
+void updateStateMachine() {
+  switch (currentState) {
+    case IDLE:
+      targetSpeed = 0;
+      startMove(FORWARD, moveCounts);
+      break;
+
+    case FORWARD:
+      targetSpeed = moveSpeed;
+      if (encoderCount - startCounts >= targetCounts) {
+        targetSpeed = 0;
+        currentState = WAIT;
+        waitStartTime = millis();
+      }
+      break;
+
+    case BACKWARD:
+      targetSpeed = -moveSpeed;
+      if (startCounts - encoderCount >= targetCounts) {
+        targetSpeed = 0;
+        currentState = WAIT;
+        waitStartTime = millis();
+      }
+      break;
+
+    case WAIT:
+      targetSpeed = 0;
+      if (millis() - waitStartTime >= waitTime) { // flip direction after waiting
+        if (encoderCount >= startCounts) {
+          startMove(BACKWARD, moveCounts); // finished forward -> go backward
+        } else {
+          startMove(FORWARD, moveCounts); // finished backward -> go forward
+        }
+      }
+      break;
+  }
+}
+
+void setup() {
+  Serial.begin(115200);
+
+  pinMode(ENCODER_A, INPUT_PULLUP);
+  pinMode(ENCODER_B, INPUT_PULLUP);
+  attachInterrupt(digitalPinToInterrupt(ENCODER_A), encoderISR, CHANGE);
+
+  pinMode(RPWM, OUTPUT);
+  pinMode(LPWM, OUTPUT);
+
+  lastSpeedTime = millis();
+
+  // Start motion automatically
+  startMove(FORWARD, moveCounts);
+}
+
+void loop() {
+  updateStateMachine();
+  updateSpeedControl();
+
+  static unsigned long lastPrint = 0;
+  if (millis() - lastPrint > 500) {
+    Serial.print("State: "); Serial.print(currentState);
+    Serial.print("  Encoder: "); Serial.print(encoderCount);
+    Serial.print("  TargetSpeed: "); Serial.print(targetSpeed);
+    Serial.print("  RampedSpeed: "); Serial.print(rampedSpeed);
+    Serial.print("  ActualSpeed: "); Serial.println(actualSpeed);
+    lastPrint = millis();
+  }
+}
+
+```
 
 [Back to Top](#Spring-2024)
