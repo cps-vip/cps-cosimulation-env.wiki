@@ -24,6 +24,13 @@ Thanksgiving Break!
 
 
 **10/6/2025-10/12/2025**
+- [ ] Midterm presentation
+- [ ] Choose substation diagram/substation setup
+- [ ] What devices we need
+- [ ] What networking part we need
+- [ ] Write callbacks
+- [ ] Research RTU
+- [ ] Look at NERC CIP (regulations, laws, etc)
 
 
 **9/29/2025-10/5/2025**
