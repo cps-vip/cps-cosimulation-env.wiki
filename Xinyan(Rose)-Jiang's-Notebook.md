@@ -31,6 +31,7 @@
 ### WEEK7
 * Participated in weekly online subteam meeting. Decided to get the actual components of LiDAR and start working on it next week. 
 * Read the report paper from last semester. 
+* Found out that the previous paper did not included enough information about the LiDAR module. 
 * In the team meeting during class session, I obtained the specific version of LiDAR that will be utilized and started research on this specific LiDAR product.
 * Added a section regarding RPLiDAR A1, the LiDAR that we will use, into the midterm paper. 
 
