@@ -1531,5 +1531,24 @@ void loop() {
   }
 }
 ```
+* basic wiring diagram to hook up Teensy 4.1 to BTS7960 board (H-bridge module) 
+```
+[Motor Supply +12–24 V]  ---> BTS7960 VCC
+[Motor Supply GND]       ---> BTS7960 GND --- Teensy GND
+
+[Motor +] ---> BTS7960 M+
+[Motor -] ---> BTS7960 M-
+
+Teensy pin 5 (PWM) ---> BTS7960 RPWM
+Teensy pin 6 (PWM) ---> BTS7960 LPWM
+Teensy pin 7       ---> BTS7960 R_EN
+Teensy pin 8       ---> BTS7960 L_EN
+Teensy GND         ---> BTS7960 GND
+
+Encoder A ---> Teensy pin 2
+Encoder B ---> Teensy pin 3
+Encoder VCC ---> 5 V (encoder outputs are NPN open-collector, add external pull-up resistors from each output (A, B) to 3.3 V (Teensy logic))
+Encoder GND ---> Teensy GND
+```
 
 [Back to Top](#Spring-2024)
