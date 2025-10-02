@@ -2,7 +2,7 @@
 ## 09/29 - 10/05
 - [X] Work on midterm paper
 
-I added a brief update on how Python 3.14t has fixed our issues from last semester. I also moved the two large diagrams (DNP3 flow diagram and class diagram) to the appendix. I didn't make any more technical work due to exams before Fall Break.
+I added a brief update on how Python 3.14t has fixed our issues from last semester. I also moved the two large diagrams (DNP3 flow diagram and class diagram) to the appendix. I also had Alex create a new flow diagram for the movement of data (the current one is showing the separation of code). I didn't make any more technical work due to exams before Fall Break.
 
 ## 09/22 - 09/28
 - [x] Work on improving the build system
