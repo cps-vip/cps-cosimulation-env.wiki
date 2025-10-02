@@ -41,6 +41,6 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 - Read "Security on ROS: analyzing and exploiting vulnerabilities of ROS-based systems" by Teixeira, Maurell, Drews-Jr and learned about how an ARP Poisoning MITM attack can compromise the confidentiality, integrity, and availability of a ROS system's data
 
 ## Week 6 - 09/25/25
-- Investigated pcap file of a timing critical system of robot system
-- Familiarized self with past subteam work by reading last semester's midterm paper "Enhancing Power Line Maintenance through
+- Investigated pcap file of a timing critical system of robot system (taking note of frequent small packets being sent, broadcast messages being favored)
+- Familiarized self with past subteam work and technology terms used (GridLab-D, ROS2, Gazebo) by reading last semester's midterm paper "Enhancing Power Line Maintenance through
 Integration of ROS and HELICS for Line Inspection Robots"
