@@ -1,6 +1,8 @@
 # Fall 2025
 ## 09/29 - 10/05
-- [ ] Work on midterm paper
+- [X] Work on midterm paper
+
+I added a brief update on how Python 3.14t has fixed our issues from last semester. I also moved the two large diagrams (DNP3 flow diagram and class diagram) to the appendix. I didn't make any more technical work due to exams before Fall Break.
 
 ## 09/22 - 09/28
 - [x] Work on improving the build system
