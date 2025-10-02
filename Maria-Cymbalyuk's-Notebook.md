@@ -29,7 +29,7 @@ Thanksgiving Break!
 **9/29/2025-10/5/2025**
 - [X] Midterm paper
 - [ ] Midterm presentation
-- [ ] Choose substation diagram
+- [ ] Choose substation diagram/substation setup
 - [ ] What devices we need
 - [ ] What networking part we need
 - [ ] Write callbacks
@@ -38,11 +38,20 @@ Thanksgiving Break!
 
 This week I primarily focused on the midterm paper. I added my discussion about RTUs and PMUs, as well as the direction we are going with the "bare-bones" substation.
 
-We discussed with Sam our "bare bones" substation. What I found out (from last week) is it is the networking portion of the substation. We want also the PHYSICAL manifestation. We were a little confused but Sam really helped out and gave us a diagram. There is also this website with configurations that we can use: 
+We discussed with Sam our "bare bones" substation. What I found out (from last week) is it is the networking portion of the substation. We want also the PHYSICAL manifestation. We were a little confused but Sam really helped out and gave us a diagram. 
+
+<img width="3660" height="1706" alt="image" src="https://github.com/user-attachments/assets/8e8e505e-a957-4443-97d8-65e7e5fa2f50" />
+
+There is also this website with configurations that we can use: 
 
 https://electrical-engineering-portal.com/bus-configurations-substations-345-kv
 
 <img width="757" height="752" alt="image" src="https://github.com/user-attachments/assets/bcd637e5-93ba-4b74-86bc-3d3f9bdc0655" />
+
+There is also this from wikipedia (https://en.wikipedia.org/wiki/File:Breaker_and_a_half.svg): 
+
+<img width="478" height="536" alt="image" src="https://github.com/user-attachments/assets/79ca7bd8-7316-43a3-b685-e71334f0e855" />
+
 
 We are thinking of using this as our most basic substation design (maybe even just the top half) so we can have a working model. After this, we can determine our devices and then determine the "networking" side (which is basically what I did last week). Then, we need to build wrappers so that these device functions in Python can use DNP3 and correspond to a DNP3 command. 
 
