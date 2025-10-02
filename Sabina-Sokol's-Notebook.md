@@ -1451,4 +1451,85 @@ Team Meeting
 * I now have a better grasp of the borrow checker as well as how awesome result types
 * I'm still at the stage where I believe Rust is magical and I feel superior to 99% of computer majors just for learning it and coding strictly in my nvim/zellij (tmux but rust-based so it's better) setup
 
+# Week 7
+## 10/1/25 - Team Meeting & Individual
+* Everyone provided progress updates, not much progress because of midterm season
+* I sent a link to the midterm paper draft and explained what additions need to be made; Shrayes will create a new security section to discuss his work and Nguyen will tack on his results to the navigation section because we haven't tied in the fault detection work from Safiy yet
+* Gwen will continue troubleshooting her Docker issue (not sure why she's getting an architecture issue since Docker containers are supposed to be architecture agnostic)
+* I will go to GTRI tomorrow and print the bearing mounts + start working on programming the Teensy
+* Discussed a plan of action for me with Elliot: print bearing mounts -> test all electronics components individually in the invention studio/GTRI -> assemble electronic and mechanical components -> tune PID controller (first using Arduino IDE/C++ then Rust) -> write state machine to get robot to drive around in basic pattern (square)
+
+## 10/2/25 - Individual & Class Meeting
+* Went to GTRI and began printing M and F bearing mounts with a pause print to insert the bearings (picked up from Will)
+* Installed Arduino IDE and added Teensy board package
+* Successfully programmed teensy with Blinky example
+* Wrote base PID control loop:
+```
+#include <Encoder.h>
+#define ENCODER_A 2
+#define ENCODER_B 3
+#define RPWM 5
+#define LPWM 6
+#define R_EN 7
+#define L_EN 8
+ 
+const int counts_per_rev = 600 * 4;  // 600 CPR * 4x decode = 2400 counts/rev
+const float dt = 0.01;               // control loop period [s]
+ 
+// PID gains
+float Kp = 0.6;    // proportional
+float Ki = 0.02;   // integral
+float Kd = 0.1;    // derivative
+ 
+Encoder enc(ENCODER_A, ENCODER_B);
+float integral = 0;
+float last_error = 0;
+ 
+// Target position in counts
+long target_position = 3 * counts_per_rev;  // 3 revolutions forward
+ 
+void setup() {
+  pinMode(RPWM, OUTPUT);
+  pinMode(LPWM, OUTPUT);
+  pinMode(R_EN, OUTPUT);
+  pinMode(L_EN, OUTPUT);
+ 
+  digitalWrite(R_EN, HIGH);
+  digitalWrite(L_EN, HIGH);
+ 
+  Serial.begin(115200);
+}
+ 
+void loop() {
+  static elapsedMillis timer;
+ 
+  if (timer >= dt * 1000) {
+    timer = 0;
+ 
+    long current_position = enc.read(); // read current position
+    long error = target_position - current_position; // compute error
+    integral += error * dt; // integrate error for Ki
+    float derivative = (error - last_error) / dt; // derivatie term (rate of error change)
+    last_error = error;
+ 
+    float control_signal = Kp * error + Ki * integral + Kd * derivative; // PID control law
+ 
+    int duty = constrain(abs(control_signal), 0, 255); // map control signal to PWM duty (0-255)
+ 
+    if (control_signal >= 0) {
+      analogWrite(RPWM, duty);
+      analogWrite(LPWM, 0);
+    } else {
+      analogWrite(RPWM, 0);
+      analogWrite(LPWM, duty);
+    }
+ 
+    Serial.print("Target: "); Serial.print(target_position);
+    Serial.print("  Current: "); Serial.print(current_position);
+    Serial.print("  Error: "); Serial.print(error);
+    Serial.print("  Control: "); Serial.println(control_signal);
+  }
+}
+```
+
 [Back to Top](#Spring-2024)
