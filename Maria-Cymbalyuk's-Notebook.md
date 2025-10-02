@@ -27,8 +27,23 @@ Thanksgiving Break!
 
 
 **9/29/2025-10/5/2025**
+- [X] Midterm paper
+- [ ] Midterm presentation
+- [ ] Choose substation diagram
+- [ ] What devices we need
+- [ ] What networking part we need
+- [ ] Write callbacks
+- [ ] Research RTU
+- [ ] Look at NERC CIP (regulations, laws, etc)
 
 This week I primarily focused on the midterm paper. I added my discussion about RTUs and PMUs, as well as the direction we are going with the "bare-bones" substation.
+
+We discussed with Sam our "bare bones" substation. What I found out (from last week) is it is the networking portion of the substation. We want also the PHYSICAL manifestation. We were a little confused but Sam really helped out and gave us a diagram. There is also this website with configurations that we can use: 
+
+https://electrical-engineering-portal.com/bus-configurations-substations-345-kv
+
+<img width="757" height="752" alt="image" src="https://github.com/user-attachments/assets/bcd637e5-93ba-4b74-86bc-3d3f9bdc0655" />
+We are thinking of using this as our most basic substation design (maybe even just the top half) so we can have a working model. After this, we can determine our devices and then determine the "networking" side (which is basically what I did last week). Then, we need to build wrappers so that these device functions in Python can use DNP3 and correspond to a DNP3 command. 
 
 
 **9/22/2025-9/28/2025**
@@ -36,6 +51,7 @@ This week I primarily focused on the midterm paper. I added my discussion about 
 - [ ] Research RTU
 - [ ] Look at NERC CIP (regulations, laws, etc)
 - [ ] Write callbacks
+- [ ] Midterm paper
 
 We will find a small substation example that has the "barest bones" of what we need to implement. Also, huge win! The networking team has made great progress. Once they finish the wrappers, we can start integrating DNP3. The device modeling team should start writing callbacks. Just a highlevel design. The system should be capable of getting requests from the master and routing them appropriately. The callback interface is still in the works but probably should be a table of functions? The master through a library will invoke functions through this interface. We also may need to decide how the interface will expose these functions. Each function in the callback table (which is all in the website below), will be responsible for handling specific datapoints/operations requested by the master. The list of operations has quite a bit but it is standardized. We need to review and implement logic for each supported operation. All this logic can be implemented in Python!
 
