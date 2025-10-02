@@ -1,5 +1,13 @@
 #####   Fall 2025
+# Week 7 Sep 29 - Oct 3
+- [X] Work on the paper.
+
+
 # Week 6 Sep 22 - 26
+- [X] Work on the paper.
+
+Kayden got binary_transaction to work. The problem was that a null pointer was being passed. The next thing I will be working on is checking that my python wrappers for the rest of the database update methods work. In the subteam meeting we talked about the paper. I had previously worked on the networking team's part of previous work, but there wasn't much more to add as we have been working on the same thing for a whiel. My new section will be explaining how the diagram that Alex is making works. 
+
 
 
 # Week 5 Sep 15 - 19
