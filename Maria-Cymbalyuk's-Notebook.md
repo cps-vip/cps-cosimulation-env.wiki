@@ -27,6 +27,7 @@ Thanksgiving Break!
 
 
 **9/29/2025-10/5/2025**
+This week I primarily focused on the midterm paper. I added my discussion about RTUs and PMUs, as well as the direction we are going with the "bare-bones" substation.
 
 
 **9/22/2025-9/28/2025**
