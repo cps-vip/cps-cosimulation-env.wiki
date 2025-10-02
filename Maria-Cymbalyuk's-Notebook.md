@@ -40,7 +40,7 @@ This week I primarily focused on the midterm paper. I added my discussion about 
 
 We discussed with Sam our "bare bones" substation. What I found out (from last week) is it is the networking portion of the substation. We want also the PHYSICAL manifestation. We were a little confused but Sam really helped out and gave us a diagram. 
 
-<img width="3660" height="1000" alt="image" src="https://github.com/user-attachments/assets/8e8e505e-a957-4443-97d8-65e7e5fa2f50" />
+<img width="3660" height="500" alt="image" src="https://github.com/user-attachments/assets/8e8e505e-a957-4443-97d8-65e7e5fa2f50" />
 
 There is also this website with configurations that we can use: 
 
