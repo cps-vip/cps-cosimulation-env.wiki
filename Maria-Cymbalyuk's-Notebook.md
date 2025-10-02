@@ -43,6 +43,7 @@ We discussed with Sam our "bare bones" substation. What I found out (from last w
 https://electrical-engineering-portal.com/bus-configurations-substations-345-kv
 
 <img width="757" height="752" alt="image" src="https://github.com/user-attachments/assets/bcd637e5-93ba-4b74-86bc-3d3f9bdc0655" />
+
 We are thinking of using this as our most basic substation design (maybe even just the top half) so we can have a working model. After this, we can determine our devices and then determine the "networking" side (which is basically what I did last week). Then, we need to build wrappers so that these device functions in Python can use DNP3 and correspond to a DNP3 command. 
 
 
