@@ -84,7 +84,7 @@
 ### 10/2/20 - Class Meeting
 * I was advised to find a way to integrate Safiy's work regarding navigation into the current system for which I will first need to learn HELICS.
 * While opening VSCodium on the VM, I was running into issues so we spent the whole class time to fix the issue.
-* Since, the issues were not getting resolved, I have to re-install VM using: 
+* Since, the issues were not getting resolved, I have to re-install VM using the following commands: 
 
 `docker pull ghcr.io/cps-vip/cps-vip-vm:latest`
 
