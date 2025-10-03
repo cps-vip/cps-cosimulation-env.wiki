@@ -89,4 +89,4 @@
 `docker pull ghcr.io/cps-vip/cps-vip-vm:latest`
 
 `docker run -p 6080:80 --security-opt seccomp=unconfined --shm-size=512m ghcr.io/cps-vip/cps-vip-vm:latest`
-
+* We submitted the midterm paper which was due tonight. 
