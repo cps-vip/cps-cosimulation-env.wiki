@@ -71,4 +71,21 @@
 ![Wireshark exercise](https://github.com/user-attachments/assets/25d52a72-3110-4f59-a7e6-66d5eb2f80f4)
 
 ### 9/25/2025 - Personal Time
-* I was advised to replicate the work from last semester to get familiar with how the navigation works, using the documentation and [Natalie](https://github.com/cps-vip/cps-cosimulation-env/wiki/Natalie-Ajemian's-Notebook) and [Ngyuyen's](https://github.com/cps-vip/cps-cosimulation-env/wiki/Nguyen-Nguyen's-Notebook) notebooks.
+* I was advised to replicate the work from last semester to get familiar with how the navigation works, using the documentation in [Natalie](https://github.com/cps-vip/cps-cosimulation-env/wiki/Natalie-Ajemian's-Notebook) and [Ngyuyen's](https://github.com/cps-vip/cps-cosimulation-env/wiki/Nguyen-Nguyen's-Notebook) notebooks.
+
+## Week Seven
+### 10/1/2025 - Team Meeting
+* I could not attend it due to the timings clashing with one of my midterm exams. 
+* During the meeting, newcomers were advised to look over the final paper from last semester so that we can edit out midterm paper accordingly. 
+
+### Personal Time
+* Skimmed though few pages of the final paper. 
+
+### 10/2/20 - Class Meeting
+* I was advised to find a way to integrate Safiy's work regarding navigation into the current system for which I will first need to learn HELICS.
+* While opening VSCodium on the VM, I was running into issues so we spent the whole class time to fix the issue.
+* Since, the issues were not getting resolved, I have to re-install VM using: 
+
+`docker pull ghcr.io/cps-vip/cps-vip-vm:latest`
+
+`docker run -p 6080:80 --security-opt seccomp=unconfined --shm-size=512m ghcr.io/cps-vip/cps-vip-vm:latest`
