@@ -255,3 +255,30 @@ Team meeting:
 
 Individual time:
 * Looking in move_base library to publish pose goal to NAV2
+
+### Week 6 (22 September - 28 September)
+
+Team meeting:
+* Goes over wire shark operation
+   * Detect embedded device that continuously sent data to the network 
+   * Conclusion: the device connect to network is most likely substation monitor or robotics operation that is timing critical
+
+Individual time:
+* Create waypoint_publisher node that receive an input (currently keyboard for testing purpose) and sent out a goal pose to move_base
+* Currently not working as expect. Will debug soon
+* https://github.com/cps-vip/NAV2/blob/b5153b9b34a58498783c03d73d286fbe96a48e12/src/NAV2/node/waypoint_publisher.py
+* <img width="814" height="209" alt="image" src="https://github.com/user-attachments/assets/92f2653b-7fb3-4b73-9b79-8eaa8ad21cf0" />
+
+
+### Week 7 (29 September - 5 October)
+
+Team meeting:
+* Dicuss current progress
+* Help new member with their docker problem
+* Should change docker image to Joseph's image
+
+Individual Time:
+* Finished waypoint_publisher
+  * 2d Nav goal in rviz2 actually set it goal pose to the NavigationToPose action server, which then publish to move_base, instead of just directly publish to move base
+  * Thus, I adjust my code to sent the pose goal to NavigationToPose action server instead
+  * Result:
