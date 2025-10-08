@@ -554,3 +554,6 @@ I am going through the PACE documentation to figure out how to connect to the cl
 1. Since the repo is public, you can just directly clone it intoour environment.
 
 I still need to figure out the appropriate way to get a python package manager onto a node. Maybe I should just zip the required packages up and scoop it onto a pace node?
+
+### 9/25-10/1
+Apparently you need to set a virtual environment up in order to use PACE. I have imported all the proper packages into pace, but it seems like octave is not available. I will need to refactor my script to use matlab and figure out how to use it in order to train on these testcases. 
