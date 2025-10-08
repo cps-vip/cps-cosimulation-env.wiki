@@ -20,3 +20,4 @@ I first downloaded wireshark at https://www.wireshark.org/download.html and the 
 <img width="800" height="500" alt="WireShark" src="https://github.com/user-attachments/assets/dd312e5f-aa5c-4c2c-99f0-fd5f2a1bf9ea" />
 I also scheduled a meeting with Sabina outside the normal times to get docker help, currently the issue is the file isn't working for my version of windows.
 ## Week Seven - 10/2/2025
+This week, I worked with Gadriel to pull background information on ROSS security risks, and explained our findings in the 
