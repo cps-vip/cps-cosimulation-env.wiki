@@ -26,3 +26,4 @@ This week, I worked with Gadriel to pull background information on ROSS security
 
 And here is the full paper
 https://www.overleaf.com/project/68dd49a8e4c028491a8777b5
+## Week Eight - 10/9/2025
