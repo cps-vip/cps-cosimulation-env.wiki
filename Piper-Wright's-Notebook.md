@@ -1,6 +1,13 @@
 #####   Fall 2025
+
+# Week 8 Oct 8 - Oct 10
+- [ ] Work on midterm presentation
+- [ ] Work on testing python wrappers
+
 # Week 7 Sep 29 - Oct 3
 - [X] Work on the paper.
+
+I wrote the explanation for Alex's diagram, which is found under the "Integrating DNP3" section of "Research Sections".
 
 
 # Week 6 Sep 22 - 26
