@@ -21,6 +21,8 @@ I first downloaded wireshark at https://www.wireshark.org/download.html and the 
 I also scheduled a meeting with Sabina outside the normal times to get docker help, currently the issue is the file isn't working for my version of windows.
 ## Week Seven - 10/2/2025
 This week, I worked with Gadriel to pull background information on ROSS security risks, and explained our findings in the midterm paper. I specifically discussed the risks of a physical robot, and the potential for an attacker to send faulty commands, data, and steal data from sensors and cameras. This is the portion in the security background that I contributed.
+
 <img width="538" height="518" alt="midterm paper part" src="https://github.com/user-attachments/assets/6c0d9018-6302-4a84-b124-891c2e1802e1" />
+
 And here is the full paper
 https://www.overleaf.com/project/68dd49a8e4c028491a8777b5
