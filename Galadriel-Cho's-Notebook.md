@@ -44,3 +44,7 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 - Investigated pcap file of a timing critical system of robot system (taking note of frequent small packets being sent, broadcast messages being favored)
 - Familiarized self with past subteam work and technology terms used (GridLab-D, ROS2, Gazebo) by reading last semester's midterm paper "Enhancing Power Line Maintenance through
 Integration of ROS and HELICS for Line Inspection Robots"
+
+## Week 6 - 10/2/2025
+- Wrote background research section in Fall 2025 Midterm Paper about ARP attacks
+- Looked over Fall 2025 Midterm Paper for editing
