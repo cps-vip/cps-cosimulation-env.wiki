@@ -279,6 +279,7 @@ Team meeting:
 
 Individual Time:
 * Finished waypoint_publisher
+  * NAV2 launch command: `ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True`
   * 2d Nav goal in rviz2 actually set it goal pose to the NavigationToPose action server, which then publish to move_base, instead of just directly publish to move base
   * Thus, I adjust my code to sent the pose goal to NavigationToPose action server instead
   * Result:
