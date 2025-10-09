@@ -47,4 +47,5 @@ Integration of ROS and HELICS for Line Inspection Robots"
 
 ## Week 6 - 10/2/2025
 - Wrote background research section in Fall 2025 Midterm Paper about ARP attacks
-- Looked over Fall 2025 Midterm Paper for editing
+- Edited Fall 2025 Midterm Paper
+- Practiced and prepared for Fall 2025 Midterm Presentation
