@@ -24,13 +24,15 @@ Thanksgiving Break!
 
 
 **10/6/2025-10/12/2025**
-- [ ] Midterm presentation
+- [X] Midterm presentation
 - [ ] Choose substation diagram/substation setup
-- [ ] What devices we need
+- [ ] What devices we need in this said substation
 - [ ] What networking part we need
 - [ ] Write callbacks
-- [ ] Research RTU
+- [X] Research RTU
 - [ ] Look at NERC CIP (regulations, laws, etc)
+
+We completed the midterm presentation this week and presented it! I went over the RTU and the substation diagram that we have found to base our bare bones substation on. I also discussed the need to write the function callbacks.
 
 
 **9/29/2025-10/5/2025**
