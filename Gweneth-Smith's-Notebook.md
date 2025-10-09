@@ -27,3 +27,5 @@ This week, I worked with Gadriel to pull background information on ROSS security
 And here is the full paper
 https://www.overleaf.com/project/68dd49a8e4c028491a8777b5
 ## Week Eight - 10/9/2025
+This week we presented our midterm powerpoint as attached below, and I specifically edited and 
+https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?slide=id.g2bdc21486d8_0_11776#slide=id.g2bdc21486d8_0_11776
