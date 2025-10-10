@@ -99,10 +99,10 @@
 ### 10/8/2025 - Team Meeting
 * We didn’t have much to discuss since a few members were unable to attend. The members who were present mainly talked about the midterm presentation.
 
-Personal Time 
+### Personal Time 
 * I started going through Safiy’s notebook; however, I haven’t made as much progress toward my goal as I had hoped. I am planning to focus on it this weekend.
 
 ### 10/9/2025 - Class Meeting
 * We had our midterm presentation, where I once again presented the team logistics. The presentation went well overall, highlighting our progress on waypoint navigation, 3D printing parts and beginning robot assembly, and setting up to perform a Man-in-the-Middle attack.
-* Here is the link to our midterm presentation: [Presentation] (https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?slide=id.g2bdc21486d8_0_11776#slide=id.g2bdc21486d8_0_11776)
+* Here is the link to our midterm presentation: [text](https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?slide=id.g2bdc21486d8_0_11776#slide=id.g2bdc21486d8_0_11776)[Presentation] ()
 * Peer evaluations are due tomorrow, so I need to complete that as well.
