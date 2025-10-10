@@ -1,4 +1,9 @@
 # Fall 2025
+## 10/06 - 10/12
+- [X] Work on midterm presentation
+
+Fall break was this week, so all I did was add a slide to the midterm presentation updating our current progress.
+
 ## 09/29 - 10/05
 - [X] Work on midterm paper
 
