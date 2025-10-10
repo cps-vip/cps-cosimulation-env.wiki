@@ -79,10 +79,10 @@
 * During the meeting, newcomers were advised to look over the final paper from last semester so that we can edit out midterm paper accordingly. 
 
 ### Personal Time
-* Skimmed through the final paper. Here is the link to it: https://www.overleaf.com/project/68dd49a8e4c028491a8777b5
+* Skimmed through the final paper to get an idea of everything. Here is the link to it: https://www.overleaf.com/project/68dd49a8e4c028491a8777b5
 
 ### 10/2/20 - Class Meeting
-* II didn’t have much to add to the final paper, but I was advised to start exploring ways to integrate Safiy’s work on navigation into the current system, which will require me to learn HELICS.
+* I didn’t have much to add to the final paper, but I was advised to start exploring ways to integrate Safiy’s work on navigation into the current system, which will require me to learn HELICS.
 * While opening VSCodium on the VM, I encountered some issues, so Will and I spent the entire class trying to fix them.
 * Since the issues couldn’t be resolved, I had to reinstall the VM using the following commands:
 
