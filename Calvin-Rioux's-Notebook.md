@@ -16,6 +16,17 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 <img width="1715" height="205" alt="image" src="https://github.com/user-attachments/assets/d59aa4eb-6620-4881-a489-0788ee42dbd3" />
 * off to a good start
 
+# 9/11 - 9/18
+* fixed problem by just uninstall and reinstalling everything, restarting computer, and getting some commands from stack overflow guy
+<img width="1919" height="1030" alt="image" src="https://github.com/user-attachments/assets/95af5848-797e-44e2-a18f-0ee228772544" />
+* all good now, hopefully this fixes issues I ran into running everything directly on ubuntu on my computer
+
+# 9/18 - 9/25
+
+# 9/25 - 10/2
+
+# 10/2 - 10/9
+
 
 
 
