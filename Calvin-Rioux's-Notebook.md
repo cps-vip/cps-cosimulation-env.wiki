@@ -1,4 +1,4 @@
-# New Semester
+# Fall 2025
 
 # August - 9/4
 * Unfortunately have a time conflict this semester and will not be able to make the subteam meetings
@@ -21,7 +21,7 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 
 
 
-
+# Spring 2025
 
 # 1/9 - 1/23
 * Mostly setup, joined discord and github, went over the goals of the project
