@@ -106,3 +106,8 @@
 * We had our midterm presentation, where I once again presented the team logistics. The presentation went well overall, highlighting our progress on waypoint navigation, 3D printing parts and beginning robot assembly, and setting up to perform a Man-in-the-Middle attack.
 * Here is the link to our midterm presentation: [Presentation](https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?slide=id.g2bdc21486d8_0_11776#slide=id.g2bdc21486d8_0_11776)
 * Peer evaluations are due tomorrow, so I need to complete that as well.
+
+## Week Eight
+
+### 10/7/2025
+I completed reading Safiy's notebook and made notes of what exactly he made progress on last semester. Additionally, I also read few Helics documentations: `https://docs.helics.org/en/latest/user-guide/fundamental_topics/fundamental_topics_index.html` `https://docs.helix-editor.com/syntax-aware-motions.html` to understand the fundamentals. I am still bit confused in terms of how exactly to integrate Safiy's work but I will ask about it during the team meeting tomorrow. 
