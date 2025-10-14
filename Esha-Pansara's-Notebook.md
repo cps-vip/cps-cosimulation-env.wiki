@@ -110,4 +110,4 @@
 ## Week Eight
 
 ### 10/7/2025
-I completed reading Safiy's notebook and made notes of what exactly he made progress on last semester. Additionally, I also read few Helics documentations: [Helics Documentation1](https://docs.helics.org/en/latest/user-guide/fundamental_topics/fundamental_topics_index.html) and [Helics documentation2](https://docs.helix-editor.com/syntax-aware-motions.html to understand the fundamentals). I am still bit confused in terms of how exactly to integrate Safiy's work but I will ask about it during the team meeting tomorrow. 
+I completed reading Safiy's notebook and made notes of what exactly he made progress on last semester. Additionally, I also read few Helics documentations: [Helics Documentation1](https://docs.helics.org/en/latest/user-guide/fundamental_topics/fundamental_topics_index.html) and [Helics documentation2](https://docs.helix-editor.com/syntax-aware-motions.html) to understand the fundamentals. I am still bit confused in terms of how exactly to integrate Safiy's work but I will ask about it during the team meeting tomorrow. 
