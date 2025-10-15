@@ -154,6 +154,8 @@ Read over some material given out during team meeting to help with this.
 Logged into VM and got reacquainted with Linux workflow.
 Reran everything just to make sure it is still working.
 <img width="1604" height="1075" alt="image" src="https://github.com/user-attachments/assets/d8f0d623-09d5-4db2-90ed-76bdae778403" />
+<img width="787" height="573" alt="image" src="https://github.com/user-attachments/assets/694946ee-28a1-4ae0-a9f3-0427cb4cec3a" />
+Found that everything is still working as expected.
 
 
 
