@@ -32,6 +32,8 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 <img width="721" height="213" alt="image" src="https://github.com/user-attachments/assets/dc152263-5e39-465d-b9c3-ed272b13be63" />
 
 * not sure whats going on, for now I might continue using it just on ubuntu on my computer since it worked last year, might try again later
+* install Gridlab-D, not really sure what to make of this but will look
+<img width="704" height="218" alt="image" src="https://github.com/user-attachments/assets/03d2a658-38ae-4d0c-873d-c09620c02cb3" />
 
 
 # 9/25 - 10/2
