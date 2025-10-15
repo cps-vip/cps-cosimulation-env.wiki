@@ -5,8 +5,12 @@
 * I am on the navigation and fault detection team with Nguyen, Esha, Natalie, Rick, and Sam
 * I am interested in the fault detection side of things so my goal will be to look through Safiy's work and see if I can get some kind of 
 output in the fault detection that can connect to nav2 and ros
+* Edited slides for opening presentation, mostly wrote the ones for fault detection, our goals, and how it connects to our overall project goals.
+* Expanded and edited Safiy's slides mostly
+* Recorded slides  since I have a time conflict
 
 # 9/4 - 9/11
+* Hear presentation went well, good starting point for us
 * Looking through Joseph's documentation of the standardized vm, mine is a bit different right now but as long as it works
 I don't feel a large need to make the shift over, will always be in mind if I run into issues
 * Looking through fault detection documentation, realize I have never used GridLabD, will look into it
@@ -26,8 +30,10 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 # 9/18 - 9/25
 
 # 9/25 - 10/2
-
+* paper due, reviewed whole paper to make sure we're all on the same page, made some minor edits
 # 10/2 - 10/9
+* midterm presentation, made some minor changes but not too much to report on, once again recorded voice
+
 
 
 
