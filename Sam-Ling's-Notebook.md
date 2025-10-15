@@ -144,8 +144,18 @@ TODO: Reach out to Sabina to ask about physical robot tasks. Review previous wor
 ### Week 3: Reviewed previous work on fault detection, not too much else was done, projects from other classes are picking up...
 
 TODO: 
-Ask Will about physical robot implementation.
+Ask Will about physical robot implementation?
 
-###
+### Week 4:
+Refamiliarize myself with ROS2 and progress made from last semester.
+Read over some material given out during team meeting to help with this.
+
+### Week 5:
+Logged into VM and got reacquainted with Linux workflow.
+Reran everything just to make sure it is still working.
+<img width="1604" height="1075" alt="image" src="https://github.com/user-attachments/assets/d8f0d623-09d5-4db2-90ed-76bdae778403" />
+
+
+
 
 
