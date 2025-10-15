@@ -28,6 +28,10 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 * all good now, hopefully this fixes issues I ran into running everything directly on ubuntu on my computer
 
 # 9/18 - 9/25
+* realized this is old version, tried to get the updated one with everything and failed
+<img width="721" height="213" alt="image" src="https://github.com/user-attachments/assets/dc152263-5e39-465d-b9c3-ed272b13be63" />
+* not sure whats going on, for now I might continue using it just on ubuntu on my computer since it worked last year, might try again later
+
 
 # 9/25 - 10/2
 * paper due, reviewed whole paper to make sure we're all on the same page, made some minor edits
