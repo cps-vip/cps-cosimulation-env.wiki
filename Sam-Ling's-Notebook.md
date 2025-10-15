@@ -158,6 +158,16 @@ Reran everything just to make sure it is still working.
 
 Found that everything is still working as expected.
 
+### Week 6:
+Researching how to get my Gazebo topic exposed to Rviz2.
+Based on what I've found, it seems like next steps are to use the Gazebo -> ROS bridge pack in order to get it into Ros2, which can then be read into Rviz2.
+
+1) Install bridge package: sudo apt-get install ros-jazzy-ros-gz-bridge
+...
+
+TODO: Continue with next steps of getting data into Rviz2
+
+
 
 
 
