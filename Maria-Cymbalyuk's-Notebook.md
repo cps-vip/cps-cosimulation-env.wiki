@@ -23,16 +23,20 @@ Thanksgiving Break!
 **10/13/2025-10/19/2025**
 - [X] Choose substation diagram/substation setup
 - [X] What devices we need in this said substation
-- [ ] Continue research into how to BUILD RTU
+- [ ] Continue research into how to BUILD RTU (simple)
+- [ ] Continue adding comments to devices
 - [ ] Write callbacks (networking team will let us know)
 - [ ] Look at NERC CIP (regulations, laws, etc)
 
 From my understanding, it seems that only the outstation talks to the master, which in practice for our project can be an RTU or an IED that behaves like an outstation. Field devices are behind it. 
 
+
 We have chosen to use this simple diagram that was used previously (thanks to Sam!). We need to make an RTU device (which will be very interesting).
 <img width="3660" height="500" alt="image" src="https://github.com/user-attachments/assets/8e8e505e-a957-4443-97d8-65e7e5fa2f50" />
 
-I attempted to write the comments in 1 device model that it should have "these data points" and "should be updated this way". I plan on showing Kaden and seeing what he thinks.
+Don't need serial command. Example: gets breaker command from the master, then calls the trip function in the circuit breaker (just simple).
+
+I attempted to write the comments in 1 device model that it should have "these data points" and "should be updated this way". I plan on showing Kaden and seeing what he thinks. Update: This is what it is supposed to look like!
 
 <img width="1138" height="751" alt="image" src="https://github.com/user-attachments/assets/7ebe61c1-3d53-4dfa-83f8-96162669e76d" />
 
