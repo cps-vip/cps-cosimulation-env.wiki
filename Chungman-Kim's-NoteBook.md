@@ -1,26 +1,26 @@
 # Week 9
 
-<img width="757" height="752" alt="image" src="https://github.com/user-attachments/assets/7a6bdef2-27c0-4232-b813-833b1a89787e" />
-we found this is useful for the simple substation.
+-<img width="757" height="752" alt="image" src="https://github.com/user-attachments/assets/7a6bdef2-27c0-4232-b813-833b1a89787e" />
+-we found this is useful for the simple substation.
 
-<img width="123" height="127" alt="Screenshot 2025-10-16 at 5 01 29 PM" src="https://github.com/user-attachments/assets/887c3d40-0dbb-45c7-93f5-173b05296b61" />
-: power transformer 
-
-
-<img width="80" height="130" alt="Screenshot 2025-10-16 at 5 01 37 PM" src="https://github.com/user-attachments/assets/8e77c180-5b92-46e1-95ec-747aa49d223c" />
-: disconnecting switch
+-<img width="123" height="127" alt="Screenshot 2025-10-16 at 5 01 29 PM" src="https://github.com/user-attachments/assets/887c3d40-0dbb-45c7-93f5-173b05296b61" />
+-: power transformer 
 
 
-<img width="88" height="124" alt="Screenshot 2025-10-16 at 5 01 41 PM" src="https://github.com/user-attachments/assets/5e3fc781-44bd-4b96-91dd-58b487b033dc" />
-: Circuit breaker
+-<img width="80" height="130" alt="Screenshot 2025-10-16 at 5 01 37 PM" src="https://github.com/user-attachments/assets/8e77c180-5b92-46e1-95ec-747aa49d223c" />
+-: disconnecting switch
 
 
-<img width="127" height="172" alt="Screenshot 2025-10-16 at 5 01 51 PM" src="https://github.com/user-attachments/assets/bb9b5d8f-981d-4a5a-a4f3-2395314de69d" />
+-<img width="88" height="124" alt="Screenshot 2025-10-16 at 5 01 41 PM" src="https://github.com/user-attachments/assets/5e3fc781-44bd-4b96-91dd-58b487b033dc" />
+-: Circuit breaker
+
+
+-<img width="127" height="172" alt="Screenshot 2025-10-16 at 5 01 51 PM" src="https://github.com/user-attachments/assets/bb9b5d8f-981d-4a5a-a4f3-2395314de69d" />
 
 
 
-<img width="113" height="267" alt="Screenshot 2025-10-16 at 5 02 03 PM" src="https://github.com/user-attachments/assets/19a62245-faa6-4eb6-960e-75d0cab0a5b8" />
-: power line
+-<img width="113" height="267" alt="Screenshot 2025-10-16 at 5 02 03 PM" src="https://github.com/user-attachments/assets/19a62245-faa6-4eb6-960e-75d0cab0a5b8" />
+-: power line
 
 
 ***
