@@ -33,11 +33,13 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 
 * not sure whats going on, for now I might continue using it just on ubuntu on my computer since it worked last year, might try again later
 * install Gridlab-D, not really sure what to make of this but will look
-<img width="704" height="218" alt="image" src="https://github.com/user-attachments/assets/03d2a658-38ae-4d0c-873d-c09620c02cb3" />
-
+<img width="704" height="218" alt="image" src="https://github.com/user-attachments/assets/05970f3a-b34c-4b7c-9fbb-b2798a58b778" />
 
 # 9/25 - 10/2
 * paper due, reviewed whole paper to make sure we're all on the same page, made some minor edits
+* looking at some gridlabd tutorials, not sure how much I want to get into it, would rather just familiar before connecting it to other parts
+<img width="1127" height="206" alt="image" src="https://github.com/user-attachments/assets/a6396b3c-f3a4-4b6e-8091-73798a1e0aba" />
+* currently some issues, will review others' notebooks to see if I should do this a different way
 # 10/2 - 10/9
 * midterm presentation, made some minor changes but not too much to report on, once again recorded voice
 
