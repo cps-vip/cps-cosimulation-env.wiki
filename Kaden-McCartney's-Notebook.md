@@ -1,4 +1,8 @@
 # Fall 2025
+## 10/13 - 10/19
+- [ ] Try to get the ROS-HELICS team Docker container working
+
+
 ## 10/06 - 10/12
 - [X] Work on midterm presentation
 
