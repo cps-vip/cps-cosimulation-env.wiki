@@ -30,6 +30,7 @@ Thanksgiving Break!
 
 From my understanding, it seems that only the outstation talks to the master, which in practice for our project can be an RTU or an IED that behaves like an outstation. Field devices are behind it. 
 
+May not use all the devices in that list, may have multiple devices (but need to change datapoints so they can be updated/used independently).
 
 We have chosen to use this simple diagram that was used previously (thanks to Sam!). We need to make an RTU device (which will be very interesting).
 <img width="3660" height="500" alt="image" src="https://github.com/user-attachments/assets/8e8e505e-a957-4443-97d8-65e7e5fa2f50" />
