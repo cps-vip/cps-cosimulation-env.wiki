@@ -167,6 +167,7 @@ Team meeting:
 
 Indivual Time:
 - I spent all my time this week prepping for interview (I'm sorry Sam and Will I've been so busy recently 😭)
+- Side note: use ![image]{attatchment} instead of the html tag to attach images looks much better.
 
 ### TODO:
 - interested in some Bayesian statistics to figure out if a fault is actually what is causing a problem in the substation. (Will have to look into this more)
