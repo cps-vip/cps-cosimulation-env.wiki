@@ -126,7 +126,8 @@ Week 4 (9/11-9/18)
 Week 5 (9/18-9/25)
 Team meeting: 
 - Not much, just discussed progress and what we want to do moving forward.
-Individual:
+
+Individual Time:
 - Had to go into VM for the fault detection and mission testing, ran commands again from the past semester to set up.
 - Able to load up VSCodium and repo, make sure to select weaker encryption:
 ![image](https://github.com/user-attachments/assets/53e46df0-7b55-4dea-bc5f-612f72ada910)
@@ -139,6 +140,7 @@ Week 6 (9/25-10/2)
 Team meeting:
 - Discussed more updates about progress.
 - Discussed issues with Docker and using images from the past semester made by Joseph (same one I'm using).
+
 Individual Time:
 - Was able to figure out that A* search is probably the best for finding the shortest path for the robot. I read some textbook/paper on A* and learned about how it uses heuristic and total cost to reach the current position to estimate the best way to reach the target. This can be adapted to include things that can increase cost during certain conditions.
 - (some info on A* https://en.wikipedia.org/wiki/A*_search_algorithm)
@@ -147,6 +149,27 @@ Individual Time:
 
 ### TODO:
 - Want to get an actual mission running with a set input and directions, figure out from other members.
+
+Week 7 (10/2-10/9)
+Team meeting:
+- Discussed midterm presentation expectations.
+
+Individual Time:
+- Had fall break and an exam the same week, so I wasn't able to make much progress.
+- Did talk with Sam (on my subteam) about Rviz2 progress and the heat sensor I touched a bit last semester (hopes still alive to use that for nav)
+
+### TODO:
+- still have to get mission...
+
+Week 8 (10/9-10/16)
+Team meeting:
+- Was not able to attend due to interview overlap
+
+Indivual Time:
+- I spent all my time this week prepping for interview (I'm sorry Sam and Will I've been so busy recently 😭)
+
+### TODO:
+- interested in some Bayesian statistics to figure out if a fault is actually what is causing a problem in the substation. (Will have to look into this more)
 
 
 
