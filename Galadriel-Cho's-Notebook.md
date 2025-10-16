@@ -52,3 +52,10 @@ Integration of ROS and HELICS for Line Inspection Robots"
 
 ## Week 7 - 10/9/2025
 - Presented Fall 2025 Midterm Presentation
+- Read up on MitM and ARP attacks in general, particularly came across the paper [“A Comprehensive Approach for Detecting and Handling MitM-ARP Spoofing Attacks”](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11062892&tag=1
+)
+- Network host solution to detect MitM-ARP spoofing attack
+1. Based on the destination host’s IP address, capture initial snapshots of the destination host’s MAC address and its maximum RTT from five pings
+2.Monitoring: observe ping RTT anomalies within a 1-second time interval. If there is a ping RTT anomaly where the current ping RTT to the destination host is greater than the snapshot ping RTT, then send an ARP request to the destination host.
+3. Check for change in MAC address of the destination host in the ARP reply. If there is one, fix the host’s poisoned ARP cache by overwriting the poisoned entry with the previously saved snapshot.
+To make sure this was correct, the solution should ping the destination host again after using the static ARP entry
