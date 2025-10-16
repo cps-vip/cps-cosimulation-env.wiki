@@ -16,7 +16,7 @@ Circuit breaker
 
 
 - <img width="127" height="172" alt="Screenshot 2025-10-16 at 5 01 51 PM" src="https://github.com/user-attachments/assets/bb9b5d8f-981d-4a5a-a4f3-2395314de69d" />
-
+air break switch ?
 
 
 - <img width="113" height="267" alt="Screenshot 2025-10-16 at 5 02 03 PM" src="https://github.com/user-attachments/assets/19a62245-faa6-4eb6-960e-75d0cab0a5b8" />
