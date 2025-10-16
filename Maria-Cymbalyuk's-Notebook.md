@@ -21,6 +21,12 @@ Thanksgiving Break!
 
 
 **10/13/2025-10/19/2025**
+- [ ] Choose substation diagram/substation setup
+- [ ] What devices we need in this said substation
+- [ ] What networking part we need
+- [ ] Write callbacks
+- [ ] Look at NERC CIP (regulations, laws, etc)
+
 
 
 **10/6/2025-10/12/2025**
@@ -33,6 +39,10 @@ Thanksgiving Break!
 - [ ] Look at NERC CIP (regulations, laws, etc)
 
 We completed the midterm presentation this week and presented it! I went over the RTU and the substation diagram that we have found to base our bare bones substation on. I also discussed the need to write the function callbacks.
+
+At our meeting, we decided that we need to talk to the master (so deal with communication). We need to also leave comments in the models like "this class should have these database points" and "should be updated this way". And like what the outstation should do based on these commands. An outstation is like a circuit breaker for example. We need to write some method that updates its databases whenever it gets a new current amount. 
+
+We also need to figure how the master keeps track of indices etc and log it to a file possibly? Can get updates and send commands based on that. 
 
 
 **9/29/2025-10/5/2025**
