@@ -38,6 +38,23 @@ I attempted to write the comments in 1 device model that it should have "these d
 
 <img width="1267" height="583" alt="image" src="https://github.com/user-attachments/assets/c5b74723-94b9-432d-90a9-6910d957e50e" />
 
+With Binary Inputs (BI, G1V2)
+- BI[0] regulationEnabled - reflects whether closed loop control is enabled. On update, we set True/False whenever BO[0] operates successfully
+- BI[1] controllerHealthy - the internal health of controller. On update, we set True at startup and flip to False on an internal fault (otherwise does not change).
+- BI[2] inBand - whether voltage is inside band. On update (each scan) we do abs(AI[0] - target_voltage) <= voltage_margin. We write only on a change (edge detect).
+
+With Analog Inputs (AI, G30V5 float and flags)
+- AI[0] bayKV - measured bay bus voltage (kV). We update on each scan from measure_voltage() with deadband (like 0.05 kV).
+- AI[1] regCmdVoltage - last commanded target voltage (kV). Update on control or controller cation when AO[0] operates or changes internal command, we want to apply the deadband. 
+
+With Binary Outputs (BO - G12V1 latch)
+- BO[0] enableRegulation - 1=enable, 0=disable. Select: only 0/1, we need the controllerHealthy = True. Operate: commit, then updated BI[0] to mirror state.
+
+With Analog Outputs (AO - G41V1 32 bit)
+- AO[0] setTargetVoltaged - new target_voltage (kV). Select: numeric and within bounds, and again needs controllerHealthy = True. Operate: set target_voltage, then update AI[1] which is deadbanded. 
+
+Deadbanded means only send an update when the values changes by at least a set threshold. So it filters tiny jitter. Do event or ignore.
+
 **10/6/2025-10/12/2025**
 - [X] Midterm presentation
 - [ ] Choose substation diagram/substation setup
