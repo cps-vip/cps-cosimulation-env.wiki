@@ -163,9 +163,29 @@ Researching how to get my Gazebo topic exposed to Rviz2.
 Based on what I've found, it seems like next steps are to use the Gazebo -> ROS bridge pack in order to get it into Ros2, which can then be read into Rviz2.
 
 1) Install bridge package: sudo apt-get install ros-jazzy-ros-gz-bridge
+
 ...
 
 TODO: Continue with next steps of getting data into Rviz2
+
+### Week 7:
+Slow week for the whole time with many tests and projects due before fall break, mainly worked on what to do for the midterm presentation. Overall we did not get too much done over the break.
+
+
+### Week 8:
+Continue getting sensor data into Rviz.
+
+2) First open up the thermal camera and listener using: gz sim thermal_camera.sdf and gz topic -e -n 1 -t /thermal_camera in a new terminal.
+
+3) ros2 run ros_gz_bridge parameter_bridge \
+"/world/my_world/model/robot/link/thermal_camera_link/sensor/thermal_camera/image@sensor_msgs/msg/Image@gz.msgs.Image" in a new terminal
+
+4) ros2 run ros_gz_bridge parameter_bridge \
+"/thermal_camera_8bit/image@sensor_msgs/msg/Image@gz.msgs.Image" \
+"/thermal_camera_8bit/camera_info@sensor_msgs/msg/CameraInfo@gz.msgs.CameraInfo" in a new terminal
+
+5) Ran into an issue where it seems like Ros2 is recognizing the thermal camera topic, but data is not being passed in. Need to figure this out next week.
+<img width="795" height="272" alt="image" src="https://github.com/user-attachments/assets/fc326bce-37cc-4d88-90bc-0f45e3cb1a09" />
 
 
 
