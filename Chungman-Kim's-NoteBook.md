@@ -1,3 +1,18 @@
+***
+# Week 8
+During the meeting on Friday, Maria and Arya will concentrate on the DNP3 side, while I’ll focus on setting up the simple substation setup and utilizing GridLabD.
+
+However, I have three midterms coming up this week, so I believe I need to prioritize studying.
+ 
+***
+# Week 7
+Mid Presentation
+
+<img width="1138" height="636" alt="Screenshot 2025-10-16 at 4 15 53 PM" src="https://github.com/user-attachments/assets/ad5d911e-e127-47b2-9af1-d17e931f40a8" />
+
+
+***
+
 # Week 6
 - task [x] : Midterm paper
 <img width="429" height="568" alt="Screenshot 2025-10-01 at 2 00 11 PM" src="https://github.com/user-attachments/assets/79d56790-8a1d-43c7-aff6-f14a48451bf8" />
