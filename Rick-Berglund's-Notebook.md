@@ -142,7 +142,7 @@ Team meeting:
 Individual Time:
 - Was able to figure out that A* search is probably the best for finding the shortest path for the robot. I read some textbook/paper on A* and learned about how it uses heuristic and total cost to reach the current position to estimate the best way to reach the target. This can be adapted to include things that can increase cost during certain conditions.
 - (some info on A* https://en.wikipedia.org/wiki/A*_search_algorithm)
-<img width="1400" height="1000" alt="image" src="https://github.com/user-attachments/assets/57d8928e-4bd4-4990-9d96-ff3813e0432d" />
+![image](https://github.com/user-attachments/assets/57d8928e-4bd4-4990-9d96-ff3813e0432d)
 - I have to figure out a heuristic to use, though, and also how to map out the substation to learn about where the possible paths are.
 
 ### TODO:
