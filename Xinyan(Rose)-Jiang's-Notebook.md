@@ -35,3 +35,7 @@
 * In the team meeting during class session, I obtained the specific version of LiDAR that will be utilized and started research on this specific LiDAR product.
 * Added a section regarding RPLiDAR A1, the LiDAR that we will use, into the midterm paper. 
 
+## WEEK8
+* Presented midterm presentation during class period and updated Lidar progress to the entire team. 
+* Shared with teammates about current progress on the project. 
+
