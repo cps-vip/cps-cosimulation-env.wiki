@@ -27,7 +27,7 @@ Thanksgiving Break!
 - [ ] Write callbacks
 - [ ] Look at NERC CIP (regulations, laws, etc)
 
-
+From my understanding, it seems that only the outstation talks to the master, which in practice for our project can be an RTU or an IED that behaves like an outstation. Field devices are behind it. 
 
 **10/6/2025-10/12/2025**
 - [X] Midterm presentation
@@ -40,7 +40,7 @@ Thanksgiving Break!
 
 We completed the midterm presentation this week and presented it! I went over the RTU and the substation diagram that we have found to base our bare bones substation on. I also discussed the need to write the function callbacks.
 
-At our meeting, we decided that we need to talk to the master (so deal with communication). We need to also leave comments in the models like "this class should have these database points" and "should be updated this way". And like what the outstation should do based on these commands. An outstation is like a circuit breaker for example. We need to write some method that updates its databases whenever it gets a new current amount. 
+At our meeting, we decided that we need to know what devices talk to the master (so deal with communication). We need to also leave comments in the models like "this class should have these database points" and "should be updated this way". And like what the outstation should do based on these commands. An outstation is like a circuit breaker for example. We need to write some method that updates its databases whenever it gets a new current amount. 
 
 We also need to figure how the master keeps track of indices etc and log it to a file possibly? Can get updates and send commands based on that. 
 
