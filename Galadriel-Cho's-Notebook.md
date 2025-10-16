@@ -59,5 +59,4 @@ Integration of ROS and HELICS for Line Inspection Robots"
    - Monitoring: observe ping RTT anomalies within a 1-second time interval. If there is a ping RTT anomaly where the current ping RTT to the destination host is greater than the snapshot ping RTT, then send an ARP request to the destination host.
    - Check for change in MAC address of the destination host in the ARP reply. If there is one, fix the host’s poisoned ARP cache by overwriting the poisoned entry with the previously saved snapshot.
    - To make sure this was correct, the solution should ping the destination host again after using the static ARP entry
-- Stumbled upon the concept of DHCP spoofing
 - A plus for this solution is that there is no modification to existing ARP, no additional hardware or servers, no complementary protocol, and no installation required on all hosts
