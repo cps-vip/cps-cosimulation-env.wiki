@@ -169,7 +169,7 @@ Based on what I've found, it seems like next steps are to use the Gazebo -> ROS 
 TODO: Continue with next steps of getting data into Rviz2
 
 ### Week 7:
-Slow week for the whole time with many tests and projects due before fall break, mainly worked on what to do for the midterm presentation. Overall we did not get too much done over the break.
+Slow week for the whole team with many tests and projects due before fall break, mainly worked on what to do for the midterm presentation. Overall we did not get too much done over the break.
 
 
 ### Week 8:
