@@ -30,7 +30,7 @@ Thanksgiving Break!
 From my understanding, it seems that only the outstation talks to the master, which in practice for our project can be an RTU or an IED that behaves like an outstation. Field devices are behind it. 
 
 We have chosen to use this simple diagram that was used previously (thanks to Sam!).
-<img width="3660" height="1706" alt="image" src="https://github.com/user-attachments/assets/78e5509c-db12-431b-a0be-a289604aba34" />
+<img width="3660" height="500" alt="image" src="https://github.com/user-attachments/assets/8e8e505e-a957-4443-97d8-65e7e5fa2f50" />
 
 I attempted to write the comments in 1 device model that it should have "these data points" and "should be updated this way". I plan on showing Kaden and seeing what he thinks.
 
