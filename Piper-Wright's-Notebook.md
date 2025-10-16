@@ -1,7 +1,10 @@
 #####   Fall 2025
 
+# Week 9 Oct 13 - 17
+
+
 # Week 8 Oct 8 - Oct 10
-- [ ] Work on midterm presentation
+- [X] Work on midterm presentation
 - [ ] Work on testing python wrappers
 
 # Week 7 Sep 29 - Oct 3
