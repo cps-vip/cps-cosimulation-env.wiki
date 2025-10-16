@@ -123,6 +123,10 @@ Week 4 (9/11-9/18)
 - try and inject some faults and see fault detection in action
 - learn more gridlab-d and about mission
 
+Week 5 (9/18-9/25)
+- Team meeting: 
+- Not much, just discussed progress and what we want to do moving forward.
+
 
 
 
