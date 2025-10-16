@@ -21,13 +21,15 @@ Thanksgiving Break!
 
 
 **10/13/2025-10/19/2025**
-- [ ] Choose substation diagram/substation setup
+- [X] Choose substation diagram/substation setup
 - [ ] What devices we need in this said substation
 - [ ] What networking part we need
 - [ ] Write callbacks
 - [ ] Look at NERC CIP (regulations, laws, etc)
 
 From my understanding, it seems that only the outstation talks to the master, which in practice for our project can be an RTU or an IED that behaves like an outstation. Field devices are behind it. 
+
+We have chosen to use this simple diagram that was used previously. 
 
 I attempted to write the comments in 1 device model that it should have "these data points" and "should be updated this way". I plan on showing Kaden and seeing what he thinks.
 
