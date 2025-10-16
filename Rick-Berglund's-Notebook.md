@@ -124,8 +124,18 @@ Week 4 (9/11-9/18)
 - learn more gridlab-d and about mission
 
 Week 5 (9/18-9/25)
-- Team meeting: 
+Team meeting: 
 - Not much, just discussed progress and what we want to do moving forward.
+Individual:
+- Had to go into VM for the fault detection and mission testing, ran commands again from the past semester to set up.
+- Able to load up VSCodium and repo, make sure to select weaker encryption:
+<img width="2559" height="1401" alt="image" src="https://github.com/user-attachments/assets/53e46df0-7b55-4dea-bc5f-612f72ada910" />
+- Interested in AI/ML concepts for searching to map out the best path for the robot.
+
+### TODO:
+- Talk with other team members about mission
+
+
 
 
 
