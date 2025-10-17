@@ -1476,7 +1476,6 @@ Team Meeting
 const int counts_per_rev = 600 * 4;  // 600 CPR * 4x decode = 2400 counts/rev
 const float dt = 0.01;               // control loop period [s]
  
-// PID gains
 float Kp = 0.6;    // proportional
 float Ki = 0.02;   // integral
 float Kd = 0.1;    // derivative
@@ -1485,7 +1484,6 @@ Encoder enc(ENCODER_A, ENCODER_B);
 float integral = 0;
 float last_error = 0;
  
-// Target position in counts
 long target_position = 3 * counts_per_rev;  // 3 revolutions forward
  
 void setup() {
@@ -1561,12 +1559,6 @@ Encoder GND ---> Teensy GND
 * once the encoder delta equals the target counts it stops and goes to the DONE state which just keeps repeating
 
 ```
-// ==============================
-// Teensy 4.1 Motor Control Example
-// Encoder + BTS7960 + PI Speed Control + Ping-Pong State Machine with Wait
-// ==============================
-
-// ----- Encoder setup -----
 volatile long encoderCount = 0;   // global encoder count
 int lastA = 0;
 
@@ -1576,11 +1568,9 @@ int lastA = 0;
 // 600 P/R * 4X decode = 2400 counts per revolution
 const long COUNTS_PER_REV = 2400;
 
-// ----- Motor driver pins -----
 #define RPWM 5
 #define LPWM 6
 
-// ----- PI controller -----
 float Kp = 0.5;    // proportional gain
 float Ki = 0.05;   // integral gain
 
@@ -1591,7 +1581,6 @@ float integral = 0;
 unsigned long lastSpeedTime = 0;
 long lastCount = 0;
 
-// ----- State machine -----
 enum State { IDLE, FORWARD, BACKWARD, WAIT };
 State currentState = IDLE;
 
@@ -1600,19 +1589,14 @@ long targetCounts = 0;
 int moveSpeed = 1500;   // counts/sec target speed
 int accelLimit = 200;   // max accel (counts/sec per update)
 
-// ramped version of target speed
 float rampedSpeed = 0;
 
-// Ping-pong settings
 const int moveRevs = 5;   // number of revs each way
 const long moveCounts = moveRevs * COUNTS_PER_REV;
 const unsigned long waitTime = 2000; // wait at ends (ms)
 
 unsigned long waitStartTime = 0;
 
-// ==============================
-// ENCODER ISR
-// ==============================
 void encoderISR() {
   int A = digitalReadFast(ENCODER_A);
   int B = digitalReadFast(ENCODER_B);
@@ -1624,9 +1608,6 @@ void encoderISR() {
   lastA = A;
 }
 
-// ==============================
-// MOTOR OUTPUT
-// ==============================
 void setMotorPWM(int pwm) {
   pwm = constrain(pwm, -255, 255);
 
@@ -1639,9 +1620,6 @@ void setMotorPWM(int pwm) {
   }
 }
 
-// ==============================
-// SPEED CONTROL (PI)
-// ==============================
 void updateSpeedControl() {
   unsigned long now = millis();
   if (now - lastSpeedTime >= 20) { // 50 Hz update
@@ -1652,7 +1630,6 @@ void updateSpeedControl() {
     actualSpeed = (float)delta * 1000.0 / (now - lastSpeedTime); // counts/sec
     lastSpeedTime = now;
 
-    // ---- Acceleration ramp limiter ----
     if (targetSpeed > rampedSpeed) {
       rampedSpeed += accelLimit;
       if (rampedSpeed > targetSpeed) rampedSpeed = targetSpeed;
@@ -1661,7 +1638,6 @@ void updateSpeedControl() {
       if (rampedSpeed < targetSpeed) rampedSpeed = targetSpeed;
     }
 
-    // ---- PI control ----
     float error = rampedSpeed - actualSpeed;
     integral += error * (0.02);   // 20 ms loop
     float output = Kp * error + Ki * integral;
@@ -1727,7 +1703,6 @@ void setup() {
 
   lastSpeedTime = millis();
 
-  // Start motion automatically
   startMove(FORWARD, moveCounts);
 }
 
@@ -1747,5 +1722,33 @@ void loop() {
 }
 
 ```
+# Week 8
+## 10/6/25 - Individual
+* Played around with print settings and learned the hard way that to print embedded prints you need to put components on their sides so that the embedded element doesn't interfere with the nozzle
+* Ran out of bearings because in our original design we only had one encoder and only the back wheels were driven but we redesign so that all wheels are now driven so it'll be easier to do the PID control for turns, ordered some more
+* finished printing all bearings mounts
+
+## 10/8/25 - Team Meeting
+* Updated my bootloader and robot assembly slides to reflect my progress on both
+
+## 10/9/25 - Class Meeting
+* Presented midterm presentation and received positive feedback about our structure and progress, we're right on the cusp of getting our first mission completed now that Nguyen successfully was able to set waypoints via code, so now he just needs to create a ROS topic and publish a set of coordinates from the Python Control Center federate to NAV2 to get the robot to drive there
+
+# Week 9
+## 10/13/25 - Individual
+* Acquired MDF 2x4 ft and used a jigsaw in the wood room of the invention studio to cut into a 16 by 24 in piece
+* Invention studio doesn't have the greatest selection of screws, mostly have countersunk
+* The tolerance on the rotary shafts was too small and it was a really tight fit into the embedded bearings so I ordered 4 mm shafts instead; they were also way too long for our design so I ordered ones that were half as long (100 mm)
+* Found out that the bolt circle of the encoder mounts was 4mm off, so reprinted those and confirmed the encoders fit nicely now
+* I also ordered some longer belts because our current belts are too short and not everything will fit in our original model
+* Asked Will if GTRI has a bunch of metric screws and there are a bunch in 223
+* Going to try reassembling next week on Monday
+
+## 10/15/25 - Team Meeting
+* Updated team on progress with assembly 
+* Not really any other updates from anyone else
+
+## 10/16/25 - Class Meeting
+* Confirmed orders were placed and shafts have arrived, just waiting on the longer belts
 
 [Back to Top](#Spring-2024)
