@@ -120,6 +120,7 @@ Safiy's progress:
 * Planned to use an IF–ELSE statement to detect erroneous values from the GridLAB-D data within the command and control center. The command will trigger a movement to a specific point X in the substation as a basic proof of concept.
 * Injected faults into GridLAB-D using the eventgen object.
 * Published integers to the keyboard controller topic to move the robot and complete our proof of concept.
+
 Additionally, I also read few Helics documentations: [Helics Documentation1](https://docs.helics.org/en/latest/user-guide/fundamental_topics/fundamental_topics_index.html) and [Helics documentation2](https://docs.helix-editor.com/syntax-aware-motions.html) to understand the fundamentals. I am still bit confused in terms of how exactly to integrate Safiy's work but I will ask about it during the team meeting tomorrow. 
 
 ### 10/15/2025
