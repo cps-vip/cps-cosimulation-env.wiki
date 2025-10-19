@@ -110,7 +110,17 @@
 ## Week Eight
 
 ### 10/14/2025
-I completed reading Safiy's notebook and made notes of what exactly he made progress on last semester. Additionally, I also read few Helics documentations: [Helics Documentation1](https://docs.helics.org/en/latest/user-guide/fundamental_topics/fundamental_topics_index.html) and [Helics documentation2](https://docs.helix-editor.com/syntax-aware-motions.html) to understand the fundamentals. I am still bit confused in terms of how exactly to integrate Safiy's work but I will ask about it during the team meeting tomorrow. 
+I completed reading Safiy's notebook and made notes of what exactly he made progress on last semester. 
+Safiy's progress:
+* Created ROS packages to allow sharing and distribution of code.
+* Built and ran both nodes; now the publisher and subscriber can communicate.
+* Worked on retrieving data from GridLAB-D into ROS via HELICS.
+* Finalized the pseudocode for the two interface options to enable HELICS–ROS integration (Entry 42).
+* Addressed various areas of the command and control model. For mission planning, we decided that the ROS/HELICS team will insert a fault into the GridLAB-D substation, which will be processed by the command and control system to send a command to ROS. The ROS robot will then move in Gazebo.
+* Planned to use an IF–ELSE statement to detect erroneous values from the GridLAB-D data within the command and control center. The command will trigger a movement to a specific point X in the substation as a basic proof of concept.
+* Injected faults into GridLAB-D using the eventgen object.
+* Published integers to the keyboard controller topic to move the robot and complete our proof of concept.
+Additionally, I also read few Helics documentations: [Helics Documentation1](https://docs.helics.org/en/latest/user-guide/fundamental_topics/fundamental_topics_index.html) and [Helics documentation2](https://docs.helix-editor.com/syntax-aware-motions.html) to understand the fundamentals. I am still bit confused in terms of how exactly to integrate Safiy's work but I will ask about it during the team meeting tomorrow. 
 
 ### 10/15/2025
 I asked the team during the meeting about how to approach my goal, and I was told that integrating Safiy's navigation ROS node with the HELICS co-simulation is mostly transparent and will likely just involve importing a few modules or adding a few lines of code. I will follow up once I review the exact steps. I couldn't work much on it today as I am not feeling well, will start working tomorrow. 
