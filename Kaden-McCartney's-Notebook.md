@@ -9,7 +9,27 @@
 5. Clean any existing build artifacts (e.g., the install directory). It may be easiest to just nuke the repo and re-clone it before doing any of this if you have build artifacts existing from the Networking_team branch already.
 6. Run `nix develop`
 
-https://lazamar.co.uk/nix-versions/?channel=nixpkgs-unstable&package=cmake
+When I tried to run `make all-install` though, I was getting an error because I was now using CMake version 4.1.1.
+```bash
+[steel@cerberus cps-cosimulation-env]$ make all-install
+mkdir -p HELICS/build && cmake -DCMAKE_INSTALL_PREFIX=/home/steel/git/cps-cosimulation-env/install/HELICS -DHELICS_BUILD_CXX_SHARED_LIB=ON -DHELICS_BUILD_EXAMPLES=ON -DHELICS_BUILD_TESTS=ON -S HELICS -B HELICS/build
+-- SYSTEM INFO -> Unix Makefiles  Linux-6.17.3-3-cachyos:GNU-12.3.0
+-- got heads/main-0-g71f375635 from third try
+-- helics version tag description is main-g71f375635
+CMake Error at ThirdParty/cmake/ucm.cmake:13 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 has been removed from CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+  Or, add -DCMAKE_POLICY_VERSION_MINIMUM=3.5 to try configuring anyway.
+Call Stack (most recent call first):
+  config/cmake/commonBuildFlags.cmake:12 (include)
+  CMakeLists.txt:183 (include)
+```
+
+I tried installing an older version of CMake to use for compatability, but that didn't end up working because the version of CMake was so old that I would need to bring in other old dependencies (I was getting some glibc version errors just running `cmake --version`). Instead, I just added -DCMAKE_POLICY_VERSION_MINIMUM=3.5 like the error message suggested.
 
 ## 10/13 - 10/19
 - [X] Try to get the ROS-HELICS team Docker container working
