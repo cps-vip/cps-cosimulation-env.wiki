@@ -9,6 +9,8 @@
 5. Clean any existing build artifacts (e.g., the install directory). It may be easiest to just nuke the repo and re-clone it before doing any of this if you have build artifacts existing from the Networking_team branch already.
 6. Run `nix develop`
 
+https://lazamar.co.uk/nix-versions/?channel=nixpkgs-unstable&package=cmake
+
 ## 10/13 - 10/19
 - [X] Try to get the ROS-HELICS team Docker container working
 
