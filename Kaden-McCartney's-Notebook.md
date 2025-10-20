@@ -1,7 +1,18 @@
 # Fall 2025
-## 10/13 - 10/19
-- [ ] Try to get the ROS-HELICS team Docker container working
+## 10/20 - 10/26
+- [ ] Get to a better solution for building
 
+1. Update the Nix package manager using the method you used to install it
+2. Run `nix flake update`
+3. Switch to the branch with the changes: `git switch Networking_team`
+4. Pull in the changes: `git pull`
+5. Clean any existing build artifacts (e.g., the install directory). It may be easiest to just nuke the repo and re-clone it before doing any of this if you have build artifacts existing from the Networking_team branch already.
+6. Run `nix develop`
+
+## 10/13 - 10/19
+- [X] Try to get the ROS-HELICS team Docker container working
+
+I didn't do much this week because I was busy with other classes. I was able to build the ROS-HELICS Dockerfile and get it running. Turns out that the dnp3-example repo works perfectly fine; the only addition needed is installing uv. Meetings this week didn't involve much.
 
 ## 10/06 - 10/12
 - [X] Work on midterm presentation
