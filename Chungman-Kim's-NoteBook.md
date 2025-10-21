@@ -3,9 +3,11 @@ After updated to MacOS26, Nix gave me another problem. Nix is currently installe
 <img width="200" height="200" alt="Screenshot 2025-10-21 at 12 32 29 PM" src="https://github.com/user-attachments/assets/e9c1cf87-8509-4535-806f-4443bed4a148" />
 
 I completely remove nix on my laptop and reinstalled.
-<img width="200" height="200" alt="Screenshot 2025-10-21 at 12 34 51 PM" src="https://github.com/user-attachments/assets/2cd82068-b461-4c52-af3f-a4
-<img width="200" height="200" alt="Screenshot 2025-10-21 at 12 36 30 PM" src="https://github.com/user-attachments/assets/d17114d7-d791-4416-a330-1714c758f70c" />
-56a6ad3919" />
+
+<img width="400" height="400" alt="Screenshot 2025-10-21 at 12 34 51 PM" src="https://github.com/user-attachments/assets/2cd82068-b461-4c52-af3f-a456a6ad3919" />
+
+<img width="400" height="400" alt="Screenshot 2025-10-21 at 12 36 30 PM" src="https://github.com/user-attachments/assets/d17114d7-d791-4416-a330-1714c758f70c" />
+
 
 
 # Week 9
