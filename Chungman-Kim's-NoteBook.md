@@ -4,9 +4,18 @@ After updated to MacOS26, Nix gave me another problem. Nix is currently installe
 
 I completely remove nix on my laptop and reinstalled.
 
-<img width="400" height="400" alt="Screenshot 2025-10-21 at 12 36 30 PM" src="https://github.com/user-attachments/assets/d17114d7-d791-4416-a330-1714c758f70c" />
+<img width="300" height="400" alt="Screenshot 2025-10-21 at 12 36 30 PM" src="https://github.com/user-attachments/assets/d17114d7-d791-4416-a330-1714c758f70c" />
 
-<img width="400" height="400" alt="Screenshot 2025-10-21 at 12 39 52 PM" src="https://github.com/user-attachments/assets/c368dd37-5d10-4f76-a415-3fd8266f6589" />
+<img width="300" height="400" alt="Screenshot 2025-10-21 at 12 39 52 PM" src="https://github.com/user-attachments/assets/c368dd37-5d10-4f76-a415-3fd8266f6589" />
+
+After successful nix reinstallation, I followed new DNP3 guidelines [WIKI](https://github.com/cps-vip/cps-cosimulation-env)
+
+- having lots of error while `make all-install `
+- got 3 log while running example.sh but giving error. 
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/2808d321-01e1-4ce3-b5a7-ed6184c73b80" />
+<img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/eda27d89-9461-4ba1-91f9-d215616a1e3a" />
+
+- Kaden will look over on Thursday
 
 
 # Week 9
