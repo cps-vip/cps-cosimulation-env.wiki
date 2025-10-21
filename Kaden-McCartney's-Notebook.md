@@ -48,7 +48,15 @@ cd device_modeling/src
 PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_simulation.py
 # This is the command if you aren't touching the extension module code (aka you aren't on the networking team)
 python -Xgil=0 run_simulation.py
+# To check if it worked, look at simulation.log
+cat simulation.log
 
+# The run_dnp3_demo.py is run.py from here: https://github.com/cps-vip/dnp3-example/blob/main/c_api_example/run.py
+PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_dnp3_demo.py
+# Or
+python -Xgil=0 run_dnp3_demo.py
+# Check if it worked
+cat simulation.log
 ```
 
 In the future, I will make the extension module say that it supports free-threading. For now, I find it useful to have the dialog popup telling me when I'm not using free-threading since uv sometimes likes to do weird stuff with free-threading. For example, running `PYTHON_GIL=0 uv run --reinstall-package dnp3 run_simulation.py` will give an error since as of the time of my writing, uv doesn't automatically detect that the existing virtual environment is free-threaded, and will instead install a new regular Python 3.14 virtual environment.
