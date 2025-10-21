@@ -9,6 +9,8 @@
 5. Clean any existing build artifacts (e.g., the install directory). It may be easiest to just nuke the repo and re-clone it before doing any of this if you have build artifacts existing from the Networking_team branch already.
 6. Run `nix develop`
 
+`PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_simulation.py`
+
 When I tried to run `make all-install` though, I was getting an error because I was now using CMake version 4.1.1.
 ```bash
 [steel@cerberus cps-cosimulation-env]$ make all-install
