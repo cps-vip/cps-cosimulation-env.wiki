@@ -2,6 +2,11 @@
 ## 10/20 - 10/26
 - [ ] Get to a better solution for building
 
+I made a crazy amount of progress on Monday since Canvas was down, so I had nothing better to work on. The TLDR is that I was able to migrate all of our work the past two semesters from the dnp3-example repo to the cps-cosimulation-env repo. To do this, I moved from using Poetry to uv, updated all the project's dependencies, and added the code for the Python extension module from dnp3-example. All this work was done as part of this commit: 
+
+Also, one of the nice things I learned is that the free-threaded build means I can get rid of the awkward is_shutting_down check in the C logging function, explained in this entry:
+
+
 1. Update the Nix package manager using the method you used to install it
 2. Run `nix flake update`
 3. Switch to the branch with the changes: `git switch Networking_team`
