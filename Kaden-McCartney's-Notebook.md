@@ -4,18 +4,56 @@
 
 I made a crazy amount of progress on Monday since Canvas was down, so I had nothing better to work on. The TLDR is that I was able to migrate all of our work the past two semesters from the dnp3-example repo to the cps-cosimulation-env repo. To do this, I moved from using Poetry to uv, updated all the project's dependencies, and added the code for the Python extension module from dnp3-example. All this work was done as part of [this rather large commit](https://github.com/cps-vip/cps-cosimulation-env/commit/54e4646862e04507b0f2dce47d708ff09f04b697).
 
-The code for the dnp3-example extension module was copied from [this commit](https://github.com/cps-vip/dnp3-example/tree/80177b4ebd779947bb9cc015e712c1a0d75315b7/c_api_example), with one minor modification: I learned that the free-threaded build means I can get rid of the awkward is_shutting_down check in the C logging function, explained in [this entry](https://github.com/cps-vip/cps-cosimulation-env/wiki/Kaden-McCartney's-Notebook#current-fixhack). 
+The code for the dnp3-example extension module was copied from [this commit](https://github.com/cps-vip/dnp3-example/tree/80177b4ebd779947bb9cc015e712c1a0d75315b7/c_api_example), with one minor modification: I learned that the free-threaded build means I can get rid of the awkward is_shutting_down check in the C logging function, explained in [this entry](https://github.com/cps-vip/cps-cosimulation-env/wiki/Kaden-McCartney's-Notebook#current-fixhack). The new code lives [here](https://github.com/cps-vip/cps-cosimulation-env/tree/Networking_team/dnp3), and our work should probably continue here instead of the dnp3-example repo.
 
-1. Update the Nix package manager using the method you used to install it
-2. Run `nix flake update`
-3. Switch to the branch with the changes: `git switch Networking_team`
-4. Pull in the changes: `git pull`
-5. Clean any existing build artifacts (e.g., the install directory). It may be easiest to just nuke the repo and re-clone it before doing any of this if you have build artifacts existing from the Networking_team branch already.
-6. Run `nix develop`
+Now, why did I make such a major change? Well, I was considering integrating the ROS-HELICS Docker container with both the cps-cosimulation-env repo and dnp3-example repo. This may seem elegant at first, but the more I thought about it, the more I realized what a pain it would be, and that it would be completely unnecessary. The cps-cosimulation-env repo already has a development environment, and one arguably even better than a Docker container - Nix! For a list of pros and cons, see [this discussion](https://discourse.nixos.org/t/is-there-much-difference-between-using-nix-shell-and-docker-for-local-development/807/2).
 
-`PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_simulation.py`
+The only fundamental point of conflict between the dnp3-example repo and (old) cps-cosimulation-env repo was everything involving Python. I recently moved the dnp3-example repo to use uv and scikit-build-core, while the cps-cosimulation-env uses Poetry. Since uv is the modern solution, I decided it wouldn't be a bad idea to migrate the cps-cosimulation-env repo to uv. This part was surprisingly easy thanks to the standardization of the pyproject.toml format. The main magic is changing the top-level pyproject.toml to list `dnp3` as a dependency and add these lines:
+```toml
+[tool.uv.sources]
+dnp3 = { path = "./dnp3", editable = false }
+```
 
-When I tried to run `make all-install` though, I was getting an error because I was now using CMake version 4.1.1.
+This tells uv that the dnp3 package that the main cps-cosimulation-env project depends on can be found locally at the path `./dnp3`. In the `./dnp3` directory is the pyproject.toml from the dnp3-example repo used to build the dnp3 extension module. With this, uv is smart enough to automatically build and install the dnp3 extension module for us! One note - I set editable to false. This is usually desired when developing a Python package, but since we also have a compiled part, I figured it would cause more confusion to have some parts of the package need rebuilding on change (the C parts) and some parts not need rebuilding (the Python parts). Usually, this would be a pain, but uv is blazing fast, so the effect will barely be noticeable.
+
+I also moved from using our own forks of HELICS and GridLAB-D to using the main repos. I was running into some major versioning issues trying to get Nix to cooperate, so updating everything turned out to be easiest.
+
+To try out the new code:
+1. Update to the latest version of Nix. Most likely, you installed it with the install script, so run the command from [here](https://nixos.org/download/).
+2. Nuke your existing cps-cosimulation-env repo. Trying to update everything will just be more of a pain, trust me.
+3. Clone the repo again: `git clone https://github.com/cps-vip/cps-cosimulation-env.git`
+4. Switch to the branch with the changes: `git switch Networking_team`
+5. Run `nix flake update` - this will pull in the latest the Nix packages
+6. Update the Git submodules with `git submodule update --init --recursive`
+7. Run `nix develop` to get into the Nix shell
+8. Now build HELICS and GridLAB-D with `make all-install`. This step will take a long time.
+9. Test out simple_gridlabd_example:
+```bash
+cd simple_gridlabd_example
+# If run_example hangs, press Ctrl+Z, then run `kill -9 %1`, and try the command again
+./run_example.sh
+./kill_all.sh
+
+# Ideally, you should see a graph updating in real time while you run the example
+# If you don't, that's still fine as long as the there are logs in the `results` directory
+ls results
+cat {log file names here}
+```
+10. Test out the DNP3 functionality
+```bash
+# cd to the root directory of the project
+cd device_modeling/src
+
+# This is the command to use while actively working on the dnp3 extension module. Set PYTHON_GIL=1 to disabled free-threading.
+PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_simulation.py
+# This is the command if you aren't touching the extension module code (aka you aren't on the networking team)
+python -Xgil=0 run_simulation.py
+
+```
+
+In the future, I will make the extension module say that it supports free-threading. For now, I find it useful to have the dialog popup telling me when I'm not using free-threading since uv sometimes likes to do weird stuff with free-threading. For example, running `PYTHON_GIL=0 uv run --reinstall-package dnp3 run_simulation.py` will give an error since as of the time of my writing, uv doesn't automatically detect that the existing virtual environment is free-threaded, and will instead install a new regular Python 3.14 virtual environment.
+
+One more technical note on the change I made to Makefile. When I tried to run `make all-install` with the new versions of everything, I was getting an error because I was now using CMake version 4.1.1.
 ```bash
 [steel@cerberus cps-cosimulation-env]$ make all-install
 mkdir -p HELICS/build && cmake -DCMAKE_INSTALL_PREFIX=/home/steel/git/cps-cosimulation-env/install/HELICS -DHELICS_BUILD_CXX_SHARED_LIB=ON -DHELICS_BUILD_EXAMPLES=ON -DHELICS_BUILD_TESTS=ON -S HELICS -B HELICS/build
@@ -35,7 +73,7 @@ Call Stack (most recent call first):
   CMakeLists.txt:183 (include)
 ```
 
-I tried installing an older version of CMake to use for compatability, but that didn't end up working because the version of CMake was so old that I would need to bring in other old dependencies (I was getting some glibc version errors just running `cmake --version`). Instead, I just added -DCMAKE_POLICY_VERSION_MINIMUM=3.5 like the error message suggested.
+I tried installing an older version of CMake to use for compatibility, but that didn't end up working because the version of CMake was so old that I would need to bring in other old dependencies (I was getting some glibc version errors just running `cmake --version`). Instead, I just added -DCMAKE_POLICY_VERSION_MINIMUM=3.5 like the error message suggested.
 
 ## 10/13 - 10/19
 - [X] Try to get the ROS-HELICS team Docker container working
