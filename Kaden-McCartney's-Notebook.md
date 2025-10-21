@@ -1,6 +1,6 @@
 # Fall 2025
 ## 10/20 - 10/26
-- [ ] Get to a better solution for building
+- [X] Get to a better solution for building
 
 I made a crazy amount of progress on Monday since Canvas was down, so I had nothing better to work on. The TLDR is that I was able to migrate all of our work the past two semesters from the dnp3-example repo to the cps-cosimulation-env repo. To do this, I moved from using Poetry to uv, updated all the project's dependencies, and added the code for the Python extension module from dnp3-example. All this work was done as part of [this rather large commit](https://github.com/cps-vip/cps-cosimulation-env/commit/54e4646862e04507b0f2dce47d708ff09f04b697).
 
