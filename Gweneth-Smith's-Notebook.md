@@ -12,7 +12,7 @@ During the second sub-team meeting, we discussed in detail the tasks of each mem
 ## Week Five - 9/18/2025
 I was able to figure out some of my docker image issues, but for some reason, I'm still having problems, so I will try to schedule a meeting with someone outside of normal meetings to get my image up and running.
 <img width="872" height="432" alt="Docker image issues" src="https://github.com/user-attachments/assets/54e682ee-7b5d-4932-ac86-df2b49a923fa" />
-We also learned a good bit about how to navigate in Linux, which was very helpful and adds a lot of important context.
+We also learned a good bit about how to navigate in Linux, which was very helpful and adds a lot of important context to instructions.
 Lastly, I read through some articles provided by Shrayes on security in ROS to better be prepared for when I finally get the docker image running:
 https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf
 ## Week Six - 9/25/2025
@@ -29,3 +29,7 @@ https://www.overleaf.com/project/68dd49a8e4c028491a8777b5
 ## Week Eight - 10/9/2025
 This week we presented our midterm powerpoint as attached below, and I specifically edited and presented the background research and proposa lslide once more. The presentation went well as we have progressed well with navigation, building a robot, and setting up to actually perform a Man in the Middle attack.
 https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?slide=id.g2bdc21486d8_0_11776#slide=id.g2bdc21486d8_0_11776
+## Week Nine - 10/16/2025
+This week I was unable to attend the thursday meeting, but the wednesday subteam meeting was helpful and updated Gadriel and I on how the preparation for the MiTM attacks are going with Shrayas. In the meantime, I have redownloaded the entire dockerfile from scratch, but I keep getting a computer architecture issue like before whenever I try to build the image. This is odd because the build has worker for others with windows, so I will likely ask for help and start from scratch again during the next in-person meeting so I'm able to start practicing with the docker image. This week, I am unabble to schedule an additional help meeting due to exams.
+![docker build error](https://github.com/user-attachments/assets/6914cef3-413f-46ff-a360-e26c26787657)
+## Week Ten - 10/23/2025
