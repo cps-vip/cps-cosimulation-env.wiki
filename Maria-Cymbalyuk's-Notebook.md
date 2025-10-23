@@ -21,7 +21,7 @@ Thanksgiving Break!
 - [ ] Build simple RTU
 - [ ] Add comments to devices
 - [ ] Write callbacks (networking team will let us know)
-- [ ] Look at NERC CIP (regulations, laws, etc)
+- [X] Look at NERC CIP (regulations, laws, etc)
 
 We discussed that we need to build a RTU and were going to talk to Sam if we can just code in the Master.
 We determined for our "simple" transformer, the bare minimum is (multiple) breakers (our circuit breakers), a transformer (current/power transformer),
@@ -34,36 +34,36 @@ SCOPE: It is a framework that is applicable to entities operating the BES, inclu
 
 The standards are as follows:
 
-Asset Identification (CIP-002): Identifying and categorizing critical BES Cyber Systems
+**Asset Identification (CIP-002)**: Identifying and categorizing critical BES Cyber Systems
 
-Security Management Controls (CIP-003): Establishing security policies and procedures
+**Security Management Controls (CIP-003)**: Establishing security policies and procedures
 
-Personnel and Training (CIP-004): Managing personnel access and training
+**Personnel and Training (CIP-004)**: Managing personnel access and training
 
-Electronic Security Perimeters (CIP-005): Protecting electronic access to BES Cyber Systems
+**Electronic Security Perimeters (CIP-005)**: Protecting electronic access to BES Cyber Systems
 
-Physical Security (CIP-006): Protecting physical access to BES Cyber Systems
+**Physical Security (CIP-006)**: Protecting physical access to BES Cyber Systems
 
-Systems Security Management (CIP-007): Managing system security through patch management, malware prevention, etc
+**Systems Security Management (CIP-007)**: Managing system security through patch management, malware prevention, etc
 
-Incident Reporting and Response Planning (CIP-008): Reporting and responding to security incidents
+**Incident Reporting and Response Planning (CIP-008)**: Reporting and responding to security incidents
 
-Recovery Plans (CIP-009): Creating and keeping recovery plans
+**Recovery Plans (CIP-009)**: Creating and keeping recovery plans
 
-Configuration Change Management and Vulnerability Assessments (CIP-010):
+**Configuration Change Management and Vulnerability Assessments (CIP-010)**:
 Monitoring changes and assessing vulnerabilities
 
-Information Protection (CIP-011): Protecting BES Cyber System information
+**Information Protection (CIP-011)**: Protecting BES Cyber System information
 
-Supply Chain Risk Management (CIP-013): Managing risks from third party vendors
+**Supply Chain Risk Management (CIP-013)**: Managing risks from third party vendors
 
-Physical Security (CIP-014): Identifying and mitigating physical security threats
+**Physical Security (CIP-014)**: Identifying and mitigating physical security threats
 
 NERC regularly audits entities to ensure compliance and violations can result in huge fines.
 
 The objective is to make sure of the reliability and resilience of the electric grid by securing critical infrastructure from cyber threats.
 
-https://www.cybersaint.io/blog/what-is-nerc-cip
+This info is all from: https://www.cybersaint.io/blog/what-is-nerc-cip
 
 **10/13/2025-10/19/2025**
 - [X] Choose substation diagram/substation setup
