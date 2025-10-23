@@ -11,6 +11,16 @@
 - [X] Work on the paper.
 
 I wrote the explanation for Alex's diagram, which is found under the "Integrating DNP3" section of "Research Sections".
+Here is his diagram:
+<img width="305" height="302" alt="Screenshot 2025-10-22 at 10 01 20 PM" src="https://github.com/user-attachments/assets/9a44684f-9a73-4918-a37c-bca1c4a7e37e" />
+
+And here is what I wrote about it:
+<img width="295" height="455" alt="Screenshot 2025-10-22 at 10 01 54 PM" src="https://github.com/user-attachments/assets/a215d191-fe96-4a7a-b0c9-fb6fc5b550de" />
+
+Here are the sources that I used when learning about how this master/outstation communication works for my explanation:
+https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/controls/ 
+https://docs.stepfunc.io/dnp3/1.6.0/guide/docs/api/outstation/database/ 
+
 
 
 # Week 6 Sep 22 - 26
