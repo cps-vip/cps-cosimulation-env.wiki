@@ -32,6 +32,27 @@ I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, w
 ## Week 4 - 09/11/25
 - Completed ["Getting Ready to Build Robots with ROS series"](https://www.youtube.com/watch?v=BcjHyhV0kIs&list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni&index=7) by Articulated Robotics
 - Learned about how Denial of Service, Man in the Middle, and MAC Flooding is performed through ARP Poisoning Attacks through this [article](https://csci6433.org/Papers/Anatomy%20of%20an%20ARP%20Poisoning%20Attack%20_%20WatchGuard.pdf).
+
+My notes:
+**ARP (Address Resolution Protocol)**
+An ARP Request: Computer A asks network who has the IP address
+An ARP Reply: Computer B tells A they have the IP and discloses its MAC address
+A Reverse ARP Request (RARP): Computer A asks who has this MAC address
+A RARP Reply: Computer B tells A it has that MAC address and what its IP address is.
+All network devices have an ARP table: short-term memory of all the IP addresses and MAC addresses the device has already matched together, so that ARP requests are not repeated
+No authentication method: simply trusts that the ARP reply comes from the correct device
+
+ARP Cache Poisoning (ARP Poisoning)
+Because  victim’s computer will blindly accept ARP entry into ARP table, can force a gullible computer into thinking any IP is related to any MAC address. Can broadcast faked ARP reply to a network and fool all computers
+**Denial of Service**: An operationally significant IP address can be associated with a false MAC address. Your computers believe they know where your default gateway is, but in reality they’re sending a packet to a destination not on the local segment
+Hacker cut off network from Internet
+**Man in the Middle**: A hacker can intercept network traffic between two devices in your network. Sending a malicious ARP “reply” to your router, associating his computer’s MAC address .Router thinks the hacker’s computer is your computer. Hacker sends malicious ARP reply to your computer, associating his MAC address with router. Now machine thinks the hacker’s computer is your router. hacker turns on IP forwarding, forwarding any network traffic it receives from your computer to the router. intercepting all network traffic, sniffing clear text passwords, hijacking your secured internet sessions
+**MAC Flooding**: Aimed at network switches. When certain switches are overload, drop into hub mode where port security features are paused and all network traffic is broadcasted to every computer in network. Flooding switch’s ARP table with spoofed ARP replies, hacker can overload vendor’s switches and packet sniff the network
+**Major Mitigating factor**: only local attackers can exploit ARP’s insecurities. Physical access or control of machine on local network needed. Remote exploitation impossible
+**Small Networks**: Use static IP addresses and static ARP tables to prevent hackers from adding spoofed ARP entries to devices in network
+**Port Security features**
+force switch to allow only one MAC address for each physical port. Prevents hackers form changing MAC address of their machine or trying to map more than one MAC address to their machine. Mitigates Man-in-the-middle attacks
+
 - Completed ROS tutorial [playlist](https://www.youtube.com/playlist?list=PLwryRfFlSJT3-v8LAOat2KTGAXtGtmhni)
 - Learned about Gazebo, LIDAR, depth cameras, SLAM
 
