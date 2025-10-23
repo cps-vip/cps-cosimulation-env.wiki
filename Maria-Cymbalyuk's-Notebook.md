@@ -33,18 +33,30 @@ I was looking into the NERC CIP.
 SCOPE: It is a framework that is applicable to entities operating the BES, including utilities, grid operators, and energy generators.
 
 The standards are as follows:
+
 Asset Identification (CIP-002): Identifying and categorizing critical BES Cyber Systems
+
 Security Management Controls (CIP-003): Establishing security policies and procedures
+
 Personnel and Training (CIP-004): Managing personnel access and training
+
 Electronic Security Perimeters (CIP-005): Protecting electronic access to BES Cyber Systems
+
 Physical Security (CIP-006): Protecting physical access to BES Cyber Systems
+
 Systems Security Management (CIP-007): Managing system security through patch management, malware prevention, etc
+
 Incident Reporting and Response Planning (CIP-008): Reporting and responding to security incidents
+
 Recovery Plans (CIP-009): Creating and keeping recovery plans
+
 Configuration Change Management and Vulnerability Assessments (CIP-010):
 Monitoring changes and assessing vulnerabilities
+
 Information Protection (CIP-011): Protecting BES Cyber System information
+
 Supply Chain Risk Management (CIP-013): Managing risks from third party vendors
+
 Physical Security (CIP-014): Identifying and mitigating physical security threats
 
 NERC regularly audits entities to ensure compliance and violations can result in huge fines.
