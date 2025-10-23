@@ -18,7 +18,40 @@ Thanksgiving Break!
 
 
 **10/20/2025-10/26/2025**
+- [ ] Build simple RTU
+- [ ] Add comments to devices
+- [ ] Write callbacks (networking team will let us know)
+- [ ] Look at NERC CIP (regulations, laws, etc)
 
+We discussed that we need to build a RTU and were going to talk to Sam if we can just code in the Master.
+We determined for our "simple" transformer, the bare minimum is (multiple) breakers (our circuit breakers), a transformer (current/power transformer),
+and a disconnector (which is a switch). 
+
+Sam doesn't think it is a good idea to add the extra code into the master to represent the RTU. RTU is an outstation for the control center's master. They are serial connections to other devices from the RTU. He showed us how to physically do it but how to actually implement it is another thing.
+
+I was looking into the NERC CIP.
+SCOPE: It is a framework that is applicable to entities operating the BES, including utilities, grid operators, and energy generators.
+
+The standards are as follows:
+Asset Identification (CIP-002): Identifying and categorizing critical BES Cyber Systems
+Security Management Controls (CIP-003): Establishing security policies and procedures
+Personnel and Training (CIP-004): Managing personnel access and training
+Electronic Security Perimeters (CIP-005): Protecting electronic access to BES Cyber Systems
+Physical Security (CIP-006): Protecting physical access to BES Cyber Systems
+Systems Security Management (CIP-007): Managing system security through patch management, malware prevention, etc
+Incident Reporting and Response Planning (CIP-008): Reporting and responding to security incidents
+Recovery Plans (CIP-009): Creating and keeping recovery plans
+Configuration Change Management and Vulnerability Assessments (CIP-010):
+Monitoring changes and assessing vulnerabilities
+Information Protection (CIP-011): Protecting BES Cyber System information
+Supply Chain Risk Management (CIP-013): Managing risks from third party vendors
+Physical Security (CIP-014): Identifying and mitigating physical security threats
+
+NERC regularly audits entities to ensure compliance and violations can result in huge fines.
+
+The objective is to make sure of the reliability and resilience of the electric grid by securing critical infrastructure from cyber threats.
+
+https://www.cybersaint.io/blog/what-is-nerc-cip
 
 **10/13/2025-10/19/2025**
 - [X] Choose substation diagram/substation setup
