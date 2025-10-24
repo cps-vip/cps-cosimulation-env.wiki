@@ -1,11 +1,60 @@
 #####   Fall 2025
 
+# Week 10 Oct 20 - 24
+
+In the Thursday meeting, I cloned a new cps-cosimulation-env that I'll be working out of from now on. I need to manually move my work from the old version I have. I need to transfer my python wrappers for the database update methods and also  run_fork_outstation.py. In class Kayden and I also worked on seeing if the Rust DNP3 library supports Macs. We had to build the library from source using "cargo build" 
+
+<img width="848" height="609" alt="Screenshot 2025-10-24 at 12 31 05 AM" src="https://github.com/user-attachments/assets/dccecc56-40f2-4231-88c6-3034701fe4bf" />
+
+since it's only unofficially supported on Mac. After running an example to show that this worked, Kayden updated the cps-cosimulation-env repo to include the Rust's library's source code so that we can build it from source and have it work on Macs. 
+
+
+Then later tonight, I was working on trying to setup cps-cosimulation-env. I pulled Kayden's changes. I ran git submodule update --init --recursive and then nix develop, but I was running into a lot of problems and asked Kayden for help. Here was the error: 
+
+<img width="2056" height="1082" alt="image" src="https://github.com/user-attachments/assets/f0a6ab6e-b28a-4166-9be0-13de4d9d3a22" />
+
+
+He said to go into python-dnp3/CMakeLists.txt and change the line checking APPLE and aarch64 to this instead:
+
+
+<img width="363" height="35" alt="Screenshot 2025-10-24 at 12 42 54 AM" src="https://github.com/user-attachments/assets/04b90c7a-0800-48a6-b3b6-89f6fbcb9cb2" />
+
+I ran nix develop again and then had a new problem:
+
+<img width="2120" height="1320" alt="image" src="https://github.com/user-attachments/assets/9778f28a-4bf2-4843-9ae6-ffd9410dd48f" />
+
+
+I removed this line #include <syscall.h> from master.c in python-dnp3. After this it worked:
+
+<img width="1850" height="888" alt="image" src="https://github.com/user-attachments/assets/8146c787-e31e-47f6-b4cd-ddc85bca9fa6" />
+
+
+I tried out Kayden's notebook instructions for testing DNP3 functionality (this here):
+
+<img width="914" height="386" alt="Screenshot 2025-10-24 at 12 47 19 AM" src="https://github.com/user-attachments/assets/5b473946-a7ed-418b-9355-46d522ae40c3" />
+
+and it worked fine. The next steps are to move all of my old work into the cps-cosimulation-env, and then I will carry on with testing my wrapper methods. After class and before Kayden and I started working on debugging the cps-cosimulation-env issues that I just described, I was using the QEMU vm to work on testing the wrapper methods. I had a problem where I wasn't passing in the pointer to my variable and therefore I was getting an error. 
+
+<img width="582" height="115" alt="Screenshot 2025-10-24 at 12 51 02 AM" src="https://github.com/user-attachments/assets/c3f94a2b-72f9-4e25-9a3e-4fbf929ff99f" />
+
+I fixed this but then I still wasn't seeing the results I wanted printed when I ran my run_fork_outstation.py. Then when I tried experimenting to solve this, I wasn't able to run ./install_module.sh in the vm properly. I didn't figure it out as I started working on fixing cps-cosimulation-env with Kayden but I'm not going to have to worry about this in the future since we aren't using QEMU anymore.
+
+
+
+
+
+
 # Week 9 Oct 13 - 17
+- [ ] Work on python wrappers
+
+I have been very busy with tests and projects this week and will do a lot extra next week to make up for it.
 
 
 # Week 8 Oct 8 - Oct 10
 - [X] Work on midterm presentation
 - [ ] Work on testing python wrappers
+
+
 
 # Week 7 Sep 29 - Oct 3
 - [X] Work on the paper.
