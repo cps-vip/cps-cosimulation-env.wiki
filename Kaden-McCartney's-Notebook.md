@@ -83,6 +83,8 @@ Call Stack (most recent call first):
 
 I tried installing an older version of CMake to use for compatibility, but that didn't end up working because the version of CMake was so old that I would need to bring in other old dependencies (I was getting some glibc version errors just running `cmake --version`). Instead, I just added -DCMAKE_POLICY_VERSION_MINIMUM=3.5 like the error message suggested.
 
+At our Thursday meeting, I realized the issue with the Rust dnp3 library not supporting MacOS wasn't fixed by Nix - a major oversight by me. However, there's good reason to be hopeful that this can be fixed. While the official releases for the library don't include Mac support, it does provide unofficial support by building from source. By doing this, Piper and I were able to run the C example with modifications to the [CMakeLists.txt](https://github.com/stepfunc/dnp3/blob/main/ffi/bindings/c/CMakeLists.txt). Specifically, this involved removing the code that checked for platform support and the code that pulls the release from GitHub. Instead, when building the library manually, libdnp3_ffi.dylib is available in the "targets" directory, and this can be linked against.
+
 ## 10/13 - 10/19
 - [X] Try to get the ROS-HELICS team Docker container working
 
