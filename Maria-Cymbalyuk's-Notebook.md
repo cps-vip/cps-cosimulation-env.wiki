@@ -30,6 +30,7 @@ and a disconnector (which is a switch).
 Sam doesn't think it is a good idea to add the extra code into the master to represent the RTU. RTU is an outstation for the control center's master. They are serial connections to other devices from the RTU. He showed us how to physically do it but how to actually implement it is another thing.
 
 I was looking into the NERC CIP.
+
 SCOPE: It is a framework that is applicable to entities operating the BES, including utilities, grid operators, and energy generators.
 
 The standards are as follows:
