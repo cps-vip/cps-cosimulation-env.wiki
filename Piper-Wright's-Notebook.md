@@ -54,7 +54,9 @@ I have been very busy with tests and projects this week and will do a lot extra 
 - [X] Work on midterm presentation
 - [ ] Work on testing python wrappers
 
+We had the presentation on Thursday. There was not much to change as we have not gotten very far yet. 
 
+At the Friday subteam meeting, not much happened, it was very short. 
 
 # Week 7 Sep 29 - Oct 3
 - [X] Work on the paper.
