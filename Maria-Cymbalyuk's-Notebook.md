@@ -66,6 +66,17 @@ The objective is to make sure of the reliability and resilience of the electric 
 
 This info is all from: https://www.cybersaint.io/blog/what-is-nerc-cip
 
+With the help of AI (because I wasn't sure where to start with the RTU), I made a "simple" version of it that acts as an outstation. 
+
+It holds a small in memory database of points (BIs and AIs) and an event queue. It has fixed DNP3 points, like BI with one per breaker (breakerClosed[i]) + one for the disconnector (discClosed), AI with three slots (feederAmps A, busKV kV, xfmrKW kW), BO with one command per breaker (breakerCmd[i]) and one for the disconnector (discCmd). These indices are exposed in rtu.point_map so the DNP3 knows what is there. A small adapter reads the PowerTransformer (voltage) and CurrentTransformer (current), converts to kV/A and derives kW as kV * A * PF. The scan loop (scan_once) updates the database where it writes AIs with deadband and mirrors device stats to BIs with edge detection (events only when they change). The controls, select_bo(index, value) validates Group12Var1 (needs to be 0/1 and a known point). Operate_bo(index,value) calls the actual device methods where the breaker is 1 -> close(), 0 -> open() and then updates the corresponding BI. The same is with the disconnector. Basically, this class attempts to front the "basic" devices, produce BI (binary input)/AI (analog input) events and apply BO commands (binary output, which is a command that is sent to the outstation/device). In the RTU, the events produced is the BI: breakerClosed[i], discClosed (only when they change); AI: feederAmps, busKV, xfmrKW (only when change > deadband). The commands accepted are BO: breakerCmd[i], discCmd with values 0/1 through SELECT/OPERATE.
+
+<img width="958" height="677" alt="image" src="https://github.com/user-attachments/assets/40827f35-eb8f-493e-9785-da8d9695d328" />
+
+<img width="831" height="790" alt="image" src="https://github.com/user-attachments/assets/906772f1-3f2e-4000-ba82-a9696deed9bf" />
+
+<img width="872" height="905" alt="image" src="https://github.com/user-attachments/assets/0ecbbdde-d058-48ee-9449-712fa76ca56d" />
+
+
 **10/13/2025-10/19/2025**
 - [X] Choose substation diagram/substation setup
 - [X] What devices we need in this said substation
