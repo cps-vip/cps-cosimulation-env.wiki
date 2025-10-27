@@ -287,3 +287,11 @@ Individual Time:
 https://github.com/user-attachments/assets/8dfdf26f-a94e-4f9e-a855-3f04f073511d
 
 
+### Week 8 (6 October - 12 October)
+
+Team meeting:
+* Mid-term presentation
+
+Individual Time:
+* Prepare for Mid-term presentation
+* 
