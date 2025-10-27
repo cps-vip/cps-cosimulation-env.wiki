@@ -283,3 +283,7 @@ Individual Time:
   * 2d Nav goal in rviz2 actually set it goal pose to the NavigationToPose action server, which then publish to move_base, instead of just directly publish to move base
   * Thus, I adjust my code to sent the pose goal to NavigationToPose action server instead
   * Result:
+
+https://github.com/user-attachments/assets/8dfdf26f-a94e-4f9e-a855-3f04f073511d
+
+
