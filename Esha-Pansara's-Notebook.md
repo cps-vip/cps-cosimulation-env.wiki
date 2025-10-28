@@ -131,3 +131,13 @@ I have been facing an issue where VSCodium does not open. It was working after I
 
 ### 10/19/2025
 I retried opening VSCodium on all the Docker containers I have in the Docker app. It turns out I was opening the wrong container, the old one from before I reinstalled the VM. VSCodium is now working perfectly.
+
+## Week Nine
+
+### 10/21/2025 - Personal time
+Reviewed [this](https://docs.helics.org/en/latest/user-guide/installation/index.html#helics-installation-methods) for understanding how to install HELICS. Also, skimmed through [this document](https://docs.helix-editor.com/commands.html) to learn some HELICS commands. 
+
+10/22/2025 - Team Meeting
+Gave a standup of my progress. I asked Sabina about how to open Helics and GridLab-D and she advised me to look at the integration example in her notebook (Spring 2024-Week 10 Entry).
+
+10/23/2025 - Class meeting
