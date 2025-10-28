@@ -143,9 +143,9 @@ Gave a standup of my progress. I asked Sabina about how to open Helics and GridL
 ### 10/23/2025 - Class meeting
 Worked on installing HELICS within the ROS2 Docker container: 
 
-* Downloaded the [latest release](https://github.com/GMLC-TDC/HELICS/releases/tag/v3.5.1) of pre-compiled HELICS library on my local machine and then used the docker cp command to transfer it into the container’s /opt directory with the help of this [documentation](https://docs.docker.com/reference/cli/docker/container/cp/). 
+* Downloaded the [latest release](https://github.com/GMLC-TDC/HELICS/releases/tag/v3.5.1) of pre-compiled HELICS library on my local machine and then used the `docker cp` command to transfer it into the container’s `/opt` directory with the help of this [documentation](https://docs.docker.com/reference/cli/docker/container/cp/). 
 
-* After extracting the files, I verified the installation by running helics_broker --version, which confirmed version 3.5.1 was successfully installed.
+* After extracting the files, I verified the installation by running `helics_broker --version`, which confirmed version 3.5.1 was successfully installed.
 
 ![Screenshot](https://github.com/user-attachments/assets/9ae29794-a675-4e77-afb4-dd3d1bb39844)
 ![Screenshot](https://github.com/user-attachments/assets/e068e1b8-201d-4cc8-95c9-04a2cbd5da42)
