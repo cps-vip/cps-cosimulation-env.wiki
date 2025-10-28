@@ -145,5 +145,5 @@ Worked on installing HELICS within the ROS2 Docker container:
 
 * Downloaded the [latest release](https://github.com/GMLC-TDC/HELICS/releases/tag/v3.5.1) of pre-compiled HELICS library on my local machine and then used the docker cp command to transfer it into the container’s /opt directory with the help of this [documentation](https://docs.docker.com/reference/cli/docker/container/cp/) 
 * After extracting the files, I verified the installation by running helics_broker --version, which confirmed version 3.5.1 was successfully installed.
-![Screenshot](<img width="1440" height="900" alt="Screenshot 2025-10-28 at 12 10 12 PM" src="https://github.com/user-attachments/assets/9ae29794-a675-4e77-afb4-dd3d1bb39844" />)
+![Screenshot](ttps://github.com/user-attachments/assets/9ae29794-a675-4e77-afb4-dd3d1bb39844)
 
