@@ -137,7 +137,13 @@ I retried opening VSCodium on all the Docker containers I have in the Docker app
 ### 10/21/2025 - Personal time
 Reviewed [this](https://docs.helics.org/en/latest/user-guide/installation/index.html#helics-installation-methods) for understanding how to install HELICS. Also, skimmed through [this document](https://docs.helix-editor.com/commands.html) to learn some HELICS commands. 
 
-10/22/2025 - Team Meeting
+### 10/22/2025 - Team Meeting
 Gave a standup of my progress. I asked Sabina about how to open Helics and GridLab-D and she advised me to look at the integration example in her notebook (Spring 2024-Week 10 Entry).
 
-10/23/2025 - Class meeting
+### 10/23/2025 - Class meeting
+Worked on installing HELICS within the ROS2 Docker container: 
+
+* Downloaded the [latest release](https://github.com/GMLC-TDC/HELICS/releases/tag/v3.5.1) of pre-compiled HELICS library on my local machine and then used the docker cp command to transfer it into the container’s /opt directory with the help of this [documentation](https://docs.docker.com/reference/cli/docker/container/cp/) 
+* After extracting the files, I verified the installation by running helics_broker --version, which confirmed version 3.5.1 was successfully installed.
+![alt](url)
+![Uploading Screenshot 2025-10-28 at 12.10.24 PM.png…]()
