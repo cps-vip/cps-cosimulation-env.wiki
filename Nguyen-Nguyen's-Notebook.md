@@ -294,4 +294,22 @@ Team meeting:
 
 Individual Time:
 * Prepare for Mid-term presentation
-* 
+
+### Week 9 (13 October - 19 October)
+
+* Now that Navigation is finish, perhaps I'll check on the Fault Detection and Physical Simulation
+
+### week 10 (October 20 - October 26)
+
+* Talk to Sabina about integrating ROS2 and Physical Robot. The first concern is communication protocol, which need to be agree from both ROS2 (deploy on the RasPI) and Arduino side that control the hardware.
+* Planning on using C++ since it allow a more precise control over serial communication (I understand it conceptually kinda, but I couldn't visualize how C++ does it and how to implement)
+
+Individual time:
+* I was pretty swamped this week due to mid-term so I didn't get anything done.
+
+### Week 11
+* Meet a new instructor that will help Will with ROS/HELICS sub-team.
+* Explain what how sub-team goal and current progress is to our new instructor
+
+Individual time:
+* My current Nav2
