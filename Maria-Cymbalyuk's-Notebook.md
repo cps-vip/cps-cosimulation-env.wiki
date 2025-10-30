@@ -15,11 +15,13 @@ Thanksgiving Break!
 
 
 **10/27/2025-11/2/2025**
-- [ ] Push RTU to branch
+- [X] Push RTU to branch
+- [ ] Delete current repo/Kaden installation
 - [ ] Add comments to devices
 - [ ] Write callbacks (networking team will let us know)
 
-I was told to push the RTU to the device-modeling branch. 
+I was told to push the RTU to the device-modeling branch and I did it!
+I also am attempting to do Kaden's installation. The thing is, I am not sure how to delete my current repo (I had it in my Onedrive and then I didn't). I am hoping Chungman can help me out with deleting the repo and then try installing Kaden's program.
 
 
 **10/20/2025-10/26/2025**
