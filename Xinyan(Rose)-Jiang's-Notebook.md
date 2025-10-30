@@ -39,3 +39,15 @@
 * Presented midterm presentation during class period and updated Lidar progress to the entire team. 
 * Shared with teammates about current progress on the project. 
 
+## WEEK9
+* attended group discussion on our progress. shared my progress on lidar implementation: the specifications of the specific Lidar we decided to use. 
+* researched on the RPLiDAR that we are using. existing implementations: https://ieeexplore.ieee.org/abstract/document/7451592 
+* I will learn from the current existing implementation of RPLiDAR to help with later debugging. 
+
+## WEEK10
+* shared progress of LiDAR implementation with a guest visiting our VIP meeting when Will was away. 
+* continued working on researching RPLiDAR. https://ieeexplore.ieee.org/abstract/document/8821803
+
+## WEEK11
+* ready to work on physical LiDAR module hopefully this week on Thursday. 
+
