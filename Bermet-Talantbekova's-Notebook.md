@@ -2,6 +2,9 @@
 
 ## Week 9
 
+<img width="542" height="234" alt="image" src="https://github.com/user-attachments/assets/eb0eb3e3-d5c2-4fed-aa06-84367d0bc65e" />
+Working on installing ROS-HELICS Docker container with both the cps-cosimulation-env repo and dnp3-example repo.
+
 
 ## Week 8 Midterm Paper 
 
