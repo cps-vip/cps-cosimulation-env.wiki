@@ -81,3 +81,17 @@ Integration of ROS and HELICS for Line Inspection Robots"
    - Check for change in MAC address of the destination host in the ARP reply. If there is one, fix the host’s poisoned ARP cache by overwriting the poisoned entry with the previously saved snapshot.
    - To make sure this was correct, the solution should ping the destination host again after using the static ARP entry
 - A plus for this solution is that there is no modification to existing ARP, no additional hardware or servers, no complementary protocol, and no installation required on all hosts
+
+## Week 8 - 10/16/2025
+- Researched about SROS in order to better understand the security work Shrayes did last semester
+- Read through https://ubuntu.com/blog/what-is-sros-2 and other sites, some summarizations:
+  - DDS-Security is a spec that defines five plugins:
+    - Authentication: verifying the identity of a given domain participant
+    - Access Control: enforcing restrictions on DDS-related operations that can be performed by a participant
+    - Cryptography: encryption/signing/hashing
+    - Logging: providing the ability to audit DDS-Security-related events
+    - Data tagging: provide the ability to add tags to data samples
+    - ROS 2’s security features only utilize the first three
+    - ROS2 uses Data Distribution Service (DDS) as its middleware
+
+
