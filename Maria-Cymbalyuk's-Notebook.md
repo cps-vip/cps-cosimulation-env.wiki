@@ -27,7 +27,7 @@ I attempted doing Kaden's steps. I recopied the repo and went into his notebook.
 
 <img width="1031" height="677" alt="doingkadensteps" src="https://github.com/user-attachments/assets/4f3ba569-a225-45fa-84f8-847bd26ffef5" />
 
-However, I began getting a couple of errors with Nix. I will try to look into it. And hopefully figure it out.
+However, I began getting a couple of errors with Nix. I will try to look into it. And hopefully figure it out. The error says the file does not exist. However, it is present in my directory. It seems I am missing something....
 
 <img width="1602" height="481" alt="furthererror" src="https://github.com/user-attachments/assets/004b7ea1-514a-4b55-8b25-f84c80c17ab0" />
 
