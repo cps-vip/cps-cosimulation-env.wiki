@@ -23,6 +23,16 @@ Thanksgiving Break!
 I was told to push the RTU to the device-modeling branch and I did it!
 I also am attempting to do Kaden's installation. The thing is, I am not sure how to delete my current repo (I had it in my Onedrive and then I didn't). I am hoping Chungman can help me out with deleting the repo and then try installing Kaden's program.
 
+I attempted doing Kaden's steps. I recopied the repo and went into his notebook. 
+
+<img width="1031" height="677" alt="doingkadensteps" src="https://github.com/user-attachments/assets/4f3ba569-a225-45fa-84f8-847bd26ffef5" />
+
+However, I began getting a couple of errors with Nix. I will try to look into it. And hopefully figure it out.
+
+<img width="1602" height="481" alt="furthererror" src="https://github.com/user-attachments/assets/004b7ea1-514a-4b55-8b25-f84c80c17ab0" />
+
+
+
 
 **10/20/2025-10/26/2025**
 - [X] Build simple RTU
