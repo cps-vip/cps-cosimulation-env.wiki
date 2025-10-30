@@ -16,7 +16,7 @@ Thanksgiving Break!
 
 **10/27/2025-11/2/2025**
 - [X] Push RTU to branch
-- [ ] Delete current repo/Kaden installation
+- [ ] Delete current repo/Kaden installation !fix error!
 - [ ] Add comments to devices
 - [ ] Write callbacks (networking team will let us know)
 
