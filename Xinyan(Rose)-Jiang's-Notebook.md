@@ -50,4 +50,4 @@
 
 ## WEEK11
 * ready to work on physical LiDAR module hopefully this week on Thursday. 
-
+* researching on how to implement LiDAR on ROS
