@@ -15,10 +15,15 @@ Thanksgiving Break!
 
 
 **10/27/2025-11/2/2025**
+- [ ] Push RTU to branch
+- [ ] Add comments to devices
+- [ ] Write callbacks (networking team will let us know)
+
+I was told to push the RTU to the device-modeling branch. 
 
 
 **10/20/2025-10/26/2025**
-- [ ] Build simple RTU
+- [X] Build simple RTU
 - [ ] Add comments to devices
 - [ ] Write callbacks (networking team will let us know)
 - [X] Look at NERC CIP (regulations, laws, etc)
