@@ -50,4 +50,5 @@
 
 ## WEEK11
 * ready to work on physical LiDAR module hopefully this week on Thursday. 
-* researching on how to implement LiDAR on ROS
+* researching on how to implement LiDAR on ROS. https://www.youtube.com/watch?v=WVyJjxAyGJc
+* confirmed that I will have access to physical LiDAR next week on Thursday's session. 
