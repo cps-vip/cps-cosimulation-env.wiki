@@ -313,3 +313,8 @@ Individual time:
 
 Individual time:
 * My current Nav2
+* I'm still very unclear on how Serial communication work
+
+### Week 12
+
+Team Meeting:
