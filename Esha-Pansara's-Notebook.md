@@ -160,4 +160,10 @@ Worked on installing HELICS within the ROS2 Docker container:
 
 * However, we did not make the desired progress. Sabina advised me to follow [this guide](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57) to run the example, and she also suggested I go through [the COSIM fault injection repository](https://github.com/cps-vip/cosim-fault-injection) to understand the fault injection workflow.
 
+### 11/1/2025 - Personal Time
+* I started running [this guide](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57) but I am facing issues when installing Python dependencies like Numpy and PyPower. I am getting `ERROR: Could not install packages due to an OSError: [Errno 13] Permission denied` error when attempting to install Python dependencies using  pip.
 
+![Image](https://github.com/user-attachments/assets/40dd38a9-4365-4c68-9f52-71cef34dfd59)
+![Image]https://github.com/user-attachments/assets/af9d2482-24f1-430b-8afa-92c629791c0c)
+
+* Read https://stackoverflow.com/questions/31512422/pip-install-failing-with-oserror-errno-13-permission-denied-on-directory to find a way to resolve this. It suggested using `pip install --user` instead of `sudo`. 
