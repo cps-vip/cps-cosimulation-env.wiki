@@ -152,9 +152,12 @@ Worked on installing HELICS within the ROS2 Docker container:
 
 ## Week Ten
 ### 10/30/2025 - Class meeting
-* I asked Sabina about how to move forward and she explained me that I need to find a way in which the control center sends message to the ROS2 subscriber and publisher nodes whenever there is a fault in the ...
+* I asked Sabina how to move forward, and she explained that I need to find a way for the control center to send messages to the ROS 2 subscriber and publisher nodes whenever there is a fault in the system.
 * With her help, I tried running the setup and build commands for the ROS 2 workspace containing the `ros2-helics/simple_gridlabd_example`.
 ![Image](https://github.com/user-attachments/assets/edc1a267-c689-4751-a0c1-337b940ae525)
 ![Image](https://github.com/user-attachments/assets/d169baef-bb66-4e4f-9a0c-2cd3fa6242bf)
 ![Image](https://github.com/user-attachments/assets/13e5df2b-61bc-481e-b750-1cfad39ef62d)
+
+* However, we did not make the desired progress. Sabina advised me to follow [this guide](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57) to run the example, and she also suggested I go through [the COSIM fault injection repository](https://github.com/cps-vip/cosim-fault-injection) to understand the fault injection workflow.
+
 
