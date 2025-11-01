@@ -166,4 +166,5 @@ Worked on installing HELICS within the ROS2 Docker container:
 ![Image](https://github.com/user-attachments/assets/40dd38a9-4365-4c68-9f52-71cef34dfd59)
 ![Image](https://github.com/user-attachments/assets/af9d2482-24f1-430b-8afa-92c629791c0c)
 
-* Read https://stackoverflow.com/questions/31512422/pip-install-failing-with-oserror-errno-13-permission-denied-on-directory to find a way to resolve this. It suggested using `pip install --user` instead of `sudo`. 
+* Read https://stackoverflow.com/questions/31512422/pip-install-failing-with-oserror-errno-13-permission-denied-on-directory to find a way to resolve this. It suggested creating a virtual environment which worked successfully! 
+![Image](https://github.com/user-attachments/assets/f76e3531-0442-4273-817e-735ee334317f)
