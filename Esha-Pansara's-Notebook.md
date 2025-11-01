@@ -149,3 +149,12 @@ Worked on installing HELICS within the ROS2 Docker container:
 
 ![Screenshot](https://github.com/user-attachments/assets/9ae29794-a675-4e77-afb4-dd3d1bb39844)
 ![Screenshot](https://github.com/user-attachments/assets/e068e1b8-201d-4cc8-95c9-04a2cbd5da42)
+
+## Week Ten
+### 10/30/2025 - Class meeting
+* I asked Sabina about how to move forward and she explained me that I need to find a way in which the control center sends message to the ROS2 subscriber and publisher nodes whenever there is a fault in the ...
+* With her help, I tried running the setup and build commands for the ROS 2 workspace containing the `ros2-helics/simple_gridlabd_example`.
+![Image](https://github.com/user-attachments/assets/edc1a267-c689-4751-a0c1-337b940ae525)
+![Image](https://github.com/user-attachments/assets/d169baef-bb66-4e4f-9a0c-2cd3fa6242bf)
+![Image](https://github.com/user-attachments/assets/13e5df2b-61bc-481e-b750-1cfad39ef62d)
+
