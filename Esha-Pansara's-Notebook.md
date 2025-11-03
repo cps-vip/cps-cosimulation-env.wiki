@@ -169,3 +169,15 @@ Worked on installing HELICS within the ROS2 Docker container:
 * Read https://stackoverflow.com/questions/31512422/pip-install-failing-with-oserror-errno-13-permission-denied-on-directory to find a way to resolve this. It suggested creating a virtual environment which worked successfully! 
 
 ![Image](https://github.com/user-attachments/assets/f76e3531-0442-4273-817e-735ee334317f)
+
+### 11/2/2025 - Personal Time
+* Running the minimal publisher and minimal subscriber nodes in separate terminals worked perfectly. The nodes are successfully communicating over the ROS 2 graph.
+* While Building HELICS ran into `CMake C++ Standard Error`. Read [this](
+https://stackoverflow.com/questions/75296149/cmake-set-project-to-c-20) to find a solution. 
+
+![Image](https://github.com/user-attachments/assets/98bd1357-b7ac-4c1f-9cb1-17c23baa5d66)
+Following commands resolved the issue: 
+`rm -f CMakeCache.txt`
+`cmake -DHELICS_BUILD_CXX_SHARED_LIB=ON -DCMAKE_INSTALL_PREFIX=~/software/HELICS -DCMAKE_CXX_STANDARD=20 ../`
+
+
