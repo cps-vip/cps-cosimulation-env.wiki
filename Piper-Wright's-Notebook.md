@@ -18,6 +18,8 @@ At the Friday meeting, Kayden asked if I wanted to work on getting gridlab-d wor
 
 # Week 10 Oct 20 - 24
 
+- [X] Setup cps-cosimulation-env
+
 In the Thursday meeting, I cloned a new cps-cosimulation-env that I'll be working out of from now on. I need to manually move my work from the old version I have. I need to transfer my python wrappers for the database update methods and also  run_fork_outstation.py. In class Kayden and I also worked on seeing if the Rust DNP3 library supports Macs. We had to build the library from source using "cargo build" 
 
 <img width="848" height="609" alt="Screenshot 2025-10-24 at 12 31 05 AM" src="https://github.com/user-attachments/assets/dccecc56-40f2-4231-88c6-3034701fe4bf" />
@@ -55,7 +57,7 @@ and it worked fine. The next steps are to move all of my old work into the cps-c
 
 I fixed this but then I still wasn't seeing the results I wanted printed when I ran my run_fork_outstation.py. Then when I tried experimenting to solve this, I wasn't able to run ./install_module.sh in the vm properly. I didn't figure it out as I started working on fixing cps-cosimulation-env with Kayden but I'm not going to have to worry about this in the future since we aren't using QEMU anymore.
 
-
+I also attended the friday meeting.
 
 
 
@@ -64,6 +66,7 @@ I fixed this but then I still wasn't seeing the results I wanted printed when I 
 - [ ] Work on python wrappers
 
 I have been very busy with tests and projects this week and will do a lot extra next week to make up for it.
+I attended the thursday and friday meetings but we didn't go over much.
 
 
 # Week 8 Oct 8 - Oct 10
