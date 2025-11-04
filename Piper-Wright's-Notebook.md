@@ -2,6 +2,8 @@
 
 # Week 11 Oct 27 - 31
 
+- [X] fix cps-cosimulation-env on my device
+
 I'm having problems with nix, where my mac isn't recognizing nix as a command. 
 
 <img width="512" height="52" alt="Screenshot 2025-10-27 at 5 46 44 PM" src="https://github.com/user-attachments/assets/46a96b2a-c369-4fd3-9592-0474fca78d50" />
