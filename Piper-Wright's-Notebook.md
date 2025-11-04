@@ -21,6 +21,32 @@ I need to remember to use this command to work on my database update methods:
 
 PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_fork_outstation.py
 
+Here is what running run_fork_outstation.py currently looks like:
+
+<img width="696" height="323" alt="Screenshot 2025-11-03 at 9 17 05 PM" src="https://github.com/user-attachments/assets/229b6af8-d926-48cd-84bf-d92af4785947" />
+
+The method names on the left are the methods to use in outstation.py(where methods are created that are run in run_fork_outstation.py to test the python wrapper methods).
+<img width="909" height="151" alt="Screenshot 2025-11-03 at 9 20 14 PM" src="https://github.com/user-attachments/assets/df1569d3-47ab-4451-ab64-1eb7876db0ab" />
+
+For example, here is the binary_input_transaction method in outstation.c in the methods array:
+
+<img width="724" height="23" alt="Screenshot 2025-11-03 at 9 26 55 PM" src="https://github.com/user-attachments/assets/36b08565-9969-4f8e-b5f1-c8c8ebab187c" />
+
+Here it is in outstation.py: 
+
+<img width="869" height="135" alt="Screenshot 2025-11-03 at 9 27 19 PM" src="https://github.com/user-attachments/assets/2464d80c-3b1d-4e70-8d85-299b8ecf806b" />
+
+Here in run_fork_outstation.py:
+
+<img width="464" height="135" alt="Screenshot 2025-11-03 at 9 27 44 PM" src="https://github.com/user-attachments/assets/0d444545-582e-4bf3-bb10-53200c5a34e8" />
+
+And here is the result:
+
+<img width="427" height="133" alt="Screenshot 2025-11-03 at 9 28 14 PM" src="https://github.com/user-attachments/assets/10802147-10e3-4487-9e4e-6b66edc7a8a0" />
+
+
+
+
 # Week 10 Oct 20 - 24
 
 - [X] Setup cps-cosimulation-env
