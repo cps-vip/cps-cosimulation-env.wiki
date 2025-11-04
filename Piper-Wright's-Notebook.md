@@ -12,6 +12,10 @@ I tried this solution but it didn't work https://stackoverflow.com/questions/707
 I fixed it by restoring backup-before-nix files and then doing the multi user installer for nix again. I still can't run my run_fork_outstation.py so I think that I didn't move my files from the old c_api_example properly so I'm going to work on that.
 
 
+At the Thursday meeting, Kayden and I tried to get a branch of gridlab-d working on my Mac, but it didn't work. 
+At the Friday meeting, Kayden asked if I wanted to work on getting gridlab-d working on Mac or to continue with exposing the database update methods, and I decided to keep working on the database update methods since I've been getting held up by the switch from QEMU.
+
+
 # Week 10 Oct 20 - 24
 
 In the Thursday meeting, I cloned a new cps-cosimulation-env that I'll be working out of from now on. I need to manually move my work from the old version I have. I need to transfer my python wrappers for the database update methods and also  run_fork_outstation.py. In class Kayden and I also worked on seeing if the Rust DNP3 library supports Macs. We had to build the library from source using "cargo build" 
