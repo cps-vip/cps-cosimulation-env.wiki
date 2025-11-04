@@ -2,6 +2,11 @@
 
 # Week 12 Nov 3 - Nov 7
 
+Nov 3 - I tried doing the same thing that I did for dnp3_binary_input_transaction for dnp3_double_bit_binary_transaction to test it, but it didn't work. Here's the error:
+
+<img width="888" height="172" alt="Screenshot 2025-11-03 at 10 17 30 PM" src="https://github.com/user-attachments/assets/7461a65d-f357-4ff1-aab7-ff68daa41737" />
+
+
 # Week 11 Oct 27 - 31
 
 - [X] fix cps-cosimulation-env on my device
