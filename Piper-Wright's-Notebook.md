@@ -1,5 +1,7 @@
 #####   Fall 2025
 
+# Week 12 Nov 3 - Nov 7
+
 # Week 11 Oct 27 - 31
 
 - [X] fix cps-cosimulation-env on my device
