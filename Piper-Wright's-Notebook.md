@@ -17,6 +17,8 @@ I fixed it by restoring backup-before-nix files and then doing the multi user in
 At the Thursday meeting, Kayden and I tried to get a branch of gridlab-d working on my Mac, but it didn't work. 
 At the Friday meeting, Kayden asked if I wanted to work on getting gridlab-d working on Mac, and he showed me this website to do it https://nixcademy.com/posts/nix-on-macos/, or to continue with exposing the database update methods, and I decided to keep working on the database update methods since I've been getting held up by the switch from QEMU.
 
+I need to remember to use this command to work on my database update methods:
+PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_fork_outstation.py
 
 # Week 10 Oct 20 - 24
 
