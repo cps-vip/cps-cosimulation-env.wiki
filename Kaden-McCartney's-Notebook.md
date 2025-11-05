@@ -1,4 +1,14 @@
 # Fall 2025
+## 11/03 - 11/09
+
+## 10/27 - 11/02
+- [X] Get teammates migrated to the Nix environment
+- [ ] Figure out solution to gridlab-d issues
+
+I didn't have much time this week due to two exams. I mostly helped the teammates with getting the new build environment working. With some slight tweaking, we were able to get the device modeling and dnp3 components completely working on Windows and Macs. The main issue turned out to be installing Nix on Macs, but this was solvable with some trial and error. After getting Nix working, things mostly went smoothly, except for Maria. On her Windows machine, she was getting a weird error about not being able to find the nix-shell-setup.bash, which I wasn't able to figure out in class.
+
+However, there is another bigger issue that I didn't realize existed with the main repository: [gridlab-d doesn't support Apple Silicon](https://github.com/gridlab-d/gridlab-d/issues/1397). They have a few branches which make some fixes, but there are still issues. The solution posted on that GitHub issue is to use Rosetta 2 to allow Apple Silicon to emulate the x86-64 architecture. As such, I told one of the people with a Mac (Arya) to try to get Rosetta 2 working. I gave [this article](https://nixcademy.com/posts/nix-on-macos/) as a starting point, which shows there is integration possible with Nix.
+
 ## 10/20 - 10/26
 - [X] Get to a better solution for building
 
