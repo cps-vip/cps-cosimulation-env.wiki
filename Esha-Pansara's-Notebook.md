@@ -180,5 +180,8 @@ Following commands resolved the issue:
 `rm -f CMakeCache.txt`
 `cmake -DHELICS_BUILD_CXX_SHARED_LIB=ON -DCMAKE_INSTALL_PREFIX=~/software/HELICS -DCMAKE_CXX_STANDARD=20 ../`
 
-* While building HELICS, specifically, when while linking HELICS to ROS2, I have ran into an infinite loop after using `:wq`. Tried opening new terminal and also restarting the docker, but nothing is working, it keeps on printing the same message infinitely:
-![Image](https://github.com/user-attachments/assets/f222d43f-3af5-4702-9756-ed35ea03c20c)
+### 11/5/2025 - Team Meeting
+* Updated everyone about my progress and while talking to Sabina, I realized that I did not have to run the GridLab-D example from scratch, I just had to run the last few commands in [this](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_exampl
+* I tried to run the GridLab-D example but I am not able to see the graph as shown in the tutorial. 
+![Image](https://github.com/user-attachments/assets/07f3dd88-330c-483a-b276-f7b2cef7d0b6" />
+e-2ff07d8bae104e6b9989f0d3d21a6f57). 
