@@ -52,3 +52,7 @@
 * ready to work on physical LiDAR module hopefully this week on Thursday. 
 * researching on how to implement LiDAR on ROS. https://www.youtube.com/watch?v=WVyJjxAyGJc
 * confirmed that I will have access to physical LiDAR next week on Thursday's session. 
+
+## WEEK12
+* updated on my progress on lidar implementation research to the subteam on Wednesday's group meeting
+* received the physical lidar and got successful connection - data received on laptop. 
