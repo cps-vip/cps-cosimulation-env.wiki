@@ -1,6 +1,58 @@
 
-#11/6
+# 11/6
+
 Here's my current Defensive Runbook
+
+**Initial Prep**
+
+a)Snapshot all VMs before testing
+b)Ensure test systems are isolated — no uplink to production or the internet.
+c)Sync system clocks:
+
+sudo apt-get update && sudo apt-get install -y ntp
+sudo systemctl enable --now ntp
+
+or
+
+sudo timedatectl set-ntp true
+
+**Verify Network and Interfaces**
+
+ip addr show
+ip -4 neigh show # or legacy: arp -n
+
+**Baseline Capture **
+
+sudo tcpdump -i <IFACE> -s 0 -w baseline.pcap arp or udp
+sudo timeout 600 tcpdump -i <IFACE> -s 0 -w baseline_full.pcap
+ip -4 neigh show > /tmp/arp_snapshot_before.txt
+ip route show > /tmp/ip_route_before.txt
+ip addr show > /tmp/ip_addr_before.txt
+
+**ROS Baseline Capture**
+rosbag record -O baseline_topics /topic1 /topic2 # ROS1
+ros2 bag record -o baseline_topics /topic1 /topic2 # ROS2
+
+**Live Monitoring and Detection**
+
+watch -n 2 'ip -4 neigh show'
+sudo tshark -i <IFACE> -f "arp" -Y "arp.opcode == 2" -T fields -e frame.time_epoch | awk '{print int($1)}' | uniq -c
+sudo tcpdump -i <IFACE> -s 0 -w arp_replies.pcap arp and ether[6:2] == 0x0002
+
+**Post-Capture Analysis**
+
+tshark -r baseline.pcap -Y "arp" -T fields -e arp.src.proto_ipv4 -e arp.src.hw_mac | sort | uniq -c | sort -nr
+tshark -r baseline.pcap -Y "arp.opcode==2" -T fields -e frame.time -e arp.src.proto_ipv4 -e arp.src.hw_mac
+tshark -r baseline.pcap -Y "arp" -T fields -e arp.src.proto_ipv4 -e arp.src.hw_mac | sort | uniq | awk -F'\t' '{print $1"\t"$2}' | sort | awk '{a[$1]=a[$1]" "$2} END{for(i in a) print i,a[i]}' | awk 'NF>2'
+tshark -r baseline.pcap -Y "arp.opcode==2" -T fields -e arp.src.proto_ipv4 -e arp.dst.proto_ipv4 | awk '$1==$2{print $1}' | sort | uniq -c | sort -nr
+
+**Remediation and Recovery**
+
+sudo ip -s -s neigh flush all
+ip -4 neigh show
+sudo arp -s <IP> <MAC>
+
+Persistent static ARP entries can be defined in /etc/ethers or via systemd-networkd configuration.
 
 
 #  All work up to 10/9
