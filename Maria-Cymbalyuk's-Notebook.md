@@ -12,11 +12,14 @@ Thanksgiving Break!
 
 
 **11/3/2025-11/9/2025**
-
+- [X] Delete current repo/Kaden installation 
+- [ ] Fix error
+- [ ] Add comments to devices
+- [ ] Write callbacks (networking team will let us know)
 
 **10/27/2025-11/2/2025**
 - [X] Push RTU to branch
-- [ ] Delete current repo/Kaden installation !fix error!
+- [ ] Delete current repo/Kaden installation
 - [ ] Add comments to devices
 - [ ] Write callbacks (networking team will let us know)
 
