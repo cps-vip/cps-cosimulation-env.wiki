@@ -1,3 +1,8 @@
+
+#11/6
+Here's my current Defensive Runbook
+
+
 #  All work up to 10/9
 I have not been great about updating my notebook, so here's a more detailed guide about my plan to conduct a MITM attack and the progress made to reach this. 
 
