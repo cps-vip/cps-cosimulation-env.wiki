@@ -56,6 +56,7 @@
 ## WEEK12
 * updated on my progress on lidar implementation research to the subteam on Wednesday's group meeting
 * received the physical lidar and got successful connection - data received on laptop. 
+* organized data collection in a table for readability and future debug.
 <img width="588" height="146" alt="image" src="https://github.com/user-attachments/assets/5ca28271-cd86-47f2-b411-1ec385f7b9b1" />
 
 <img width="292" height="579" alt="image" src="https://github.com/user-attachments/assets/10ffa5d7-f0a1-41a1-8ea9-4f6c800c80e3" />
