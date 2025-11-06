@@ -184,3 +184,15 @@ Following commands resolved the issue:
 * Updated everyone about my progress and while talking to Sabina, I realized that I did not have to run the GridLab-D example from scratch, I just had to run the last few commands in [this](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57).
 * I tried to run the GridLab-D example but I am not able to see the graph as shown in the tutorial. 
 ![Image](https://github.com/user-attachments/assets/07f3dd88-330c-483a-b276-f7b2cef7d0b6)
+
+### 11/6/2025 - Personal Time
+* I looked through https://github.com/cps-vip/cosim-fault-injection to find about Safiy's progress regarding fault injection and this is what I exactly need to do:
+
+1. Relay federate (sends fault signal)
+    * Add a new publication in relay config json
+    * Add publication logic in relay simulator py
+2. Transmission federate 
+    * Add a new subscription in transmission json
+    * Update the logic in transmission simulator py 
+    * Fault checking and reaction logic in main loop  
+
