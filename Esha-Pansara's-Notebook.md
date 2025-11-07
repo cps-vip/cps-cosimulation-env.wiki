@@ -196,3 +196,6 @@ Following commands resolved the issue:
     * Update the logic in Transmission_simulator.py
     * Fault checking and reaction logic in main loop  
 ![IMG_3798](https://github.com/user-attachments/assets/06b6f5b9-18f4-4909-ad25-532059611e52)
+
+### 11/6/2025 - Class meeting
+
