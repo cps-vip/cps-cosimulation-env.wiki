@@ -189,10 +189,10 @@ Following commands resolved the issue:
 * I looked through https://github.com/cps-vip/cosim-fault-injection to find about Safiy's progress regarding fault injection and this is what I exactly need to do:
 
 1. Relay federate (sends fault signal)
-    * Add a new publication in relay config json
-    * Add publication logic in relay simulator py
+    * Add a new publication in Relay_config.json
+    * Add publication logic in Relay_simulator.py
 2. Transmission federate 
-    * Add a new subscription in transmission json
-    * Update the logic in transmission simulator py 
+    * Add a new subscription in Transmission_json.json
+    * Update the logic in Transmission_simulator.py
     * Fault checking and reaction logic in main loop  
-
+![IMG_3798](https://github.com/user-attachments/assets/06b6f5b9-18f4-4909-ad25-532059611e52)
