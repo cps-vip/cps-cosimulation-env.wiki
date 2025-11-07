@@ -39,6 +39,10 @@ This didn't quite work...Finally, I cloned the repo through WSL instead of throu
 
 It seems files keep not being found. I will ask Kaden during the meeting tomorrow.
 
+1) 86 80 linux gnu naming issues
+2) There should not be a python in the UV...?
+3) past attempts created Python and UV found the wrong Python...We need free threading Python (not problem)
+
 **10/27/2025-11/2/2025**
 - [X] Push RTU to branch
 - [ ] Delete current repo/Kaden installation
