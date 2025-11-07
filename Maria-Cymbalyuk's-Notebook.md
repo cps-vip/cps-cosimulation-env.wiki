@@ -17,6 +17,28 @@ Thanksgiving Break!
 - [ ] Add comments to devices
 - [ ] Write callbacks (networking team will let us know)
 
+I continued to try and figure out what the error was. The beginning was working:
+
+<img width="1567" height="462" alt="errorfixed116" src="https://github.com/user-attachments/assets/2ea5e720-b90f-4ee2-a90b-5c89995875e6" />
+
+Then, we tried to be able to read the error more fully by doing nix develop 2> nix.out
+
+<img width="1918" height="973" alt="nixattempt116" src="https://github.com/user-attachments/assets/7ddc470a-6fce-4414-a651-82473ca6df25" />
+
+From that, we tried installing dos2unix because we assumed there was an issue with translating between Windows and WSL: 
+
+<img width="1236" height="825" alt="attempteddos2unix" src="https://github.com/user-attachments/assets/abe71321-ef52-4e76-a5e0-07f58803ace7" />
+
+This didn't quite work...Finally, I cloned the repo through WSL instead of through Windows. Everything worked...up to a point: 
+
+<img width="1858" height="857" alt="image" src="https://github.com/user-attachments/assets/2751d188-45da-42c0-a287-9db23db3a533" />
+
+<img width="1443" height="957" alt="image" src="https://github.com/user-attachments/assets/a50340ed-5497-420c-8acb-4f940614669b" />
+
+<img width="1512" height="717" alt="image" src="https://github.com/user-attachments/assets/9ef5741f-6a7e-4790-a7af-8472931d8189" />
+
+
+
 **10/27/2025-11/2/2025**
 - [X] Push RTU to branch
 - [ ] Delete current repo/Kaden installation
