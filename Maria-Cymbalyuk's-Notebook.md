@@ -37,7 +37,7 @@ This didn't quite work...Finally, I cloned the repo through WSL instead of throu
 
 <img width="1512" height="717" alt="image" src="https://github.com/user-attachments/assets/9ef5741f-6a7e-4790-a7af-8472931d8189" />
 
-
+It seems files keep not being found. I will ask Kaden during the meeting tomorrow.
 
 **10/27/2025-11/2/2025**
 - [X] Push RTU to branch
