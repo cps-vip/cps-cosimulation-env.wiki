@@ -1,5 +1,9 @@
 # Fall 2025
 ## 11/03 - 11/09
+- [ ] Figure out solution to gridlab-d issues
+- [X] Migrate from Nix to Docker
+
+It seems like everybody has unique issues when trying to work with the new Nix setup. So, I decided at our meeting on Friday to ditch Nix and move to Docker. The commit is [here](https://github.com/cps-vip/cps-cosimulation-env/commit/fa3c17cc76298d794c35bc29204a7344c2a9633e). It was fairly simple to get working since I have experience setting up Docker for development environments. All the documentation is in the [README](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md), so I won't repeat it here in my notebook. Theoretically, this fixes the Gridlab-D issue since Apple Silicon users can enable Rosetta 2 to emulate x86_64 instructions. However, Rosetta will apparently be phased away starting in 2027. Hopefully Docker figures out an alternative by then. 
 
 ## 10/27 - 11/02
 - [X] Get teammates migrated to the Nix environment
