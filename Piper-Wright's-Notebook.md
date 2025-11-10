@@ -6,6 +6,15 @@ Nov 3 - I tried doing the same thing that I did for dnp3_binary_input_transactio
 
 <img width="888" height="172" alt="Screenshot 2025-11-03 at 10 17 30 PM" src="https://github.com/user-attachments/assets/7461a65d-f357-4ff1-aab7-ff68daa41737" />
 
+At the Thursday meeting Kayden and I tried to get gridlab-d to work on my Mac but when I ran make all-install I got errors:
+
+<img width="1750" height="350" alt="image" src="https://github.com/user-attachments/assets/56eecd8c-c368-46f1-9bed-1803bcb9de5e" />
+
+<img width="1558" height="1292" alt="image" src="https://github.com/user-attachments/assets/ffd5c6ce-5da1-4a9b-a485-e4968df4b25b" />
+
+
+Bermet, Kayden and I met for the Friday meeting. Kayden is going to move us from Nix to Docker. 
+
 
 # Week 11 Oct 27 - 31
 
