@@ -107,7 +107,7 @@
 * Here is the link to our midterm presentation: [Presentation](https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?slide=id.g2bdc21486d8_0_11776#slide=id.g2bdc21486d8_0_11776)
 * Peer evaluations are due tomorrow, so I need to complete that as well.
 
-## Week Eight
+## Week Nine
 
 ### 10/14/2025 - Personal time
 I completed reading Safiy's notebook and made notes of what exactly he made progress on last semester. 
@@ -132,7 +132,7 @@ I have been facing an issue where VSCodium does not open. It was working after I
 ### 10/19/2025
 I retried opening VSCodium on all the Docker containers I have in the Docker app. It turns out I was opening the wrong container, the old one from before I reinstalled the VM. VSCodium is now working perfectly.
 
-## Week Nine
+## Week Ten
 
 ### 10/21/2025 - Personal time
 Reviewed [this](https://docs.helics.org/en/latest/user-guide/installation/index.html#helics-installation-methods) for understanding how to install HELICS. Also, skimmed through [this document](https://docs.helix-editor.com/commands.html) to learn some HELICS commands. 
@@ -150,7 +150,7 @@ Worked on installing HELICS within the ROS2 Docker container:
 ![Screenshot](https://github.com/user-attachments/assets/9ae29794-a675-4e77-afb4-dd3d1bb39844)
 ![Screenshot](https://github.com/user-attachments/assets/e068e1b8-201d-4cc8-95c9-04a2cbd5da42)
 
-## Week Ten
+## Week Eleven
 ### 10/30/2025 - Class meeting
 * I asked Sabina how to move forward, and she explained that I need to find a way for the control center to send messages to the ROS 2 subscriber and publisher nodes whenever there is a fault in the system.
 * With her help, I tried running the setup and build commands for the ROS 2 workspace containing the `ros2-helics/simple_gridlabd_example`.
@@ -180,6 +180,7 @@ Following commands resolved the issue:
 `rm -f CMakeCache.txt`
 `cmake -DHELICS_BUILD_CXX_SHARED_LIB=ON -DCMAKE_INSTALL_PREFIX=~/software/HELICS -DCMAKE_CXX_STANDARD=20 ../`
 
+## Week Twelve
 ### 11/5/2025 - Team Meeting
 * Updated everyone about my progress and while talking to Sabina, I realized that I did not have to run the GridLab-D example from scratch, I just had to run the last few commands in [this](https://girlsinquantum.notion.site/ROS2-HELICS-GridLAB-D-Integration-Running-the-simple_gld_example-2ff07d8bae104e6b9989f0d3d21a6f57).
 * I tried to run the GridLab-D example but I am not able to see the graph as shown in the tutorial. 
@@ -206,7 +207,8 @@ Following commands resolved the issue:
 * My virtual machine currently has SciPy v1.16 installed, which caused compatibility issues and prevented the graph from displaying.
 * To resolve this, I plan to reinstall an earlier version of SciPy (most likely v1.13) so that the visualization works properly.
 
-### 11/7/2025 - Personal Time
+## Week Thirteen
+### 11/10/2025 - Personal Time
 * I tried running `pip install scipy==1.13.0` but got the following error: 
 ![image](https://github.com/user-attachments/assets/b4a6395e-c21e-48ca-a87f-396a91a7d392)
 * Read this [resource](https://stackoverflow.com/questions/52949531/could-not-install-packages-due-to-an-environmenterror-errno-13) and found that using a virtual environment does work. 
