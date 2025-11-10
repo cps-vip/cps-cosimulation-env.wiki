@@ -198,4 +198,11 @@ Following commands resolved the issue:
 ![IMG_3798](https://github.com/user-attachments/assets/06b6f5b9-18f4-4909-ad25-532059611e52)
 
 ### 11/6/2025 - Class meeting
-
+* While working on the GridLab-D example, the graph was not displaying correctly, so I debugged the issue with Will. During debugging, we referred to the following resources:
+  * [MATPOWER d2Sbus_dV2 documentation](https://matpower.org/docs/ref/matpower5.0/d2Sbus_dV2.html)
+  * [PYPOWER opf module documentation](https://rwl.github.io/PYPOWER/api/pypower.opf-module.html)
+  * [PYPOWER d2Sbus_dV2 source code](https://rwl.github.io/PYPOWER/api/pypower.d2Sbus_dV2-pysrc.html)
+* After reviewing additional references such as [this SciPy sparse matrix guide](https://www.w3schools.com/python/scipy/scipy_sparse_data.php) and [the SciPy documentation on csr_matrix.H](https://docs.scipy.org/doc/scipy-1.12.0/reference/generated/scipy.sparse.csr_matrix.H.html), I found that the issue was related to the SciPy csr_matrix attribute .H, which has been deprecated as of SciPy v1.14.0.
+* My virtual machine currently has SciPy v1.16 installed, which caused compatibility issues and prevented the graph from displaying.
+* To resolve this, I plan to reinstall an earlier version of SciPy (most likely v1.13) so that the visualization works properly.
+* Command to install an older version of SciPy: 
