@@ -205,4 +205,9 @@ Following commands resolved the issue:
 * After reviewing additional references such as [this SciPy sparse matrix guide](https://www.w3schools.com/python/scipy/scipy_sparse_data.php) and [the SciPy documentation on csr_matrix.H](https://docs.scipy.org/doc/scipy-1.12.0/reference/generated/scipy.sparse.csr_matrix.H.html), I found that the issue was related to the SciPy csr_matrix attribute .H, which has been deprecated as of SciPy v1.14.0.
 * My virtual machine currently has SciPy v1.16 installed, which caused compatibility issues and prevented the graph from displaying.
 * To resolve this, I plan to reinstall an earlier version of SciPy (most likely v1.13) so that the visualization works properly.
-* Command to install an older version of SciPy: 
+
+### 11/7/2025 - Personal Time
+* I tried running `pip install scipy==1.13.0` but got the following error: 
+![image](https://github.com/user-attachments/assets/b4a6395e-c21e-48ca-a87f-396a91a7d392)
+* Read this [resource](https://stackoverflow.com/questions/52949531/could-not-install-packages-due-to-an-environmenterror-errno-13) and found that using a virtual environment does work. 
+* Commands to install it: `python3 -m venv myenv`, `source myenv/bin/activate`, `pip install scipy==1.13.0`
