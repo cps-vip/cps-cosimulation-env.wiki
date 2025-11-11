@@ -1,4 +1,19 @@
-#####   Fall 2025
+`![alt](url)`#####   Fall 2025
+
+# Week 13 Nov 10 - Nov 14
+
+
+I'm following Kayden's instructions to move to docker [here](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md). I already have Docker installed and Rosetta selected on it. Running this instruction didn't work:
+
+docker run -it --rm --name cps-vip --platform linux/amd64 -v .:/home/vip/cps-cosimulation-env cps-cosimulation-env:latest /bin/bash
+
+and I looked at [this](https://stackoverflow.com/questions/67458621/how-to-run-amd64-docker-image-on-arm64-host-platform) but it didn't help. Kayden told me to run this command docker build --platform=linux/amd64 -t cps-cosimulation-env:latest . to build instead. There was still a problem when running ./setup.sh:
+
+<img width="1650" height="319" alt="Screenshot 2025-11-11 at 2 15 24 PM" src="https://github.com/user-attachments/assets/7ee44e7d-adc6-43e3-aa79-1812766a2b6e" />
+
+which Kayden made the fix for Mac in [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233).
+
+
 
 # Week 12 Nov 3 - Nov 7
 
@@ -19,16 +34,7 @@ so we decided to leave it alone.
 
 Bermet, Kayden and I met for the Friday meeting. Kayden is going to move us from Nix to Docker. 
 
-I'm following Kayden's instructions to move to docker [here](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md). I already have Docker installed and Rosetta selected on it. Running this instruction didn't work:
-
-docker run -it --rm --name cps-vip --platform linux/amd64 -v .:/home/vip/cps-cosimulation-env cps-cosimulation-env:latest /bin/bash
-
-and I looked at [this](https://stackoverflow.com/questions/67458621/how-to-run-amd64-docker-image-on-arm64-host-platform) but it didn't help. Kayden told me to run this command docker build --platform=linux/amd64 -t cps-cosimulation-env:latest . to build instead. There was still a problem when running ./setup.sh:
-
-<img width="1650" height="319" alt="Screenshot 2025-11-11 at 2 15 24 PM" src="https://github.com/user-attachments/assets/7ee44e7d-adc6-43e3-aa79-1812766a2b6e" />
-
-which Kayden made the fix for Mac in [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233).
-
+I've made some changes on my Python wrappers but then I wasn't able to run run_fork_outstation.py to test so I need to do the switch to Docker and then try again. 
 
 # Week 11 Oct 27 - 31
 
