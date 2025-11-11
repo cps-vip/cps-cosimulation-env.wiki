@@ -5,7 +5,9 @@
 
 I'm following Kayden's instructions to move to docker [here](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md). I already have Docker installed and Rosetta selected on it. Running this instruction didn't work:
 
+
 docker run -it --rm --name cps-vip --platform linux/amd64 -v .:/home/vip/cps-cosimulation-env cps-cosimulation-env:latest /bin/bash
+
 
 and I looked at [this](https://stackoverflow.com/questions/67458621/how-to-run-amd64-docker-image-on-arm64-host-platform) but it didn't help. Kayden told me to run this command docker build --platform=linux/amd64 -t cps-cosimulation-env:latest . to build instead. There was still a problem when running ./setup.sh:
 
