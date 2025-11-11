@@ -2,6 +2,8 @@
 
 # Week 12 Nov 3 - Nov 7
 
+- [ X ] Database update methods
+
 Nov 3 - I tried doing the same thing that I did for dnp3_binary_input_transaction for dnp3_double_bit_binary_transaction to test it, but it didn't work. Here's the error:
 
 <img width="888" height="172" alt="Screenshot 2025-11-03 at 10 17 30 PM" src="https://github.com/user-attachments/assets/7461a65d-f357-4ff1-aab7-ff68daa41737" />
@@ -11,6 +13,8 @@ At the Thursday meeting Kayden and I tried to get gridlab-d to work on my Mac bu
 <img width="1575" height="336" alt="Screenshot 2025-11-10 at 4 28 03 PM" src="https://github.com/user-attachments/assets/a18fca9b-b428-4d99-9a13-3432f903b087" />
 
 <img width="1148" height="984" alt="Screenshot 2025-11-10 at 4 28 22 PM" src="https://github.com/user-attachments/assets/f4ee5600-db78-4cba-ac5a-9888a82e78d1" />
+
+so we decided to leave it alone.
 
 
 Bermet, Kayden and I met for the Friday meeting. Kayden is going to move us from Nix to Docker. 
