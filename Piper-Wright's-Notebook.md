@@ -2,7 +2,7 @@
 
 # Week 12 Nov 3 - Nov 7
 
-- [ X ] Database update methods
+- [X] Database update methods
 
 Nov 3 - I tried doing the same thing that I did for dnp3_binary_input_transaction for dnp3_double_bit_binary_transaction to test it, but it didn't work. Here's the error:
 
