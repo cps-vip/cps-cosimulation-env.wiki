@@ -15,6 +15,10 @@ and I looked at [this](https://stackoverflow.com/questions/67458621/how-to-run-a
 
 which Kayden made the fix for Mac in [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233).
 
+I was able to run the docker image fine after this, but when I ran ./setup.sh it just stayed here for hours:
+<img width="1646" height="346" alt="Screenshot 2025-11-12 at 11 30 42 AM" src="https://github.com/user-attachments/assets/08258eec-55f0-42f5-88ad-dc72316e32c5" />
+
+
 
 
 # Week 12 Nov 3 - Nov 7
