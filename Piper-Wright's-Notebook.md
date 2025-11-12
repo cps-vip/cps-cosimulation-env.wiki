@@ -19,8 +19,9 @@ I was able to run the docker image fine after this, but when I ran ./setup.sh it
 <img width="1646" height="346" alt="Screenshot 2025-11-12 at 11 30 42 AM" src="https://github.com/user-attachments/assets/08258eec-55f0-42f5-88ad-dc72316e32c5" />
 
 
-For now, I'm going to keep working in nix since docker isn't working for me. My nix develop wasn't working, and I realized it was because I wasn't calling dnp3_outstation_transaction(outstation, transaction); in the python wrapper function dnp3_double_bit_binary_transaction. 
+For now, I'm going to keep working in nix since docker isn't working for me. My nix develop wasn't working, and I realized it was because I wasn't calling dnp3_outstation_transaction(outstation, transaction); in the python wrapper function dnp3_double_bit_binary_transaction. I've finally gotten it to work, as can be seen here:
 
+<img width="716" height="146" alt="Screenshot 2025-11-12 at 2 52 23 PM" src="https://github.com/user-attachments/assets/e8dd7342-59bc-4105-a66b-ef3ccb025700" />
 
 
 # Week 12 Nov 3 - Nov 7
