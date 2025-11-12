@@ -19,9 +19,17 @@ I was able to run the docker image fine after this, but when I ran ./setup.sh it
 <img width="1646" height="346" alt="Screenshot 2025-11-12 at 11 30 42 AM" src="https://github.com/user-attachments/assets/08258eec-55f0-42f5-88ad-dc72316e32c5" />
 
 
-For now, I'm going to keep working in nix since docker isn't working for me. My nix develop wasn't working, and I realized it was because I wasn't calling dnp3_outstation_transaction(outstation, transaction); in the python wrapper function dnp3_double_bit_binary_transaction. I've finally gotten it to work, as can be seen here:
+For now, I'm going to keep working in nix since docker isn't working for me. My nix develop wasn't working, and I realized it was because I wasn't calling dnp3_outstation_transaction(outstation, transaction); in the python wrapper function dnp3_double_bit_binary_transaction. I think that I've finally gotten it to work, as can be seen here:
 
-<img width="716" height="146" alt="Screenshot 2025-11-12 at 2 52 23 PM" src="https://github.com/user-attachments/assets/e8dd7342-59bc-4105-a66b-ef3ccb025700" />
+<img width="702" height="314" alt="Screenshot 2025-11-12 at 2 58 46 PM" src="https://github.com/user-attachments/assets/cc8f417b-48de-4a26-b90e-87d0d0b12908" />
+
+I found this in dnp3.h:
+
+<img width="746" height="58" alt="Screenshot 2025-11-12 at 3 10 38 PM" src="https://github.com/user-attachments/assets/341133f5-78ff-4fee-b12a-85e1fa35f563" />
+
+This shows g4 meaning that there are 4 values for double bit binary input, but when i kept testing dnp3_double_bit_binary_transaction the value kept changing between 1 and 2 so I think I've done something wrong:
+
+<img width="538" height="236" alt="Screenshot 2025-11-12 at 3 12 54 PM" src="https://github.com/user-attachments/assets/f6ce2b40-518d-4e6c-831d-bd2c89f94e65" />
 
 
 # Week 12 Nov 3 - Nov 7
