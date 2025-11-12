@@ -18,6 +18,7 @@ which Kayden made the fix for Mac in [this commit](https://github.com/cps-vip/cp
 I was able to run the docker image fine after this, but when I ran ./setup.sh it just stayed here for hours:
 <img width="1646" height="346" alt="Screenshot 2025-11-12 at 11 30 42 AM" src="https://github.com/user-attachments/assets/08258eec-55f0-42f5-88ad-dc72316e32c5" />
 
+For now, I'm going to keep working in nix since docker isn't working for me. My nix develop wasn't working, and I realized it was because I wasn't calling dnp3_outstation_transaction(outstation, transaction); in the python wrapper function dnp3_double_bit_binary_transaction. 
 
 
 
