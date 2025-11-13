@@ -84,8 +84,16 @@ Integration of ROS and HELICS for Line Inspection Robots"
     - ROS2’s security features only utilize the first three
     - ROS2 uses Data Distribution Service (DDS) as its middleware
 ## Week 9-11 - 10/12-11/13
-- 
+- Tried to start up Wireshark with sudo so that I could capture packets live within Wireshark, but ran into issues with displaying the GUI (?)
+- Decided to return to trying to capture packets within Wireshark later, for now I'll test working with tcpdump to capture packets that will then be analyzed within Wireshark
+
+<img width="903" height="185" alt="image" src="https://github.com/user-attachments/assets/caeff6a3-b6aa-4ad5-8a93-cdb4a03766a9" />
+
+- I captured UDP packets from the talker/listener demo like so:
 <img width="692" height="414" alt="image" src="https://github.com/user-attachments/assets/c0b3fc1d-674c-4aa3-b91f-603e073ea67f" />
+-... Until I realized that these were discovery packets, aka how ROS nodes advertise their presence to other nodes
 
 
 
+
+<img width="1133" height="74" alt="image" src="https://github.com/user-attachments/assets/078adcb0-5dd5-4770-817a-8ea5f406a50f" />
