@@ -207,3 +207,26 @@ The master was different from of the devices, as that it specialized in received
 
 
 In order to start writing code for the RTU device, I still felt I needed to better understand our existing devices. I would like to speak with Maria and Chungman more to figure this part out, I can't figure it out myself.
+
+**Fall 2025 Week 11 (10/27-10/31)**
+
+To do:
+
+* Install and set up nix development environment
+* Update changes and develop nix
+* Build HELICS and GridLAB-D and test out examples
+
+
+I follow our VIP's GitHub [instructions](https://github.com/cps-vip/cps-cosimulation-env) for a clean install of nix and the required dependencies on Macs. It took longer than expected, and there were some leftover traces of old nix files that I had to delete before I could get this to work. Debugging took some time. I finally got the nix setup working:
+
+<img width="589" height="207" alt="image" src="https://github.com/user-attachments/assets/21c6ffef-aac2-4b21-86ac-7a1c195d44c2" />
+
+Following the instructions from [Kaden's Notebook](https://github.com/cps-vip/cps-cosimulation-env/wiki/Kaden-McCartney's-Notebook#1020---1026), I then attempted to clone the repo again. I tried that for a while and ran into many issues down the line, so I then decided to nuke the existing cps-cosimulation-env repo. I then recloned, and went to the networking branch. I had some issues with updating nix flake, but I was able to get that to work. The "make all-install" suceeded, however the examples still didn't work. When I ran the simple_gridlab_example, it hung, with just these 4 lines. 
+<img width="583" height="349" alt="image" src="https://github.com/user-attachments/assets/eefe535a-7162-44f2-bb43-bc03371ab5d7" />
+I killed it, and some log files were produced when I checked the results directory. However, these files were empty.
+<img width="582" height="59" alt="image" src="https://github.com/user-attachments/assets/fe53034f-5a90-474b-93a0-11eecfce4a28" />
+
+DNP3 had its own set of issues, being unable to run. It kept on saying uv command not found, even though I was using the latest version of python and on the latest repo branch, with Sam and Kaden suggested as potential fixes.
+<img width="572" height="61" alt="image" src="https://github.com/user-attachments/assets/d3a29876-70cc-4fce-961b-27826d53d0d6" />
+
+Sam later came and tried running some other commands in my terminal. We stumbled upon a segfault, which Sam told me was known for GridLabD. He told me this has been a known inssue on Mac for a few years, and they even released a "fix". which our VIP pulled into our code, but it still didn't work well. There was no way to continue proceeded on the new Macs with mix, Sam said. We should look into other ways for the future.
