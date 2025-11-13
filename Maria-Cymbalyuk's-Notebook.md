@@ -6,10 +6,11 @@
 Thanksgiving Break!
 
 **11/17/2025-11/23/2025**
-
+- [ ] Final Presentation
 
 **11/10/2025-11/16/2025**
 - [ ] Fix error
+- [ ] Final Presentation
 
 I attempted to keep seeing what the issue was but it would not work. Then, Kaden had a new installation for us to try. 
 
@@ -24,6 +25,8 @@ I attempted it and it worked...until the final command.
 For some reason, I don't have permission and there are some other little details erroring.
 
 According to the instructors, it seems to be getting worse, these errors. And it is frustrating that these little errors are stopping us from doing other work. Next semester, it looks like we may get collective hardware so that this can work! It was a good effort though. 
+
+We are beginning to work on the final presentation.
 
 **11/3/2025-11/9/2025**
 - [X] Delete current repo/Kaden installation 
