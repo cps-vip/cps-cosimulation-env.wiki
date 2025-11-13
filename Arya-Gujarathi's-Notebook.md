@@ -137,3 +137,28 @@ To do:
 * Look into which devices are needed (extra focus on RTU)
 
 We finished up and presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. During our meeting, Maria and I collectively decided we need to research which devices talk to the master in a substation. The master serves as a control center in a power substation. It can turn on and off certain devices, and receive data from them, especially sensors. We needed to figure out some basic devices to add to our model so that they can interact with the master.
+
+**Fall 2025 Week 9 (10/13-10/17)**
+
+To do:
+* Continue research on devices needed for model
+
+https://library.e.abb.com/public/7ce525aadd2a42588ca676cf7d125a61/3BUS095131_en_IEC61850_Overview_and_Benefits_Paper_General.pdf
+
+https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html
+
+https://cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/6118_SafeguardingIEDs_Web.pdf
+
+Based on the articles and research papers I read, I found (assuming the substation uses legacy SCADA) that the primary device the master retrieves information from is the RTU. The RTU (Remote Terminal Unit) serves as a important device, since it gathers information from equipment like transformers, circuit breakers, and sensors. It converts signals from analog to digital form before it sends those results to the master control system. The RTU also allows for remove controlling of substation functions. It can send status updates and quick measurements to uphold strict response time requirements. Lastly, RTUs can receive control signals from the master, which can include instructions to open or close circuit breakers. Overall, RTUs help automate a lot of the operations of modern substations. This is the crucial device that communicates with the master of a power substation, even in the distribution model.
+
+
+
+PMUs measure voltage, frequency, and rate of change of frequency. Every single measurement is time-stamped with a value synchronized by the GPS. This allows for phasor data from many substation to all be aligned. Communication standards such as IEEE C37.118 exist to transfer synchronized data. Their relation to the master will be discussed shortly.
+
+
+PDCs (Phasor Data Concentrators) serve to collect data from many PMUs simultaneously. PDCs time align and filter Phasor data from multiple PMUs, each streaming its own high-rate data.
+
+The master of the substation typically doesn't get data from PMUs directly. Rather, the PDC acts as an intermediate data gatherer. Data is streamlined and aggregated from many PMUs to a single PDC (using IEEE C37.118), from which the PDC forwards this filtered data to the master (sometimes using C37.118).
+
+
+Gateways (aka protocol converters) reside in between field devices and the master. They translate protocols and aggregate data, so that the master doesn't have to worry about handling multiple types of protocols from different devices for data transfer. From the master's perspective, the gateway looks like a single RTU or IED. To the field devices, the gateway looks like another master. The master can effectively use a single protocol to communicate with with many other devices, even though if they have other protocols, due to the addition of hte gateway. The gateway serves as a translator.
