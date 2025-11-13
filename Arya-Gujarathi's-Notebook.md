@@ -126,3 +126,14 @@ During our meeting, Maria, Chungman, and I discussed another diagram we found on
 
 
 Maria and Chungman discussed some networking things such as DNP3, which I realized I needed to ask more question about to get a better understanding of. I learned it was a networking protocol used to connect and control devices. It allows for efficient transfer of data between master substations.
+
+
+**Fall 2025 Week 8 (10/6-10/10)**
+
+To do:
+
+* Midterm Presentation
+* Continue to develop substation model diagram
+* Look into which devices are needed (extra focus on RTU)
+
+We finished up and presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. During our meeting, Maria and I collectively decided we need to research which devices talk to the master in a substation. The master serves as a control center in a power substation. It can turn on and off certain devices, and receive data from them, especially sensors. We needed to figure out some basic devices to add to our model so that they can interact with the master.
