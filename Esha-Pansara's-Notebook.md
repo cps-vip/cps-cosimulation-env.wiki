@@ -215,7 +215,7 @@ Following commands resolved the issue:
 * Commands to install it: `python3 -m venv myenv`, `source myenv/bin/activate`, `pip install scipy==1.13.0`
 
 ### 11/12/2025 - Team Meeting
-* I had a few doubts and asked Sabina about them. She clarified exactly what I need to do, since I had been a bit confused.
+* I had a few doubts and asked Sabina about them. She clarified exactly what I need to do, since I had been a bit confused. So, my previous logic was incorrect. 
 1. Find the federate in which the reliability module in GridLAB-D is used to generate a fault.
 2. Generate the fault using the reliability module.
 3. Modify the CC federate to detect the fault, since CC monitors the federate for fault detection.
