@@ -80,3 +80,14 @@ Although using a public infrastructure such as cellular networks can reduce main
 
 
 **Fall 2025 Week 6 (9/22-9/26)**
+
+We have to find a "bare bones" substation model. We agreed to start from the very basics. Once we have a framework that works well and simple, then we can start to add more complicated devices and make it more functional to model real-world threats.
+
+https://pages.mtu.edu/~avsergue/EET3390/Lectures/CHAPTER6.pdf
+
+https://www.sciencedirect.com/topics/computer-science/distribution-substation
+
+From researching and reading a few articles, I was able to get a basic understanding of what needs to be put in our bare bones substation. I learned that sensors are crucial components in substations since they measure electrical parameters that describe the live, real-time state of the substation. They monitor the state of equipment and send accurate data to IEDs, which as Intelligent Electronic Devices. Switches, asa simple as they sound, are also crucial. They open or close circuits, which allow systems to control the flow of electricity. Usually, these switches are opened or closed based on data from sensors, which was the previous device mentioned. Sensors collect data on a variety of things. They can reflect changes in temperature, voltage, and even the minute vibration of equipment!
+
+
+ It can be said that sensors are very important, as the values they read control many other important parts of the substation. This is why sensors definitely belong in a basic model of our substation, and we will definitely attempt to include it.
