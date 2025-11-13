@@ -70,6 +70,7 @@
 LiDar data collection procedure:
 I am using a MacBook with M-series chip. 
 Run the following code in terminal. 
+
 step 1: find the port connected
 ```
 ls /dev/cu.* | grep usbserial
@@ -83,38 +84,55 @@ python3 -m pip install --user pyserial
 
 step 3: create a CSV logger to read data
 ```
-cat > ~/ld2csv.py <<'EOF'
+cat > ~/ld2csv_auto.py <<'PY'
 import sys, time, csv, serial
 P = sys.argv[1] if len(sys.argv)>1 else '/dev/cu.usbserial-0001'
-B = int(sys.argv[2]) if len(sys.argv)>2 else 230400
+BAUDS = [230400,115200,256000,512000]
 u16 = lambda b: b[0] | (b[1]<<8)
 
-s = serial.Serial(P, B, timeout=1, exclusive=False)
-buf = bytearray(); t0 = time.time()
-with open('lidar.csv','w',newline='') as f:
-    w = csv.writer(f); w.writerow(['t_sec','angle_deg','distance_m','intensity'])
+ser = None
+for B in BAUDS:
     try:
-        while True:
-            buf += s.read(4096)
-            i = buf.find(b'\x54\x2c')
-            if i < 0: buf = buf[-64:]; continue
-            if len(buf)-i < 47: buf = buf[i:]; continue
-            fr = buf[i:i+47]; del buf[:i+47]
-            sa = u16(fr[4:6]); ea = u16(fr[42:44])
+        ser = serial.Serial(P, B, timeout=1, exclusive=False)
+        break
+    except: pass
+if not ser: raise SystemExit("Can't open serial")
+
+buf = bytearray(); t0 = time.time()
+w = csv.writer(open('lidar.csv','w',newline=''))
+w.writerow(['t_sec','angle_deg','distance_m','intensity'])
+
+try:
+    while True:
+        buf += ser.read(4096)
+        i = buf.find(b'\x54')
+        if i < 0: buf = buf[-64:]; continue
+        if len(buf)-i < 3: buf = buf[i:]; continue
+        L = buf[i+1]; need = L + 3           # generic LD frame: total bytes
+        if len(buf)-i < need: buf = buf[i:]; continue
+        fr = buf[i:i+need]; del buf[:i+need]
+        if fr[0] != 0x54: continue
+        if need == 47:                         # common 12-point frame
+            sa = u16(fr[4:6]); ea = u16(fr[-5:-3])
             step = ((ea + (36000 if ea < sa else 0)) - sa) / 11.0
+            t = time.time()-t0
             for k in range(12):
                 j = 6 + 3*k
                 d = u16(fr[j:j+2]); it = fr[j+2]
                 ang = (sa + step*k) % 36000
-                w.writerow([time.time()-t0, ang/100.0, d/1000.0, it])
-    except KeyboardInterrupt:
-        pass
-s.close()
-EOF
+                w.writerow([t, ang/100.0, d/1000.0, it])
+except KeyboardInterrupt:
+    pass
+finally:
+    try: ser.close()
+    except: pass
+PY
+
 ```
 step 4: run
 ```
-python3 ~/ld2csv.py /dev/cu.usbserial-0001 230400
+python3 ~/ld2csv_auto.py /dev/cu.usbserial-0001
+
 ```
 step 5: open
 ```
