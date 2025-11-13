@@ -161,4 +161,18 @@ PDCs (Phasor Data Concentrators) serve to collect data from many PMUs simultaneo
 The master of the substation typically doesn't get data from PMUs directly. Rather, the PDC acts as an intermediate data gatherer. Data is streamlined and aggregated from many PMUs to a single PDC (using IEEE C37.118), from which the PDC forwards this filtered data to the master (sometimes using C37.118).
 
 
-Gateways (aka protocol converters) reside in between field devices and the master. They translate protocols and aggregate data, so that the master doesn't have to worry about handling multiple types of protocols from different devices for data transfer. From the master's perspective, the gateway looks like a single RTU or IED. To the field devices, the gateway looks like another master. The master can effectively use a single protocol to communicate with with many other devices, even though if they have other protocols, due to the addition of hte gateway. The gateway serves as a translator.
+Gateways (aka protocol converters) reside in between field devices and the master. They translate protocols and aggregate data, so that the master doesn't have to worry about handling multiple types of protocols from different devices for data transfer. From the master's perspective, the gateway looks like a single RTU or IED. To the field devices, the gateway looks like another master. The master can effectively use a single protocol to communicate with with many other devices, even though if they have other protocols, due to the addition of the gateway. The gateway serves as a translator.
+
+**Fall 2025 Week 10 (10/20-10/24)**
+
+
+* Look at code for existing devices, to understand how they already work
+* Attempt to create code for RTU devices
+
+We decided that the main device we needed to connect to the master was the RTU. This was consistent across various models of distribution substations; the RTU was essential.
+
+After discussing with Sam, we understood that the bare bones parts of our transformer would be a few circuit breakers, a transformer, and a disconnector switch.
+
+We pondered the idea of just updating the master to include RTU functionality into its current functionality, however Sam suggested we don't do that. Sam told us there are other devices that connect to the RTU, and he drew this on the white board and wanted us to figure out the implementation part ourselves.
+
+<img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/805e48a2-1feb-4fbd-a4e1-0bedd04c2c1b" />
