@@ -192,5 +192,6 @@ We pondered the idea of just updating the master to include RTU functionality in
 />
 
 
+Maria sent me the GitHub [link](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/bay_level/bay_controllers.py) for the code of our existing devices:
 
 
