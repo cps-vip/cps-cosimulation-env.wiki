@@ -1,4 +1,4 @@
-###   Fall 2025
+#   Fall 2025
 
 # Week 13 Nov 10 - Nov 14
 
