@@ -9,7 +9,21 @@ Thanksgiving Break!
 
 
 **11/10/2025-11/16/2025**
+- [ ] Fix error
 
+I attempted to keep seeing what the issue was but it would not work. Then, Kaden had a new installation for us to try. 
+
+<img width="1232" height="343" alt="image" src="https://github.com/user-attachments/assets/a769ceb2-985d-463f-a892-99db9e850ba7" />
+
+I attempted it and it worked...until the final command. 
+
+<img width="1918" height="1016" alt="11132025newreadmenot working" src="https://github.com/user-attachments/assets/3bcf332f-1c84-4fd9-aa53-50e185f4e632" />
+
+<img width="1918" height="1078" alt="error11132025" src="https://github.com/user-attachments/assets/a5371eb2-c261-4107-8094-1ed5c8a65b28" />
+
+For some reason, I don't have permission and there are some other little details erroring.
+
+According to the instructors, it seems to be getting worse, these errors. And it is frustrating that these little errors are stopping us from doing other work. Next semester, it looks like we may get collective hardware so that this can work! It was a good effort though. 
 
 **11/3/2025-11/9/2025**
 - [X] Delete current repo/Kaden installation 
