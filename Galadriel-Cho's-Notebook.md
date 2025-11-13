@@ -91,9 +91,12 @@ Integration of ROS and HELICS for Line Inspection Robots"
 
 - I captured UDP packets from the talker/listener demo like so:
 <img width="692" height="414" alt="image" src="https://github.com/user-attachments/assets/c0b3fc1d-674c-4aa3-b91f-603e073ea67f" />
--... Until I realized that these were discovery packets, aka how ROS nodes advertise their presence to other nodes
+- ... Until I realized that these were discovery packets, aka how ROS nodes advertise their presence to other nodes
+<img width="512" height="32" alt="image" src="https://github.com/user-attachments/assets/06382f10-f28d-4732-a552-4a6277749bb8" />
 
-
-
-
+I filtered the port range of the tcpdump packet collection to only include non-discovery packets, and as suspected, no packets containing actual messages had been captured.
 <img width="1133" height="74" alt="image" src="https://github.com/user-attachments/assets/078adcb0-5dd5-4770-817a-8ea5f406a50f" />
+- After doing some investigation, I realized that ROS 2 uses a DDS implementation that supports shared memory transport for efficiency when nodes are on the same host.
+Took some work to discover the right commands to pinpoint the middleware, but eventually running  ```dpkg -l | grep rmw``` helped. The line "ros-foxy-rmw-fastrtps-shared-cpp" reveals that FastDDS is the one being used.
+<img width="1328" height="201" alt="image" src="https://github.com/user-attachments/assets/5910929a-1d1b-473b-aaf7-70efd0181c05" />
+
