@@ -225,3 +225,5 @@ Following commands resolved the issue:
 ![image](https://github.com/user-attachments/assets/f29114bf-4be6-4ed2-b09f-2b4c285fd156)
 * This is the logic in CC where it reads the current and publishes the message “current shift detected,” but it doesn’t actually check whether the current has increased and simply outputs the message.
 ![image](https://github.com/user-attachments/assets/d0112e09-afb0-4db7-aa9a-4e8750a818ef)
+* Added the lines of code from Safiy’s reliability module to the Docker setup.
+![img](https://github.com/user-attachments/assets/717a0a44-0ce9-4a52-983e-d2a2ad2a319d)
