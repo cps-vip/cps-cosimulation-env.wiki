@@ -83,5 +83,9 @@ Integration of ROS and HELICS for Line Inspection Robots"
     - Data tagging: provide the ability to add tags to data samples
     - ROS2’s security features only utilize the first three
     - ROS2 uses Data Distribution Service (DDS) as its middleware
+## Week 9-11 - 10/12-11/13
+- 
+<img width="692" height="414" alt="image" src="https://github.com/user-attachments/assets/c0b3fc1d-674c-4aa3-b91f-603e073ea67f" />
+
 
 
