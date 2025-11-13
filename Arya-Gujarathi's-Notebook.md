@@ -68,4 +68,6 @@ Although using a public infrastructure such as cellular networks can reduce main
 
 
 
-**Fall 2025 Week 5 (9/15-9/21)**
+**Fall 2025 Week 6 (9/15-9/21)**
+
+Maria and I had a conversation with Chungman about substations. He brought to our attention that various types of substations exist. The main 2 types are distribution and transmission. We had initially decided on attempting to model the distribution substation, however Sam Litchfield suggested we attempt to model a transmission substation, as we coulod better use it for simulation threats.
