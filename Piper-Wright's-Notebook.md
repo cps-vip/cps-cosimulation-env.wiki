@@ -30,6 +30,9 @@ For now, I'm going to keep working in nix since docker isn't working for me. My 
 <img width="538" height="236" alt="Screenshot 2025-11-12 at 3 12 54 PM" src="https://github.com/user-attachments/assets/f6ce2b40-518d-4e6c-831d-bd2c89f94e65" />
 
 
+At the Thursday meeting Kayden tried to help me figure out what was wrong with my ./setup.sh, but we couldn't figure it out and everyone except him had different docker issues. To try to figure out why it was hanging at "Detecting C compiler ABI info", we looked at [this page](https://github.com/astral-sh/uv/issues/15415) and [this one](https://github.com/mstorsjo/msvc-wine/issues/120) but they weren't helpful. At least my nix works for now so hopefully I can finish up my work before the midterm presentation.
+
+
 # Week 12 Nov 3 - Nov 7
 
 - [X] Database update methods
