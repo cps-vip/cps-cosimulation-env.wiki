@@ -129,7 +129,7 @@ finally:
 PY
 
 ```
-step 4: run
+step 4: run and stop with control C
 ```
 python3 ~/ld2csv_auto.py /dev/cu.usbserial-0001
 
