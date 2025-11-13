@@ -62,3 +62,21 @@
 <img width="292" height="579" alt="image" src="https://github.com/user-attachments/assets/10ffa5d7-f0a1-41a1-8ea9-4f6c800c80e3" />
 
 [lidar.csv](https://github.com/user-attachments/files/23402647/lidar.csv)
+
+## WEEK 13
+* attended weekly subteam meeting to update my progress on lidar connection
+* will record details of my lidar connection procedure for people to reference next semester. 
+
+LiDar data collection procedure:
+I am using a MacBook with M-series chip. 
+Run the following code in terminal. 
+step 1: find the port connected
+'''
+ls /dev/cu.* | grep usbserial
+'''
+expected: /dev/cu.usbserial-0001
+
+step 2: install the serial library
+python3 -m pip install --user pyserial
+
+
