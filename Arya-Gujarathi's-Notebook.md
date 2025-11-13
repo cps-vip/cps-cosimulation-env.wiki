@@ -65,3 +65,7 @@ In modern substations, most devices communicate via ethernet links. Data from di
 Although using a public infrastructure such as cellular networks can reduce maintenance costs, it also raises concerns about security and availability. 
 
 [Software of Substation article](https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html)
+
+
+
+**Fall 2025 Week 5 (9/15-9/21)**
