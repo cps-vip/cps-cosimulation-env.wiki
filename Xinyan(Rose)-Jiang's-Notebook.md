@@ -71,9 +71,9 @@ LiDar data collection procedure:
 I am using a MacBook with M-series chip. 
 Run the following code in terminal. 
 step 1: find the port connected
-'''
+```
 ls /dev/cu.* | grep usbserial
-'''
+```
 expected: /dev/cu.usbserial-0001
 
 step 2: install the serial library
