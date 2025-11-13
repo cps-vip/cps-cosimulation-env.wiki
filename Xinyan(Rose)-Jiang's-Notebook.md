@@ -77,6 +77,47 @@ ls /dev/cu.* | grep usbserial
 expected: /dev/cu.usbserial-0001
 
 step 2: install the serial library
+```
 python3 -m pip install --user pyserial
+```
 
+step 3: create a CSV logger to read data
+```
+cat > ~/ld2csv.py <<'EOF'
+import sys, time, csv, serial
+P = sys.argv[1] if len(sys.argv)>1 else '/dev/cu.usbserial-0001'
+B = int(sys.argv[2]) if len(sys.argv)>2 else 230400
+u16 = lambda b: b[0] | (b[1]<<8)
+
+s = serial.Serial(P, B, timeout=1, exclusive=False)
+buf = bytearray(); t0 = time.time()
+with open('lidar.csv','w',newline='') as f:
+    w = csv.writer(f); w.writerow(['t_sec','angle_deg','distance_m','intensity'])
+    try:
+        while True:
+            buf += s.read(4096)
+            i = buf.find(b'\x54\x2c')
+            if i < 0: buf = buf[-64:]; continue
+            if len(buf)-i < 47: buf = buf[i:]; continue
+            fr = buf[i:i+47]; del buf[:i+47]
+            sa = u16(fr[4:6]); ea = u16(fr[42:44])
+            step = ((ea + (36000 if ea < sa else 0)) - sa) / 11.0
+            for k in range(12):
+                j = 6 + 3*k
+                d = u16(fr[j:j+2]); it = fr[j+2]
+                ang = (sa + step*k) % 36000
+                w.writerow([time.time()-t0, ang/100.0, d/1000.0, it])
+    except KeyboardInterrupt:
+        pass
+s.close()
+EOF
+```
+step 4: run
+```
+python3 ~/ld2csv.py /dev/cu.usbserial-0001 230400
+```
+step 5: open
+```
+open lidar.csv
+```
 
