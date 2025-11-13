@@ -1,3 +1,31 @@
+# Week 15
+## Final paper due
+-[] paper
+***
+# Week 14
+Thanks giving week
+***
+# Week 13
+## Final presentaion
+***
+# Week 12
+[x] Using docker for NIX
+
+***
+# Week 11
+[x] Debugging for Nix
+Continuing figure out the problem of NIX with my M2 MacBooK.
+Look like I can able to install HELICS but the Gridlab-d. Also, Kaden's DNP is not correctly working on my NIX develop environment.
+Reinstalled and reset up multiple times but not able to make any progress. 
+<img width="1179" height="849" alt="Screenshot 2025-10-23 at 4 15 07 PM" src="https://github.com/user-attachments/assets/7b58cf98-68ad-4176-b0c9-a348b28b69ef" />
+<img width="1660" height="1101" alt="Screenshot 2025-10-24 at 3 07 22 PM" src="https://github
+<img width="1660" height="1101" alt="Screenshot 2025-10-24 at 3 11 31 PM" src="https://github.com/user-attachments/assets/53749395-be32-48e5-a9f3-45bee958a869" />
+.com/user-attachments/assets/0661cf2d-35b3-4c86-a414-446c8c0990bb" />
+
+During the Friday's meeting, Kaden attempted to create Docker for nix.
+
+***
+
 # Week 10
 After updated to MacOS26, Nix gave me another problem. Nix is currently installed but not running on the terminal. 
 <img width="200" height="200" alt="Screenshot 2025-10-21 at 12 32 29 PM" src="https://github.com/user-attachments/assets/e9c1cf87-8509-4535-806f-4443bed4a148" />
@@ -16,6 +44,8 @@ After successful nix reinstallation, I followed new DNP3 guidelines [WIKI](https
 <img width="400" height="200" alt="image" src="https://github.com/user-attachments/assets/eda27d89-9461-4ba1-91f9-d215616a1e3a" />
 
 - Kaden will look over on Thursday
+
+***
 
 
 # Week 9
