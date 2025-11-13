@@ -212,7 +212,10 @@ Following commands resolved the issue:
 * I tried running `pip install scipy==1.13.0` but got the following error: 
 ![image](https://github.com/user-attachments/assets/b4a6395e-c21e-48ca-a87f-396a91a7d392)
 * Read this [resource](https://stackoverflow.com/questions/52949531/could-not-install-packages-due-to-an-environmenterror-errno-13) and found that using a virtual environment does work. 
-* Commands to install it: `python3 -m venv myenv`, `source myenv/bin/activate`, `pip install scipy==1.13.0`
+* The order of commands to run for installing the older version of SciPy: 
+1. `python3 -m venv myenv` 
+2. `source myenv/bin/activate`
+3. `pip install scipy==1.13.0`
 
 ### 11/12/2025 - Team Meeting
 * I had a few doubts and asked Sabina about them. She clarified exactly what I need to do, since I had been a bit confused. So, my previous logic was incorrect. 
