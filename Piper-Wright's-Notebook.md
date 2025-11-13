@@ -1,4 +1,5 @@
-`![alt](url)`#####   Fall 2025
+`![alt](url)`
+###   Fall 2025
 
 # Week 13 Nov 10 - Nov 14
 
