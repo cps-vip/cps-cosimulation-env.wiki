@@ -96,3 +96,18 @@ From researching and reading a few articles, I was able to get a basic understan
 
 
  It can be said that sensors are very important, as the values they read control many other important parts of the substation. This is why sensors definitely belong in a basic model of our substation, and we will definitely attempt to include it.
+
+
+**Fall 2025 Week 7 (9/29-10/3)**
+
+
+To do:
+
+* Midterm Paper
+* Midterm Presentation
+* More research on devices needed
+* More research on RTU specifically
+
+
+
+To be completely honest, most of the time I dedicated this week towards VIP was for the Midterm Paper and Presentation. As a first semester student of the VIP, I made sure to review the Final paper of last semester. I wanted to summarize what I read in last semester's final paper, specifically what related to power substations. I read about a 4-wheel-drive robot that can traverse on uneven terrain. This robot is an inspection robot for power substations. It can have its own sensors to detect valuable information that the power substation sensors alone cannot detect. The robot also uses LiDAR for navigation Thermal camera is also used for night vision.
