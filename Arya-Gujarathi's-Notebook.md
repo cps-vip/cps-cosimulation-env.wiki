@@ -111,3 +111,7 @@ To do:
 
 
 To be completely honest, most of the time I dedicated this week towards VIP was for the Midterm Paper and Presentation. As a first semester student of the VIP, I made sure to review the Final paper of last semester. I wanted to summarize what I read in last semester's final paper, specifically what related to power substations. I read about a 4-wheel-drive robot that can traverse on uneven terrain. This robot is an inspection robot for power substations. It can have its own sensors to detect valuable information that the power substation sensors alone cannot detect. The robot also uses LiDAR for navigation Thermal camera is also used for night vision.
+
+I then made some additions to the midterm paper, after speaking to Maria. Around half of the content on this page was updated by me:
+
+<img width="703" height="827" alt="image" src="https://github.com/user-attachments/assets/41e80a75-5b29-40cf-a3dc-0bac00211e60" />
