@@ -213,3 +213,15 @@ Following commands resolved the issue:
 ![image](https://github.com/user-attachments/assets/b4a6395e-c21e-48ca-a87f-396a91a7d392)
 * Read this [resource](https://stackoverflow.com/questions/52949531/could-not-install-packages-due-to-an-environmenterror-errno-13) and found that using a virtual environment does work. 
 * Commands to install it: `python3 -m venv myenv`, `source myenv/bin/activate`, `pip install scipy==1.13.0`
+
+### 11/12/2025 - Team Meeting
+* I had a few doubts and asked Sabina about them. She clarified exactly what I need to do, since I had been a bit confused.
+1. Find the federate in which the reliability module in GridLAB-D is used to generate a fault.
+2. Generate the fault using the reliability module.
+3. Modify the CC federate to detect the fault, since CC monitors the federate for fault detection.
+
+**Personal Time**
+* I found out that Distribution is the federate where Safiy had added the reliability module.
+![image](https://github.com/user-attachments/assets/f29114bf-4be6-4ed2-b09f-2b4c285fd156)
+* This is the logic in CC where it reads the current and publishes the message “current shift detected,” but it doesn’t actually check whether the current has increased and simply outputs the message.
+![image](https://github.com/user-attachments/assets/d0112e09-afb0-4db7-aa9a-4e8750a818ef)
