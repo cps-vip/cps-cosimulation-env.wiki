@@ -81,6 +81,11 @@ Although using a public infrastructure such as cellular networks can reduce main
 
 **Fall 2025 Week 6 (9/22-9/26)**
 
+To do:
+
+* Decide where to start with modeling substation
+* Research devices that should be used in our initial model, and purpose of each
+
 We have to find a "bare bones" substation model. We agreed to start from the very basics. Once we have a framework that works well and simple, then we can start to add more complicated devices and make it more functional to model real-world threats.
 
 https://pages.mtu.edu/~avsergue/EET3390/Lectures/CHAPTER6.pdf
