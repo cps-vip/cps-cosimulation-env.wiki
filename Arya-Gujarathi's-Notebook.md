@@ -115,3 +115,14 @@ To be completely honest, most of the time I dedicated this week towards VIP was 
 I then made some additions to the midterm paper, after speaking to Maria. Around half of the content on this page was updated by me:
 
 <img width="703" height="827" alt="image" src="https://github.com/user-attachments/assets/41e80a75-5b29-40cf-a3dc-0bac00211e60" />
+I had never worked on a group midterm paper before. This was good practice for me, especially getting to use the overleaf software for the first time. I also prepared my part for the midterm presentation.
+
+We were still unsure about where to start with our "bare bones" substation, so Sam assisted us with a rough sketch.
+<img width="3660" height="1706" alt="image" src="https://github.com/user-attachments/assets/2a11ca91-8228-4ac8-89d3-99d55b52d7f2" />
+
+During our meeting, Maria, Chungman, and I discussed another diagram we found online.
+
+<img width="757" height="752" alt="image" src="https://github.com/user-attachments/assets/ae7bae06-dd48-418a-b7b9-515b04e574b6" />
+
+
+Maria and Chungman discussed some networking things such as DNP3, which I realized I needed to ask more question about to get a better understanding of. I learned it was a networking protocol used to connect and control devices. It allows for efficient transfer of data between master substations.
