@@ -1,5 +1,22 @@
 # Fall 2025
 
+## Week 11
+
+Installation Steps
+
+Clone this repo: git clone https://github.com/cps-vip/cps-cosimulation-env.git
+Go into the repo: cd cps-cosimulation-env
+Switch to the Networking_team branch: git switch Networking_team
+Update the Git submodules: git submodule update --init --recursive
+Build the Docker image: docker build --platform=linux/amd64 -t cps-cosimulation-env:latest .
+Run the Docker container: docker run -it --rm --name cps-vip --platform linux/amd64 -v .:/home/vip/cps-cosimulation-env cps-cosimulation-env:latest /bin/bash
+Run the one-time setup script: ./setup.sh. Warning - this will take a long time.
+
+<img width="570" height="349" alt="image" src="https://github.com/user-attachments/assets/9ba89bf9-4269-4262-ba9b-a16677314e0f" />
+
+Running into the issue after running the command docker run -it --rm --name cps-vip --platform linux/amd64 -v .:/home/vip/cps-cosimulation-env cps-cosimulation-env:latest /bin/bash
+
+
 ## Week 9
 
 <img width="542" height="234" alt="image" src="https://github.com/user-attachments/assets/eb0eb3e3-d5c2-4fed-aa06-84367d0bc65e" />
