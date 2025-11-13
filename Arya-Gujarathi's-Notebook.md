@@ -176,3 +176,12 @@ After discussing with Sam, we understood that the bare bones parts of our transf
 We pondered the idea of just updating the master to include RTU functionality into its current functionality, however Sam suggested we don't do that. Sam told us there are other devices that connect to the RTU, and he drew this on the white board and wanted us to figure out the implementation part ourselves.
 
 <img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/805e48a2-1feb-4fbd-a4e1-0bedd04c2c1b" />
+
+
+
+
+<img
+  src="https://github.com/user-attachments/assets/805e48a2-1feb-4fbd-a4e1-0bedd04c2c1b"
+  style="max-width: 100%; height: auto; border-radius: 8px;"
+  alt="image"
+/>
