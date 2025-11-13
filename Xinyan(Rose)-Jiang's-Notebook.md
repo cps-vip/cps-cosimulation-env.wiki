@@ -56,6 +56,7 @@
 ## WEEK12
 * updated on my progress on lidar implementation research to the subteam on Wednesday's group meeting
 * received the physical lidar and got successful connection - data received on laptop. 
+* data received in terminal is not easy to read as shown in the following screenshots. Therefore, I created a csv to display the data in table format. The procedure of data collection in csv format is included in WEEK13's notebook. 
 * organized data collection in a table for readability and future debug.
 <img width="588" height="146" alt="image" src="https://github.com/user-attachments/assets/5ca28271-cd86-47f2-b411-1ec385f7b9b1" />
 
