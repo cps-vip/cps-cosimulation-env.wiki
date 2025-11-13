@@ -194,4 +194,16 @@ We pondered the idea of just updating the master to include RTU functionality in
 
 Maria sent me the GitHub [link](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/bay_level/bay_controllers.py) for the code of our existing devices:
 
+I began to review the [basic structure](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/device_base/device.py) for all devices. I soon realized that all devices should have certain functions in common. Specifically, initialize, activate, deactivate, and destroy, and getName. Only some devices implemented such methods though. For example, while initializing the switchGear device, one must set the name, protocol, various voltage ratings, status, and whether the gear is tripped. 
 
+<img width="677" height="185" alt="image" src="https://github.com/user-attachments/assets/72fad6cd-aae3-48d5-ba16-079170434871" />
+
+Initializing the bay controller on the other hand, required various voltage value to be stored, and even a voltage history. Each controller also needed to store multiple bay devices.
+
+<img width="792" height="324" alt="image" src="https://github.com/user-attachments/assets/843ad657-3a25-4ea0-988f-c80ff1c9962b" />
+
+
+The master was different from of the devices, as that it specialized in received certain types of inputs and handlers. It dealt with communication way more than the other devices. It would also handle various channels.
+
+
+In order to start writing code for the RTU device, I still felt I needed to better understand our existing devices. I would like to speak with Maria and Chungman more to figure this part out, I can't figure it out myself.
