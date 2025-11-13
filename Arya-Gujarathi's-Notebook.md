@@ -118,7 +118,12 @@ I then made some additions to the midterm paper, after speaking to Maria. Around
 I had never worked on a group midterm paper before. This was good practice for me, especially getting to use the overleaf software for the first time. I also prepared my part for the midterm presentation.
 
 We were still unsure about where to start with our "bare bones" substation, so Sam guided us with a rough sketch we drew.
-<img width="3660" height="1706" alt="image" src="https://github.com/user-attachments/assets/2a11ca91-8228-4ac8-89d3-99d55b52d7f2" />
+<img
+  src="https://github.com/user-attachments/assets/2a11ca91-8228-4ac8-89d3-99d55b52d7f2"
+  alt="image"
+  style="max-width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto;"
+/>
+
 
 During our meeting, Maria, Chungman, and I discussed another diagram we found online.
 
@@ -175,7 +180,7 @@ After discussing with Sam, we understood that the bare bones parts of our transf
 
 We pondered the idea of just updating the master to include RTU functionality into its current functionality, however Sam suggested we don't do that. Sam told us there are other devices that connect to the RTU, and he drew this on the white board and wanted us to figure out the implementation part ourselves.
 
-<img width="4000" height="3000" alt="image" src="https://github.com/user-attachments/assets/805e48a2-1feb-4fbd-a4e1-0bedd04c2c1b" />
+
 
 
 
@@ -187,12 +192,5 @@ We pondered the idea of just updating the master to include RTU functionality in
 />
 
 
-<img
-  src="https://github.com/user-attachments/assets/805e48a2-1feb-4fbd-a4e1-0bedd04c2c1b"
-  alt="image"
-  style="display:block; margin:0 auto; max-width:90vw; height:auto;
-         transform: rotate(90deg);
-         transform-origin: center center;
-         border-radius:8px;"
-/>
+
 
