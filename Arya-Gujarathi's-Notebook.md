@@ -117,7 +117,7 @@ I then made some additions to the midterm paper, after speaking to Maria. Around
 <img width="703" height="827" alt="image" src="https://github.com/user-attachments/assets/41e80a75-5b29-40cf-a3dc-0bac00211e60" />
 I had never worked on a group midterm paper before. This was good practice for me, especially getting to use the overleaf software for the first time. I also prepared my part for the midterm presentation.
 
-We were still unsure about where to start with our "bare bones" substation, so Sam assisted us with a rough sketch.
+We were still unsure about where to start with our "bare bones" substation, so Sam guided us with a rough sketch we drew.
 <img width="3660" height="1706" alt="image" src="https://github.com/user-attachments/assets/2a11ca91-8228-4ac8-89d3-99d55b52d7f2" />
 
 During our meeting, Maria, Chungman, and I discussed another diagram we found online.
@@ -185,3 +185,14 @@ We pondered the idea of just updating the master to include RTU functionality in
   style="max-width: 100%; height: auto; border-radius: 8px;"
   alt="image"
 />
+
+
+<img
+  src="https://github.com/user-attachments/assets/805e48a2-1feb-4fbd-a4e1-0bedd04c2c1b"
+  alt="image"
+  style="display:block; margin:0 auto; max-width:90vw; height:auto;
+         transform: rotate(90deg);
+         transform-origin: center center;
+         border-radius:8px;"
+/>
+
