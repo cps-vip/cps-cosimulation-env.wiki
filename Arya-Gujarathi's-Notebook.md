@@ -15,6 +15,12 @@ Prepared and presented the introduction slide in Fall 20205 kickoff presentation
 Power Substations are filled with large and very expensive equipment. A power utilities’ greatest expense in substations is the power transformer. Other items and equipment involved in designing substations which are less expensive than power transformers are: power circuit breakers, circuit switchers, line-rupters, manual and motor controlled operated disconnects & bypass switches, potential / current transformers (PTs / CTs), lightning arresters, electric bus, metering equipment, steel structures, foundations, control switch house, main station service (SS), automatic transfer switch (ATS), protection & controls (P&C), relaying/IEDs, SCADA, telecommunications equipment, battery bank, control cables, fencing, grounding, lightning protection, real estate, and so on.
 
 
+Maria and I had a conversation with Chungman about substations. He brought to our attention that various types of substations exist. The main 2 types are distribution and transmission. We had initially decided on attempting to model the distribution substation, however we thought Sam Litchfield might suggest we attempt to model a transmission substation, as we could better use it for simulation threats.
+We started to talk about components we would need to model our substation. After a long discussion with Sam, we decided upon some components we should include in our substation model. Specifically, PMUs and RTUs were the main devices discussed. And Sam suggested we continue with our initial idea of a distribution model for the power substation. The PMU is something important, but all of us (including Sam) understood it would be something hard to implement at first. With PMUs, there are many types and a variety of ways they could be implemented, so there are a variety of factors to consider. We needed to decide what deviecs we needed, and Sam gave us a clue with a diagram.
+
+
+<img width="482" height="450" alt="image" src="https://github.com/user-attachments/assets/b00d374d-cf04-4707-8088-b53201b933fb" />
+
 [Link]([Power Substations](https://3phaseassociates.com/3d-cad-modeling-and-substation-design/) are filled with large and [very expensive equipment](https://3phaseassociates.com/substation-design-and-engineering/). A power utilities’ greatest expense in substations is the [power transformer](https://3phaseassociates.com/transformer-current-calculators/). Other items and equipment involved in [designing substations](https://3phaseassociates.com/3-phase-associates-has-added-new-fault-current-calculator-tools/) which are less expensive than [power transformers](https://3phaseassociates.com/transformer-current-calculators/) are: power circuit breakers, circuit switchers, line-rupters, manual and motor controlled operated disconnects & bypass switches, potential / current transformers (PTs / CTs), lightning arresters, electric bus, metering equipment, steel structures, foundations, control switch house, main station service (SS), automatic transfer switch (ATS), [protection & controls](https://3phaseassociates.com/the-importance-of-protection-controls-pc-and-ieds/) (P&C), [relaying/IEDs](https://3phaseassociates.com/the-importance-of-protection-controls-pc-and-ieds/), [SCADA](https://3phaseassociates.com/is-your-legacy-scada-system-secure/), [telecommunications equipment](https://3phaseassociates.com/telecommunications-engineering-design/), [battery bank](https://3phaseassociates.com/battery-charger-sizing-tool/), control cables, fencing, [grounding](https://3phaseassociates.com/importance-of-an-adequate-substation-ground-grid-design/), lightning protection, real estate, and so on.
 
 
@@ -68,8 +74,9 @@ Although using a public infrastructure such as cellular networks can reduce main
 
 
 
-**Fall 2025 Week 6 (9/15-9/21)**
 
-Maria and I had a conversation with Chungman about substations. He brought to our attention that various types of substations exist. The main 2 types are distribution and transmission. We had initially decided on attempting to model the distribution substation, however we thought Sam Litchfield might suggest we attempt to model a transmission substation, as we could better use it for simulation threats.
-We started to talk about components we would need to model our substation. After a long discussion with Sam, we decided upon some components we should include in our substation model. Specifically, PMUs and RTUs were the main devices discussed. And Sam suggested we continue with our initial idea of a distribution model for the power substation. The PMU is something important, but all of us (including Sam) understood it would be something hard to implement at first. With PMUs, there are many types and a variety of ways they could be implemented, so there are a variety of factors to consider. We needed to decide what deviecs we needed, and Sam gave us a clue with a diagram.
-<img width="482" height="450" alt="image" src="https://github.com/user-attachments/assets/b00d374d-cf04-4707-8088-b53201b933fb" />
+
+
+
+
+**Fall 2025 Week 6 (9/22-9/26)**
