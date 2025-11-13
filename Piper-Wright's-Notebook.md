@@ -23,11 +23,9 @@ For now, I'm going to keep working in nix since docker isn't working for me. My 
 
 <img width="702" height="314" alt="Screenshot 2025-11-12 at 2 58 46 PM" src="https://github.com/user-attachments/assets/cc8f417b-48de-4a26-b90e-87d0d0b12908" />
 
-I found this in dnp3.h:
 
 <img width="746" height="58" alt="Screenshot 2025-11-12 at 3 10 38 PM" src="https://github.com/user-attachments/assets/341133f5-78ff-4fee-b12a-85e1fa35f563" />
 
-This shows g4 meaning that there are 4 values for double bit binary input, but when i kept testing dnp3_double_bit_binary_transaction the value kept changing between 1 and 2 so I think I've done something wrong:
 
 <img width="538" height="236" alt="Screenshot 2025-11-12 at 3 12 54 PM" src="https://github.com/user-attachments/assets/f6ce2b40-518d-4e6c-831d-bd2c89f94e65" />
 
