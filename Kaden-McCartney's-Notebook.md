@@ -1,8 +1,24 @@
 # Fall 2025
+## 11/10 - 11/16
+- [ ] Get everyone on Docker
+- [X] Start final presentation
+
+At our Thursday meeting, everyone was struggling to get the Docker solution working. Almost every person had a different issue - Piper was hanging on the CMake step "Detecting C compiler ABI" while building the dnp3 extension module, but also hung when trying to run cmake for HELICS. Bermet and Chungman were able to get past this, but would eventually fail while building HELICS because all system memory was being used. Increasing the amount of memory helped the problem, but not enough - even with 16 GB dedicated to Docker, the OOM reaper would still kill the build. Maria and Alex also ran into some issues on Windows.
+
+My conclusion from this is that cross-platform development is a nightmare, and I wasn't totally wrong to go with a QEMU VM at first. However, if I remember correctly, even the VM couldn't build everything without running into OOM issues. The instructors said they will just get some machines for students to use in future semesters.
+
+We also started working on the final presentation. Our goal is to have a demo showcasing everyone's work.
+
 ## 11/03 - 11/09
 - [X] Migrate from Nix to Docker
 
-It seems like everybody has unique issues when trying to work with the new Nix setup. So, I decided at our meeting on Friday to ditch Nix and move to Docker. The commit is [here](https://github.com/cps-vip/cps-cosimulation-env/commit/fa3c17cc76298d794c35bc29204a7344c2a9633e). It was fairly simple to get working since I have experience setting up Docker for development environments. All the documentation is in the [README](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md), so I won't repeat it here in my notebook. Theoretically, this fixes the Gridlab-D issue since Apple Silicon users can enable Rosetta 2 to emulate x86_64 instructions. However, Rosetta will apparently be phased away starting in 2027. Hopefully Docker figures out an alternative by then. 
+It seems like everybody has unique issues when trying to work with the new Nix setup. So, I decided at our meeting on Friday to ditch Nix and move to Docker. The commit is [here](https://github.com/cps-vip/cps-cosimulation-env/commit/fa3c17cc76298d794c35bc29204a7344c2a9633e). It was fairly simple to get working since I have experience setting up Docker for development environments. All the documentation is in the [README](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md), so I won't repeat it here in my notebook. Theoretically, this fixes the Gridlab-D issue since Apple Silicon users can enable Rosetta 2 to emulate x86_64 instructions. However, Rosetta will apparently be phased away starting in 2027. Hopefully Docker figures out an alternative by then.
+
+The lift wasn't too bad. I have the Docker container function very similarly to the Nix shell by using the cps-cosimulation-env directory as a shared volume (specified in the `docker run` command). I just translated the flakes that Nix included into Debian packages in the `apt-get` step of the Dockerfile. I also had to use the uv install script since a package doesn't exist for uv in Debian.
+
+The only tricky parts were related to the home directory. When building the dnp3 extension module, there were some warnings about uv not being able to copy files from its cache. This was because uv created its .cache directory in the home directory, which is only in the container, not in the shared volume. This caused permission conflicts since the Docker container runs as a non-root user. I fixed this by hardcoding an environment variable to tell uv to create its cache in the cps-cosimulation-env directory: `ENV UV_CACHE_DIR="$REPO_ROOT/.cache"`.
+
+Additionally, I created a setup script ([setup.sh](https://github.com/cps-vip/cps-cosimulation-env/blob/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233/setup.sh)) to take the place of the [nix-shell-setup.bash](https://github.com/cps-vip/cps-cosimulation-env/blob/4ca022cd99b41f4a04a706a84ae53662f58db747/nix-shell-setup.bash). I split the functionality in two parts: I added a line to the container user's .bashrc to source the virtual environment (in the Dockerfile), while setup.sh installs the correct version of Python, creates a virtual environment, and runs a `uv sync` to download/build any dependencies. I also added the `make all-install` step to setup.sh.
 
 ## 10/27 - 11/02
 - [X] Get teammates migrated to the Nix environment
