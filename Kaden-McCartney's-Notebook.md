@@ -11,9 +11,6 @@ We also started working on the final presentation. Our goal is to have a demo sh
 
 <img width="1641" height="200" alt="image" src="https://github.com/user-attachments/assets/7ad82764-e93c-42b0-8004-f5f15e533e7a" />
 
-<img width="1441" height="361" alt="image" src="https://github.com/user-attachments/assets/12afbff4-7c27-46f3-8f64-81e20a493529" />
-
-
 ## 11/03 - 11/09
 - [X] Migrate from Nix to Docker
 
