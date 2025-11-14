@@ -9,7 +9,7 @@ My conclusion from this is that cross-platform development is a nightmare, and I
 
 We also started working on the final presentation. Our goal is to have a demo showcasing everyone's work. I also added a slide showing my efforts at making a good development environment + build system.
 
-<img width="1441" height="361" alt="image" src="https://github.com/user-attachments/assets/6ce0d8d7-caaa-46cc-998c-408c76f4b7fb" />
+<img width="1441" height="361" alt="image" src="https://github.com/user-attachments/assets/7ad82764-e93c-42b0-8004-f5f15e533e7a" />
 
 ## 11/03 - 11/09
 - [X] Migrate from Nix to Docker
