@@ -83,20 +83,24 @@ Integration of ROS and HELICS for Line Inspection Robots"
     - Data tagging: provide the ability to add tags to data samples
     - ROS2’s security features only utilize the first three
     - ROS2 uses Data Distribution Service (DDS) as its middleware
-## Week 9-11 - 10/12-11/13
-- Tried to start up Wireshark with sudo so that I could capture packets live within Wireshark, but ran into issues with displaying the GUI (?)
-- Decided to return to trying to capture packets within Wireshark later, for now I'll test working with tcpdump to capture packets that will then be analyzed within Wireshark
-
+## Weeks 9-11 - 10/23/2025 - 11/06/2025
+- Downloaded Wireshark into the Docker container
+- Attempted to start Wireshark with sudo so that I could capture packets live within Wireshark, but I ran into issues with displaying the GUI
 <img width="903" height="185" alt="image" src="https://github.com/user-attachments/assets/caeff6a3-b6aa-4ad5-8a93-cdb4a03766a9" />
 
-- I captured UDP packets from the talker/listener demo like so:
+- Since I want to get started on writing code, I've decided to return to tackling how to capture packets within Wireshark later. I'll utilize tcpdump to capture packets and then analyze them with Wireshark
+- Utilizing tcpdump, I captured UDP packets from the talker/listener demo
 <img width="692" height="414" alt="image" src="https://github.com/user-attachments/assets/c0b3fc1d-674c-4aa3-b91f-603e073ea67f" />
-- ... Until I realized that these were discovery packets, aka how ROS nodes advertise their presence to other nodes
-<img width="512" height="32" alt="image" src="https://github.com/user-attachments/assets/06382f10-f28d-4732-a552-4a6277749bb8" />
 
-I filtered the port range of the tcpdump packet collection to only include non-discovery packets, and as suspected, no packets containing actual messages had been captured.
+- I opened up the pcap file in Wireshark and began investigating the structure of the captured packets. Particularly, I was looking for the plain-text message being stored in the packet data. I spent a good amount of looking but could not find it.
+- I eventually realized that these were discovery packets, aka how ROS nodes advertise their presence to other nodes. These were the only packets in the pcap.
+- I filtered the port range of the tcpdump packet collection to only include non-discovery packets, and as suspected, no packets containing actual messages had been captured.
+
 <img width="1133" height="74" alt="image" src="https://github.com/user-attachments/assets/078adcb0-5dd5-4770-817a-8ea5f406a50f" />
+
 - After doing some investigation, I realized that ROS 2 uses a DDS implementation that supports shared memory transport for efficiency when nodes are on the same host.
-Took some work to discover the right commands to pinpoint the middleware, but eventually running  ```dpkg -l | grep rmw``` helped. The line "ros-foxy-rmw-fastrtps-shared-cpp" reveals that FastDDS is the one being used.
+- Took some work to discover the right commands to pinpoint the middleware, but eventually running  ```dpkg -l | grep rmw``` helped. The line "ros-foxy-rmw-fastrtps-shared-cpp" reveals that FastDDS is the one being used.
+
 <img width="1328" height="201" alt="image" src="https://github.com/user-attachments/assets/5910929a-1d1b-473b-aaf7-70efd0181c05" />
 
+- Now that I know that FastDDS is the DDS implementation being used, this gives me a good starting point of how to disable shared memory when nodes are on the same host so that I can actually capture the message packets.
