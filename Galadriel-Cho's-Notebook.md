@@ -104,3 +104,10 @@ Integration of ROS and HELICS for Line Inspection Robots"
 <img width="1328" height="201" alt="image" src="https://github.com/user-attachments/assets/5910929a-1d1b-473b-aaf7-70efd0181c05" />
 
 - Now that I know that FastDDS is the DDS implementation being used, this gives me a good starting point of how to disable shared memory when nodes are on the same host so that I can actually capture the message packets.
+
+## Week 12 - 11/13/2025
+
+- Experimented with several different ways of disabling shared memory, including:
+  - Tinkering with environment variables for FastDDS such as:
+      - ```export FASTDDS_SHM_TRANSPORT=off```
+      - ```export FASTDDS_SHM_POOL_SIZE=0```
