@@ -175,11 +175,9 @@ Slow week for the whole team with many tests and projects due before fall break,
 ### Week 8:
 Continue getting sensor data into Rviz.
 
-2) First open up the thermal camera and listener using: 
+2.1) First open up the thermal camera: gz sim thermal_camera.sdf
 
-gz sim thermal_camera.sdf
-
-gz topic -e -n 1 -t /thermal_camera in a new terminal.
+2.2) and listener: gz topic -e -n 1 -t /thermal_camera in a new terminal.
 
 3) ros2 run ros_gz_bridge parameter_bridge \
 "/world/my_world/model/robot/link/thermal_camera_link/sensor/thermal_camera/image@sensor_msgs/msg/Image@gz.msgs.Image" in a new terminal
@@ -190,6 +188,9 @@ gz topic -e -n 1 -t /thermal_camera in a new terminal.
 
 5) Ran into an issue where it seems like Ros2 is recognizing the thermal camera topic, but data is not being passed in. Need to figure this out next week.
 <img width="795" height="272" alt="image" src="https://github.com/user-attachments/assets/fc326bce-37cc-4d88-90bc-0f45e3cb1a09" />
+
+### Week 9:
+Figured out above issue, in same terminal where listener is (step 2.2) run: ros2 topic echo /thermal_camera_8bit/image
 
 
 
