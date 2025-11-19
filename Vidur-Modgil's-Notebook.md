@@ -556,4 +556,91 @@ I am going through the PACE documentation to figure out how to connect to the cl
 I still need to figure out the appropriate way to get a python package manager onto a node. Maybe I should just zip the required packages up and scoop it onto a pace node?
 
 ### 9/25-10/1
-Apparently you need to set a virtual environment up in order to use PACE. I have imported all the proper packages into pace, but it seems like octave is not available. I will need to refactor my script to use matlab and figure out how to use it in order to train on these testcases. 
+Apparently you need to set a virtual environment up in order to use PACE. I have imported all the proper packages into pace, but it seems like octave is not available. I will need to refactor my script to use matlab and figure out how to use it in order to train on these testcases.
+
+# October 2025
+
+## 10/2–10/8
+This week I verified SSH and Slurm access to PACE, confirming that I can log in, request compute nodes, and submit basic Slurm jobs. I also began adapting the dataset-generation pipeline to PACE’s module system, reorganizing filesystem assumptions and preparing the structure needed for cluster execution. Octave remains unsupported on PACE, so MATLAB conversion will be required before full runs are possible.
+
+**Weekly Checklist**
+- [x] Verify SSH connectivity  
+- [x] Submit test Slurm jobs  
+- [x] Begin adapting pipeline to PACE environment  
+- [ ] Replace Octave with MATLAB  
+- [ ] Run first pipeline test on PACE  
+
+---
+
+## 10/9–10/16
+I refactored the pipeline to run cleanly under PACE’s module system and created a dedicated Python virtual environment with all required packages. Initial Python components execute successfully inside a Slurm allocation. The next major task is transitioning away from Octave entirely.
+
+**Weekly Checklist**
+- [x] Build Python virtual environment  
+- [x] Install Python dependencies  
+- [x] Validate small Python-only test runs  
+- [ ] Integrate MATLAB workflow  
+- [ ] Run MATLAB-enabled pipeline  
+
+---
+
+## 10/17–10/24
+I replaced the Octave-based sections with MATLAB equivalents using PACE’s MATLAB module. I validated that MATLAB loads correctly on CPU nodes and that the converted functions run without syntax issues. GPU work has not started yet — CPU operation is still the focus at this stage.
+
+**Weekly Checklist**
+- [x] Load MATLAB module on PACE  
+- [x] Replace Octave with MATLAB  
+- [x] Verify MATLAB functions locally on PACE  
+- [ ] Begin MATLAB refactor for GPU  
+- [ ] Test MATLAB execution inside Slurm job  
+
+---
+
+## 10/25–11/1
+I completed the MATLAB conversion and confirmed that the dataset-generation scripts run properly on PACE in a CPU environment. The next milestone is updating the MATLAB code to be GPU-friendly, but no GPU testing or refactoring has begun yet. Before moving to GPUs, I need to finalize the CPU pipeline and ensure all dependencies load consistently.
+
+**Weekly Checklist**
+- [x] Finish MATLAB conversion  
+- [x] Validate MATLAB pipeline on CPU nodes  
+- [ ] Begin GPU compatibility changes  
+- [ ] Prepare GPU Slurm submission script  
+- [ ] Test any GPU-related functionality  
+
+---
+
+# November 2025
+
+## 11/2–11/9
+I focused on stabilizing the MATLAB environment and confirming that all required toolboxes are available on PACE. I also reviewed MATLAB’s GPU workflow (`gpuArray`, `gather`, vectorization strategies) to plan the upcoming GPU refactor, but I have not run or tested anything on a GPU node yet. My current priority is determining which sections of the pipeline need the most restructuring for efficient GPU use.
+
+**Weekly Checklist**
+- [x] Verify MATLAB toolboxes/modules availability  
+- [x] Review MATLAB GPU computing workflow (no testing yet)  
+- [ ] Identify CPU-bound sections for GPU refactor  
+- [ ] Begin modifying MATLAB code for GPU compatibility  
+- [ ] Attempt basic GPU job submission  
+
+---
+
+## 11/10–11/17
+I continued planning the GPU-oriented rewrite, analyzing the heavy compute loops in the dataset-generation pipeline to understand what will need vectorization and what requires `gpuArray` restructuring. No GPU code has been executed yet. I also started drafting a Slurm script template for eventual GPU jobs, though it has not been used.
+
+**Weekly Checklist**
+- [x] Identify major bottlenecks in current MATLAB code  
+- [x] Draft initial GPU Slurm script template  
+- [ ] Start moving data structures toward gpuArray  
+- [ ] Test minimal MATLAB GPU call  
+- [ ] Run partial dataset-generation on GPU  
+
+---
+
+## 11/18–11/25
+I reviewed the full pipeline to ensure it runs consistently on CPU nodes and confirmed that the environment setup (MATLAB module, Python venv, Slurm settings) is reproducible. My next step — and the last remaining blocker — is to begin the actual GPU refactor of the MATLAB components. Once GPU support is added, I will perform the first full-scale dataset-generation test on PACE.
+
+**Weekly Checklist**
+- [x] Validate complete CPU-only pipeline  
+- [x] Finalize environment setup (MATLAB + venv + Slurm)  
+- [ ] Begin GPU refactor work  
+- [ ] Execute first GPU-enabled test script  
+- [ ] Launch end-to-end dataset generation on PACE  
+ 
