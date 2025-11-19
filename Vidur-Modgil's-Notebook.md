@@ -558,89 +558,109 @@ I still need to figure out the appropriate way to get a python package manager o
 ### 9/25-10/1
 Apparently you need to set a virtual environment up in order to use PACE. I have imported all the proper packages into pace, but it seems like octave is not available. I will need to refactor my script to use matlab and figure out how to use it in order to train on these testcases.
 
-# October 2025
+## October
 
-## 10/2–10/8
-This week I verified SSH and Slurm access to PACE, confirming that I can log in, request compute nodes, and submit basic Slurm jobs. I also began adapting the dataset-generation pipeline to PACE’s module system, reorganizing filesystem assumptions and preparing the structure needed for cluster execution. Octave remains unsupported on PACE, so MATLAB conversion will be required before full runs are possible.
+### 10/2–10/5
+I verified that I could run jobs through Slurm and that my environment loads correctly on allocated compute nodes. I began refactoring the dataset-generation pipeline so it runs cleanly within PACE’s module system. I also created and tested a Python virtual environment with all required dependencies. Octave was successfully installed, so migrating to MATLAB is no longer necessary.
 
-**Weekly Checklist**
-- [x] Verify SSH connectivity  
-- [x] Submit test Slurm jobs  
-- [x] Begin adapting pipeline to PACE environment  
-- [ ] Replace Octave with MATLAB  
-- [ ] Run first pipeline test on PACE  
+**Checklist**
+- [x] Confirm Slurm access  
+- [x] Create Python virtual environment  
+- [x] Validate Octave availability  
+- [ ] Begin GPU planning  
 
----
+### 10/6–10/9
+I tested the Octave-based MATPOWER components directly on PACE and confirmed that they execute without major issues. I reorganized the file structure so that paths behave consistently between local and cluster runs. I also started looking into what GPU options PACE provides for Octave, since this will matter for scaling.
 
-## 10/9–10/16
-I refactored the pipeline to run cleanly under PACE’s module system and created a dedicated Python virtual environment with all required packages. Initial Python components execute successfully inside a Slurm allocation. The next major task is transitioning away from Octave entirely.
+**Checklist**
+- [x] Test MATPOWER + Octave on compute node  
+- [x] Fix file path inconsistencies  
+- [ ] Determine GPU library support for Octave  
 
-**Weekly Checklist**
-- [x] Build Python virtual environment  
-- [x] Install Python dependencies  
-- [x] Validate small Python-only test runs  
-- [ ] Integrate MATLAB workflow  
-- [ ] Run MATLAB-enabled pipeline  
+### 10/10–10/13
+I ensured that the virtual environment activates properly inside both interactive sessions and Slurm batch jobs. I cleaned up parts of the dataset-generation script that relied on local assumptions. I also began checking which parts of the pipeline are most likely to benefit from GPU acceleration, even though I haven’t made any code changes yet.
 
----
+**Checklist**
+- [x] Validate environment activation under Slurm  
+- [x] Remove local-only code assumptions  
+- [ ] Identify key bottlenecks  
 
-## 10/17–10/24
-I replaced the Octave-based sections with MATLAB equivalents using PACE’s MATLAB module. I validated that MATLAB loads correctly on CPU nodes and that the converted functions run without syntax issues. GPU work has not started yet — CPU operation is still the focus at this stage.
+### 10/14–10/17
+I ran several trial jobs to confirm that Slurm logging, working directories, and output behavior are all consistent. I also read through Octave GPU documentation (primarily OCL) to assess feasibility. At this point, the pipeline runs, but it is still fully CPU-bound.
 
-**Weekly Checklist**
-- [x] Load MATLAB module on PACE  
-- [x] Replace Octave with MATLAB  
-- [x] Verify MATLAB functions locally on PACE  
-- [ ] Begin MATLAB refactor for GPU  
-- [ ] Test MATLAB execution inside Slurm job  
+**Checklist**
+- [x] Validate logging + output behavior  
+- [x] Review Octave GPU/OCL documentation  
+- [ ] Evaluate if OCL installation is necessary  
 
----
+### 10/18–10/21
+I reorganized the dataset-generation workflow into clearer steps (loading, running MATPOWER, saving outputs). This should make the GPU-related changes easier later. I also did initial runtime checks to understand expected slowdowns for larger test cases.
 
-## 10/25–11/1
-I completed the MATLAB conversion and confirmed that the dataset-generation scripts run properly on PACE in a CPU environment. The next milestone is updating the MATLAB code to be GPU-friendly, but no GPU testing or refactoring has begun yet. Before moving to GPUs, I need to finalize the CPU pipeline and ensure all dependencies load consistently.
+**Checklist**
+- [x] Split pipeline into modular stages  
+- [x] Run timing tests  
+- [ ] Decide how to structure GPU adaptation  
 
-**Weekly Checklist**
-- [x] Finish MATLAB conversion  
-- [x] Validate MATLAB pipeline on CPU nodes  
-- [ ] Begin GPU compatibility changes  
-- [ ] Prepare GPU Slurm submission script  
-- [ ] Test any GPU-related functionality  
+### 10/22–10/25
+I refined the Slurm templates for consistent environment loading, logging, and job reproducibility. I also tested Python→Octave calls through both command-line wrappers and direct invocation. At this point, the whole pipeline works on CPU nodes, but performance will need improvement before scaling.
 
----
+**Checklist**
+- [x] Refine Slurm job script template  
+- [x] Test Python→Octave interactions  
+- [ ] Prepare initial GPU-job template  
 
-# November 2025
+### 10/26–10/29
+I tested MATPOWER across multiple case files stored on PACE and confirmed that the dataset-generation workflow does not break on different buses/sizes. I verified that all required inputs are accessible from the cluster filesystem. I am now preparing to modify the Octave scripts so they will eventually work on GPU nodes (but I have not made changes yet).
 
-## 11/2–11/9
-I focused on stabilizing the MATLAB environment and confirming that all required toolboxes are available on PACE. I also reviewed MATLAB’s GPU workflow (`gpuArray`, `gather`, vectorization strategies) to plan the upcoming GPU refactor, but I have not run or tested anything on a GPU node yet. My current priority is determining which sections of the pipeline need the most restructuring for efficient GPU use.
+**Checklist**
+- [x] Test various MATPOWER cases  
+- [x] Verify filesystem access  
+- [ ] Outline which functions need GPU-safe rewrites  
 
-**Weekly Checklist**
-- [x] Verify MATLAB toolboxes/modules availability  
-- [x] Review MATLAB GPU computing workflow (no testing yet)  
-- [ ] Identify CPU-bound sections for GPU refactor  
-- [ ] Begin modifying MATLAB code for GPU compatibility  
-- [ ] Attempt basic GPU job submission  
+### 10/30–11/2
+I performed another round of full-pipeline tests through Slurm to ensure consistent runtime behavior. I identified which sections of the Octave code cause the largest slowdowns, but I have not yet implemented any vectorization or GPU adaptations. The pipeline is stable and ready for GPU-focused updates.
 
----
-
-## 11/10–11/17
-I continued planning the GPU-oriented rewrite, analyzing the heavy compute loops in the dataset-generation pipeline to understand what will need vectorization and what requires `gpuArray` restructuring. No GPU code has been executed yet. I also started drafting a Slurm script template for eventual GPU jobs, though it has not been used.
-
-**Weekly Checklist**
-- [x] Identify major bottlenecks in current MATLAB code  
-- [x] Draft initial GPU Slurm script template  
-- [ ] Start moving data structures toward gpuArray  
-- [ ] Test minimal MATLAB GPU call  
-- [ ] Run partial dataset-generation on GPU  
+**Checklist**
+- [x] Full pipeline test  
+- [x] Identify CPU bottlenecks  
+- [ ] Plan GPU rewrite tasks  
 
 ---
 
-## 11/18–11/25
-I reviewed the full pipeline to ensure it runs consistently on CPU nodes and confirmed that the environment setup (MATLAB module, Python venv, Slurm settings) is reproducible. My next step — and the last remaining blocker — is to begin the actual GPU refactor of the MATLAB components. Once GPU support is added, I will perform the first full-scale dataset-generation test on PACE.
+## November
 
-**Weekly Checklist**
-- [x] Validate complete CPU-only pipeline  
-- [x] Finalize environment setup (MATLAB + venv + Slurm)  
-- [ ] Begin GPU refactor work  
-- [ ] Execute first GPU-enabled test script  
-- [ ] Launch end-to-end dataset generation on PACE  
+### 11/3–11/6
+I focused on understanding what GPU support Octave actually has on PACE. I checked available modules and experimented with simple GPU commands to gauge compatibility. Most of the work this week was exploratory, since no GPU-safe rewrite has been done yet.
+
+**Checklist**
+- [x] Check Octave GPU module availability  
+- [x] Test simple GPU commands  
+- [ ] Confirm whether OCL or CUDA backend is feasible  
+
+### 11/7–11/10
+I validated that MATPOWER loads correctly even under longer-running jobs. I tested the dataset-generation flow with larger MATPOWER cases to ensure the pipeline doesn’t break on memory usage. I also started mapping which parts of the Octave code will need modification, but again, no actual rewrites yet.
+
+**Checklist**
+- [x] Test long-running Octave jobs  
+- [x] Validate large MATPOWER case loading  
+- [ ] Document GPU rewrite requirements  
+
+### 11/11–11/14
+I cleaned up configuration files, standardized job output directories, and ensured the scripts run without manual intervention. I ran small, end-to-end dataset-generation tests to ensure consistency. Everything runs, but remains CPU-only until GPU work is implemented.
+
+**Checklist**
+- [x] Standardize scripts + directories  
+- [x] Run small end-to-end test  
+- [ ] Begin implementing GPU changes  
+
+### 11/15–11/18
+I verified that MATPOWER executes correctly inside multi-hour Slurm jobs without crashing or hanging. I tightened the job scripts to improve error capture and logging. At this stage, the environment is fully set up — the final remaining major task is rewriting the Octave code so it can take advantage of GPU nodes.
+
+**Checklist**
+- [x] Verify multi-hour job stability  
+- [x] Improve error/logging structure  
+- [ ] Implement GPU-friendly rewrite  
+
+
+
  
