@@ -186,11 +186,25 @@ Continue getting sensor data into Rviz.
 "/thermal_camera_8bit/image@sensor_msgs/msg/Image@gz.msgs.Image" \
 "/thermal_camera_8bit/camera_info@sensor_msgs/msg/CameraInfo@gz.msgs.CameraInfo" in a new terminal
 
-5) Ran into an issue where it seems like Ros2 is recognizing the thermal camera topic, but data is not being passed in. Need to figure this out next week.
+5) Run the simulation from original terminal.
+
+Ran into an issue where it seems like Ros2 is recognizing the thermal camera topic, but data is not being passed in. Need to figure this out next week.
 <img width="795" height="272" alt="image" src="https://github.com/user-attachments/assets/fc326bce-37cc-4d88-90bc-0f45e3cb1a09" />
 
 ### Week 9:
-Figured out above issue, in same terminal where listener is (step 2.2) run: ros2 topic echo /thermal_camera_8bit/image
+
+Figured out above issue, in same terminal where listener is (step 2.2) run: ros2 topic echo /thermal_camera_8bit/image  
+<img width="240" height="752" alt="image" src="https://github.com/user-attachments/assets/72377101-2539-4454-9fa4-0bc5b39c05db" />
+
+Seems like array of pixels has been turned into a decimal value.
+
+
+The above command is used for image information only, the camera metadata must also be known for correct 3D visualization, so run 
+ros2 topic echo /thermal_camera_8bit/camera_info as well.
+<img width="966" height="546" alt="image" src="https://github.com/user-attachments/assets/82953dcf-5ca7-4173-a708-58c518a5404b" />
+
+Showing camera metadata.
+
 
 
 
