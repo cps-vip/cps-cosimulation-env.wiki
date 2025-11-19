@@ -200,10 +200,18 @@ Seems like array of pixels has been turned into a decimal value.
 
 
 The above command is used for image information only, the camera metadata must also be known for correct 3D visualization, so run 
-ros2 topic echo /thermal_camera_8bit/camera_info as well.
+ros2 topic echo /thermal_camera_8bit/camera_info for camera info.
 <img width="966" height="546" alt="image" src="https://github.com/user-attachments/assets/82953dcf-5ca7-4173-a708-58c518a5404b" />
 
 Showing camera metadata.
+
+### Week 10:
+
+In same terminal, run: ros2 run rviz2 rviz2
+
+In Rviz2 go to Displays -> Add (bottom left corner) -> By Topic -> Scroll down till you see the Image topic and add.
+<img width="1391" height="685" alt="image" src="https://github.com/user-attachments/assets/6918b684-e848-4f5e-83bc-e5c582dad507" />
+
 
 
 
