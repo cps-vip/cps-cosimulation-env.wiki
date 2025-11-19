@@ -123,7 +123,7 @@ Integration of ROS and HELICS for Line Inspection Robots"
 
 **Running the talker node / capturing packets with tcpdump / opening up the pcap file in Wireshark:**
 
-<img width="1910" height="831" alt="image" src="https://github.com/user-attachments/assets/3fe73550-c2b1-49fe-908d-b08ad9311ff3" />
+<img width="1919" height="857" alt="image" src="https://github.com/user-attachments/assets/21da1493-38f8-4742-9283-5838c81c323e" />
 
 **Running the listener node:**
 
