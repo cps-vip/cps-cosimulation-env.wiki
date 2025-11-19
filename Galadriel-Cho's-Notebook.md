@@ -111,3 +111,22 @@ Integration of ROS and HELICS for Line Inspection Robots"
   - Tinkering with environment variables for FastDDS such as:
       - ```export FASTDDS_SHM_TRANSPORT=off```
       - ```export FASTDDS_SHM_POOL_SIZE=0```
+  - Tinkered a bunch with CycloneDDS as well
+- After an unfortunate amount of time poured into this, I realized the version of both FastDDS and CycloneDDS in ROS Foxy is too old to disable SHM when nodes are deployed from the same host
+- Considered running the docker container with --net=host to remove network isolation, but I realized that Windows does not have this
+- Eventually decided on running multiple images on different ports and utilizing CycloneDDS for reliable node discovery
+- This is accomplished by running the two Docker contains on the same Docker user network with different ports
+
+**My CycloneDDS xml file:**
+
+<img width="440" height="159" alt="image" src="https://github.com/user-attachments/assets/3ab10d48-35d0-477b-b75f-25c93cbb6b67" />
+
+**Running the talker node / capturing packets with tcpdump / opening up the pcap file in Wireshark:**
+
+<img width="1910" height="831" alt="image" src="https://github.com/user-attachments/assets/3fe73550-c2b1-49fe-908d-b08ad9311ff3" />
+
+**Running the listener node:**
+
+<img width="960" height="575" alt="image" src="https://github.com/user-attachments/assets/945ee2ec-016c-40bc-b702-99677ac239b8" />
+
+(Note that the ports are different, 6081 and 6082 respectively)
