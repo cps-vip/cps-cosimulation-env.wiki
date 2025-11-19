@@ -175,7 +175,11 @@ Slow week for the whole team with many tests and projects due before fall break,
 ### Week 8:
 Continue getting sensor data into Rviz.
 
-2) First open up the thermal camera and listener using: gz sim thermal_camera.sdf and gz topic -e -n 1 -t /thermal_camera in a new terminal.
+2) First open up the thermal camera and listener using: 
+
+gz sim thermal_camera.sdf
+
+gz topic -e -n 1 -t /thermal_camera in a new terminal.
 
 3) ros2 run ros_gz_bridge parameter_bridge \
 "/world/my_world/model/robot/link/thermal_camera_link/sensor/thermal_camera/image@sensor_msgs/msg/Image@gz.msgs.Image" in a new terminal
