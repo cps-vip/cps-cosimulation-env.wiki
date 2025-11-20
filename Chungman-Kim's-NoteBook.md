@@ -6,13 +6,17 @@
 Thanks giving week
 ***
 # Week 13
-## Final presentaion
+## Final Presentation
+[2025 FALL Final Presentation (dragged).pdf](https://github.com/user-attachments/files/23664903/2025.FALL.Final.Presentation.dragged.pdf)
+
 ***
 # Week 12
 [x] Using docker for NIX
 Try to run Nix on the docker container but continuing having a problem.
 `c++: fatal error: Killed signal terminated program cc1plus`
 according to the community [GitHub](https://github.com/soedinglab/hh-suite/issues/280) This is normal due to c compiler has insufficient memory. I relocated docker memory limit upto 8GB and set the make -j 1 flag so that no more parallel jobs overloading. However, it kept giving same error. My Mac only have 8GB so I think I don't have much solution other than changing the laptop...?
+
+
 
 ***
 # Week 11
