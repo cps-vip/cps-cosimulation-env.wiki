@@ -1,6 +1,4 @@
-# Week 15
-## Final paper due
--[] paper
+
 ***
 # Week 14
 Thanks giving week
