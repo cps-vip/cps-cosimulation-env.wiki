@@ -3,7 +3,7 @@
 
 # Week 14
 
-- [X] database update methods
+- [X] FINISH database update methods
 - [X] work on presentation and demo
 
 Kayden, ALex, Bermet and I met Wednesday to discuss the presentation, and in particular the demo. Since I'm done exposing the database update methods, I'll be showing that. I've tested that all the database update methods can change database values, but I've only added code to enter values in terminal to be updated for analog_output_status_transaction and octet_string_transaction, as seen here:
