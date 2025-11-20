@@ -4,15 +4,15 @@
 We will be working off the branch "callback is not working " on repo https://github.com/cps-vip/dnp3-example/blob/callback_not_working/c_api_example/dnp3-module/devices/master.py
 
 
-Binary Input ✅ (partially done)
-Double-bit Binary Input 
-Binary Output Status 
-Counter 
-Frozen Counter 
-Analog Input 
-Analog Output Status 
-Octet Strings 
-String Attributes
+- Binary Input ✅ (partially done)
+- Double-bit Binary Input 
+- Binary Output Status 
+- Counter 
+- Frozen Counter 
+- Analog Input 
+- Analog Output Status 
+- Octet Strings 
+- String Attributes
 
 For each data type, we need to:
 
