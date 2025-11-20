@@ -40,8 +40,10 @@ Here, you can see everything that I've done:
 <img width="1224" height="760" alt="Screenshot 2025-11-19 at 9 01 38 PM" src="https://github.com/user-attachments/assets/4c368eea-1211-4a7d-ab46-a2cc68773bb1" />
 
 I ran this by doing nix develop and then running:
+
 PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_fork_outstation.py
 
+My changes are in the piperr branch on cps-cosimulation-env.  I made [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/d425252e5fb2ba49497f08475b2593b6f7723a00) for all my database update methods. Kayden made [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/2c97a3349a2638d84e4c43ef7b0895c823348581) after to add printfs for octet and analog output status transaction.  And I have also just made changes so that my terminal text is less messy. The changes in my commits have been in outstation.c, outstation.py, and run_fork_outstation.py. 
 
 
 # Week 13 Nov 10 - Nov 14
