@@ -1,5 +1,41 @@
 #   Fall 2025
 
+
+# Week 14
+
+Kayden, ALex, Bermet and I met Wednesday to discuss the presentation, and in particular the demo. Since I'm done exposing the database update methods, I'll be showing that. I've tested that all the database update methods can change database values, but I've only added code to enter values in terminal to be updated for analog_output_status_transaction and octet_string_transaction, as seen here:
+
+<img width="512" height="159" alt="Screenshot 2025-11-19 at 8 32 09 PM" src="https://github.com/user-attachments/assets/7b1ec62c-eb6b-4b00-a05b-0db78e8465be" />
+
+In the demo I'll also be showing wireshark showing the database update methods working. I'll show this by updating the octet string in the database, and this new string will be shown in a packet in Wireshark. Here is the terminal:
+
+<img width="417" height="100" alt="Screenshot 2025-11-19 at 8 36 35 PM" src="https://github.com/user-attachments/assets/98e89b69-36dc-431c-b79e-a6a8f116c8e2" />
+
+and here, you can see the string I typed in a packet on Wireshark:
+
+Here is the packet, where you can see that it's DNP3:
+
+<img width="806" height="13" alt="Screenshot 2025-11-19 at 8 37 14 PM" src="https://github.com/user-attachments/assets/fdfa4728-239c-4dfe-939d-ceb66176c987" />
+The unsolicited response is the outstation telling the master that there's data.
+
+Here you can see the string that I typed in terminal above:
+
+<img width="651" height="78" alt="Screenshot 2025-11-19 at 8 37 30 PM" src="https://github.com/user-attachments/assets/60f2902f-0f3e-4319-85f2-2fcdace9a48d" />
+
+And here you can see the set index, 7, that it's being updated at, which is what I wrote in the octet database method:
+<img width="735" height="144" alt="Screenshot 2025-11-19 at 8 38 05 PM" src="https://github.com/user-attachments/assets/2be93a00-0304-4a74-9616-8d0fa2ce76d9" />
+
+
+This demo will show that communication between master and outstation is working. We send updates through the command line through python code. The python code sets values in the database. So it runs through python, and calls methods in C code which calls necessary logic in Rust library. 
+
+On a side note, there is an issue when you submit too long of a string for the octet string:
+
+<img width="1085" height="102" alt="Screenshot 2025-11-19 at 8 45 06 PM" src="https://github.com/user-attachments/assets/2b5ccb2a-da30-4463-8343-1b3dfb5c3285" />
+
+but that's something I am not going to worry about right now because it's not a big deal at the moment.
+
+
+
 # Week 13 Nov 10 - Nov 14
 
 
