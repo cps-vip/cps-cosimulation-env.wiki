@@ -35,6 +35,14 @@ On a side note, there is an issue when you submit too long of a string for the o
 but that's something I am not going to worry about right now because it's not a big deal at the moment.
 
 
+Here, you can see everything that I've done:
+
+<img width="1224" height="760" alt="Screenshot 2025-11-19 at 9 01 38 PM" src="https://github.com/user-attachments/assets/4c368eea-1211-4a7d-ab46-a2cc68773bb1" />
+
+I ran this by doing nix develop and then running:
+PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_fork_outstation.py
+
+
 
 # Week 13 Nov 10 - Nov 14
 
