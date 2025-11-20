@@ -3,6 +3,9 @@
 
 # Week 14
 
+- [X] database update methods
+- [X] work on presentation and demo
+
 Kayden, ALex, Bermet and I met Wednesday to discuss the presentation, and in particular the demo. Since I'm done exposing the database update methods, I'll be showing that. I've tested that all the database update methods can change database values, but I've only added code to enter values in terminal to be updated for analog_output_status_transaction and octet_string_transaction, as seen here:
 
 <img width="512" height="159" alt="Screenshot 2025-11-19 at 8 32 09 PM" src="https://github.com/user-attachments/assets/7b1ec62c-eb6b-4b00-a05b-0db78e8465be" />
@@ -47,6 +50,8 @@ My changes are in the piperr branch on cps-cosimulation-env.  I made [this commi
 
 
 # Week 13 Nov 10 - Nov 14
+- [X] Work on database update methods
+- [X] try to move to docker
 
 
 I'm following Kayden's instructions to move to docker [here](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md). I already have Docker installed and Rosetta selected on it. Running this instruction didn't work:
