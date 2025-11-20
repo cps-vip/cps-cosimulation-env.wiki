@@ -5,16 +5,16 @@ We will be working off the branch "callback is not working " on repo https://git
 
 
 Binary Input ✅ (partially done)
-Double-bit Binary Input ❌
-Binary Output Status ❌
-Counter ❌
-Frozen Counter ❌
-Analog Input ❌
-Analog Output Status ❌
-Octet Strings ❌
-String Attributes ❌
+Double-bit Binary Input 
+Binary Output Status 
+Counter 
+Frozen Counter 
+Analog Input 
+Analog Output Status 
+Octet Strings 
+String Attributes
 
-For each data type, you need to:
+For each data type, we need to:
 
 1) Extract the data from the DNP3 iterator
 2) Convert to Python objects
