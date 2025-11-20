@@ -49,6 +49,8 @@ PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_fork_outstation.
 My changes are in the piperr branch on cps-cosimulation-env.  I made [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/d425252e5fb2ba49497f08475b2593b6f7723a00) for all my database update methods. Kayden made [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/2c97a3349a2638d84e4c43ef7b0895c823348581) after to add printfs for octet and analog output status transaction.  And I have also just made changes so that my terminal text is less messy. The changes in my commits have been in outstation.c, outstation.py, and run_fork_outstation.py. 
 
 
+
+
 # Week 13 Nov 10 - Nov 14
 - [X] Work on database update methods
 - [X] try to move to docker
@@ -85,7 +87,7 @@ At the Thursday meeting Kayden tried to help me figure out what was wrong with m
 
 At the Friday meeting Bermet, Alex, Kayden and I talked about the presentation. Alex and I will work on our code to get it ready in time for the demo. 
 
-I've finished testing my database update methods, they all look fine to me. For each one, running it changes the database value. I have made it so that analog_output_status_transaction and octet_string_transaction you can change the values by entering one in terminal (this was necessary for octet string transaction because before there was just a constant value in the method and there isn't a way to toggle a string, but for analog output status transaction I added it just because. It will also look better in demo). So, all the methods that I'm done with are binary_input_transaction, double_bit_binary_transaction, binary_output_status_transaction, counter_transaction, frozen_counter_transaction, analog_transaction, analog_output_status_transaction, and octet_string_transaction. I have made it so that we are able to update the database through Python. 
+I've finished testing my database update methods, they all look fine to me. I looked at [this](https://docs.aveva.com/bundle/pi-interface-for-dnp3/page/1013118.html) while working on them because I got confused, but I actually didn't need to look at that since I'm not implementing it, just making sure we are able to change database from python. For each one, running it changes the database value. I have made it so that analog_output_status_transaction and octet_string_transaction you can change the values by entering one in terminal (this was necessary for octet string transaction because before there was just a constant value in the method and there isn't a way to toggle a string, but for analog output status transaction I added it just because. It will also look better in demo). So, all the methods that I'm done with are binary_input_transaction, double_bit_binary_transaction, binary_output_status_transaction, counter_transaction, frozen_counter_transaction, analog_transaction, analog_output_status_transaction, and octet_string_transaction. I have made it so that we are able to update the database through Python. 
 
 
 # Week 12 Nov 3 - Nov 7
