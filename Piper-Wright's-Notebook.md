@@ -1,5 +1,41 @@
 #   Fall 2025
 
+
+# Week 14
+
+Kayden, ALex, Bermet and I met Wednesday to discuss the presentation, and in particular the demo. Since I'm done exposing the database update methods, I'll be showing that. I've tested that all the database update methods can change database values, but I've only added code to enter values in terminal to be updated for analog_output_status_transaction and octet_string_transaction, as seen here:
+
+<img width="512" height="159" alt="Screenshot 2025-11-19 at 8 32 09 PM" src="https://github.com/user-attachments/assets/7b1ec62c-eb6b-4b00-a05b-0db78e8465be" />
+
+In the demo I'll also be showing wireshark showing the database update methods working. I'll show this by updating the octet string in the database, and this new string will be shown in a packet in Wireshark. Here is the terminal:
+
+<img width="417" height="100" alt="Screenshot 2025-11-19 at 8 36 35 PM" src="https://github.com/user-attachments/assets/98e89b69-36dc-431c-b79e-a6a8f116c8e2" />
+
+and here, you can see the string I typed in a packet on Wireshark:
+
+Here is the packet, where you can see that it's DNP3:
+
+<img width="806" height="13" alt="Screenshot 2025-11-19 at 8 37 14 PM" src="https://github.com/user-attachments/assets/fdfa4728-239c-4dfe-939d-ceb66176c987" />
+The unsolicited response is the outstation telling the master that there's data.
+
+Here you can see the string that I typed in terminal above:
+
+<img width="651" height="78" alt="Screenshot 2025-11-19 at 8 37 30 PM" src="https://github.com/user-attachments/assets/60f2902f-0f3e-4319-85f2-2fcdace9a48d" />
+
+And here you can see the set index, 7, that it's being updated at, which is what I wrote in the octet database method:
+<img width="735" height="144" alt="Screenshot 2025-11-19 at 8 38 05 PM" src="https://github.com/user-attachments/assets/2be93a00-0304-4a74-9616-8d0fa2ce76d9" />
+
+
+This demo will show that communication between master and outstation is working. We send updates through the command line through python code. The python code sets values in the database. So it runs through python, and calls methods in C code which calls necessary logic in Rust library. 
+
+On a side note, there is an issue when you submit too long of a string for the octet string:
+
+<img width="1085" height="102" alt="Screenshot 2025-11-19 at 8 45 06 PM" src="https://github.com/user-attachments/assets/2b5ccb2a-da30-4463-8343-1b3dfb5c3285" />
+
+but that's something I am not going to worry about right now because it's not a big deal at the moment.
+
+
+
 # Week 13 Nov 10 - Nov 14
 
 
@@ -32,33 +68,9 @@ For now, I'm going to keep working in nix since docker isn't working for me. My 
 
 At the Thursday meeting Kayden tried to help me figure out what was wrong with my ./setup.sh, but we couldn't figure it out and everyone except him had different docker issues. To try to figure out why it was hanging at "Detecting C compiler ABI info", we looked at [this page](https://github.com/astral-sh/uv/issues/15415) and [this one](https://github.com/mstorsjo/msvc-wine/issues/120) but they weren't helpful. At least my nix works for now so hopefully I can finish up my work before the final presentation.
 
-At the friday meeting, Kayden, Alex, Bermet and I talked about the final presentation. 
+At the Friday meeting Bermet, Alex, Kayden and I talked about the presentation. Alex and I will work on our code to get it ready in time for the demo. 
 
-
-I'm trying to get the database update methods done before the presentation. I've just finished dnp3_binary_output_status_transaction:
-
-<img width="593" height="97" alt="Screenshot 2025-11-14 at 5 04 48 PM" src="https://github.com/user-attachments/assets/ffdf3825-27d0-4eef-8313-cb9c73b333b4" />
-
-and counter_transaction:
-
-<img width="591" height="172" alt="Screenshot 2025-11-14 at 5 20 11 PM" src="https://github.com/user-attachments/assets/79a1b2cc-7b9c-44d3-844f-3b559746fa21" />
-
-and frozen_counter_transaction:
-
-<img width="442" height="61" alt="Screenshot 2025-11-14 at 5 25 29 PM" src="https://github.com/user-attachments/assets/094d3008-8652-4332-bf0f-778ff1b6863f" />
-
-analog_transaction:
-
-<img width="579" height="127" alt="Screenshot 2025-11-14 at 5 42 59 PM" src="https://github.com/user-attachments/assets/df8d1ca0-3b25-435b-be6f-7636ab4cc07d" />
-
-analog_output_status_transaction:
-
-<img width="501" height="115" alt="Screenshot 2025-11-14 at 5 43 30 PM" src="https://github.com/user-attachments/assets/dacf41d3-e50d-4cfc-b5a3-2637819ee205" />
-
-octet_string_transaction:
-
-<img width="378" height="113" alt="Screenshot 2025-11-14 at 6 25 38 PM" src="https://github.com/user-attachments/assets/9fc99b54-2bd6-4aaa-be68-72eafa348346" />
-
+I've finished testing my database update methods, they all look fine to me. For each one, running it changes the database value. I have made it so that analog_output_status_transaction and octet_string_transaction you can change the values by entering one in terminal (this was necessary for octet string transaction because before there was just a constant value in the method and there isn't a way to toggle a string, but for analog output status transaction I added it just because. It will also look better in demo). So, all the methods that I'm done with are binary_input_transaction, double_bit_binary_transaction, binary_output_status_transaction, counter_transaction, frozen_counter_transaction, analog_transaction, analog_output_status_transaction, and octet_string_transaction. I have made it so that we are able to update the database through Python. 
 
 
 # Week 12 Nov 3 - Nov 7
