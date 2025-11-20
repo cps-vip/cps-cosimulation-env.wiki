@@ -15,6 +15,7 @@ Try to run Nix on the docker container but continuing having a problem.
 according to the community [GitHub](https://github.com/soedinglab/hh-suite/issues/280) This is normal due to c compiler has insufficient memory. I relocated docker memory limit upto 8GB and set the make -j 1 flag so that no more parallel jobs overloading. However, it kept giving same error. My Mac only have 8GB so I think I don't have much solution other than changing the laptop...?
 
 [x] Designed Simple Distribution Substation
+
 This diagram represents a simple distribution substation modeled for co-simulation with GridLAB-D and basic protection & control logic.
 	•	The left side (GridModel) is the upstream grid model (transmission or higher-level distribution), implemented in GridLAB-D.
 	•	The middle is the substation, split into:
@@ -24,19 +25,6 @@ This diagram represents a simple distribution substation modeled for co-simulati
 	•	Solid arrows (-->) represent power flow / primary circuit.
 	•	Dashed arrows (-. ->) represent measurement, status, or control signals.
 
-	GridModel
-	•	Upstream grid modeled in GridLAB-D (source side).
-	•	CBTR1 (Breaker)
-	•	High-side breaker for the power transformer bay.
-	A_TR1 (PT)
-	•	Simplified power transformer (transmission / HV side → distribution side).
-	•	In this simple diagram we let the PT feed directly into the feeder breaker.
-	CBF1 (F1 Breaker)
-	•	Feeder breaker for Feeder 1.
-	Feeder1
-	•	Aggregated representation of the downstream feeder and loads.
-	Local (End User 1)
-	•	A simplified end-user / load connected to Feeder1.
 <img width="3307" height="485" alt="image" src="https://github.com/user-attachments/assets/d3c75a3b-6fb6-458d-a552-e375e060a0bf" />
 <img width="1234" height="223" alt="image" src="https://github.com/user-attachments/assets/effaf27c-5c2d-4a7e-8249-e2a2e6e6c103" />
 <img width="1766" height="346" alt="image" src="https://github.com/user-attachments/assets/0ec6a2b0-9932-4649-8d9e-886c850e9507" />
