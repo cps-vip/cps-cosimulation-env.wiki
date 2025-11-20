@@ -213,6 +213,34 @@ In Rviz2 go to Displays -> Add (bottom left corner) -> By Topic -> Scroll down t
 <img width="1391" height="685" alt="image" src="https://github.com/user-attachments/assets/6918b684-e848-4f5e-83bc-e5c582dad507" />
 
 
+It seems like the image is not being correctl displayed in the 3D world (right sde of the screenshot). Must figure out what went wrong from here.
+<img width="1367" height="445" alt="image" src="https://github.com/user-attachments/assets/8fb0d333-2231-4d48-89a7-66d4c4c4dfb2" />
+
+### Week 11:
+
+Got very sick this week so was not able to get much done at all...
+
+Did a little bit of research and it seems like issue can be fixed if I publish the correct TF frame for Rviz2 to see
+
+### Week 12:
+
+To publish TF fram run in a new terminal:
+ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 world thermal_camera_8bit/link/thermal_camera_8bit
+
+In Rviz2 under global options, go to drop down menu of fixed frame and select the thermal_camera_8bit
+<img width="598" height="222" alt="image" src="https://github.com/user-attachments/assets/3539f2f3-577f-43c7-9f1d-8c341890e60d" />
+
+A cone of the camera view should appear
+<img width="463" height="351" alt="image" src="https://github.com/user-attachments/assets/73bfe0b2-5af3-46ce-a83c-a2da905b82f7" />
+
+Almost there but it seems like the actual image being viewed by the thermal camera is not being sent to Rviz2, just the camera "viewing angle"
+
+
+
+
+
+
+
 
 
 
