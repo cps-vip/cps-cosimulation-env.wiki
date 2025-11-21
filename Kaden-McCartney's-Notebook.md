@@ -1,4 +1,15 @@
 # Fall 2025
+## 11/17 - 11/23
+- [X] Finish the final presentation
+
+The final presentation was on Thursday. I didn't really make any changes from the last week since I already had plenty to talk about (the presentation ended up going a bit over time). I tried to coordinate with the team members to get a demo of master-outstation two way communication, but only Piper was able to finish her part in time (updating the outstation database). Bermet's part (master read handler callbacks) and Alex's part (select-operate callbacks) will hopefully be finished in time for the final paper, but if not, they will have to go to next semester.
+
+The demo can be found on [Piper's branch](https://github.com/cps-vip/cps-cosimulation-env/blob/f8e3dc4be4aa74704c871b413c0b2d60218e7061/device_modeling/src/run_fork_outstation.py). It allows a user to input new database values from the command line and uses the Python dnp3 library to update the database values. We also used Wireshark to show that an actual DNP3 packet is formed - when you run a capture while running the program, you will see a packet with the description "Unsolicited Response" containing the actual data that you update. 
+
+We also assigned parts for the final paper at the Friday meeting. I will just update my parts to say that we fixed the segfault issues, and that we are moving to sharing physical machines next semester since Docker/Nix/VMs all have issues. Piper is updating the summary, Bermet will hopefully be able to write about the read handler callbacks, and Alex will hopefully be able to write about the select-operate callbacks. He is also adding some information on HELICS since he has also started trying to get timing consistent between HELICS and the dnp3 library.
+
+Since this is my last semester before I graduate, I will try to leave a big final notebook entry after I graduate for people to reference next semester and beyond. I will also remain in the Discord server.
+
 ## 11/10 - 11/16
 - [ ] Get everyone on Docker
 - [X] Start final presentation
