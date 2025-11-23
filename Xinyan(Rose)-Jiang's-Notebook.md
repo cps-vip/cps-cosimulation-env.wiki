@@ -140,7 +140,9 @@ step 5: open
 ```
 open lidar.csv
 ```
-
+potential problems: 
+* bad connection: loose serial UART connection, the wire frequently disconnects from the port, causing unstable connection. 
+ 
 ## WEEK 14
 * discussed my update on lidar data collection progress in Wednesday's meeting and talked about preparing slides for end-of-semester presentation. 
 * added slides for my progress on lidar data collection in the presentation slides
