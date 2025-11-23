@@ -66,6 +66,7 @@
 
 ## WEEK 13
 * attended weekly subteam meeting to update my progress on lidar connection
+* showed data collection outcome to the team
 * will record details of my lidar connection procedure for people to reference next semester. 
 
 LiDar data collection procedure:
@@ -140,3 +141,7 @@ step 5: open
 open lidar.csv
 ```
 
+##WEEK 14
+* discussed my update on lidar data collection progress in Wednesday's meeting and talked about preparing slides for end-of-semester presentation. 
+* added slides for my progress on lidar data collection in the presentation slides
+* did presentation in class
