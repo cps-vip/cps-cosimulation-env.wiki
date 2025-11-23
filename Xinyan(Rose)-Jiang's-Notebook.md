@@ -62,7 +62,8 @@
 
 <img width="292" height="579" alt="image" src="https://github.com/user-attachments/assets/10ffa5d7-f0a1-41a1-8ea9-4f6c800c80e3" />
 \
-Table: \
+Table:
+
 [lidar.csv](https://github.com/user-attachments/files/23402647/lidar.csv)
 
 ## WEEK 13
