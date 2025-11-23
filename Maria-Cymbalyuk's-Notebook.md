@@ -6,7 +6,9 @@
 Thanksgiving Break!
 
 **11/17/2025-11/23/2025**
-- [ ] Final Presentation
+- [X] Final Presentation
+
+We presented our final presentation and we made a lot of good progress! Things seem to be coming together more and more.
 
 **11/10/2025-11/16/2025**
 - [ ] Fix error
