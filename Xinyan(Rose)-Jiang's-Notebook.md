@@ -141,7 +141,8 @@ step 5: open
 open lidar.csv
 ```
 potential problems: 
-* bad connection: loose serial UART connection, the wire frequently disconnects from the port, causing unstable connection. 
+bad connection: loose serial UART connection, the wire frequently disconnects from the port, causing unstable connection.
+* changing a wire might help. If changing the wire does not solve the problem, we might need to dissemble the LiDAR, remove the serial connector and resolder a better one. 
  
 ## WEEK 14
 * discussed my update on lidar data collection progress in Wednesday's meeting and talked about preparing slides for end-of-semester presentation. 
