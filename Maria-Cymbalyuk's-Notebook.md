@@ -1,7 +1,7 @@
 **12/1/2025-12/7/2025**
-- [ ] Final Paper
+- [X] Final Paper
 
-I worked on the final paper to get my sections in.
+I worked on the final paper to get my sections in. I added my parts about making the RTU device and the details about NERC CIP!
 
 **11/24/2025-11/30/2025**
 
