@@ -307,7 +307,8 @@ Individual Time:
 Individual time:
 * I was pretty swamped this week due to mid-term so I didn't get anything done.
 
-### Week 11
+### Week 11 (Oct 27 - Nov 2)
+Team Meeting
 * Meet a new instructor that will help Will with ROS/HELICS sub-team.
 * Explain what how sub-team goal and current progress is to our new instructor
 
@@ -315,6 +316,19 @@ Individual time:
 * My current Nav2
 * I'm still very unclear on how Serial communication work
 
-### Week 12
+### Week 12-14 (Nov 3 - Nov 23)
 
 Team Meeting:
+Final Presentation
+
+Individual time:
+* I wrote some simple C++ serial comm node, which I'm not sure if it work: https://github.com/Nano5555/Serial-Com/blob/main/node/keyboardR_SerialP.cpp
+* So in order to test it (without having access to raspberry pi), I try connect my laptop USB port, which need to be expose to WSL and VM, and send that information to my desktop.
+   * List USB Port in Window powershell: `usbipd list`
+<img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/59b9708c-5148-4a71-b985-394139a800cd" />
+   * Bind USB (readying the USB port to be expose to VM): `usbipd bind --busid <busid> --force`
+   * Attach it to WSL: `usbipd attach --wsl --busid <busid>`
+   * Check VM: `lsusb` 
+<img width="1615" height="294" alt="image" src="https://github.com/user-attachments/assets/cc29feec-ec43-48f3-8ae7-5f33dd4ba431" />
+
+
