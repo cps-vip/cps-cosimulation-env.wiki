@@ -326,6 +326,7 @@ Individual time:
 * So in order to test it (without having access to raspberry pi), I try connect my laptop USB port, which need to be expose to WSL and VM, and send that information to my desktop.
    * List USB Port in Window powershell: `usbipd list`
 <img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/59b9708c-5148-4a71-b985-394139a800cd" />
+
    * Bind USB (readying the USB port to be expose to VM): `usbipd bind --busid <busid> --force`
    * Attach it to WSL: `usbipd attach --wsl --busid <busid>`
    * Check VM: `lsusb` 
