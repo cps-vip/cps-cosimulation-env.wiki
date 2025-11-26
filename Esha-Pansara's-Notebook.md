@@ -247,8 +247,8 @@ Following commands resolved the issue:
 ![alt](https://github.com/user-attachments/assets/ba7c1b9c-7a90-4a85-9bb2-2c74e4cab386)
 * The logs did not show any runtime errors, but I noticed that one of the function calls—helicsSubscriptionGetTarget, used in the Transmission federate has been deprecated since HELICS 3.6.1. I decided to fix this to rule it out as a potential issue.
 * Referred to the following documentation: 
- * https://docs.helics.org/en/main/doxygen/group__getValue.html
- * https://docs.helics.org/en/main/references/api-reference/C_API.html
- * https://docs.helics.org/en/main/doxygen/ValueFederate_8h.html
+  * https://docs.helics.org/en/main/doxygen/group__getValue.html
+  * https://docs.helics.org/en/main/references/api-reference/C_API.html
+  * https://docs.helics.org/en/main/doxygen/ValueFederate_8h.html
 * Replaced the deprecated function `helicsSubscriptionGetTarget` in Transmission_simulator.py with `helicsGetInputTarget`. This removed the deprecation warning. However, even after fixing this, I still cannot see the graph in my setup.
 ![alt](https://github.com/user-attachments/assets/e9e2c97e-5879-4da4-b05e-bc7b96bc1b67). However, i still cannot see the graph on my setup. 
