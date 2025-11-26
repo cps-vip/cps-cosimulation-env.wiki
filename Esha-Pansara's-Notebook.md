@@ -238,7 +238,7 @@ Following commands resolved the issue:
 * I verified that the metrics object coming from my code did include the SAIDI field, so the issue was not with SAIDI specifically.
 * To investigate further, I used Meld to compare my implementation with Safiy’s working version.
 * Learned how to install Meld using this resource: https://askubuntu.com/questions/1302456/how-to-build-meld-on-ubuntu
-![alt](https://github.com/user-attachments/assets/070b40ff-a96a-4f54-9e3e-0202f8ca05c5).
+![alt](https://github.com/user-attachments/assets/070b40ff-a96a-4f54-9e3e-0202f8ca05c5)
 * The comparison showed I was missing several other lines of code that execute before these metrics are computed, which caused the metric-building function to fail downstream.
 * I added the missing code block. Once that logic was restored, the federate successfully computed all reliability metrics without throwing any errors.
 
@@ -251,4 +251,4 @@ Following commands resolved the issue:
   * https://docs.helics.org/en/main/references/api-reference/C_API.html
   * https://docs.helics.org/en/main/doxygen/ValueFederate_8h.html
 * Replaced the deprecated function `helicsSubscriptionGetTarget` in Transmission_simulator.py with `helicsGetInputTarget`. This removed the deprecation warning. However, even after fixing this, I still cannot see the graph in my setup.
-![alt](https://github.com/user-attachments/assets/e9e2c97e-5879-4da4-b05e-bc7b96bc1b67). However, i still cannot see the graph on my setup. 
+![alt](https://github.com/user-attachments/assets/e9e2c97e-5879-4da4-b05e-bc7b96bc1b67)
