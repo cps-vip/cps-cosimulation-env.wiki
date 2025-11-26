@@ -224,9 +224,22 @@ Following commands resolved the issue:
 3. Modify the CC federate to detect the fault, since CC monitors the federate for fault detection.
 
 **Personal Time**
-* I found out that Distribution is the federate where Safiy had added the reliability module.
+* Found out that Distribution is the federate where Safiy had added the reliability module.
 ![image](https://github.com/user-attachments/assets/f29114bf-4be6-4ed2-b09f-2b4c285fd156)
 * This is the logic in CC where it reads the current and publishes the message “current shift detected,” but it doesn’t actually check whether the current has increased and simply outputs the message.
 ![image](https://github.com/user-attachments/assets/d0112e09-afb0-4db7-aa9a-4e8750a818ef)
 * Added the lines of code from Safiy’s reliability module to the Docker setup.
 ![img](https://github.com/user-attachments/assets/717a0a44-0ce9-4a52-983e-d2a2ad2a319d)
+
+### 11/13/2025
+* While running the Distribution federate, I encountered a KeyError for “SAIDI” in the power flow metrics object. The simulation successfully generated SAIFI, but failed when accessing SAIDI, and after removing that line temporarily, the same error occurred for CAIDI, ASAI, and MAIFI. 
+![alt](https://github.com/user-attachments/assets/9c58309e-90e0-4118-b7d3-2921c7491ea6)
+* I verified that the metrics object coming from my code did include the SAIDI field, so the issue was not with SAIDI specifically.
+* To investigate further, I used Meld to compare my implementation with Safiy’s working version
+![alt](https://github.com/user-attachments/assets/070b40ff-a96a-4f54-9e3e-0202f8ca05c5).
+* The comparison showed I was missing several other lines of code that execute before these metrics are computed, which caused the metric-building function to fail downstream.
+* I added the missing code block. Once that logic was restored, the federate successfully computed all reliability metrics without throwing any errors.
+
+
+
+
