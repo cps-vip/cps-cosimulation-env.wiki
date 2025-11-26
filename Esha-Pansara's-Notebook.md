@@ -232,13 +232,15 @@ Following commands resolved the issue:
 ![img](https://github.com/user-attachments/assets/717a0a44-0ce9-4a52-983e-d2a2ad2a319d)
 
 ### 11/13/2025
-* While running the Distribution federate, I encountered a KeyError for “SAIDI” in the power flow metrics object. The simulation successfully generated SAIFI, but failed when accessing SAIDI, and after removing that line temporarily, the same error occurred for CAIDI, ASAI, and MAIFI. 
+* While running the Distribution federate, I encountered a error for “SAIDI” in the power flow metrics object. The simulation successfully generated SAIFI, but failed when accessing SAIDI, and after removing that line temporarily, the same error occurred for CAIDI, ASAI, and MAIFI. 
 ![alt](https://github.com/user-attachments/assets/665bdb5b-9d86-4f64-bb62-749a80e788cc)
 * I verified that the metrics object coming from my code did include the SAIDI field, so the issue was not with SAIDI specifically.
-* To investigate further, I used Meld to compare my implementation with Safiy’s working version
+* To investigate further, I used Meld to compare my implementation with Safiy’s working version.
+* Learned how to install Meld using this resource: https://askubuntu.com/questions/1302456/how-to-build-meld-on-ubuntu
 ![alt](https://github.com/user-attachments/assets/070b40ff-a96a-4f54-9e3e-0202f8ca05c5).
 * The comparison showed I was missing several other lines of code that execute before these metrics are computed, which caused the metric-building function to fail downstream.
 * I added the missing code block. Once that logic was restored, the federate successfully computed all reliability metrics without throwing any errors.
+
 
 
 
