@@ -233,7 +233,7 @@ Following commands resolved the issue:
 
 ### 11/13/2025
 * While running the Distribution federate, I encountered a KeyError for “SAIDI” in the power flow metrics object. The simulation successfully generated SAIFI, but failed when accessing SAIDI, and after removing that line temporarily, the same error occurred for CAIDI, ASAI, and MAIFI. 
-![alt](https://github.com/user-attachments/assets/9c58309e-90e0-4118-b7d3-2921c7491ea6)
+![alt](https://github.com/user-attachments/assets/665bdb5b-9d86-4f64-bb62-749a80e788cc)
 * I verified that the metrics object coming from my code did include the SAIDI field, so the issue was not with SAIDI specifically.
 * To investigate further, I used Meld to compare my implementation with Safiy’s working version
 ![alt](https://github.com/user-attachments/assets/070b40ff-a96a-4f54-9e3e-0202f8ca05c5).
