@@ -257,7 +257,7 @@ Following commands resolved the issue:
 ## Week Fourteen
 ### 11/17/2025 - Personal Time
 * Modified the conditional logic in the CC code to send a signal to ROS2 nodes whenever the current magnitude exceeds the predefined threshold.
-* Referenced to [this](https://python.helics.org/api/capi-py/?utm_source=chatgpt.com) and [this](https://github.com/user-attachments/assets/833f4425-f428-43a7-ac9f-b2a81ffb9255).
+* Referenced to https://python.helics.org/api/capi-py/?utm_source=chatgpt.com and https://github.com/user-attachments/assets/833f4425-f428-43a7-ac9f-b2a81ffb9255 for writing the conditional logic code. 
 * Observed that the fault signal is not propagating to ROS2, indicating further debugging and testing are required.
 
 ### 11/19/2025 - Team Meeting
@@ -269,3 +269,5 @@ Following commands resolved the issue:
 ### 11/20/2025 - Class Meeting
 **FINAL PRESENTATION**
 * Presented our project work to the class, highlighting fault detection, navigation integration, physical robot development, and SROS Integration. 
+* Here is the link to our [presentation](https://docs.google.com/presentation/d/1lINpsB5fZvNkzh9IbAD3VKBi9eWE81dEhYQh1fWTGr0/edit?slide=id.g327fc273903_0_0#slide=id.g327fc273903_0_0).
+
