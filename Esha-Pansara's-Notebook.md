@@ -233,6 +233,7 @@ Following commands resolved the issue:
 
 ### 11/13/2025
 * While running the Distribution federate, I encountered a error for “SAIDI” in the power flow metrics object. The simulation successfully generated SAIFI, but failed when accessing SAIDI, and after removing that line temporarily, the same error occurred for CAIDI, ASAI, and MAIFI. 
+![alt](https://github.com/user-attachments/assets/53374fdc-84fb-4b77-a25f-66baa2136ad3)
 ![alt](https://github.com/user-attachments/assets/665bdb5b-9d86-4f64-bb62-749a80e788cc)
 * I verified that the metrics object coming from my code did include the SAIDI field, so the issue was not with SAIDI specifically.
 * To investigate further, I used Meld to compare my implementation with Safiy’s working version.
@@ -241,7 +242,13 @@ Following commands resolved the issue:
 * The comparison showed I was missing several other lines of code that execute before these metrics are computed, which caused the metric-building function to fail downstream.
 * I added the missing code block. Once that logic was restored, the federate successfully computed all reliability metrics without throwing any errors.
 
-
-
-
-
+### 11/14/2025
+* Tried running the simple GridLAB-D example again but still could not see any graph output. I checked the log files to understand what was happening.
+![alt](https://github.com/user-attachments/assets/ba7c1b9c-7a90-4a85-9bb2-2c74e4cab386)
+* The logs did not show any runtime errors, but I noticed that one of the function calls—helicsSubscriptionGetTarget, used in the Transmission federate has been deprecated since HELICS 3.6.1. I decided to fix this to rule it out as a potential issue.
+* Referred to the following documentation: 
+ * https://docs.helics.org/en/main/doxygen/group__getValue.html
+ * https://docs.helics.org/en/main/references/api-reference/C_API.html
+ * https://docs.helics.org/en/main/doxygen/ValueFederate_8h.html
+* Replaced the deprecated function `helicsSubscriptionGetTarget` in Transmission_simulator.py with `helicsGetInputTarget`. This removed the deprecation warning. However, even after fixing this, I still cannot see the graph in my setup.
+![alt](https://github.com/user-attachments/assets/e9e2c97e-5879-4da4-b05e-bc7b96bc1b67). However, i still cannot see the graph on my setup. 
