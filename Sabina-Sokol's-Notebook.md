@@ -1258,6 +1258,14 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 * Email: ssokol3@gatech.edu
 * Advisors: Aaron Lanterman (ECE), Will Stuckey (GTRI)
 
+# Deadlines
+[X] - September 25, 2025: Update HBOM & order parts
+[X] - October 15, 2025: Confirm CAD and finish 3D printing components
+[X] - November 3, 2025: Finish initial mechanical and electrical assembly
+[X] - November 17, 2025: Finish writing firmware
+[] - November 21, 2025: Finish testing PID controller
+[X] - December 1, 2025: Finish preparing Senior Design Expo materials
+
 # Week 1
 ## 8/21/25 - Class Meeting
 * Joined remote first meeting via Discord
