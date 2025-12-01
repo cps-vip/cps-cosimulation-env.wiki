@@ -258,6 +258,10 @@ Apart from debugging, spent some time working on final presentation.
 
 Team Meeting: Discussing presentation
 
+### Week 15:
+
+Thanksgiving break this week so not much progress made on debugging issue. Mainly just spent time changing my section on the final paper.
+
 
 
 
