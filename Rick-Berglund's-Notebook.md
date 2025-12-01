@@ -212,5 +212,6 @@ Individual Time:
 - https://github.com/cps-vip/NAV2/tree/feature/helics-bridge
 ![image](https://github.com/user-attachments/assets/0e32221a-ea26-4814-a2bc-679b652262a4)
 - the image here shows this coordinate map, but need to figure out a better way for this, having to manually put loc in is not good
-
-   
+- for future semester, have to figure out how to get the gazebo sim to work, right now shows the robot not moving at all...
+- also have to figure out when exactly to trigger a fault detection, is just set to a set voltage
+- made some slides on the final presen on work   
