@@ -198,5 +198,17 @@ Individual Time:
 - finalize the code and publish to github
 - look into gazebo to model the robot
 
+Week 11 (10/31 - 11/6)
+Halloween!
+- had two midterms and was sick so not much progress was done
+- looked a little into gazebo from Nguyen/Natalie notebook
+
+Week 12/14 (11/7 - 11/20)
+Team Meeting: Final Presentation
+
+Individual Time:
+- published github branch with my code in python with the ROS2 HELICS bridge that successfully moves the robot
+- use a coordinate mapper to map location of substation component to location for the robot, which autmotically uses algos like A* to find a path
+- https://github.com/cps-vip/NAV2/tree/feature/helics-bridge
 
    
