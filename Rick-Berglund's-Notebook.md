@@ -192,7 +192,7 @@ Individual Time:
 - Started to figure out how to get fault injected in HELICS and get ROS2 to listen and automatically move
 - previously this was done manually
 
-![image] (https://github.com/user-attachments/assets/ba7f2071-8603-4f01-9660-8c872235eb04)
+![image](https://github.com/user-attachments/assets/ba7f2071-8603-4f01-9660-8c872235eb04)
 
 
 
