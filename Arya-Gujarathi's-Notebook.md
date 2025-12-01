@@ -212,9 +212,9 @@ In order to start writing code for the RTU device, I still felt I needed to bett
 
 To do:
 
--[] Install and set up nix development environment
--[] Update changes and develop nix
--[] Build HELICS and GridLAB-D and test out examples
+- [ ] Install and set up nix development environment
+- [ ] Update changes and develop nix
+- [X] Build HELICS and GridLAB-D and test out examples
 
 
 I follow our VIP's GitHub [instructions](https://github.com/cps-vip/cps-cosimulation-env) for a clean install of nix and the required dependencies on Macs. It took longer than expected, and there were some leftover traces of old nix files that I had to delete before I could get this to work. Debugging took some time. I finally got the nix setup working:
