@@ -1,16 +1,16 @@
-**Fall 2025 Week 1 (8/18-8/22)**
+#Fall 2025 Week 1 (8/18-8/22)
 
 Had virtual meeting with instructors. Covered syllabus, expectations for the class. Learned about what each subteam works with, and a brief overview of how electricity moved from power grids to individual homes.
 
-**Fall 2025 Week 2 (8/25-8/29)**
+#Fall 2025 Week 2 (8/25-8/29)
 
 Had a more detailed "lecture" on how a power substation works. Introduced myself to Sam Litchfield. Had intoductions with other students, and officially joined device modeling subteam. Had first outside of class meeting with subteam in which we split into smaller teams. I had my first introductions with Maria and Chungman. We discussed my role in presentation for next class.
 
-**Fall 2025 Week 3 (9/1-9/5)**
+#Fall 2025 Week 3 (9/1-9/5)
 
 Prepared and presented the introduction slide in Fall 20205 kickoff presentation. Listened to presentations of other subteam. Maria informed me of her conversation with Sam Litchfield about potential security issues in substations. Maria, Chungman, and I decided to use Google Docs instead of notion to take notes, as we are most familiar with Google Docs. We also each decided to research substations for the upcoming week.
 
-**Fall 2025 Week 4 (9/8-9/12)**
+#Fall 2025 Week 4 (9/8-9/12)
 
 Power Substations are filled with large and very expensive equipment. A power utilities’ greatest expense in substations is the power transformer. Other items and equipment involved in designing substations which are less expensive than power transformers are: power circuit breakers, circuit switchers, line-rupters, manual and motor controlled operated disconnects & bypass switches, potential / current transformers (PTs / CTs), lightning arresters, electric bus, metering equipment, steel structures, foundations, control switch house, main station service (SS), automatic transfer switch (ATS), protection & controls (P&C), relaying/IEDs, SCADA, telecommunications equipment, battery bank, control cables, fencing, grounding, lightning protection, real estate, and so on.
 
@@ -28,7 +28,7 @@ https://3phaseassociates.com/basics-of-designing-power-substations/)
 
 ![image](https://i0.wp.com/3phaseassociates.com/wp-content/uploads/2019/06/GIS-combined.png?w=1420&ssl=1)
 
-**Fall 2025 Week 5 (9/15-9/19)**
+#Fall 2025 Week 5 (9/15-9/19)
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/bbccf043-9da5-4346-8240-339b7caa401f" />
 
@@ -79,12 +79,12 @@ Although using a public infrastructure such as cellular networks can reduce main
 
 
 
-**Fall 2025 Week 6 (9/22-9/26)**
+#Fall 2025 Week 6 (9/22-9/26)
 
 To do:
 
-* Decide where to start with modeling substation
-* Research devices that should be used in our initial model, and purpose of each
+- [X] Decide where to start with modeling substation
+- [X] Research devices that should be used in our initial model, and purpose of each
 
 We have to find a "bare bones" substation model. We agreed to start from the very basics. Once we have a framework that works well and simple, then we can start to add more complicated devices and make it more functional to model real-world threats.
 
@@ -98,15 +98,15 @@ From researching and reading a few articles, I was able to get a basic understan
  It can be said that sensors are very important, as the values they read control many other important parts of the substation. This is why sensors definitely belong in a basic model of our substation, and we will definitely attempt to include it.
 
 
-**Fall 2025 Week 7 (9/29-10/3)**
+#Fall 2025 Week 7 (9/29-10/3)
 
 
 To do:
 
-* Midterm Paper
-* Midterm Presentation
-* More research on devices needed
-* More research on RTU specifically
+- [X] Midterm Paper
+- [X] More research on devices needed
+- [X] More research on RTU specifically
+- [X] Diagram models and Networking brain dump
 
 
 
@@ -115,7 +115,7 @@ To be completely honest, most of the time I dedicated this week towards VIP was 
 I then made some additions to the midterm paper, after speaking to Maria. Around half of the content on this page was updated by me:
 
 <img width="703" height="827" alt="image" src="https://github.com/user-attachments/assets/41e80a75-5b29-40cf-a3dc-0bac00211e60" />
-I had never worked on a group midterm paper before. This was good practice for me, especially getting to use the overleaf software for the first time. I also prepared my part for the midterm presentation.
+I had never worked on a group midterm paper before. This was good practice for me, especially getting to use the overleaf software for the first time. I also prepared some of my part for the midterm presentation.
 
 We were still unsure about where to start with our "bare bones" substation, so Sam guided us with a rough sketch we drew.
 <img
@@ -133,21 +133,22 @@ During our meeting, Maria, Chungman, and I discussed another diagram we found on
 Maria and Chungman discussed some networking things such as DNP3, which I realized I needed to ask more question about to get a better understanding of. I learned it was a networking protocol used to connect and control devices. It allows for efficient transfer of data between master substations.
 
 
-**Fall 2025 Week 8 (10/6-10/10)**
+#Fall 2025 Week 8 (10/6-10/10)
 
 To do:
 
-* Midterm Presentation
-* Continue to develop substation model diagram
-* Look into which devices are needed (extra focus on RTU)
+- [X] Midterm Presentation
+- [] Continue to develop substation model diagram
 
-We finished up and presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. During our meeting, Maria and I collectively decided we need to research which devices talk to the master in a substation. The master serves as a control center in a power substation. It can turn on and off certain devices, and receive data from them, especially sensors. We needed to figure out some basic devices to add to our model so that they can interact with the master.
 
-**Fall 2025 Week 9 (10/13-10/17)**
+We finished up and presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. Since I spent most of the week preparing for this, I wasn't able to focus as much as I would liked to on the other To dos. So more on those next week. During our meeting, Maria and I collectively decided we need to research which devices talk to the master in a substation. The master serves as a control center in a power substation. It can turn on and off certain devices, and receive data from them, especially sensors. We needed to figure out some basic devices to add to our model so that they can interact with the master.
+
+#Fall 2025 Week 9 (10/13-10/17)
 
 To do:
-* Continue research on devices needed for model
-
+- [X] Continue research on devices needed for model
+- [] Continue to develop substation model diagram
+- [] Look into which devices are needed (extra focus on RTU)
 https://library.e.abb.com/public/7ce525aadd2a42588ca676cf7d125a61/3BUS095131_en_IEC61850_Overview_and_Benefits_Paper_General.pdf
 
 https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html
@@ -168,11 +169,12 @@ The master of the substation typically doesn't get data from PMUs directly. Rath
 
 Gateways (aka protocol converters) reside in between field devices and the master. They translate protocols and aggregate data, so that the master doesn't have to worry about handling multiple types of protocols from different devices for data transfer. From the master's perspective, the gateway looks like a single RTU or IED. To the field devices, the gateway looks like another master. The master can effectively use a single protocol to communicate with with many other devices, even though if they have other protocols, due to the addition of the gateway. The gateway serves as a translator.
 
-**Fall 2025 Week 10 (10/20-10/24)**
+#Fall 2025 Week 10 (10/20-10/24)
 
 
-* Look at code for existing devices, to understand how they already work
-* Attempt to create code for RTU devices
+To do:
+- [X] Look at code for existing devices, to understand how they already work
+- [] Attempt to create code for RTU devices
 
 We decided that the main device we needed to connect to the master was the RTU. This was consistent across various models of distribution substations; the RTU was essential.
 
@@ -212,9 +214,9 @@ In order to start writing code for the RTU device, I still felt I needed to bett
 
 To do:
 
-- [ ] Install and set up nix development environment
-- [ ] Update changes and develop nix
-- [X] Build HELICS and GridLAB-D and test out examples
+- [X] Install and set up nix development environment
+- [X] Update changes and develop nix
+- [X] Build HELICS and GridLAB-D and test out examples (partially complete with errors)
 
 
 I follow our VIP's GitHub [instructions](https://github.com/cps-vip/cps-cosimulation-env) for a clean install of nix and the required dependencies on Macs. It took longer than expected, and there were some leftover traces of old nix files that I had to delete before I could get this to work. Debugging took some time. I finally got the nix setup working:
