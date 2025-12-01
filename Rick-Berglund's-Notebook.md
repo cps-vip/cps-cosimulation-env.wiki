@@ -210,5 +210,7 @@ Individual Time:
 - published github branch with my code in python with the ROS2 HELICS bridge that successfully moves the robot
 - use a coordinate mapper to map location of substation component to location for the robot, which autmotically uses algos like A* to find a path
 - https://github.com/cps-vip/NAV2/tree/feature/helics-bridge
+![image](https://github.com/user-attachments/assets/0e32221a-ea26-4814-a2bc-679b652262a4)
+- the image here shows this coordinate map, but need to figure out a better way for this, having to manually put loc in is not good
 
    
