@@ -150,4 +150,4 @@ bad connection: loose serial UART connection, the wire frequently disconnects fr
 * discussed my update on lidar data collection progress in Wednesday's meeting and talked about preparing slides for end-of-semester presentation. 
 * added slides for my progress on lidar data collection in the presentation slides
 * listen to the other subteam's presentation and learned about their outcome of this semester
-* did presentation in class
+* did final presentation in class to share out subteam's progress. I shared about my progress on LiDar Data collection
