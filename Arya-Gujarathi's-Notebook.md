@@ -208,7 +208,7 @@ The master was different from of the devices, as that it specialized in received
 
 In order to start writing code for the RTU device, I still felt I needed to better understand our existing devices. I would like to speak with Maria and Chungman more to figure this part out, I can't figure it out myself.
 
-**Fall 2025 Week 11 (10/27-10/31)**
+# Fall 2025 Week 11 (10/27-10/31)
 
 To do:
 
