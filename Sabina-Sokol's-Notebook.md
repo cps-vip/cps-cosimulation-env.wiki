@@ -1825,7 +1825,38 @@ void loop() {
 ## 11/10/25 - Individual
 * Finished wiring up STM32 to encoders and motor drivers and used oscilloscope to make sure I was seeing the quadrature signal from the encoder through the level shifter to the STM32
 ![IMG_3290](https://github.com/user-attachments/assets/c8e5a03b-9f45-4c0d-8943-d78915f8d9d4)
+* Began looking at rust crates on Crates.io I need to build out my firmware/pid controller for robot
+> * PID crate: https://crates.io/crates/pid
+> * Embassy QEI: https://docs.embassy.dev/embassy-stm32/git/stm32f101c6/timer/qei/index.html for reading from quadrature encoders
+> * Found this nice example of a simple implementation of reading QEI in rust: https://leshow.github.io/post/rotary_encoder_hal/
+* My code on Github repo: https://github.com/fizzyforever101/robot_pid_controller (I did all of this locally on my GTRI laptop so I don't have screenshots of specific errors I encountered, I know I should commit more than once a week, I will do better next semester)
+* I first tried to implement a polling type QEI struct because I wanted to keep things simple and do everything in the main executor instead of having separate tasks for each PID loop (right and left sets of wheels) and using interrupts, though that would probably be faster and more accurate so maybe next semester I'll consider switching over to that when I have more time
+* Based on the blog post I found earlier (https://leshow.github.io/post/rotary_encoder_hal/), my understanding is that you can derive direction from the QEI by recording current and previous state of the A and B signals 
+<img width="373" height="364" alt="Screenshot 2025-12-01 at 12 39 15 PM" src="https://github.com/user-attachments/assets/f5100445-8bf8-4372-9f89-40489f8ba5e7" />
 
+## 11/12/25 - Team Meeting & Individual
+* Updated team on progress with robot assembly (completed)
+* Helped Esha troubleshoot the `simple_gridlabd_example` code by brainstorming a few likely causes for the graph not showing up, namely that updates to gridlabd, pypower, etc. where several functions were deprecated or otherwise implemented differently now is causing errors but they aren't showing up due to the way HELICS pipes stderr from co-simulations (specific errors not showing up in HELICS generated logs)
+* Continued troubleshooting my robot firmware
+* For starters I'll just have a simple state machine for robot motion where it's going to go forward for a few seconds, stop for a few seconds, go backward for a few seconds, stop for a few seconds, and repeat
 
+## 11/13/25 - Class Meeting
+* No new updates from anyone, lots of exams and also had a ballroom expo earlier today 
+
+# Week 13 
+## 11/17/25 - Individual
+* Still not really sure what's going on with my encoders so I decided to rewire my rats nest and use a label maker to label all of my wires
+* I realized I fried a logic level shifter because A must always be lower than B voltage and I didn't realize it shifts both ways for I need 3.3v on A for both level shifters and 5v on B for both level shifters
+![IMG_3328](https://github.com/user-attachments/assets/b9407a77-ec03-4c23-8a6e-afbcef0e6f0d)
+* One milestone at least is that I can now drive the robot via hardware!
+
+## 11/20/25 - Class Meeting
+* Did final presentation with videos of my robot driving via hardware and pictures of my build process
+* Talked to Will about encoders and realized I need to just use the QEI embassy library instead of the simple sampling of edges from the blog post I found because I'm not sampling fast enough and am missing edges and also quadrature signals are not always perfect so I'd need to implement a filter of some sort to get rid of noisy spikes, etc.
+
+## 11/21/25 - Individual
+* Spent most of this week and all day today debugging and the encoders aren't giving great values, meaning that I am getting readings of 0 to 4000 counts in encoder after 1 tick, which is 10 ms which should not happen and then even after handling overflow I'm still getting weird jumps from 6000 to 30000 counts after 1 tick
+* Also encoders are too sensitive to direction changes so for now I've hardcoded that it's always going forward so I need to take the absolute value of new count value to add to the difference/delta to keep track of position
+* I will be out all of next week for thanksgiving break and the senior design expo is the monday after break, so I will just call it here and using videos and pictures I have of the build process because the encoders still aren't giving good enough values for the pid loop to work, but the code is all there
 
 [Back to Top](#Spring-2024)
