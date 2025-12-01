@@ -191,7 +191,7 @@ Team Meeting:
 Individual Time:
 - Started to figure out how to get fault injected in HELICS and get ROS2 to listen and automatically move
 - previously this was done manually
-<img width="1954" height="1313" alt="Screenshot 2025-11-19 222720" src="https://github.com/user-attachments/assets/46307e4b-64ac-48e4-9db7-db7b9ede5412" />
+![image](https://github.com/user-attachments/assets/46307e4b-64ac-48e4-9db7-db7b9ede5412)
 
 
 
