@@ -189,11 +189,14 @@ Team Meeting:
 - was not able to attend
 
 Individual Time:
-- Started to figure out how to get fault injected in HELICS and get ROS2 to listen and automatically move
+- Started to figure out how to get fault injected in HELICS and get a ROS2 bridge to automatically move
 - previously this was done manually
 ![image](https://github.com/user-attachments/assets/46307e4b-64ac-48e4-9db7-db7b9ede5412)
+- this image shows how a fault is injected into HELICS, and with the help of a ROS2 bridge moves the bot
 
-
+### TODO:
+- finalize the code and publish to github
+- look into gazebo to model the robot
 
 
    
