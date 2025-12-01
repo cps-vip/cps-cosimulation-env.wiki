@@ -160,7 +160,7 @@ Reran everything just to make sure it is still working.
 
 Found that everything is still working as expected.
 
-Team Meeting: Considering joinging Sabina's physical robot team, shall see how busy I am moving forward.
+Team Meeting: Still considering if I should Sabina's physical robot team, shall see how busy I am moving forward.
 
 ### Week 6:
 Researching how to get my Gazebo topic exposed to Rviz2.
@@ -172,7 +172,7 @@ Based on what I've found, it seems like next steps are to use the Gazebo -> ROS 
 
 TODO: Continue with next steps of getting data into Rviz2
 
-Team Meeting: Was not able to attend because I was sick, decided to just stick with thermal camera implementation.
+Team Meeting: Was not able to attend because I was sick, decided to just stick with thermal camera implementation moving forward.
 
 ### Week 7:
 Slow week for the whole team with many tests and projects due before fall break, mainly worked on what to do for the midterm presentation. Overall we did not get too much done over the break.
