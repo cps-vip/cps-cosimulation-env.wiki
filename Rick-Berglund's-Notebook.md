@@ -215,3 +215,22 @@ Individual Time:
 - for future semester, have to figure out how to get the gazebo sim to work, right now shows the robot not moving at all...
 - also have to figure out when exactly to trigger a fault detection, is just set to a set voltage
 - made some slides on the final presen on work   
+- it's also very complicated to run all of this, with multiple terminals having to be open to start the publisher, fault injection, etc. have to figure out how to simplify this
+
+### Steps to run fault and movement:
+1. Once in right branch, run Helics broker with: `python3 -c "import helics; import time; b=helics.helicsCreateBroker('zmq','', '-f 2'); print('Broker started. Waiting...'); time.sleep(3600)"`
+2. Run Gazebo (which is not connecting properly right now): `source /opt/ros/jazzy/setup.bash
+cd ~/Desktop/nav2/NAV2
+source install/setup.bash
+ros2 launch vipnav launch_sim.launch.py`
+3. Run the navigation: `source /opt/ros/jazzy/setup.bash
+cd ~/Desktop/nav2/NAV2
+source install/setup.bash
+ros2 launch nav2_bringup bringup_launch.py use_sim_time:=True map:=./mapSave.yaml`
+4. Run the robot script: `source /opt/ros/jazzy/setup.bash
+cd ~/Desktop/nav2/NAV2
+source install/setup.bash
+python3 src/vipnav/node/waypoint_publisher.py`
+5. Give a fault: `cd ~
+python3 test_trigger.py`
+It should say Injecting Fault and Dispatching to.
