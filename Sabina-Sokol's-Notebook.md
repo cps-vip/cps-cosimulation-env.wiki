@@ -1252,6 +1252,11 @@ Equivalent amazon listing: https://www.amazon.com/dp/B08F7C1T2T/
 * need to bug Elliot again about finalizing all parts orders before we leave for the summer
 
 # Fall-2025
+# Contact Information
+* Project Name: VIP Autonomous Robot/Autonomous Maintenance of Power Grid Using Robotic Systems
+* Team Lead: Sabina Sokol (Only Senior Design member)
+* Email: ssokol3@gatech.edu
+* Advisors: Aaron Lanterman (ECE), Will Stuckey (GTRI)
 
 # Week 1
 ## 8/21/25 - Class Meeting
@@ -1743,6 +1748,7 @@ void loop() {
 * I also ordered some longer belts because our current belts are too short and not everything will fit in our original model
 * Asked Will if GTRI has a bunch of metric screws and there are a bunch in 223
 * Going to try reassembling next week on Monday
+![IMG_3223](https://github.com/user-attachments/assets/710f26a8-1b82-4998-bfd8-b250b7debd30)
 
 ## 10/15/25 - Team Meeting
 * Updated team on progress with assembly 
@@ -1750,5 +1756,76 @@ void loop() {
 
 ## 10/16/25 - Class Meeting
 * Confirmed orders were placed and shafts have arrived, just waiting on the longer belts
+
+# Week 10
+## 10/20/25 - Individual
+* Ordered a bunch of superglue to start placing everything down into MDF board (could drill holes and use nuts and bolts but supergluing is fine for a prototype)
+* Adjusted and reprinted all couplers to better fit 4mm shafts
+* Iterated through a few small 4-to-5 mm adaptors to fit 5mm bearings and 5mm wheel core holes
+* In hindsight it would have been better to press fit through the bearings just because now the gears for the pulleys are a little too big and don't sit symmetrically but invention studio wasn't keen on doing that
+![IMG_3245](https://github.com/user-attachments/assets/ed3176ff-68b4-4112-9d3c-b402dfe84ed4)
+
+## 10/22/25 - Team Meeting
+* Updated team on progress with assembly
+* Helped troubleshoot a few issues with the Docker container on Gwen's laptop
+* Walked through fault injection to detection flow with Esha to help her better understand how to parse Safiy's code and merge with mine within the `simple_gridlabd_example`
+
+## 10/23/25 - Class Meeting
+* Continued troubleshooting Esha's issues with running the example integrated simulation
+* Chatted with Shrayes about best way to set up network/attack flow for future networking I need between robot/raspberry pi, etc.
+
+# Week 11
+## 10/27/25 - Individual
+* Need to print one more TPU wheel -> asked a friend at the Hive 
+
+## 10/29/25 - Team Meeting
+* No new updates as I was traveling for interview in Boston this week
+
+## 10/30/25 - Class Meeting
+* No new updates as I was traveling for interview in Boston this week
+
+# Week 12
+## 11/3/25 - Individual
+* Finished supergluing all mounts to MDF board
+![IMG_3273](https://github.com/user-attachments/assets/f8e8714b-db6f-4630-adef-011523627775)
+* Some of the belts aren't quite tensioned enough so I'll need to design and 3D print a few belt tensioners -> asked Elliot to prototype
+* Grabbed a bunch of hex nuts from the invention studio because GTRI doesn't have 3x0.5mm
+* Located a few boxes of flat screws of various sizes that will be handy for assembling belt tensioners
+* Made a list of all the electrical components I need with Will
+> * Need 2 level shifters, one for 5v to 3.3 v from encoders to STM32 and one for 3.3v to 5v for STM32 to motor drivers
+> * Need terminal blocks for 5v power because motor drivers, stm32, etc. are all 5v powered
+> * Need fuse blocks between batteries and motor mounts to make sure nothing blows up 
+
+## 11/5/25 - Team Meeting & Individual
+* Nguyen is making progress on NAV2 side with of things with the waypointing setting via code so he's now exploring serial communication between raspberry pi and ros
+* Updated team with my assembly progress
+* Gwen still hasn't been able to run the Docker container due to architecture issues, which is odd because Docker containers should be architecture agnostic but Joseph and I have apple silicon macs and I'm sure there are some nuances with then running containers on certain windows laptops, though Rose and Galadriel and Esha were able to set things up on the first try
+* If I have time, I'll try installing Docker on my parallels setup and see if I can pull down the container that way
+* Printed belt tensioners
+* Realized I need more bearings because had to reprint one of my bearing mounts because I couldn't get the 5mm shaft out to replace with a 4mm shaft, so I ordered more of those
+![IMG_3277](https://github.com/user-attachments/assets/d210f27c-1429-48ef-bfee-a70c0186011f)
+
+## 11/6/25 - Individual & Class Meeting
+* Everything except fuse blocks arrived, which is fine because I'll be testing off the benchtop power supply for a while anyways
+* Started planning and making custom cables for motor drivers to stm32, encoders to stm32
+* Used stm32 nucleo board datasheet to start planning which pins on the stm32 I want to use for all the timers (need 4 with 2 channels for each)
+![IMG_3278](https://github.com/user-attachments/assets/87e60ddd-2a1b-4de7-976b-16a47e9ad05b)
+
+## 11/7/25 - Individual
+* Spent the entire day making the custom cables
+* Tested the motors with the benchtop power supply
+* Tested encoders by rotating them and seeing the quadrature signal on the oscilloscope
+* Tested motor drivers by sending a PWM pulse via function generator and using a multimeter to check the conversion from PWM to voltage that will go to the motor drivers
+* The first motor driver I tested ended up being broken despite initially working without a resistive load -> only figured this out after a few hours of testing the other motor drivers and checking the resistive values on the motor driver pinout, so it ended up being that out of the 4 motor drivers that we ordered, 3 of them worked properly
+* Was able to then test motor drivers with motors by generating PWM pulse with function generator, wiring that through motor driver, and then see the motor turn both forwards and backwards (+/- PWM)
+![IMG_3281](https://github.com/user-attachments/assets/5af47491-bf28-4e99-b84b-53bc9720fe63)
+![IMG_3282](https://github.com/user-attachments/assets/475fed82-3176-4217-8977-17623cc3c69c)
+
+# Week 12
+## 11/10/25 - Individual
+* Finished wiring up STM32 to encoders and motor drivers and used oscilloscope to make sure I was seeing the quadrature signal from the encoder through the level shifter to the STM32
+![IMG_3290](https://github.com/user-attachments/assets/c8e5a03b-9f45-4c0d-8943-d78915f8d9d4)
+
+
 
 [Back to Top](#Spring-2024)
