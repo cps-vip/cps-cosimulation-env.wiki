@@ -165,13 +165,34 @@ Week 8 (10/9-10/16)
 Team meeting:
 - Was not able to attend due to interview overlap
 
-Indivual Time:
+Individual Time:
 - I spent all my time this week prepping for interview (I'm sorry Sam and Will I've been so busy recently 😭)
 - Side note: use ![image]{attatchment} instead of the html tag to attach images looks much better.
 
 ### TODO:
 - interested in some Bayesian statistics to figure out if a fault is actually what is causing a problem in the substation. (Will have to look into this more)
 
+Week 9 (10/17-10/23)
+Team meeting:
+- started to discuss possible things to put on final presentation
+- learned more about built in search functions in ROS2
+
+Individual Time:
+- looked at Nguyen's notebook for some info on mission, especially on trying to automize the movement of robot to fault
+- switching focus from figuring out if something is a fault to just assuming that a fault will occur at a certain voltage
+
+### TODO:
+- start to prep for final presentation
+
+Week 10 (10/24-10/30)
+Team Meeting:
+- was not able to attend
+
+Individual Time:
+- Started to figure out how to get fault injected in HELICS and get ROS2 to listen and automatically move
+- previously this was done manually
+
+![image] (https://github.com/user-attachments/assets/ba7f2071-8603-4f01-9660-8c872235eb04)
 
 
 
