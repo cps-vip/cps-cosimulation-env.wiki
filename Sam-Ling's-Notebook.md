@@ -150,6 +150,8 @@ Ask Will about physical robot implementation?
 Refamiliarize myself with ROS2 and progress made from last semester.
 Read over some material given out during team meeting to help with this.
 
+Team Meeting: Mainly discussed progress and what to do moving forward.
+
 ### Week 5:
 Logged into VM and got reacquainted with Linux workflow.
 Reran everything just to make sure it is still working.
@@ -157,6 +159,8 @@ Reran everything just to make sure it is still working.
 <img width="587" height="273" alt="image" src="https://github.com/user-attachments/assets/694946ee-28a1-4ae0-a9f3-0427cb4cec3a" />
 
 Found that everything is still working as expected.
+
+Team Meeting: Considering joinging Sabina's physical robot team, shall see how busy I am moving forward.
 
 ### Week 6:
 Researching how to get my Gazebo topic exposed to Rviz2.
@@ -167,6 +171,8 @@ Based on what I've found, it seems like next steps are to use the Gazebo -> ROS 
 ...
 
 TODO: Continue with next steps of getting data into Rviz2
+
+Team Meeting: Was not able to attend because I was sick, decided to just stick with thermal camera implementation.
 
 ### Week 7:
 Slow week for the whole team with many tests and projects due before fall break, mainly worked on what to do for the midterm presentation. Overall we did not get too much done over the break.
@@ -191,6 +197,8 @@ Continue getting sensor data into Rviz.
 Ran into an issue where it seems like Ros2 is recognizing the thermal camera topic, but data is not being passed in. Need to figure this out next week.
 <img width="795" height="272" alt="image" src="https://github.com/user-attachments/assets/fc326bce-37cc-4d88-90bc-0f45e3cb1a09" />
 
+Team Meeting: Discussed progress and started bringing up ideas of what to add to final presentation
+
 ### Week 9:
 
 Figured out above issue, in same terminal where listener is (step 2.2) run: ros2 topic echo /thermal_camera_8bit/image  
@@ -204,6 +212,8 @@ ros2 topic echo /thermal_camera_8bit/camera_info for camera info.
 <img width="966" height="546" alt="image" src="https://github.com/user-attachments/assets/82953dcf-5ca7-4173-a708-58c518a5404b" />
 
 Showing camera metadata.
+
+Team Meeting: Team is making steady progress, we are going in a good direction.
 
 ### Week 10:
 
@@ -222,9 +232,11 @@ Got very sick this week so was not able to get much done at all...
 
 Did a little bit of research and it seems like issue can be fixed if I publish the correct TF frame for Rviz2 to see
 
+TODO: Look into how I can use TF frames to communicate between these 2 environments.
+
 ### Week 12:
 
-To publish TF fram run in a new terminal:
+To publish TF frame run in a new terminal:
 ros2 run tf2_ros static_transform_publisher 0 0 0 0 0 0 world thermal_camera_8bit/link/thermal_camera_8bit
 
 In Rviz2 under global options, go to drop down menu of fixed frame and select the thermal_camera_8bit
@@ -235,6 +247,16 @@ A cone of the camera view should appear
 
 Almost there but it seems like the actual image being viewed by the thermal camera is not being sent to Rviz2, just the camera "viewing angle"
 
+Team Meeting: Making plan for final presentation
+
+### Week 13-14:
+
+Did a bit more research on TF frames/the issue aboce, but was not able to debug issue in time to put it on final presentation.
+Ideally I can get this issue figured out early next semester. Overall, seems like a decent stopping point with good progress made on getting the heat sensor working. I think we are close to having a working heat sensor!
+
+Apart from debugging, spent some time working on final presentation.
+
+Team Meeting: Discussing presentation
 
 
 
