@@ -231,10 +231,12 @@ I killed it, and some log files were produced when I checked the results directo
 DNP3 had its own set of issues, being unable to run. It kept on saying uv command not found, even though I was using the latest version of python and on the latest repo branch, with Sam and Kaden suggested as potential fixes.
 <img width="572" height="61" alt="image" src="https://github.com/user-attachments/assets/d3a29876-70cc-4fce-961b-27826d53d0d6" />
 
-Sam later came and tried running some other commands in my terminal. We stumbled upon a segfault, which Sam told me was known for GridLabD. He told me this has been a known inssue on Mac for a few years, and they even released a "fix". which our VIP pulled into our code, but it still didn't work well. There was no way to continue proceeded on the new Macs with nix, Sam said. We should look into other ways for the future.
+Sam later came and tried running some other commands in my terminal. We stumbled upon a segfault, which Sam told me was known for GridLabD. He told me this has been a known issue on Mac for a few years, and they even released a "fix". which our VIP pulled into our code, but it still didn't work well. There was no way to continue proceeded on the new Macs with nix, Sam said. We should look into other ways for the future.
 
 # Fall 2025 Week 12 (11/3-11/7)
+- [X] Attempt to get GridLab-D running on Mac using Rosetta to emulate x86_64 on Apple Silicon
 
+Kaden doesn't have a Mac, but since Chungman and I both have Macs, he told us to attempt this. Kaden explained to us that this is the solution the GridLab-D people gave themselves, and we should attempt to replicate by following [these instructions](https://github.com/gridlab-d/gridlab-d/issues/1397).
 
 # Fall 2025 Week 13 (11/10-11/14)
 
