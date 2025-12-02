@@ -249,8 +249,20 @@ I followed all the steps to install nix, and with a little trouble I as able to 
 
 # Fall 2025 Week 13 (11/10-11/14)
 
+We were running out of options at this point. Kaden had one last idea. Kaden told us that the "Networking_team branch has been updated to move from Nix to Docker." He sent us the README at this [link](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md), and told us to delete our existing clone of the repo before attempting the README steps. He said a git pull might work, but it would be safer to reclone, which he had tested.
+
+I was able to get through all the installing steps in the README file, without any major issues. Post installation steps went very smoothly for me too. My issues started when I tried running the GridLab-D example. This is the error I got and I wasn't able to debug it. Chungman and Kaden weren't sure how to handle it either.
+
+<img width="2552" height="1480" alt="image" src="https://github.com/user-attachments/assets/de0efba4-3c7b-46cc-88a4-e5f9fe53a820" />
+
+At least 3 of us attempted to run the Grid-Lab D example. Me, Chungman, and 1 or 2 others. All of us made it through the installation and post-installation steps, but running the Grid-Lab D example is what gave us trouble. Now the surprising part was that we all were facing different issues even though we were all on MacOS. My issue was quite different than Chungman's, as was his quite differen't than mine. We both have different chips, as I have M3 and I believe Chungman has M1. Maria was on a Window's laptop, and the example wasn't working properly for her either!
+
+Sam understood our struggles and frustration very well. He told us we shouldn't have to spend so much time debugging, we should be able to actually test out examples and write new code to test, which we are currently unable to do. A lot of this delayed our work on substation model development, which me, Maria, and Chungman wanted to spend more time on. Sam gracefully assured us that next semester we will have multiple laptops available for use during VIP session, all with the exact same hardware and OS, so that any debugging or fixes done for one computer will be done for all, and changes across laptops will be more smooth. We can spend less time debugging and more time actually debugging.
 
 # Fall 2025 Week 14 (11/17-11/21)
-
+- [X] Final Presentation
+- [X] Peer Evals
 
 # Fall 2025 Week 15 (11/24-11/28)
+
+Thanksgiving Break
