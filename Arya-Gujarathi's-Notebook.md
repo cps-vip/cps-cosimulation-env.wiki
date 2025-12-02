@@ -232,3 +232,14 @@ DNP3 had its own set of issues, being unable to run. It kept on saying uv comman
 <img width="572" height="61" alt="image" src="https://github.com/user-attachments/assets/d3a29876-70cc-4fce-961b-27826d53d0d6" />
 
 Sam later came and tried running some other commands in my terminal. We stumbled upon a segfault, which Sam told me was known for GridLabD. He told me this has been a known inssue on Mac for a few years, and they even released a "fix". which our VIP pulled into our code, but it still didn't work well. There was no way to continue proceeded on the new Macs with nix, Sam said. We should look into other ways for the future.
+
+# Fall 2025 Week 12 (11/3-11/7)
+
+
+# Fall 2025 Week 13 (11/10-11/14)
+
+
+# Fall 2025 Week 14 (11/17-11/21)
+
+
+# Fall 2025 Week 15 (11/24-11/28)
