@@ -241,7 +241,8 @@ Kaden doesn't have a Mac, but since Chungman and I both have Macs, he told us to
 I followed all the steps to install nix, and with a little trouble I as able to get nix successfully installed. The initial page Kaden provided was many people commenting they had similar Grid-Lab D issues on Mac, and that there is some issue that "cannot currently be fixed without a significant update to GridLAB's inter-module communication architecture." One fix that was provided was to use [Rosetta](https://support.apple.com/en-us/102527), which allows a Mac with Apple silicon to use apps that were made for an Intel Processor Mac. The Rosetta installation and execution didn't go too well for me. I made multiple attempt, spending a short amount of time over a few days to no avail. I wish I could have spent longer debugging but I had multiple exams this week. Chungman also ran into similar setup issues, here are some screenshots he sent me.
 
 
-![alt](<img width="1602" height="481" alt="image" src="https://github.com/user-attachments/assets/8a08cb15-7820-4ba1-8b25-b4dde93e884d" />)
+![alt](https://github.com/user-attachments/assets/8a08cb15-7820-4ba1-8b25-b4dde93e884d)
+
 
 
 ![alt](https://media.discordapp.net/attachments/1143369008033321030/1436426699805032669/511059082-9ef5741f-6a7e-4790-a7af-8472931d8189.png?ex=692fdcdc&is=692e8b5c&hm=2bb7c9ea13a8704641c2872f58616d15d863824cbd62936e41dc2a9fce870262&=&format=webp&quality=lossless)
