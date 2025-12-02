@@ -236,7 +236,12 @@ Sam later came and tried running some other commands in my terminal. We stumbled
 # Fall 2025 Week 12 (11/3-11/7)
 - [X] Attempt to get GridLab-D running on Mac using Rosetta to emulate x86_64 on Apple Silicon
 
-Kaden doesn't have a Mac, but since Chungman and I both have Macs, he told us to attempt this. Kaden explained to us that this is the solution the GridLab-D people gave themselves, and we should attempt to replicate by following [these instructions](https://github.com/gridlab-d/gridlab-d/issues/1397).
+Kaden doesn't have a Mac, but since Chungman and I both have Macs, he told us to attempt this. Kaden explained to us that this is the solution the GridLab-D people gave themselves, and we should attempt to replicate by following [these instructions](https://github.com/gridlab-d/gridlab-d/issues/1397). He gave us another [article](https://nixcademy.com/posts/nix-on-macos/) which told us to set up nix, as I figured there might have been some initial issues with how I installed nix.
+
+I followed all the steps to install nix, and with a little trouble I as able to get nix successfully installed. The initial page Kaden provided was many people commenting they had similar Grid-Lab D issues on Mac, and that there is some issue that "cannot currently be fixed without a significant update to GridLAB's inter-module communication architecture." One fix that was provided was to use [Rosetta](https://support.apple.com/en-us/102527), which allows a Mac with Apple silicon to use apps that were made for an Intel Processor Mac. The Rosetta installation and execution didn't go too well for me. I made multiple attempt, spending a short amount of time over a few days to no avail. I wish I could have spent longer debugging but I had multiple exams this week. Chungman also ran into similar setup issues, here are some screenshots he sent me.
+
+![alt](<img width="1602" height="481" alt="image" src="https://github.com/user-attachments/assets/6cf2672c-0cb4-4ffa-b13b-a8c72218430d" />)
+![alt](https://media.discordapp.net/attachments/1143369008033321030/1436426699805032669/511059082-9ef5741f-6a7e-4790-a7af-8472931d8189.png?ex=692fdcdc&is=692e8b5c&hm=2bb7c9ea13a8704641c2872f58616d15d863824cbd62936e41dc2a9fce870262&=&format=webp&quality=lossless)
 
 # Fall 2025 Week 13 (11/10-11/14)
 
