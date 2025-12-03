@@ -1,3 +1,51 @@
+# 11/13
+## Learnings about ARP/MITM attacks
+
+* ARP is the glue between IP (L3) and Ethernet (L2): it’s how a host maps IP → MAC in its ARP table.
+* ARP poisoning only works if the attacker is on the same L2 broadcast domain as the victims (same switch/VLAN) so forged ARP replies actually update the victims’ ARP tables.
+* If there’s NAT, a VM boundary, or a virtual bridge in between, you can easily end up poisoning ARP in a virtual network that the real devices never see.
+
+## How Docker’s internal networking actually works
+
+* Each container gets a virtual NIC (end of a veth pair) connected to a Linux bridge (docker0) on a private subnet (e.g., 172.17.x.x).
+
+* The host routes/NATs that traffic out through the physical NIC to the real LAN.
+
+## On “real” Linux, you can do:
+
+* --network host → container shares the host’s network namespace and physical NIC.
+
+* macvlan → give containers their own MAC/IP directly on the LAN.
+
+* On macOS/Windows, Docker Desktop hides all of this inside a Linux VM, so the containers are at least one network hop away from the actual Ethernet segment.
+
+## Why --network host didn’t save me on macOS/Windows
+
+* On native Linux, --network host is powerful: the container basically is the host from a networking perspective.
+
+* On Docker Desktop (macOS/Windows), --network host only shares the VM’s network stack, not the real host OS NIC.
+
+* Practically: ARP frames from a container never directly hit the physical NIC or the Netgear switch; they die inside the VM’s virtual world.
+
+## Why Asahi/Ubuntu on the M3 Mac wasn’t viable
+
+* The Asahi installer explicitly reported: M3 MacBook Pro not supported yet.
+
+* Their device matrix shows M3 support as “no installer” and many critical features (GPU, Wi-Fi, Ethernet) as TBA/WIP.
+
+* There is no supported path to run a stable Linux kernel directly on the M3.
+
+* Even a hacked dev setup would be too unstable for ROS 2 + low-level networking work.
+
+## Why docker-mac-net-connect didn’t fix the ARP problem
+
+* docker-mac-net-connect makes it easier for macOS → containers (host can route into Docker’s internal network).
+
+* It does not move containers onto the physical LAN or give them direct access to the host’s NIC.
+
+* It solves a routing/“reachability” problem, not the L2 / ARP domain problem I needed for MITM.
+
+
 
 # 11/6
 
