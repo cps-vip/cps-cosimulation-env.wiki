@@ -318,7 +318,16 @@ Sam understood our struggles and frustration very well. He told us we shouldn't 
 # Fall 2025 Week 14 (11/17-11/21)
 - [X] Final Presentation
 - [X] Peer Evals
-I completed my Peer Evals. I also presented my slides during the meeting for the final presentation. In the first slide, blue represents goals we accomplished this semester, and red represents goals we have yet to accomplish, either short term or long term.
+
+## Team Meeting
+
+We discussed ideas about what to include in our slides for the final presentation.
+## Independent
+I completed my Peer Evals, and I completed my slides.
+
+## In Class Meeting
+
+ I also presented my slides during the meeting for the final presentation. In the first slide, blue represents goals we accomplished this semester, and red represents goals we have yet to accomplish, either short term or long term.
 
 The second slide is stuff I put together based on the fact that I am one of few returning VIP members on my team, most of the others are graduating or finished their 3 VIP semesters. It was some feedback and suggestions I had to make work flow more smoothly next semester, a lot of which was already mentioned by Sam.
 
