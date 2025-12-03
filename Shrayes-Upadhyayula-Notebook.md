@@ -1,3 +1,27 @@
+# 11/20
+Big update is editing/making final presentation --> below is plans for future
+
+## Proper Linux environment
+
+* Install Ubuntu on the Windows laptop (dual boot) so there is one bare-metal Linux host on the Netgear LAN.
+* Add a second Linux box (or NUC) dedicated to ROS 2 to separate “attacker” and “target/ICS” roles cleanly -> prob ask GTRI for one?
+
+## Rebuild ROS + ARP lab
+
+* Plug Linux host(s) and other endpoints directly into the Netgear switch/router on a single flat subnet.
+* Run ROS 2 natively so traffic is visible directly on the physical NIC.
+
+## Re-run the MITM scenario with real ARP reach
+
+* From the Linux attacker host:
+> * Perform ARP poisoning against the ROS 2 host and gateway.
+> * Capture traffic with Wireshark while the ROS graph is active.
+
+* Compare:
+> * Baseline ROS + baseline PCAPs vs. ARP-poisoned ROS + PCAPs.
+
+* Apply prior created runbook
+
 # 11/13
 ## Learnings about ARP/MITM attacks
 
