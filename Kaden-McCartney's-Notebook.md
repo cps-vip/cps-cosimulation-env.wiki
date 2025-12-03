@@ -1,4 +1,13 @@
 # Fall 2025
+## 12/01 - 12/07
+- [X] Finish final paper
+
+As the semester wraps up, the only thing left is the final paper. I updated my part to include details on the build system and environment. Since I graduate in a few weeks, I will try to leave a large entry detailing where progress left off for the project for future students to reference.
+
+## 11/24 - 11/30
+
+Thanksgiving break
+
 ## 11/17 - 11/23
 - [X] Finish the final presentation
 
