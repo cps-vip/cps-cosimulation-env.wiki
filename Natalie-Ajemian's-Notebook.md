@@ -28,7 +28,7 @@
 
 ## Week 4 (9/8 - 9/12)
 * 4th meeting on Thursday, 9/11
-    *   
+    *   Heard it was productive! Sadly looks like my time conflict class requires mandatory attendance and therefore I will not be able to show up.
 * 2nd subteam meeting on Wednesday, 9/10
     * Discussed how we will onboard new kids. We recommended Joseph Masson's appendix for installing the current version of everything, but it may not be fully updated.
     * Nguyen suggested watching the NAV2 videos again. I will probably rewatch those to get back in the swing of things. I may also try re-attempting everything from my notebook from last semester just to ensure things still work correctly.
@@ -39,9 +39,6 @@
     * Attempted to create a sub-subteam meeting since more than half of us are remote this semester. Currently, there are literally no times that we all are free. I will continue working on this.
 
 ## Week 5 (9/15 - 9/19)
-* 5th meeting on Thursday, 9/18
-    *   
-
 * 3rd subteam meeting on Wednesday, 9/17
     * Few updates (some of the new kids are having difficulties pulling the new image down).
     * I should probably make an updated version of Joseph's onboarding stuff.
@@ -50,28 +47,36 @@
     * Had 3 exams this week and was absolutely swamped.
 
 ## Week 6 (9/22 - 9/26)
-* 6th meeting on Thursday, 9/25
-    *   
 * 4th subteam meeting on Wednesday, 9/24
-    *  
+    * There will be a guest speaker this week, so not too much progress.
+    * Midterm paper is coming up so we should start working on that
+    
 * Personal time
-    *
+    *  I asked Nguyen about what to do to automatically send goal positions to the NAV. So far we have no leads. I did some cursory research on Google and found the following potential tutorials.
+        * Wiki: [Ros Wiki - requires multiple prereqs](https://wiki.ros.org/navigation/Tutorials/SendingSimpleGoals) 
+        * Automatic Addison: [Uses Foxy 😢, but potentially helpful resource](https://automaticaddison.com/how-to-send-goals-to-the-ros-2-navigation-stack-nav2/)
+        * [Includes some base code to work off of, somewhat promising](https://hotblackrobotics.github.io/en/blog/2018/01/29/seq-goals-py/)
+        
 
 ## Week 7 (9/29 - 10/3)
-* 7th meeting on Thursday, 10/2
-    *   
 * 5th subteam meeting on Wednesday, 10/1
-    *  
+    * People were still somewhat confused about how the robot works, so we went over it a little. 
+    * Midterm presentation is next week, so we gotta prep for that. I explained some of how it works to the newcomers.
 * Personal time
-    *
+    * Busy week with midterms. Was not able to hit any of the tutorials but started reading through. Nguyen mentioned working on the moving robot tutorial that Joseph worked on. That might be a good next step.
+    * Worked on the paper sections for navigation.
 
 ## Week 8 (10/6 - 10/10)
 * 8th meeting on Thursday, 10/9
-    *   
+    * Successful midterm presentation from what I've heard! My audio worked I guess.
+    * [Fall 2025 Presentation](https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?pli=1&slide=id.g326ea059187_3_4366#slide=id.g326ea059187_3_4366)
+
 * 6th subteam meeting on Wednesday, 10/8
-    *  
+    *  Short, mostly making sure everyone's slides are up to date.
+
 * Personal time
-    *
+    * Looked over the slides and tweaked for accuracy.
+    * 
 
 ## Week 9 (10/13 - 10/17)
 * 9th meeting on Thursday, 10/16
