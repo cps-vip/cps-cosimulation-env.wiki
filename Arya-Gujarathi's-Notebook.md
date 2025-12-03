@@ -1,5 +1,5 @@
 # Fall 2025 Week 1 (8/18-8/22)
-
+## In Class Meeting
 Had virtual meeting with instructors. Covered syllabus, expectations for the class. Learned about what each subteam works with, and a brief overview of how electricity moved from power grids to individual homes.
 
 # Fall 2025 Week 2 (8/25-8/29)
@@ -86,7 +86,12 @@ To do:
 - [X] Decide where to start with modeling substation
 - [X] Research devices that should be used in our initial model, and purpose of each
 
-We have to find a "bare bones" substation model. We agreed to start from the very basics. Once we have a framework that works well and simple, then we can start to add more complicated devices and make it more functional to model real-world threats.
+## In Class Meeting
+We have to find a "bare bones" substation model. We agreed to start from the very basics.
+
+
+
+ Once we have a framework that works well and simple, then we can start to add more complicated devices and make it more functional to model real-world threats.
 
 https://pages.mtu.edu/~avsergue/EET3390/Lectures/CHAPTER6.pdf
 
@@ -109,6 +114,7 @@ To do:
 - [X] Diagram models and Networking brain dump
 
 
+Brief Discussions about Midterm Paper
 
 To be completely honest, most of the time I dedicated this week towards VIP was for the Midterm Paper and Presentation. As a first semester student of the VIP, I made sure to review the Final paper of last semester. I wanted to summarize what I read in last semester's final paper, specifically what related to power substations. I read about a 4-wheel-drive robot that can traverse on uneven terrain. This robot is an inspection robot for power substations. It can have its own sensors to detect valuable information that the power substation sensors alone cannot detect. The robot also uses LiDAR for navigation Thermal camera is also used for night vision.
 
@@ -117,6 +123,7 @@ I then made some additions to the midterm paper, after speaking to Maria. Around
 <img width="703" height="827" alt="image" src="https://github.com/user-attachments/assets/41e80a75-5b29-40cf-a3dc-0bac00211e60" />
 I had never worked on a group midterm paper before. This was good practice for me, especially getting to use the overleaf software for the first time. I also prepared some of my part for the midterm presentation.
 
+## In Class Meeting
 We were still unsure about where to start with our "bare bones" substation, so Sam guided us with a rough sketch we drew.
 <img
   src="https://github.com/user-attachments/assets/2a11ca91-8228-4ac8-89d3-99d55b52d7f2"
@@ -124,7 +131,7 @@ We were still unsure about where to start with our "bare bones" substation, so S
   style="max-width: 100%; height: auto; border-radius: 8px; display: block; margin: 0 auto;"
 />
 
-
+## Team Meeting
 During our meeting, Maria, Chungman, and I discussed another diagram we found online.
 
 <img width="757" height="752" alt="image" src="https://github.com/user-attachments/assets/ae7bae06-dd48-418a-b7b9-515b04e574b6" />
@@ -141,7 +148,13 @@ To do:
 - [X] Continue to develop substation model diagram
 
 
-We finished up and presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. Since I spent most of the week preparing for this, I wasn't able to focus as much as I would liked to on the other To dos. So more on those next week. During our meeting, Maria and I collectively decided we need to research which devices talk to the master in a substation. The master serves as a control center in a power substation. It can turn on and off certain devices, and receive data from them, especially sensors. We needed to figure out some basic devices to add to our model so that they can interact with the master.
+## In Class Meeting
+
+We finished up and presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. Since I spent most of the week preparing for this, I wasn't able to focus as much as I would liked to on the other To dos. So more on those next week. 
+
+## Team Meeting
+
+During our meeting, Maria and I collectively decided we need to research which devices talk to the master in a substation. The master serves as a control center in a power substation. It can turn on and off certain devices, and receive data from them, especially sensors. We needed to figure out some basic devices to add to our model so that they can interact with the master.
 
 # Fall 2025 Week 9 (10/13-10/17)
 
@@ -154,6 +167,16 @@ https://library.e.abb.com/public/7ce525aadd2a42588ca676cf7d125a61/3BUS095131_en_
 https://www.eaton.com/us/en-us/products/utility-grid-solutions/grid-automation-system-solutions/fundamentals-of-substation-automation.html
 
 https://cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/6118_SafeguardingIEDs_Web.pdf
+
+
+## In Class Meeting
+
+We agreed to continue research on devices needed for model. 
+
+
+## Team Meeting
+
+Me and Maria spoke about what devices our research would entail. We came to the conclusion that we should probably focus extra on the RTU.
 
 Based on the articles and research papers I read, I found (assuming the substation uses legacy SCADA) that the primary device the master retrieves information from is the RTU. The RTU (Remote Terminal Unit) serves as a important device, since it gathers information from equipment like transformers, circuit breakers, and sensors. It converts signals from analog to digital form before it sends those results to the master control system. The RTU also allows for remove controlling of substation functions. It can send status updates and quick measurements to uphold strict response time requirements. Lastly, RTUs can receive control signals from the master, which can include instructions to open or close circuit breakers. Overall, RTUs help automate a lot of the operations of modern substations. This is the crucial device that communicates with the master of a power substation, even in the distribution model.
 
@@ -176,6 +199,8 @@ To do:
 - [X] Look at code for existing devices, to understand how they already work
 - [X] Attempt to create code for RTU devices
 
+## In Class Meeting
+
 We decided that the main device we needed to connect to the master was the RTU. This was consistent across various models of distribution substations; the RTU was essential.
 
 After discussing with Sam, we understood that the bare bones parts of our transformer would be a few circuit breakers, a transformer, and a disconnector switch.
@@ -194,6 +219,8 @@ We pondered the idea of just updating the master to include RTU functionality in
 />
 
 
+
+## Team Meeting
 Maria sent me the GitHub [link](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/bay_level/bay_controllers.py) for the code of our existing devices:
 
 I began to review the [basic structure](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/device_base/device.py) for all devices. I soon realized that all devices should have certain functions in common. Specifically, initialize, activate, deactivate, and destroy, and getName. Only some devices implemented such methods though. For example, while initializing the switchGear device, one must set the name, protocol, various voltage ratings, status, and whether the gear is tripped. 
@@ -218,6 +245,12 @@ To do:
 - [X] Update changes and develop nix
 - [X] Build HELICS and GridLAB-D and test out examples (partially complete with errors)
 
+## Team Meeting
+
+Kaden gave us some installation instructions he wanted us to test out.
+
+
+## Independent
 
 I follow our VIP's GitHub [instructions](https://github.com/cps-vip/cps-cosimulation-env) for a clean install of nix and the required dependencies on Macs. It took longer than expected, and there were some leftover traces of old nix files that I had to delete before I could get this to work. Debugging took some time. I finally got the nix setup working:
 
@@ -231,12 +264,20 @@ I killed it, and some log files were produced when I checked the results directo
 DNP3 had its own set of issues, being unable to run. It kept on saying uv command not found, even though I was using the latest version of python and on the latest repo branch, with Sam and Kaden suggested as potential fixes.
 <img width="572" height="61" alt="image" src="https://github.com/user-attachments/assets/d3a29876-70cc-4fce-961b-27826d53d0d6" />
 
+
+## In Class Meeting 
+
+
 Sam later came and tried running some other commands in my terminal. We stumbled upon a segfault, which Sam told me was known for GridLabD. He told me this has been a known issue on Mac for a few years, and they even released a "fix". which our VIP pulled into our code, but it still didn't work well. There was no way to continue proceeded on the new Macs with nix, Sam said. We should look into other ways for the future.
 
 # Fall 2025 Week 12 (11/3-11/7)
 - [X] Attempt to get GridLab-D running on Mac using Rosetta to emulate x86_64 on Apple Silicon
 
+## Team Meeting
+
 Kaden doesn't have a Mac, but since Chungman and I both have Macs, he told us to attempt this. Kaden explained to us that this is the solution the GridLab-D people gave themselves, and we should attempt to replicate by following [these instructions](https://github.com/gridlab-d/gridlab-d/issues/1397). He gave us another [article](https://nixcademy.com/posts/nix-on-macos/) which told us to set up nix, as I figured there might have been some initial issues with how I installed nix.
+
+## Independent
 
 I followed all the steps to install nix, and with a little trouble I as able to get nix successfully installed. The initial page Kaden provided was many people commenting they had similar Grid-Lab D issues on Mac, and that there is some issue that "cannot currently be fixed without a significant update to GridLAB's inter-module communication architecture." One fix that was provided was to use [Rosetta](https://support.apple.com/en-us/102527), which allows a Mac with Apple silicon to use apps that were made for an Intel Processor Mac. The Rosetta installation and execution didn't go too well for me. I made multiple attempt, spending a short amount of time over a few days to no avail. I wish I could have spent longer debugging but I had multiple exams this week. Chungman also ran into similar setup issues, here are some screenshots he sent me.
 
@@ -246,6 +287,10 @@ I followed all the steps to install nix, and with a little trouble I as able to 
 
 
 ![alt](https://media.discordapp.net/attachments/1143369008033321030/1436426699805032669/511059082-9ef5741f-6a7e-4790-a7af-8472931d8189.png?ex=692fdcdc&is=692e8b5c&hm=2bb7c9ea13a8704641c2872f58616d15d863824cbd62936e41dc2a9fce870262&=&format=webp&quality=lossless)
+
+## In Class Meeting
+
+More unfruitful attempts at debugging
 
 # Fall 2025 Week 13 (11/10-11/14)
 
