@@ -90,9 +90,11 @@ To do:
 We have to find a "bare bones" substation model. We agreed to start from the very basics.
 
 
+## Team Meeting
+ Once we have a framework that works well and simple, then we can start to add more complicated devices and make it more functional to model real-world threats. We agreed to continue researching various aspects of modeling substations, to broaden our understanding of the field before we dig in.
 
- Once we have a framework that works well and simple, then we can start to add more complicated devices and make it more functional to model real-world threats.
 
+## Independent
 https://pages.mtu.edu/~avsergue/EET3390/Lectures/CHAPTER6.pdf
 
 https://www.sciencedirect.com/topics/computer-science/distribution-substation
@@ -113,8 +115,8 @@ To do:
 - [X] More research on RTU specifically
 - [X] Diagram models and Networking brain dump
 
+## Independent
 
-Brief Discussions about Midterm Paper
 
 To be completely honest, most of the time I dedicated this week towards VIP was for the Midterm Paper and Presentation. As a first semester student of the VIP, I made sure to review the Final paper of last semester. I wanted to summarize what I read in last semester's final paper, specifically what related to power substations. I read about a 4-wheel-drive robot that can traverse on uneven terrain. This robot is an inspection robot for power substations. It can have its own sensors to detect valuable information that the power substation sensors alone cannot detect. The robot also uses LiDAR for navigation Thermal camera is also used for night vision.
 
@@ -147,10 +149,12 @@ To do:
 - [X] Midterm Presentation
 - [X] Continue to develop substation model diagram
 
+## Independent
 
+Continue to develop slides and prepare for Midterm Presentation
 ## In Class Meeting
 
-We finished up and presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. Since I spent most of the week preparing for this, I wasn't able to focus as much as I would liked to on the other To dos. So more on those next week. 
+Presented the midterm presentation. I feel our team did a nice job, we were well prepared and confident of our findings that we presented. I was able to discuss our decision use chose the distribution model of substation, and our plans to develop a bare bones model and eventually add more devices. Since I spent most of the week preparing for this, I wasn't able to focus as much as I would liked to on the other To dos. So more on those next week. 
 
 ## Team Meeting
 
@@ -180,7 +184,7 @@ Me and Maria spoke about what devices our research would entail. We came to the 
 
 Based on the articles and research papers I read, I found (assuming the substation uses legacy SCADA) that the primary device the master retrieves information from is the RTU. The RTU (Remote Terminal Unit) serves as a important device, since it gathers information from equipment like transformers, circuit breakers, and sensors. It converts signals from analog to digital form before it sends those results to the master control system. The RTU also allows for remove controlling of substation functions. It can send status updates and quick measurements to uphold strict response time requirements. Lastly, RTUs can receive control signals from the master, which can include instructions to open or close circuit breakers. Overall, RTUs help automate a lot of the operations of modern substations. This is the crucial device that communicates with the master of a power substation, even in the distribution model.
 
-
+## Independent Research
 
 PMUs measure voltage, frequency, and rate of change of frequency. Every single measurement is time-stamped with a value synchronized by the GPS. This allows for phasor data from many substation to all be aligned. Communication standards such as IEEE C37.118 exist to transfer synchronized data. Their relation to the master will be discussed shortly.
 
@@ -221,7 +225,9 @@ We pondered the idea of just updating the master to include RTU functionality in
 
 
 ## Team Meeting
-Maria sent me the GitHub [link](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/bay_level/bay_controllers.py) for the code of our existing devices:
+Maria sent me the GitHub [link](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/bay_level/bay_controllers.py) for the code of our existing devices. I wanted t dedicate time to understanding the existing ones before I attempted to develop new ones.
+
+## Independent
 
 I began to review the [basic structure](https://github.com/cps-vip/cps-cosimulation-env/blob/Device_modeling_subteam01/device_modeling/src/device_base/device.py) for all devices. I soon realized that all devices should have certain functions in common. Specifically, initialize, activate, deactivate, and destroy, and getName. Only some devices implemented such methods though. For example, while initializing the switchGear device, one must set the name, protocol, various voltage ratings, status, and whether the gear is tripped. 
 
@@ -293,20 +299,34 @@ I followed all the steps to install nix, and with a little trouble I as able to 
 More unfruitful attempts at debugging
 
 # Fall 2025 Week 13 (11/10-11/14)
-
+## Team Meeting
 We were running out of options at this point. Kaden had one last idea. Kaden told us that the "Networking_team branch has been updated to move from Nix to Docker." He sent us the README at this [link](https://github.com/cps-vip/cps-cosimulation-env/blob/Networking_team/README.md), and told us to delete our existing clone of the repo before attempting the README steps. He said a git pull might work, but it would be safer to reclone, which he had tested.
 
+
+## Independent
 I was able to get through all the installing steps in the README file, without any major issues. Post installation steps went very smoothly for me too. My issues started when I tried running the GridLab-D example. This is the error I got and I wasn't able to debug it. Chungman and Kaden weren't sure how to handle it either.
 
 <img width="2552" height="1480" alt="image" src="https://github.com/user-attachments/assets/de0efba4-3c7b-46cc-88a4-e5f9fe53a820" />
 
 At least 3 of us attempted to run the Grid-Lab D example. Me, Chungman, and 1 or 2 others. All of us made it through the installation and post-installation steps, but running the Grid-Lab D example is what gave us trouble. Now the surprising part was that we all were facing different issues even though we were all on MacOS. My issue was quite different than Chungman's, as was his quite differen't than mine. We both have different chips, as I have M3 and I believe Chungman has M1. Maria was on a Window's laptop, and the example wasn't working properly for her either!
 
+
+## In Class Meeting
+
 Sam understood our struggles and frustration very well. He told us we shouldn't have to spend so much time debugging, we should be able to actually test out examples and write new code to test, which we are currently unable to do. A lot of this delayed our work on substation model development, which me, Maria, and Chungman wanted to spend more time on. Sam gracefully assured us that next semester we will have multiple laptops available for use during VIP session, all with the exact same hardware and OS, so that any debugging or fixes done for one computer will be done for all, and changes across laptops will be more smooth. We can spend less time debugging and more time actually debugging.
 
 # Fall 2025 Week 14 (11/17-11/21)
 - [X] Final Presentation
 - [X] Peer Evals
+I completed my Peer Evals. I also presented my slides during the meeting for the final presentation. In the first slide, blue represents goals we accomplished this semester, and red represents goals we have yet to accomplish, either short term or long term.
+
+The second slide is stuff I put together based on the fact that I am one of few returning VIP members on my team, most of the others are graduating or finished their 3 VIP semesters. It was some feedback and suggestions I had to make work flow more smoothly next semester, a lot of which was already mentioned by Sam.
+
+
+<img width="1180" height="659" alt="image" src="https://github.com/user-attachments/assets/fd04b88b-3b23-4cad-8464-131846e7801f" />
+
+<img width="1062" height="434" alt="image" src="https://github.com/user-attachments/assets/75055434-142b-4cd2-8efc-251165ca00dd" />
+
 
 # Fall 2025 Week 15 (11/24-11/28)
 
