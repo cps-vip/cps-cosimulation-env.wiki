@@ -331,3 +331,9 @@ The second slide is stuff I put together based on the fact that I am one of few 
 # Fall 2025 Week 15 (11/24-11/28)
 
 Thanksgiving Break
+
+# Fall 2025 Week 16 (11/31-12/2)
+
+Work on Final Paper. All additions by me (both text and bib) can be seen [here](https://www.overleaf.com/project/68d6ae3785f57d39b0612012).
+
+Wanted to thank Sam and William for such a great semester. You were both always more than happy to assist me.
