@@ -40,8 +40,27 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 * looking at some gridlabd tutorials, not sure how much I want to get into it, would rather just familiar before connecting it to other parts
 <img width="1127" height="206" alt="image" src="https://github.com/user-attachments/assets/a6396b3c-f3a4-4b6e-8091-73798a1e0aba" />
 * currently some issues, will review others' notebooks to see if I should do this a different way
+
 # 10/2 - 10/9
 * midterm presentation, made some minor changes but not too much to report on, once again recorded voice
+
+# 10/9 - 10/23
+
+
+# 10/23 - 10/30
+
+# 10/30 - 11/6
+
+
+# 11/6 - 11/13
+
+
+# 11/13 - 11/20
+
+
+# 11/20 - 11/27
+
+# 11/27 -
 
 
 
