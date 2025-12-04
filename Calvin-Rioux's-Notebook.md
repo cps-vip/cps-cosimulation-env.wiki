@@ -45,6 +45,18 @@ I don't feel a large need to make the shift over, will always be in mind if I ru
 * midterm presentation, made some minor changes but not too much to report on, once again recorded voice
 
 # 10/9 - 10/23
+* running a gridlab-d demo, getting ''"C:\GridLAB-D 5.3.0"\gridlabd.exe' is not recognized as an internal or external command,
+operable program or batch file," likely just need to have my environment set up correctly.
+
+* "ERROR    [INIT] : demo_full.glm looks like a version 1.x GLM files, please convert this file to new style before loading
+demo_full.glm(1): load failed at or near 'end of line...'
+FATAL    [INIT] : shutdown after command line rejected"
+
+* demo_full.glm(14): syntax error at 'start_time "202...'
+demo_full.glm(14): expected clock block closing }
+demo_full.glm(12): load failed at or near 'clock {...'
+FATAL    [INIT] : shutdown after command line rejected
+
 
 
 # 10/23 - 10/30
