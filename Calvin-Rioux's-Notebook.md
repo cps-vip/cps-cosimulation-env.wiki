@@ -68,8 +68,14 @@ FATAL    [INIT] : shutdown after command line rejected
 * having some trouble with the vm again not sure what I did last time, probably should've recorded it better 
 <img width="1695" height="759" alt="image" src="https://github.com/user-attachments/assets/b35bcce6-e1a8-4bec-bf0d-f8f5892152eb" />
 * consider going back to ubuntu install since that worked in the past
+<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/d982785b-e3e8-411f-8d71-2ecd2f4faf85" />
+* kinda works also kinda crashed everything. I'm not sure why everything I used before is breaking. I will have to restart a lot of things
 
 # 10/30 - 11/6
+* Thinking I can use the built in nav2 waypoint follower tool along with detected faults from gridlab-d in helics to put things together, so looking at demos for that trying to learn more about it.
+* I gave it an attempt and not much was gained, couldn't really get anything to work and was frustrating.
+* Decided to watch this video on it to make better progress
+<img width="1156" height="889" alt="image" src="https://github.com/user-attachments/assets/6a46a85e-4e82-48cd-9512-4d6ec252f939" />
 
 
 # 11/6 - 11/13
@@ -78,13 +84,8 @@ FATAL    [INIT] : shutdown after command line rejected
 # 11/13 - 11/20
 
 
-# 11/20 - 11/27
-
-
-
-
-
-
+# 11/20 - 
+* Final paper, mostly went through and made sure everything connected well and made sense, did not have anything too significant or new sections to make.
 
 
 # Spring 2025
