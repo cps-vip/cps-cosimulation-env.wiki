@@ -68,79 +68,80 @@
 
 ## Week 8 (10/6 - 10/10)
 * 8th meeting on Thursday, 10/9
-    * Successful midterm presentation from what I've heard! My audio worked I guess.
-    * [Fall 2025 Presentation](https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?pli=1&slide=id.g326ea059187_3_4366#slide=id.g326ea059187_3_4366)
+    * Successful midterm presentation from what I've heard! My audio worked I guess!
+    * [Fall 2025 Midterm Presentation](https://docs.google.com/presentation/d/1xBhMsAR3wtNfLIh9K1_uX6pKQGoEuB4NYjrdfMEJkyo/edit?pli=1&slide=id.g326ea059187_3_4366#slide=id.g326ea059187_3_4366)
 
 * 6th subteam meeting on Wednesday, 10/8
     *  Short, mostly making sure everyone's slides are up to date.
 
 * Personal time
     * Looked over the slides and tweaked for accuracy.
-    * 
+    * Read through [https://hotblackrobotics.github.io/en/blog/2018/01/29/seq-goals-py](https://hotblackrobotics.github.io/en/blog/2018/01/29/seq-goals-py/) to learn more about topics and publishers. This looks promising.
 
 ## Week 9 (10/13 - 10/17)
-* 9th meeting on Thursday, 10/16
-    *   
 * 7th subteam meeting on Wednesday, 10/15
-    *  
+    * Learned Nguyen has completed the goal of automatically sending goal positions. 
+    * TODO: reach out to Nguyen about what part of the project I should work on.
+
 * Personal time
-    *
+    * Started working through the tutorial I found. Got stuck trying to figure out which versions I need to be using.
+    * Contacted Nguyen about changing gears to work on something else.
 
 ## Week 10 (10/20 - 10/24)
-* 10th meeting on Thursday, 10/23
-    *   
 * 8th subteam meeting on Wednesday, 10/22
-    *  
+    * Nothing so far. Everyone is busy with midterms 😬. We called it short.
+
 * Personal time
-    *
+    * Had a busy midterm project week for some classes. Not too much progress.
+    * Heard back from Nguyen eventually. He mentioned reaching out to Esha.
+    * TODO: Reach out to Esha
 
 ## Week 11 (10/27 - 10/31)
-* 11th meeting on Thursday, 10/30
-    *   
 * 9th subteam meeting on Wednesday, 10/29
-    *  
+    * Update that I will be working on learning more about fault detection with Esha.
 * Personal time
-    *
+    * Reached out to Esha about working on learning about fault detection
+    * Started reading through the previous final paper to see Safiy's work on fault detection
+        * To be honest, I know very little.
 
 ## Week 12 (11/3 - 11/7)
-* 12th meeting on Thursday, 11/6
-    *   
 * 10th subteam meeting on Wednesday, 11/5
-    *  
+    * Missed due to work conflict. I will ask the Mission subteam for any updates.
+        * No updates other than people are busy and working a bit on their own things.
+
 * Personal time
-    *
+    * Busy with work. No response yet about what we're doing with fault detection.
+    * Finished reading through midterm paper. Very simply, this is what I have inferred:
+        * An open-conductor fault is injected in GridLAB-D using the eventgen object, causing phase currents and total load to drop near zero during the fault period.
+        * The Control Center federate detects the fault by checking when the real part of the total load falls below a small threshold and immediately publishes a /gridfault ROS2 message.
+        * That ROS2 message is then used to cue the robot’s navigation system so it can move toward and inspect the faulted substation component within the HELICS–ROS co-simulation.
 
 ## Week 13 (11/10 - 11/14)
-* 13th meeting on Thursday, 11/13
-    *   
 * 11th subteam meeting on Wednesday, 11/12
-    *  
+    * Few updates. Working on learning more about fault detection. I'm skimming Safiy's notebook for ideas.
+    * Need to get working on the final presentation
 * Personal time
-    *
+    * Heard from Esha that we need to go into [https://github.com/cps-vip/cosim-fault-injection](https://github.com/cps-vip/cosim-fault-injection) and add a new publisher in Relay federate and a subscription in transmission so that they both can communicate when a fault occurs and send it to ROS2 node. This will help connect up the actual fault to the robot's sensors. What I don't fully understand is what sensor we are utilizing.
+    * Used some time to try going through a tutorial. 
 
 ## Week 14 (11/17 - 11/21)
 * 14th meeting on Thursday, 11/20
-    *   
+    * Final presentation went smoothly!
+
 * 12th subteam meeting on Wednesday, 11/19
-    *  
+    * Gotta finish the final paper after break.
+    * Missed this due to work conference. 
+
 * Personal time
-    *
+    * Worked a bit on final presentation slides and touching up. Here's to a *final* final presentation!
 
 ## Week 15 (11/24 - 11/28)
-* 15th meeting on Thursday, 11/27
-    *   
-* 13th subteam meeting on Wednesday, 11/26
-    *  
-* Personal time
-    *
+Happy Thanksgiving! 🍂 
 
 ## Week 16 (12/1 - 12/5)
-* 16th meeting on Thursday, 12/4
-    *   
-* 14th subteam meeting on Wednesday, 12/3
-    *  
 * Personal time
-    *
+    * Updated notebook! Studied for finals! 
+    * Touched up final paper for accuracy to the semester and this year's work.
 
 # **Spring 2025 Notebook**
 
