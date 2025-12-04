@@ -57,9 +57,15 @@ demo_full.glm(14): expected clock block closing }
 demo_full.glm(12): load failed at or near 'clock {...'
 FATAL    [INIT] : shutdown after command line rejected
 
-
+* issue persists, it seems when I get rid of one another one pops up, I will scratch this one and try again with a different one another time
 
 # 10/23 - 10/30
+
+* will try looking through safiy's notebook to see what works
+* pivot to checking out the navigation side of things 
+<img width="1732" height="910" alt="image" src="https://github.com/user-attachments/assets/f49ecc5f-a09f-43e8-9467-4ef26eadf20b" />
+* seems my environment is not working as it once did, will troubleshoot
+
 
 # 10/30 - 11/6
 
@@ -72,7 +78,6 @@ FATAL    [INIT] : shutdown after command line rejected
 
 # 11/20 - 11/27
 
-# 11/27 -
 
 
 
