@@ -1,4 +1,17 @@
+# 8/21/25
+Looked briefly into Xin Zhao's notebook to rethink my life choices
+https://github.com/cps-vip/cps-cosimulation-env/wiki/Xin-Zhao-Notebook#power-system
 
+# 9/4/25 
+Found interesting link on AES-GCM-256 encryption
+https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-38d.pdf
+
+# 9/18
+Link on how to convert a DNP3 outstation as a TLS server
+https://www.overleaf.com/9167837843pcxktnzrqdsg#c007bd
+
+# 10/2
+Ran some tests on my own, having difficulties; will ask later on help.
 
 # 8/29/24
 Fresh start. 
