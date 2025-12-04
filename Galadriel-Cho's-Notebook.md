@@ -131,5 +131,5 @@ Integration of ROS and HELICS for Line Inspection Robots"
 
 (Note that the ports are different, 6081 and 6082 respectively)
 
-## Week 12 - 11/20/2025
+## Week 13 - 11/20/2025
 - Class final presentation! Talked about my talker-listener nodes MITM exploration. Discussed Docker networking allowing for packets to be sent between containers, the issues with Windows not allowing for the net=host argument.
