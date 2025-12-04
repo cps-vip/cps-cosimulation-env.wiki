@@ -130,3 +130,6 @@ Integration of ROS and HELICS for Line Inspection Robots"
 <img width="960" height="575" alt="image" src="https://github.com/user-attachments/assets/945ee2ec-016c-40bc-b702-99677ac239b8" />
 
 (Note that the ports are different, 6081 and 6082 respectively)
+
+## Week 12 - 11/20/2025
+- Class final presentation! Talked about my talker-listener MITM exploration, what worked, what didn't
