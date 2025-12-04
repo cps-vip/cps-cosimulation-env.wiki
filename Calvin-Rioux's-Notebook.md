@@ -65,7 +65,9 @@ FATAL    [INIT] : shutdown after command line rejected
 * pivot to checking out the navigation side of things 
 <img width="1732" height="910" alt="image" src="https://github.com/user-attachments/assets/f49ecc5f-a09f-43e8-9467-4ef26eadf20b" />
 * seems my environment is not working as it once did, will troubleshoot
-
+* having some trouble with the vm again not sure what I did last time, probably should've recorded it better 
+<img width="1695" height="759" alt="image" src="https://github.com/user-attachments/assets/b35bcce6-e1a8-4bec-bf0d-f8f5892152eb" />
+* consider going back to ubuntu install since that worked in the past
 
 # 10/30 - 11/6
 
