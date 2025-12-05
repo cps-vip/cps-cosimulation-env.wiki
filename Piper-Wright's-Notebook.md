@@ -1,7 +1,16 @@
 #   Fall 2025
 
+# Week 16 dec 1 - 5
+- [X] Work on paper
 
-# Week 14
+I did the executive summary of the paper, as the networking subteam did not have a large amount to add so Kayden and Alex covered that part. 
+
+
+# Week 15 nov 24 - 28
+
+We had Thanksgiving break this week, I didn't do anything.
+
+# Week 14 nov 17 - 21
 
 - [X] FINISH database update methods
 - [X] work on presentation and demo
