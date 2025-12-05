@@ -109,20 +109,24 @@ spring break, no device modeling team meeting
 * https://ieeexplore.ieee.org/document/7066594
 
 ## Week 9: 10/15-10/22
-* 
+* Looking into issues with inheritance
+* Since everything inherits from DNP3Outstation, they are inheriting access to the DNP3 control interface if I'm understanding it correctly (which gives an attacker root-level access if they have access to 1 device in the network)
+     * No permission tiers resulting in devices having access to methods that can update thresholds and reset relays
+     * If a bad actor gains access to 1 device in the network, they can potentially just start calling methods since there's no enforcing who's allowed to perform those actions.
+     * Need to implement rw privileges / roles
 
 ## Week 10: 10/22-10/29
-* Worked on threat model
-     * Looking into external entry points- from what the repo currently shows and what the networking team is trying to do, the DNP3 outstation level is the only place where the network can be accessed
-     * Through previous research on device vulnerabilities, ensuring that the entry point is controlled is the most effective way of blocking attacks by implementing allow-lists instead of blocklists.
-     * This ensures a zero-trust approach where we make sure that all traffic has to enter through specified port(s), rather than blocking ports that we think malicious traffic can come through.
-
-## Week 11: 10/29-11/5
 * Worked on threat model
 * Brainstorming what potential vulnerabilities could be exploited within the network
      * Mainly thinking about broken access control- since we have only a small number of people working on many devices, it's hard to implement access control to only the parts they are working on
      * But implementing access control should definitely be done in the future since this would put up blockers for a threat actor to move laterally though the network 
 * Also need to make sure default credentials aren't being used once we move past initial implementation stage.
+
+## Week 11: 10/29-11/5
+* Worked on threat model
+     * Looking into external entry points- from what the repo currently shows and what the networking team is trying to do, the DNP3 outstation level is the only place where the network can be accessed
+     * Through previous research on device vulnerabilities, ensuring that the entry point is controlled is the most effective way of blocking attacks by implementing allow-lists instead of blocklists.
+     * This ensures a zero-trust approach where we make sure that all traffic has to enter through specified port(s), rather than blocking ports that we think malicious traffic can come through.
 
 ## Week 12: 11/5-11/12
 * Fell sick this week, was unable to do much.
