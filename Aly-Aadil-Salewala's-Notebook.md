@@ -28,3 +28,23 @@
 
 # 10/09/2025
 * Was planning to present the slides, but was unable to due to personal circumstance
+
+#10/23/2025
+* Spoke with Sam about different topics in cybersecurity to work on in the VIP project
+
+#10/30/2025
+* Began research into DNP3 Secure and its applications
+* Researched how it DNP3 is currently implemented in our project
+
+11/13/2025
+* Begin working on Final Presentation Slides
+* Worked on making a script for the presentation
+
+# 11/20/2025
+* Presented the Final Presentation
+
+# 11/27/2025
+* Thanksgiving Break
+
+# 12/01/2025
+* Worked on and completed the Final Paper and ensured that it was submitted timely.
