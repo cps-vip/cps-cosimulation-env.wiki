@@ -79,10 +79,27 @@ FATAL    [INIT] : shutdown after command line rejected
 
 
 # 11/6 - 11/13
+* ended up just reinstalling nav2 and saving some files, really not sure what the issue was.
+* realize I lost my last attempt at the waypoint follower, but I was probably better off starting fresh anyways
+* got all the nodes running properly 
+<img width="795" height="639" alt="image" src="https://github.com/user-attachments/assets/340caae4-40c8-4ed4-9b20-9b56d39a3141" />
+* seems to be some issue with with amcl node (adaptive monte carlo localization) not publishing the map properly?
+* ran a different simulation to avoid that issue, now having some issues with my launch files, not sure everything is set up the way it needs to be, it's a bit hard to troubleshoot
+<img width="537" height="260" alt="image" src="https://github.com/user-attachments/assets/702fef05-05fc-4aea-acf0-aaa036ca06bb" />
 
 
 # 11/13 - 11/20
-
+* sourced a new turtlebot to use for now I think this fixes the issue
+* ros2 action send_goal /follow_waypoints nav2_msgs/action/FollowWaypoints "{
+  poses: [
+    { pose: { position: {x: 1.0, y: 0.0}, orientation: {w: 1.0} }, header: { frame_id: 'map' } },
+    { pose: { position: {x: 2.0, y: 1.0}, orientation: {w: 1.0} }, header: { frame_id: 'map' } },
+    { pose: { position: {x: 3.0, y: 0.0}, orientation: {w: 1.0} }, header: { frame_id: 'map' } }
+  ]
+}"
+manually sends a bunch of waypoints
+* next steps: somehow connect this to gridlab d with some existing demo, I really need to brush up more on gridlab-d to be able to do this
+* maybe could just try to add using waypoints with anyhting other than just typing it into the cmd
 
 # 11/20 - 
 * Final paper, mostly went through and made sure everything connected well and made sense, did not have anything too significant or new sections to make.
