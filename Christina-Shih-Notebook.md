@@ -85,3 +85,54 @@ spring break, no device modeling team meeting
 ## Week 5: 9/17-9/24
 * Bay Controller:
     * https://www.nozominetworks.com/blog/five-vulnerabilities-on-sel-451-allow-authentication-bypass-and-dos
+
+## Week 6: 9/24-10/1
+* Wireshark demonstration by Will
+* Led me to think about possible injection attacks that could alter the state of the device faster than the device would normally change state and how to potentially detect them.
+     * Need to implement periodic checksum? to make sure that values aren't being changed past a given threshold. 
+          * Potential attacks: modifying station messages (with incorrect sensor measurements / instructions)
+          * Timestamps also very important
+     * Detect based on suspicious source IPs or replay attacks that occur through duplicated messages
+     * Potential of creating detection rules based off of simulated abnormal activity in Wireshark?
+          * ex: match only source IP of 10.0.0.10 (example SCADA Master) can send DNP3 control commands
+
+## Week 7: 10/1-10/8
+* Preparation for midterm presentation- redid semester goal slides
+* Discussed with team what we can do for the rest of the semester to model what the current threat landscape looks like within our subteam.
+
+## Week 8: 10/8-10/15
+* Research into IEC61850 substation model
+     * As we know, legacy protocols such as DNP3 and Modbus have significant weaknesses (no or weak encryption/authentication, poor logging).
+     * IEC61850 provides more observability, which can help security by making the process of monitoring easier but it's not a 1 size fits all solution as it introduces more vulnerabilities through its connection to the internet.
+     * IEC61850 is more reliable and automated, need to do more research into it but might not be a viable path for us based off of existing work.
+* https://www.mdpi.com/2079-9292/12/15/3345
+* https://ieeexplore.ieee.org/document/7066594
+
+## Week 9: 10/15-10/22
+* 
+
+## Week 10: 10/22-10/29
+* Worked on threat model
+     * Looking into external entry points- from what the repo currently shows and what the networking team is trying to do, the DNP3 outstation level is the only place where the network can be accessed
+     * Through previous research on device vulnerabilities, ensuring that the entry point is controlled is the most effective way of blocking attacks by implementing allow-lists instead of blocklists.
+     * This ensures a zero-trust approach where we make sure that all traffic has to enter through specified port(s), rather than blocking ports that we think malicious traffic can come through.
+
+## Week 11: 10/29-11/5
+* Worked on threat model
+* Brainstorming what potential vulnerabilities could be exploited within the network
+     * Mainly thinking about broken access control- since we have only a small number of people working on many devices, it's hard to implement access control to only the parts they are working on
+     * But implementing access control should definitely be done in the future since this would put up blockers for a threat actor to move laterally though the network 
+* Also need to make sure default credentials aren't being used once we move past initial implementation stage.
+
+## Week 12: 11/5-11/12
+* Fell sick this week, was unable to do much.
+
+## Week 13: 11/12-11/19
+* Final presentation- detailed potential attack vectors and implementations to mitigate them in future semesters into the threat model and finalized the threat model diagram, wrote up bay controller and switchgear vulnerabilities.
+* Discussed future directions for the team for upcoming semesters.
+
+## Week 14: 11/19-11/26
+* Thanksgiving break
+
+## Week 15: 11/26-12/3
+* Final paper- rewrote introduction and conclusion for security team's part for this semester, expanded the threat modeling with work we did this semester, wrote the conclusion for the device modeling paper.
