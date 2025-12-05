@@ -127,7 +127,7 @@ Identify features, supported protocols, and its role in substations.
 * Threat modeling-device level & protocol level
 
 # 10/27/25
-* Tried to research on the 
+* Beginning threat model research and creation, as well as researching DNP3 Secure (learning about what it provides)
 # 11/2/25
 * Researched papers on the pitfalls as well as the benefits of DNP3 Secure.
 * Specifically its applications, benefits in confidentiality, integrity, and availability properties.
