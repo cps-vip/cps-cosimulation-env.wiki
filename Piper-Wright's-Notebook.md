@@ -58,6 +58,8 @@ PYTHON_GIL=0 uv run --python 3.14t --reinstall-package dnp3 run_fork_outstation.
 My changes are in the piperr branch on cps-cosimulation-env.  I made [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/d425252e5fb2ba49497f08475b2593b6f7723a00) for all my database update methods. Kayden made [this commit](https://github.com/cps-vip/cps-cosimulation-env/commit/2c97a3349a2638d84e4c43ef7b0895c823348581) after to add printfs for octet and analog output status transaction.  And I have also just made changes so that my terminal text is less messy. The changes in my commits have been in outstation.c, outstation.py, and run_fork_outstation.py. 
 
 
+We had the presentation and I gave my Demo. 
+At the Friday meeting, Alex Kayden and I talked about the paper. We don't have much to add so Kayden and Alex will work on the networking section and I'll do the executive summary when everyone's done with their parts. 
 
 
 # Week 13 Nov 10 - Nov 14
