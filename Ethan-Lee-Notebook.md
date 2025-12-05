@@ -108,3 +108,40 @@ Identify features, supported protocols, and its role in substations.
 # 9/15/25
 * Researching over the Hitachi Current transformer CA (230 - 800 kV).
 * Working on finding threat vulnerabilities and such.
+
+# 9/22/25
+* Under the weather, tried to continue research on implemented devices.
+# 9/29/25
+* Group meeting discussion on next steps to move forward as well as potential long term goals
+# 10/6/25
+* Continuing research on current transformer.
+* Currently working on the current transformer using: [https://www.hitachienergy.com/us/en/products-and-solutions/instrument-transformers/current-transformers-and-sensors/ca-230-800-kv?](https://www.hitachienergy.com/us/en/products-and-solutions/instrument-transformers/current-transformers-and-sensors/ca-230-800-kv?utm_source=chatgpt.com)
+# 10/13/25
+* Midterm presentation in class
+# 10/20/25
+* Spoke with Sam and reached some new goals:
+* Find firmware and do initial analysis on theorized vulnerabilities for sel-751
+* Identify edge cases to identify problems in device model 
+* Secure DNP3 alternative and DNP3 libraries secure functions
+* Research why DNP3 is insecure, how do available alternatives protect against it, and how would we implement it
+* Threat modeling-device level & protocol level
+
+# 10/27/25
+* Tried to research on the 
+# 11/2/25
+* Researched papers on the pitfalls as well as the benefits of DNP3 Secure.
+* Specifically its applications, benefits in confidentiality, integrity, and availability properties.
+* Though it has its benefits, DNP3 Secure does not have practical applications in the substation environment.
+# 11/10/25
+* Added information to the final presentation slides.
+* Removed necessary goals which were completed.
+* Updated necessary completed devices as well as worked on threat model for devices.
+# 11/17/25
+* Final presentation week.
+* Discussed with group over plans for next semester over security sub-team.
+# 11/24/25
+* School holiday
+# 12/1/25
+* Added information for final presentation on other implemented devices: bay controller, switchgear, etc, as well as the benefits of DNP3 Secure and its practicality.
+
+
