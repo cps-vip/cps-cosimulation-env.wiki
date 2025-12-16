@@ -1,4 +1,32 @@
 # Fall 2025
+## Final Entry
+
+I'm leaving this final entry as a guide for the networking team for the Spring 2026 semester. If you have any questions, feel free to ping me in the Discord server or send me an email at kaden.mccartney@gmail.com.
+
+### Branches and Repos
+
+<img width="1641" height="200" alt="image" src="https://github.com/user-attachments/assets/7ad82764-e93c-42b0-8004-f5f15e533e7a" />
+
+Currently, we have a [dnp3-example repo](https://github.com/cps-vip/dnp3-example) and the main [cps-cosimulation-env repo](https://github.com/cps-vip/cps-cosimulation-env). The dnp3-example repo should be considered deprecated since all of the work has been migrated to the cps-cosimulation-env repo.
+
+The cps-cosimulation-env repo has way too many branches. The main ones for the networking team's purposes are the [Networking_team branch](https://github.com/cps-vip/cps-cosimulation-env/tree/Networking_team), the [piperr branch](https://github.com/cps-vip/cps-cosimulation-env/tree/piperr), and the [Device_modeling_subteam01 branch](https://github.com/cps-vip/cps-cosimulation-env/tree/Device_modeling_subteam01). 
+
+These three branches are all strictly ahead of the main branch (i.e., not branched from a previous main commit). The main branch is thus the starting point for the features these branches add. 
+
+The Device_modeling_subteam01 branch started as the networking team's branch in the Spring 2025 semester, and turned into the device modeling sub-subteam's branch in the Fall 2025 semester. As such, it contains some networking code for DNP3, but this is very old and outdated. However, it contains the most up-to-date device models, and also has extremely useful documentation for DNP3 integration with device models. For example, this [rtu.py file](https://github.com/cps-vip/cps-cosimulation-env/blob/8bf9bb1d87be85f7e9723b9ba032682181e71bf8/device_modeling/src/rtu.py) contains a large starting comment explaining the DNP3 points for the RTU device. This information will be used by the networking team when integrating the finished DNP3 Python extension module in device models. Put more simply, this branch has up-to-date device models and the blueprints for DNP3 integration, but very old DNP3 code.
+
+The Networking_team branch is the main branch that the networking team used in the Fall 2025 semester. As such, it contains all of the DNP3 code that was carried over from the dnp3-example repo. In addition to all networking-related changes, it contains significant changes to the project's directory structure, build system, and dependency management. The up-to-date documentation for building/running the branch is contained in the top-level README.md. Note that the branch uses Docker, unlike all other branches. The Docker container is also different from the ROS-HELICS team's container.
+
+The piperr branch was made from the Networking_team branch for a final demo. The main difference is that the piperr branch works off the older Nix build environment instead of the newer Docker environment, meaning it is missing these two commits ([fa3c17c](https://github.com/cps-vip/cps-cosimulation-env/commit/fa3c17cc76298d794c35bc29204a7344c2a9633e) and [f4c06ec](https://github.com/cps-vip/cps-cosimulation-env/commit/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233)). This was done because Docker has issues on MacOS (due to Apple Silicon), so Piper was still using Nix for the final demo. This branch contains three extra commits adding DNP3 outstation database functionality ([d425252](https://github.com/cps-vip/cps-cosimulation-env/commit/d425252e5fb2ba49497f08475b2593b6f7723a00), [2c97a33
+](https://github.com/cps-vip/cps-cosimulation-env/commit/2c97a3349a2638d84e4c43ef7b0895c823348581), and [f8e3dc4](https://github.com/cps-vip/cps-cosimulation-env/commit/f8e3dc4be4aa74704c871b413c0b2d60218e7061)) while missing 
+
+### How to Proceed
+
+I think the first step will be merging the changes from the three branches into main. This will not be an easy task, and I think the easiest way would be to forgo using Git to do the merge, and instead have somebody manually compile the changes together. The first task will be deciding whether to use Docker or Nix
+
+
+
+
 ## 12/01 - 12/07
 - [X] Finish final paper
 
