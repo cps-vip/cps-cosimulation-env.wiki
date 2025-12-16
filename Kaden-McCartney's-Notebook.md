@@ -17,15 +17,15 @@ The Device_modeling_subteam01 branch started as the networking team's branch in 
 
 The Networking_team branch is the main branch that the networking team used in the Fall 2025 semester. As such, it contains all of the DNP3 code that was carried over from the dnp3-example repo. In addition to all networking-related changes, it contains significant changes to the project's directory structure, build system, and dependency management. The up-to-date documentation for building/running the branch is contained in the top-level README.md. Note that the branch uses Docker, unlike all other branches. The Docker container is also different from the ROS-HELICS team's container.
 
-The piperr branch was made from the Networking_team branch for a final demo. The main difference is that the piperr branch works off the older Nix build environment instead of the newer Docker environment, meaning it is missing these two commits ([fa3c17c](https://github.com/cps-vip/cps-cosimulation-env/commit/fa3c17cc76298d794c35bc29204a7344c2a9633e) and [f4c06ec](https://github.com/cps-vip/cps-cosimulation-env/commit/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233)). This was done because Docker has issues on MacOS (due to Apple Silicon), so Piper was still using Nix for the final demo. This branch contains three extra commits adding DNP3 outstation database functionality ([d425252](https://github.com/cps-vip/cps-cosimulation-env/commit/d425252e5fb2ba49497f08475b2593b6f7723a00), [2c97a33
-](https://github.com/cps-vip/cps-cosimulation-env/commit/2c97a3349a2638d84e4c43ef7b0895c823348581), and [f8e3dc4](https://github.com/cps-vip/cps-cosimulation-env/commit/f8e3dc4be4aa74704c871b413c0b2d60218e7061)) while missing 
+The piperr branch was made from the Networking_team branch for a final demo. The main difference is that the piperr branch works off the older Nix build environment instead of the newer Docker environment, meaning it is missing these two commits ([fa3c17c](https://github.com/cps-vip/cps-cosimulation-env/commit/fa3c17cc76298d794c35bc29204a7344c2a9633e) and [f4c06ec](https://github.com/cps-vip/cps-cosimulation-env/commit/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233)). This was done because Docker has issues on MacOS (due to Apple Silicon), so Piper was still using Nix for the final demo. However, this branch contains three extra commits adding DNP3 outstation database functionality ([d425252](https://github.com/cps-vip/cps-cosimulation-env/commit/d425252e5fb2ba49497f08475b2593b6f7723a00), [2c97a33
+](https://github.com/cps-vip/cps-cosimulation-env/commit/2c97a3349a2638d84e4c43ef7b0895c823348581), and [f8e3dc4](https://github.com/cps-vip/cps-cosimulation-env/commit/f8e3dc4be4aa74704c871b413c0b2d60218e7061)), meaning it contains the most up-to-date DNP3 code.
 
-### How to Proceed
+### Merging Branches
+The first task will be merging the changes from the three branches into main. This will not be easy, and I think the best way would be to forgo using Git to do the merge, and instead have somebody manually compile the changes together.
 
-I think the first step will be merging the changes from the three branches into main. This will not be an easy task, and I think the easiest way would be to forgo using Git to do the merge, and instead have somebody manually compile the changes together. The first task will be deciding whether to use Docker or Nix
+The first step will be deciding whether to use Docker, Nix, or something else. Something to consider is that for the Spring 2026 semester, the instructors plan on bringing in standardized Linux machines for students to use. Personally, I would still use a Docker build environment, just because it guarantees that dependencies will be on the exact same version across the machines.
 
-
-
+### Finishing the DNP3 Library
 
 ## 12/01 - 12/07
 - [X] Finish final paper
