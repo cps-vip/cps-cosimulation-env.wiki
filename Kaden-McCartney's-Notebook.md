@@ -39,6 +39,10 @@ Lastly, the [RTU](https://github.com/cps-vip/cps-cosimulation-env/blob/8bf9bb1d8
 
 <img width="912" height="424" alt="image" src="https://github.com/user-attachments/assets/2a91a32e-8643-435a-8ffc-017745d516bd" />
 
+There's much more nuance than this simple explanation though, since there are different ways this can be done. See the [Wikipedia entry](https://en.wikipedia.org/wiki/Remote_terminal_unit#Communications) for example. Since I don't fully grasp how this looks in practice, it would be best to ask the instructors for guidance before seriously starting on this endeavor. Finishing the RTU and Master will likely take the whole semester, and will constantly be updated as the project continues.
+
+If I were to start working on the RTU/Master blind, right now, without giving any more thought, the approach I would take is having the RTU also be a DNP3 master (by inheriting from [this class](https://github.com/cps-vip/cps-cosimulation-env/blob/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233/python-dnp3/src/dnp3/devices/master.py)) so it can issue commands to all the outstation devices. Additionally, I would change that Master class to inherit from the Outstation class and make any modifications necessary to make that work, so that a Master can serve as an outstation for another Master. With this setup, the RTU will be both a Master for the substation devices, as well as an Outstation to the main SCADA Master.
+
 ## 12/01 - 12/07
 - [X] Finish final paper
 
