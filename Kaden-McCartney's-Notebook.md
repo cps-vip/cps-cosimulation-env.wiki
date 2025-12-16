@@ -23,9 +23,21 @@ The piperr branch was made from the Networking_team branch for a final demo. The
 ### Merging Branches
 The first task will be merging the changes from the three branches into main. This will not be easy, and I think the best way would be to forgo using Git to do the merge, and instead have somebody manually compile the changes together.
 
-The first step will be deciding whether to use Docker, Nix, or something else. Something to consider is that for the Spring 2026 semester, the instructors plan on bringing in standardized Linux machines for students to use. Personally, I would still use a Docker build environment, just because it guarantees that dependencies will be on the exact same version across the machines.
+The first step will be deciding whether to use Docker, Nix, or something else. Something to consider is that for the Spring 2026 semester, the instructors plan on bringing in standardized Linux machines for students to use. Personally, I would use the Docker build environment because it's more ubiquitous. However, if the team feels more comfortable with Nix, that's also fine. I would advise against no dependency management (i.e., just using the OS's packages) because that introduces variability in versions across machines and also makes it harder for non-Linux users to build and run locally.
+
+From there, the changes from the piperr and Networking_team branches can easily be resolved. If going with Nix, just create a pull request for the piperr branch into main and merge it. If going with Docker, take the extra commits from the piperr branch and apply them to the Networking_team branch, then create a pull request and merge into main.
+
+After that, someone will need to do the painful process of integrating the Device_modeling_subteam01 branch. There's no easy way to get out of doing this manually. The approach I would take is creating a new branch off the now updated main, and manually adding in all of the changes from Device_modeling_subteam01. Then create a pull request for the new branch and merge. After that, the DNP3 library can be finished and device model integration can be started.
 
 ### Finishing the DNP3 Library
+The main work left here are Alex's and Bermet's parts. They should know what needs to be done, and I've mentioned this work some in my notebook, and also in the Discord server [here](https://discord.com/channels/1143367768205434991/1288956353569886268/1343415046625296394) and [here](https://discord.com/channels/1143367768205434991/1288956353569886268/1355286691245588513). Additionally, we need to grab HELIC's time in the DNP3 C code (see [here](https://github.com/cps-vip/cps-cosimulation-env/blob/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233/python-dnp3/src/dnp3/outstation.c#L21)).
+
+### Integration
+This can happen while the DNP3 library is being finished since the database update methods are already done. The work here is to translate the comments from the Device_modeling_subteam01 branch into actual calls to the Python DNP3 library. All classes that don't already inherit from the Outstation class should be made to do so. This gives access to methods like `def analog_output_status_transaction(self, value: float)` to update the outstation's database. It will also give a way to set callback handlers for events from the Master once Alex finishes his work.
+
+Lastly, the [RTU](https://github.com/cps-vip/cps-cosimulation-env/blob/8bf9bb1d87be85f7e9723b9ba032682181e71bf8/device_modeling/src/rtu.py) and [Master](https://github.com/cps-vip/cps-cosimulation-env/blob/f4c06ec8e29a48b2dd5d95fee6a7898762a2c233/device_modeling/src/station_level/station_master.py) will need to be finished. These will be significantly more challenging than regular Outstations since they are responsible for controlling all the substation devices. The RTUs are in charge of more granular controls within a substation, and are deployed at the substation. They serve as intermediaries between all the substation devices and a higher level Master. The Master will be located at a centralized SCADA control facility and may be in charge of multiple substation. See the diagram below.
+
+<img width="912" height="424" alt="image" src="https://github.com/user-attachments/assets/2a91a32e-8643-435a-8ffc-017745d516bd" />
 
 ## 12/01 - 12/07
 - [X] Finish final paper
