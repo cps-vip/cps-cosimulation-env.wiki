@@ -306,3 +306,13 @@ int main(int argc, char *argv[]) {
 - [ ] Meet with the rest of the team and discuss solutions to the python extension module. (Will have to wait until next semester)
 - [X] Work on the final presentation slides
 - [X] Begin working on the Final Paper. 
+
+# Spring 2026
+
+### Week of 01/12/2026
+* First week of classes and first week back from my fall internship
+* Filled out the Sub-team preference and welcome quiz.
+* Registered for time conflict section for the course. 
+
+### Week of 01/18/2026
+* I've been looking through Kaden's Notebook to get a better idea of where the Networking team left off at. I have also looked through the repo, specifically the recent commits to the Piperr and Networking_team branches. 
