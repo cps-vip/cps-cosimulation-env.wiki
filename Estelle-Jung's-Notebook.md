@@ -1,4 +1,4 @@
-# Logs - Spring 2025
+# Logs - Spring 2026
 ## Week 1
 #### Meeting Summary
 Went over Logistics + who and what Cyber Physical Systems are
