@@ -1,12 +1,4 @@
 # Spring 2026
-## Week 2
-
-Planning with team members to work on meeting times with teams, and refining what task we could work this semester
-
- - PUF (Physical Unclonable Functions)
- - Fault Injection
- - Side-channel Attacks
- - disk encryption
 
 ## Week 2 
 Team decided to meet virtually on Sunday
@@ -30,6 +22,17 @@ Since power grids have a lot of noise when receiving signals, standard detection
 An attacker uses a= HC
 - c → targeted lie (10 % higher the voltage)
 - a→ injectio vector ( by multiplying the lie with map H, attacker has  fake data package)
+
+
+
+## Week 1
+
+Planning with team members to work on meeting times with teams, and refining what task we could work this semester
+
+ - PUF (Physical Unclonable Functions)
+ - Fault Injection
+ - Side-channel Attacks
+ - disk encryption
 
 
 # Fall 2025
