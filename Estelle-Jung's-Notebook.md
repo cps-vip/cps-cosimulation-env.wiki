@@ -9,5 +9,8 @@ Interested in Security Team
 #### Meeting Summary
 Expanded on sub teams and foundational co-simulation code. Announced Kickoff presentation and divided into sub teams, where introductions were made.
 
+#### Tasks
+- [ ] Finish Kickoff Presentation
+> 1/26 - added short and long term goals
 #### Notes
-Hope to use applicable tools like ghidra, wireshark, and learn rust and best practices.
+Hope to use applicable tools like ghidra, wireshark, and also learn rust & best practices.
