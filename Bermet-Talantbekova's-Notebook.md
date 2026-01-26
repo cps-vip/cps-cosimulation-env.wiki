@@ -1,18 +1,12 @@
 # Spring 2026
 ## Week 2
 
-Sub teams for presentation:
-1 - PUF (Physical Unclonable Functions)
-2 - Fault Injection
-3 - Side-channel Attacks
-4 - disk encryption
-
 Planning with team members to work on meeting times with teams, and refining what task we could work this semester
 
-1 - PUF (Physical Unclonable Functions)
-2 - Fault Injection
-3 - Side-channel Attacks
-4 - disk encryption
+ - PUF (Physical Unclonable Functions)
+ - Fault Injection
+ - Side-channel Attacks
+ - disk encryption
 
 
 
