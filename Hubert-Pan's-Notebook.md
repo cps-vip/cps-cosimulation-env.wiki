@@ -6,5 +6,7 @@
 * Joined the cps-vip Github
 * Attended the in-person class and discovered there were only two members in Device Modeling (me and Nicholas)
 * Decided to stay in the Device Modeling subteam and began browsing the GitHub repository
-
 ## # Week 3 (1/26 - 2/1)
+* Held weekly subteam meeting with Nicholas and decided on possible future meeting times
+* Began defining tasks and working on Kickoff Presentation
+* Downloaded WSL2
