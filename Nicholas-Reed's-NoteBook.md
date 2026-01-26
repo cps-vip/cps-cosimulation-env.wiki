@@ -316,3 +316,4 @@ int main(int argc, char *argv[]) {
 
 ### Week of 01/18/2026
 * I've been looking through Kaden's Notebook to get a better idea of where the Networking team left off at. I have also looked through the repo, specifically the recent commits to the Piperr and Networking_team branches. 
+* Set a meeting time for the team.
