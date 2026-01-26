@@ -8,7 +8,28 @@ Planning with team members to work on meeting times with teams, and refining wha
  - Side-channel Attacks
  - disk encryption
 
+## Week 2 
+Team decided to meet virtually on Sunday
 
+I worked on how False Injection can be used in Power grids
+
+Using links :https://csrc.nist.rip/CSRC/media/Presentations/False-Data-Injection-Attacks-in-Smart-Grid-Challe/images-media/presentation-10_yu.pdf
+
+FDI are carried out by compromising grid sensor to inject malicious data (data is mathematically consistent) or follow the physics)  into the power system state estimation .
+Attacker needs to know grid topology, all sensors and meters (RTUs and PMUs)
+Since power grids have a lot of noise when receiving signals, standard detection only looks for the difference in “residual” which is equal to a= HC, where H→ network topology, c → desired change state
+
+<img width="342" height="204" alt="image" src="https://github.com/user-attachments/assets/09ed1338-a746-44d7-8916-c7bf618fa5a5" />
+
+
+- z → data coming from sensors(PMUs) about flow and voltage
+- H → grids structure, map that explain how one change on part of the grade affects other part
+- x → actual reality of the grid(voltage) that operator is figuring out
+- e → error, natural noise, small mistakes from sensors
+
+An attacker uses a= HC
+- c → targeted lie (10 % higher the voltage)
+- a→ injectio vector ( by multiplying the lie with map H, attacker has  fake data package)
 
 
 # Fall 2025
