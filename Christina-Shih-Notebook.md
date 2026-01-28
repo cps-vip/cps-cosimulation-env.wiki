@@ -64,6 +64,8 @@ spring break, no device modeling team meeting
 * Wrote up the DNP3 APIs for devices portion for the final research paper, including information from the DNP3 Protocol Primer
  https://www.dnp.org/Portals/0/AboutUs/DNP3%20Primer%20Rev%20A.pdf
 
+
+***
 # Fall 2025
 ## Week 1: 8/20-8/27
 * As this was the last week of my internship, I was unable to attend class.
@@ -144,3 +146,15 @@ spring break, no device modeling team meeting
 
 ***
 # Spring 2025
+## Week 1: 1/15-1/22
+* First week- decided to switch to device security team because I wanted to work more on hardware solutions, which is something that I haven't really been able to touch on in class but have an interest in.
+
+## Week 2: 1/22-1/29
+* Discussed with new group mates how to split up work for the presentation.
+* Researched into SRAM PUFs for the kickoff presentation, which is something that we are planning on working on during this semester.
+     * In our project, we want to try to generate a secure cryptographic key from a SRAM PUF, providing a secure way for devices to authenticate to the SCADA system without having to deal with local key storage in memory, as SRAM PUFs are generated when the SRAM is powered on.
+     * These keys would be truly random, since silicon chips have slight manufacturing differences that are impossible to replicate, expressed through 0's and 1's in the cells of the SRAM.
+     * The uniqueness of the silicon chips allows them to create secure sequences, but an error correction algorithm still allows it to be reproduced whenever needed.
+* sources:
+     * https://www.design-reuse.com/article/61177-understanding-physical-unclonable-function-puf-/
+     * https://www.synopsys.com/glossary/what-is-sram-puf.html
