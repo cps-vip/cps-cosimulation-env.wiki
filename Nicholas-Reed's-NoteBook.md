@@ -317,3 +317,13 @@ int main(int argc, char *argv[]) {
 ### Week of 01/18/2026
 * I've been looking through Kaden's Notebook to get a better idea of where the Networking team left off at. I have also looked through the repo, specifically the recent commits to the Piperr and Networking_team branches. 
 * Set a meeting time for the team.
+
+### Week of 01/25/2026
+* Met with Hubert and discussed our plans for the semester. We began working on the kickoff presentation and I showed him how to get started with setting up his dev environment. 
+* After looking through the previous semester's slides, we decided to primarily focus on the networking and device subteam's outstanding work.  This is due to the formation of the Security team, as well as my previous experience working on Networking.
+* Since I am working remote, I will use audio recordings of myself for some of the slides in the Kickoff presentation.
+* To-Do:
+- [ ] Finish the Kickoff presentation and submit.
+- [ ] Make sure both me and Hubert have our development environments setup.
+- [ ] Begin working on Merging the Device Subteam's repos.
+- [ ] Decide on whether we want to use Docker or Nix for standardized build environment.
