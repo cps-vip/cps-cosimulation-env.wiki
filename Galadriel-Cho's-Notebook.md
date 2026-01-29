@@ -21,6 +21,7 @@ Since I'm starting out with knowing nothing about disk encryption, I started by 
 - If password and recovery key forgotten, device becomes inaccessible
 
 **Terminology side notes**:
+
 **block-level encryption**- method of encrypting fixed-sized data blocks
 **full disk encryption**- applies block-level encryption to the scope of the entire drive 
 
