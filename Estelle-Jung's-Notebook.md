@@ -10,7 +10,12 @@ Interested in Security Team
 Expanded on sub teams and foundational co-simulation code. Announced Kickoff presentation and divided into sub teams, where introductions were made.
 
 #### Tasks
-- [ ] Finish Kickoff Presentation
+- [X] Finish Kickoff Presentation
 > 1/26 - added short and long term goals
+> 1/28 - wrote script to explain the goals of the side channel attack team
 #### Notes
 Hope to use applicable tools like ghidra, wireshark, and also learn rust & best practices.
+
+## Week 3
+#### Meeting Summary
+_Presenting_
