@@ -20,6 +20,11 @@ Since I'm starting out with knowing nothing about disk encryption, I started by 
 - Encryption and decryption process can slow down data access time
 - If password and recovery key forgotten, device becomes inaccessible
 
+**Terminology side notes**:
+**block-level encryption**- method of encrypting fixed-sized data blocks
+**full disk encryption**- applies block-level encryption to the scope of the entire drive 
+
+
 **Sources:**
 [Initial background reading to understand what disk encryption is](https://www.techtarget.com/whatis/definition/full-disk-encryption-FDE)
 
