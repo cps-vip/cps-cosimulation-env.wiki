@@ -19,3 +19,6 @@ Hope to use applicable tools like ghidra, wireshark, and also learn rust & best 
 ## Week 3
 #### Meeting Summary
 _Presenting_
+
+#### Tasks
+> 1/29 - Wrote script for goals slide
