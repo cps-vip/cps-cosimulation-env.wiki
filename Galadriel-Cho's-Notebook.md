@@ -1,3 +1,28 @@
+# Spring 2026
+
+## Week 2 - 01/22/2026
+- Joined Device Security Subteam
+- Divided into 3 teams-- PUFs, Side Channel Attacks, Disk Encryption (joined)
+- Created goals and tasks for Disk Encryption team slides for kickoff presentation
+
+Since I'm starting out with knowing nothing about disk encryption, I started by doing some preliminary research on what disk encryption is. 
+
+**Notes:**
+
+**Full-disk encryption** protects sensitive data at the hardware level on a disk drive. Data is automatically converted from a readable plaintext to a ciphertext that isn’t readable unless converted back to plaintext with an authentication key. Even if the hard drive is put in another machine, the data remains inaccessible unless the right key is provided.
+
+**Pros:**
+- Data can’t be extracted without device password AND encryption key
+- No special attention from end users needed after the initial unlocking of their computer. (Written data is automatically encrypted and automatically decrypted when read).
+- Protects data from cyber attacks and data leaks
+
+**Cons**
+- Encryption and decryption process can slow down data access time
+- If password and recovery key forgotten, device becomes inaccessible
+
+**Sources:**
+[Initial background reading to understand what disk encryption is](https://www.techtarget.com/whatis/definition/full-disk-encryption-FDE)
+
 # Fall 2025
 
 ## Week 1 - 08/21/25
