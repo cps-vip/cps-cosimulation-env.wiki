@@ -321,9 +321,10 @@ int main(int argc, char *argv[]) {
 ### Week of 01/25/2026
 * Met with Hubert and discussed our plans for the semester. We began working on the kickoff presentation and I showed him how to get started with setting up his dev environment. 
 * After looking through the previous semester's slides, we decided to primarily focus on the networking and device subteam's outstanding work.  This is due to the formation of the Security team, as well as my previous experience working on Networking.
-* Since I am working remote, I will use audio recordings of myself for some of the slides in the Kickoff presentation.
+* Since I am working remote, I recorded audio for the slides that I read off of.
+* Completed the kickoff presentation and submitted it.
 * To-Do:
-- [ ] Finish the Kickoff presentation and submit.
+- [X] Finish the Kickoff presentation and submit.
 - [ ] Make sure both me and Hubert have our development environments setup.
 - [ ] Begin working on Merging the Device Subteam's repos.
 - [ ] Decide on whether we want to use Docker or Nix for standardized build environment.
