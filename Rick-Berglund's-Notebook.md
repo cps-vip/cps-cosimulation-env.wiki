@@ -234,3 +234,15 @@ python3 src/vipnav/node/waypoint_publisher.py`
 5. Give a fault: `cd ~
 python3 test_trigger.py`
 It should say Injecting Fault and Dispatching to.
+
+
+# Semester 3 Spring 2026
+Week 1-3 (1/12 - 1/29)
+- It's the third semester! First three weeks spent mostly looking over my past semesters' work and looking at what to do next
+- next steps are to get connection to gazebo working with the fault injection and detection logic to model movement of robot
+- creating connection with gazebo and the NAV2 hardware interfaces will allow for physical robot to have full mission
+- worked on the Spring kickoff slides, hiding some of the slides that are no longer relevant/have people to work on
+
+### TODO:
+- look into gazebo and ROS2/Helics connection
+
