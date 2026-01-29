@@ -5,6 +5,8 @@
 
 We met on Sunday, Jan 26 to work on the slides. We also needed to decide on what topics we want to cover this semester. I met with Carter, Estelle, Sam, Aly Aadil, Soyoung, Galadriel, and Favour. We divided up the slides. Favour and Soyoung are working on Physical Unclonable Functions. Galadriel is going to work on disk encryption. Bermet is going to work on fault injection. Estelle, Carter and I decided to work on side channel attacks. We still aren't completely sure what we want to work on this semester so we came up with a basic outline which we won't necessarily be sticking to. For my slide I'm going to be writing about what side channel attacks are and why they're important to learn about in relation to power grids. We will also be meeting on Wednesday night to finalize the slides. 
 
+We met on Wednesday at 8 to finalize the slides. I met with Christina, Soyoung, Estelle, Bermet, Sam, and Aly Aadil. We decided to add a skills slide for each subteam with the skills of each person, and decided who will be presenting each slide. I'm going to add my recording to the Side Channel Attacks intro slide since I won't be in class.
+
 # Week 2 Jan 19 - 23
 
 I read through the slide presentation from this week. We need to make a kickoff presentation for the device security team. We made a lettucemeet and decided to meet on Sunday, Jan 26 to work on the slides. 
