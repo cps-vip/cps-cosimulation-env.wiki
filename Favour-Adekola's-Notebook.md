@@ -24,4 +24,8 @@
 ## Week 4
 * Reached out to ROS/HELICS team about their SRAM Chip for the Robot, they currently run off of an ESP32
   * They did not have a set chip selected, so I decided to look at possible candidates myself
-* 
+  * Base Requirement: The chip has to lack an internal power-on reset (POR) circuitry which would zero out memory and make a unique memory signature unobtainable.
+
+* I Read the ROS/HELICS final presentation from 2025 to get the general hardware requirements Started looking into possible SRAM Chips for the Robot:
+  * Microchip 23LCV1024 - 2.5 - 5V and generally slower than the next option; SPI interface (Raspberry Pi can accomplish this)
+  * ESP-PSRAM64H - Generally higher performance and 3.3V; SPI Interface (Raspberry Pi can accomplish this)
