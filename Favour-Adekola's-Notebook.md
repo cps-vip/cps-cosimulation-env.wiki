@@ -20,3 +20,8 @@
   1. Find SRAM Chip with a dev board that can communicate with raspberry pi (This will ideally go onto the physical robot so we have a physical medium we can use to design our PUF algorithms
    2. Work on how to communicate with the SRAM Chip (This may take looking into various communication protocols like I2C)
    3. Do research on how to build a PUF from initialized memory of SRAM.
+
+## Week 4
+* Reached out to ROS/HELICS team about their SRAM Chip for the Robot, they currently run off of an ESP32
+  * They did not have a set chip selected, so I decided to look at possible candidates myself
+* 
