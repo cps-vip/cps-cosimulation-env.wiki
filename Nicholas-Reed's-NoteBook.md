@@ -328,3 +328,11 @@ int main(int argc, char *argv[]) {
 - [ ] Make sure both me and Hubert have our development environments setup.
 - [ ] Begin working on Merging the Device Subteam's repos.
 - [ ] Decide on whether we want to use Docker or Nix for standardized build environment.
+
+### Week of 02/01/2026
+* Met with Hubert for our weekly meeting. We are currently focused on making sure our development environments are properly set up. Hubert has an Ubuntu VM installed on his machine and I am using MacOS. 
+* As of right now, my development environment is the same as it was in Spring 2025. I am still using the Debien VM for the networking tasks. However, the networking team moved over to a docker container last semester, so I will focus on switching over to that.
+* To-Do:
+- [ ] Make sure both me and Hubert have our development environments setup.
+- [ ] Begin working on Merging the Device Subteam's repos.
+- [ ] Decide on whether we want to use Docker or Nix for standardized build environment.
