@@ -21,6 +21,7 @@
 * fixed a few issues, now stuck here: 
 <img width="1689" height="251" alt="image" src="https://github.com/user-attachments/assets/ecb4fbdd-f6f0-4a5b-9e75-52bce1400721" />
 * not even anything I changed so not sure what is going on. computer is at 100% memory
+<img width="227" height="123" alt="image" src="https://github.com/user-attachments/assets/dad90d34-6379-4f45-8325-dded042bdaba" />
 
 
 
