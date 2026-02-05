@@ -18,7 +18,9 @@
 * try to add nix install and other dependencies to the docker image
 * unfortunately it takes an incredible amount of time to source from a dockerfile rather than the github, so testing and debugging is a bit slow
 * "warning: installing Nix as root is not supported by this script!"
-
+* fixed a few issues, now stuck here: 
+<img width="1689" height="251" alt="image" src="https://github.com/user-attachments/assets/ecb4fbdd-f6f0-4a5b-9e75-52bce1400721" />
+* not even anything I changed so not sure what is going on. computer is at 100% memory
 
 
 
