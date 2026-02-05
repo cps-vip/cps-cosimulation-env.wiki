@@ -1,3 +1,24 @@
+# Spring 2026
+
+* Still on the ros/helics team, I believe our team consists of me, Sabina, Elliot, Esha, Shrayes, and Rick this year
+* We are looking to put everything together and deliver a decent product this semester
+* No new members this semester so no one to catch up on the project
+* Subteam meeting will be on Friday at 11 am.
+
+# 1/15 - 1/29
+* Kickoff presentation, edited a few slides, deleted some unnecessary ones
+* discussed things to work on with Sabina, decided to look into combining Safiy's Nix environment with the current Docker image to get everything in one image. 
+* Kickoff presentation went well
+* Friday meeting we just went over our goals for the week.
+
+# 1/29 - 2/5
+
+
+
+
+
+
+
 # Fall 2025
 
 # August - 9/4
