@@ -17,7 +17,7 @@
       * https://github.com/cps-vip/cps-cosimulation-env
 * try to add nix install and other dependencies to the docker image
 * unfortunately it takes an incredible amount of time to source from a dockerfile rather than the github, so testing and debugging is a bit slow
-
+* "warning: installing Nix as root is not supported by this script!"
 
 
 
