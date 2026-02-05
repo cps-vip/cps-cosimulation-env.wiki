@@ -12,7 +12,11 @@
 * Friday meeting we just went over our goals for the week.
 
 # 1/29 - 2/5
-
+* using these:
+      * https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm
+      * https://github.com/cps-vip/cps-cosimulation-env
+* try to add nix install and other dependencies to the docker image
+* unfortunately it takes an incredible amount of time to source from a dockerfile rather than the github, so testing and debugging is a bit slow
 
 
 
