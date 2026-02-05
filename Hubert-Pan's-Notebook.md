@@ -9,7 +9,7 @@
 ## Week 3 (1/26 - 2/1)
 * Held weekly subteam meeting with Nicholas and decided on possible future meeting times
 * Most of the work this week was dedicated to defining tasks for the Kickoff Presentation
-* Downloaded WSL2 and Ubuntu
+* Downloaded WSL2 and Ubuntu so I can access Linux on my Windows laptop
 <img width="535" height="194" alt="WSL_install_SS" src="https://github.com/user-attachments/assets/16085988-87ae-43c0-9c1c-5c4d803b1f22" />
 
 ## Week 4 (2/2 - 2/8)
@@ -19,4 +19,9 @@
 <img width="486" height="162" alt="Screenshot 2026-02-04 191251" src="https://github.com/user-attachments/assets/f145e837-002e-4b20-bc3a-bc531a409107" />
 
 * Step 2: clone this repo by running `git clone https://github.com/cps-vip/cps-cosimulation-env.git`
+<img width="500" height="85" alt="Screenshot 2026-02-04 191923" src="https://github.com/user-attachments/assets/b47283f7-806e-428a-a34f-420fd6401e33" />
+
+* Step 3: Then, run `sudo nano /etc/nix/nix.conf' to open Nano editing window and then type `experimental-features = nix-command flakes`. Ctrl + O to save and then Ctrl + X to exit.
+
+* Step 4: Run `nix develop` in the same folder the `README.nd` and `flake.nix` files are in
 <img width="509" height="410" alt="Screenshot 2026-02-04 192547" src="https://github.com/user-attachments/assets/783bba68-ae5e-40cb-bd31-277b070c9773" />
