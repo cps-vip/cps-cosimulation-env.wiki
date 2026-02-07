@@ -7,6 +7,8 @@ We met on Sunday, Jan 26 to work on the slides. We also needed to decide on what
 
 We met on Wednesday at 8 to finalize the slides. I met with Christina, Soyoung, Estelle, Bermet, Sam, and Aly Aadil. We decided to add a skills slide for each subteam with the skills of each person, and decided who will be presenting each slide. I'm going to add my recording to the Side Channel Attacks intro slide since I won't be in class.
 
+I met with Carter, Aly Aadil, and Estelle on Friday for side channel attacks subteam. We decided to individually work on a password checker and to also find papers or project ideas for side channel attacks.
+
 # Week 2 Jan 19 - 23
 
 I read through the slide presentation from this week. We need to make a kickoff presentation for the device security team. We made a lettucemeet and decided to meet on Sunday, Jan 26 to work on the slides. 
