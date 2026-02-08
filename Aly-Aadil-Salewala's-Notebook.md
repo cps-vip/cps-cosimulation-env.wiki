@@ -1,3 +1,17 @@
+# 01/12/2026
+* Did the Welcome Quiz and Team Selection quiz
+* Went through the introduction presentation
+* Joined the Security Team
+
+# 01/19/2026
+* Divided into subteams and made a means of communications
+* Worked on Kickoff Presentation
+
+# 01/26/2026
+* Finished up slides for Kickoff Presentation, divided the slides up and recorded the audio for the slides
+* Set up meeting time for team and had our first meeting online, and decided on a time to meet in person each week
+* Gave each person a responsibility to work on and started initial research
+
 # 08/21/2025
 * Joined the Cyber-Physical Systems Discord
 * Learned introductory information about power systems (i.e. substations, distribution systems)
