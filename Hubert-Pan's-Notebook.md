@@ -30,5 +30,8 @@
 * Step 6: Run `nix develop` and `make all-install` 
 
 ## Week 4 (2/9 - 2/15)
-* Install Docker
-* 
+### Followed the steps to download Docker on my virtual Linux machine (Ubuntu)
+`$ sudo apt update
+$ sudo apt install ca-certificates curl
+$ ls -la /etc/apt/keyrings/
+$ sudo install -m 0755 -d /etc/apt/keyrings`
