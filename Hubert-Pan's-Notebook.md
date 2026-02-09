@@ -27,4 +27,8 @@
 <img width="509" height="410" alt="Screenshot 2026-02-04 192547" src="https://github.com/user-attachments/assets/783bba68-ae5e-40cb-bd31-277b070c9773" />
 
 * Step 5: Run `git submodule update --init --recursive` to initialize and update the git submodules `gridlab-d` and `HELICS`
-* Step 6/7: Run `nix develop` and `make all-install` 
+* Step 6: Run `nix develop` and `make all-install` 
+
+## Week 4 (2/9 - 2/15)
+* Install Docker
+* 
