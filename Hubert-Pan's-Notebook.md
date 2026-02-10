@@ -30,7 +30,7 @@
 * Step 6: Run `nix develop` and `make all-install` 
 
 ## Week 4 (2/9 - 2/15)
-### Followed these: [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository) and [How to Install Docker on Ubuntu Linux](https://www.youtube.com/watch?v=tjqd1Fxo6HQ) to download Docker on my virtual Linux machine (Ubuntu)
+### Followed [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository) and [How to Install Docker on Ubuntu Linux](https://www.youtube.com/watch?v=tjqd1Fxo6HQ) to download Docker on my virtual Linux machine (Ubuntu)
 * `$ sudo apt update`
 * `$ sudo apt install ca-certificates curl`
 * `$ ls -la /etc/apt/keyrings/`
