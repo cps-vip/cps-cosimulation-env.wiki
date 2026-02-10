@@ -3,6 +3,7 @@
   * [Fall 2024](#Fall-2024)
   * [Spring 2025](#Spring-2025)
   * [Fall 2025](#Fall-2025)
+  * [Spring 2026](#Spring-2026)
 
 ***
 
@@ -1866,5 +1867,55 @@ void loop() {
 * Spent most of this week and all day today debugging and the encoders aren't giving great values, meaning that I am getting readings of 0 to 4000 counts in encoder after 1 tick, which is 10 ms which should not happen and then even after handling overflow I'm still getting weird jumps from 6000 to 30000 counts after 1 tick
 * Also encoders are too sensitive to direction changes so for now I've hardcoded that it's always going forward so I need to take the absolute value of new count value to add to the difference/delta to keep track of position
 * I will be out all of next week for thanksgiving break and the senior design expo is the monday after break, so I will just call it here and using videos and pictures I have of the build process because the encoders still aren't giving good enough values for the pid loop to work, but the code is all there
+
+***
+
+# Spring-2026
+
+Will's repo: https://github.com/SSL-A-Team/firmware/blob/main/control-board/src/motion/robot_controller.rs
+# Lipo charging and balancing
+- DIY on PCB
+	- https://github.com/AlexKlimaj/LiPow-Hardware
+- COTS
+	- https://www.motionrc.com/products/skyrc-e3-11w-3-cell-3s-compact-ac-lipo-battery-charger-sk-100081?srsltid=AfmBOoqQQKtu4CXPkh17hXMGcgAvgsILV25E4Ru08cX2Sf8BJ7X71Nk1Wds 
+
+# Motor drivers
+- https://www.ti.com/product/DRV8873#features
+	- 10A max, 4.5-38V, supports 1 DC motor, $4 each ($18 for 5)
+	- https://www.digikey.com/en/products/detail/texas-instruments/DRV8873HPWPR/9860120?gclsrc=aw.ds&gad_source=1&gad_campaignid=17336967819&gbraid=0AAAAADrbLlhSqQa5UJuaqzrBrQiJfsaES&gclid=Cj0KCQiA4eHLBhCzARIsAJ2NZoJQ_xGD-Mvd9-Z_rNE8L7O3pue6yLX-gRALIC8xyPxK2gjnUk3JzskaAqraEALw_wcB
+
+# Microcontroller
+
+| Family | Embassy compatibility |     |
+| ------ | --------------------- | --- |
+| NRF    | Excellent             |     |
+| STM32  | Good, tedious         |     |
+| Pico   | Good                  |     |
+| Teensy | Okay, need community  |     |
+## Connector types
+Solder direct to board
+
+# Encoders
+
+# IMU
+- https://www.adafruit.com/product/4646
+	- 9DOF, $30, Qwiic, I2C, can screw down and solder pins
+
+Attendance: Esha, Calvin, Elliot
+- Esha
+	- gridlabd example not working
+	- tried debugging with Will and Sam, installing dependencies, new version of helics has breaking changes, need to downgrade
+	- [ ] on tuesday, ping me/subteam with detailed report of what's not working, what you tried
+- Calvin
+	- move nix to docker, response to sabina's comments
+	- [ ] try a baseline of nix inside of docker and get that working
+	- [ ] start moving dependencies outside of nix and into pure docker environment
+- Elliot
+	- printed one tpu tire, needs some iteration to be more compliant
+		- will redesign it to be thinner and maybe incorporate onto old PLA hub
+	- getting schematics and firmware from Will's github
+	- [ ] Redesign TPU tire that wraps onto old cores
+	- [ ] Copy and paste schematic pieces from Will's PCB and add sensors (IMU, headers, motor drivers) to schematic 
+	- [ ] Stretch: Create separate power delivery board with fuses and power buses for logic and battery management/safety
 
 [Back to Top](#Spring-2024)
