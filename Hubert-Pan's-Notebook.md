@@ -44,3 +44,6 @@
 * `Components: stable`
 * `Signed-By: /etc/apt/keyrings/docker.asc`
 * `EOF`
+* `$ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+* `$ sudo docker run hello-world`
+<img width="640" height="333" alt="Screenshot 2026-02-09 184709" src="https://github.com/user-attachments/assets/6d1e96e6-153d-4ae9-8d0f-e73baf73099c" />
