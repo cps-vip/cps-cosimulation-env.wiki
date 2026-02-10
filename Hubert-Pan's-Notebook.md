@@ -9,7 +9,7 @@
 ## Week 3 (1/26 - 2/1)
 * Held weekly subteam meeting with Nicholas and decided on possible future meeting times
 * Most of the work this week was dedicated to defining tasks for the Kickoff Presentation
-* Downloaded WSL2 and Ubuntu so I can access Linux on my Windows laptop
+* Downloaded ([WSL2](https://learn.microsoft.com/en-us/windows/wsl/install))and [Ubuntu](https://www.youtube.com/watch?v=O8KmK3vXl28&t=93s) so I can access Linux on my Windows laptop
 <img width="535" height="194" alt="WSL_install_SS" src="https://github.com/user-attachments/assets/16085988-87ae-43c0-9c1c-5c4d803b1f22" />
 
 ## Week 4 (2/2 - 2/8)
