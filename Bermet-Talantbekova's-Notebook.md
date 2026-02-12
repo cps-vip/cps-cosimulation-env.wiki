@@ -7,18 +7,18 @@ Next steps
 VIP
   Steps once we recieve SMPT32 
 Write code SMPT32, make sure to have good memory allocation both for the program,  
-Randomness !!
-Create a program that creates the randomness
-Get content of the more out of laptop —> Via debugging cable to print all bits—>  use  Python  script to read the statistical analysis
-How random is it?
-Make sure to have pace for the linker file
-Draw heat map manifacutirng defects in certain parts of the the chips, fussier —> not as good, this bit are either all  1 or 0 all across the part, draw a box cluster bias in certain direction
+- Randomness !!
+- Create a program that creates the randomness
+- Get content of the more out of laptop —> Via debugging cable to print all bits—>  use  Python  script to read the statistical analysis
+- How random is it?
+- Make sure to have pace for the linker file
+- Draw heat map manifacutirng defects in certain parts of the the chips, fussier —> not as good, this bit are either all  1 or 0 all across the part, draw a box -- cluster bias in certain direction
 
-Working on research and early discoveries on papers related to the PUFS
-[Intrinsic ID's SRAM PUF white paper](https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf)
-[A Proof of Concept SRAM-based Physically Unclonable Function (PUF) Key Generation Mechanism for IoT Devices](https://ieeexplore.ieee.org/document/8824887)
+- Working on research and early discoveries on papers related to the PUFS
+- [Intrinsic ID's SRAM PUF white paper](https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf)
+- [A Proof of Concept SRAM-based Physically Unclonable Function (PUF) Key Generation Mechanism for IoT Devices](https://ieeexplore.ieee.org/document/8824887)
 
-Since ROS/HELICS team has decided tow work on SRAM on a STM32 micro controller. 
+- Since ROS/HELICS team has decided tow work on SRAM on a STM32 micro controller. 
 
 The downside is that learning embedded Rust and the STM32 framework is IMO a much higher learning curve than using SPI on a Raspberry PI. 
 
