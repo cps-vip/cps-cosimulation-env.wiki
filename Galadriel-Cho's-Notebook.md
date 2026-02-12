@@ -1,5 +1,13 @@
 # Spring 2026
+## Week 3 - 01/29/2026
+Familiarized self with LUKS, read through this [paper on full disk encryption with LUKS](https://eprint.iacr.org/2016/274.pdf)
 
+Notes:
+- LUKS uses a two level hierarchy with a strong master key that encrypts/decrypts the entire system, with multiple user keys that are used to decrypt the master key
+- Anti-forensic splitter is utilized to inflate and split the master key before storing it on disk and uses hash function with diffusion element (so cipher + AF-splitter used to compute master key from user key)
+- LUKS combines the ideas salt and key derivation function to mitigate the problem of brute force attacks based on weak user passwords. But salt parameter is known and user password may be guessed, so focus on iteration counts in order to slow down brute force attacks
+- User keys should have a minimum length requirement in order to prevent a brute force attack
+- In order to mitigate attacks, increase default iteration counts whenever a user key is define 
 ## Week 2 - 01/22/2026
 - Joined Device Security Subteam
 - Divided into 3 teams-- PUFs, Side Channel Attacks, Disk Encryption (joined)
