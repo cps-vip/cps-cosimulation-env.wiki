@@ -1,8 +1,9 @@
 # Spring 2026
 ## Week 4 - 02/05/2026
 - Installed VirtualBox to run VM in, then created new Ubuntu Desktop 24.04.4 LTS VM
+- Because the purpose of this VM is solely to play around with disk encryption, I only allocated limited resources (2GB RAM,  1 core, 15 GB disk space)
 <img alt="image" src="https://github.com/user-attachments/assets/0105355c-690f-440a-b175-07686d1b5ea1" />
-
+- VM screen goes completely black after seeing Ubuntu loading screen... no visible issues in log
 
 ## Week 3 - 01/29/2026
 Familiarized self with LUKS, read through this [paper on full disk encryption with LUKS](https://eprint.iacr.org/2016/274.pdf)
