@@ -5,6 +5,14 @@
 <img alt="image" src="https://github.com/user-attachments/assets/0105355c-690f-440a-b175-07686d1b5ea1" />
 
 - Issue: VM screen goes completely black after seeing Ubuntu loading screen... no visible issues in log
+- Solution found to deal with black screen (and get the actual Ubuntu GUI)
+- Powered off VM
+- Changed graphics settings as follows: set Graphics Controller to VBoxSVGA, Video Memory to 128 MB, and disabled 3D Acceleration
+- Ensured UEFI was unchecked in motherboard settings
+- gave CPU 2 cores, enabled PAE/NX
+- upon starting up VM again, selected Try or Install Ubuntu (safe graphics)
+- Issue fixed and GUI is visible!! Success :)))
+<img width="1299" height="806" alt="image" src="https://github.com/user-attachments/assets/f9aefd94-5118-45af-9553-b8a536e587ea" />
 
 ## Week 3 - 01/29/2026
 Familiarized self with LUKS, read through this [paper on full disk encryption with LUKS](https://eprint.iacr.org/2016/274.pdf)
