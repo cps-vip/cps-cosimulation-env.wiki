@@ -29,3 +29,12 @@
 * I Read the ROS/HELICS final presentation from 2025 to get the general hardware requirements Started looking into possible SRAM Chips for the Robot:
   * Microchip 23LCV1024 - 2.5 - 5V and generally slower than the next option; SPI interface (Raspberry Pi can accomplish this)
   * ESP-PSRAM64H - Generally higher performance and 3.3V; SPI Interface (Raspberry Pi can accomplish this)
+
+* We got information about a couple of papers to look through about using SRAM PUFs for key generation:
+  * https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf
+  * https://ieeexplore.ieee.org/document/8824887
+
+* We are also looking to ultimately use the SRAM on a STM32 micro controller which will mean learning embedded Rust and the STM32 framework
+
+## Week 5
+* Still looking into SRAM chips for ROS/HELICS team since they decided they would want an external chip to integrate it into the logic PCB. They were fine with any interface because they have a variety of free pins to use but would want 3.3v logic if possible. This makes the ESP-PSRAM64H from before a higher contender for viable position. I plan on checking in with ROS/HELICS and the rest of the PUF sub-team if they had any other ideas. 
