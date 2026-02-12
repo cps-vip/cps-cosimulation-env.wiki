@@ -1,5 +1,20 @@
 # Spring 2026
 
+## Week 5
+
+Working on research and early discoveries on papers related to the PUFS
+[Intrinsic ID's SRAM PUF white paper](https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf)
+[A Proof of Concept SRAM-based Physically Unclonable Function (PUF) Key Generation Mechanism for IoT Devices](https://ieeexplore.ieee.org/document/8824887)
+
+Since ROS/HELICS team has decided tow work on SRAM on a STM32 micro controller. 
+
+The downside is that learning embedded Rust and the STM32 framework is IMO a much higher learning curve than using SPI on a Raspberry PI. 
+
+
+
+## Week 3
+As team we work = presentations and did presentation on Thursday,
+
 ## Week 2 
 Team decided to meet virtually on Sunday
 
