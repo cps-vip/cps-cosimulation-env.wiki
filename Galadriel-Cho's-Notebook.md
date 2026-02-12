@@ -12,7 +12,7 @@
 - gave CPU 2 cores, enabled PAE/NX
 - upon starting up VM again, selected Try or Install Ubuntu (safe graphics)
 - Issue fixed and GUI is visible!! Success :)))
-<img width="1299" height="806" alt="image" src="https://github.com/user-attachments/assets/f9aefd94-5118-45af-9553-b8a536e587ea" />
+<img alt="image" src="https://github.com/user-attachments/assets/f9aefd94-5118-45af-9553-b8a536e587ea" />
 
 ## Week 3 - 01/29/2026
 Familiarized self with LUKS, read through this [paper on full disk encryption with LUKS](https://eprint.iacr.org/2016/274.pdf)
