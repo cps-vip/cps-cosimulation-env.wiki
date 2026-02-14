@@ -1,5 +1,11 @@
 # Spring 2026
 
+# Week 5 Feb 9 - Feb 13
+
+# Week 4 Feb 2 - Feb 6
+
+I worked on making a password checker in python. I also found some 
+
 # Week 3 Jan 26 - 30
 - [X] Work on kickoff presentation
 
