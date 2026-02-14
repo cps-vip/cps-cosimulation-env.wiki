@@ -2,9 +2,16 @@
 
 # Week 5 Feb 9 - Feb 13
 
-# Week 4 Feb 2 - Feb 6
+I looked into potential project ideas, and I think that we could potentially do a side channel attack with VMs since they share the same CPU. I also found [this](https://github.com/fbv81bp/Side_channels) github which shows some examples of side channel attacks in python, which we could potentially do. I also looked over some of the VM papers and websites, such as [Side-channel Attacks and Countermeasures in Cloud Services and Infrastructures](https://ieeexplore.ieee.org/document/9789783) and [Cross-VM side-channel attacks](https://blog.cryptographyengineering.com/2012/10/27/attack-of-week-cross-vm-timing-attacks/). The rest are in the google doc from last week. 
 
-I worked on making a password checker in python. I also found some 
+I met with Carter and Aly Aadil on Wednesday to discuss our progress on making our password checkers and research for project ideas. I showed them my password checker code and we talked about making a visualization for it. We also discussed doing cross-VM side-channel attacks, and we also talked about getting a raspberry pi to do basic side-channel attacks on. 
+
+Carter and Aly Aadil said that in class they were told that eventually we will have raspberry pis to work on, to do more things related to password cracking, and to potentially do statistical analysis. 
+
+# Week 4 Feb 2 - Feb 6
+- [X] Work on password checker
+
+I worked on making a password checker in python. I also found some papers/project ideas for side channel attacks. [Here](https://docs.google.com/document/d/1lC2M9hpLxdno_6eW4V81QsGM9cmRhBCUXgXqvOtWNqU/edit?tab=t.0) is a link to the google doc I created with what I found. We did not meet this week because we met last Friday, we will meet next on Wednesday 2/11. 
 
 # Week 3 Jan 26 - 30
 - [X] Work on kickoff presentation
