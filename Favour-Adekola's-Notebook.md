@@ -40,5 +40,3 @@
 * Still looking into SRAM chips for ROS/HELICS team since they decided they would want an external chip to integrate it into the logic PCB. They were fine with any interface because they have a variety of free pins to use but would want 3.3v logic if possible. This makes the ESP-PSRAM64H from before a higher contender for a viable chip.
 
 * I used Digikey to compare across a handful of SRAM chips. We don't want an EERAM or Psuedo SRAM (PSRAM). PSRAM is just DRAM that behaves like SRAM to our computer which may lead to inconsistencies trying to port our findings across different SRAM chips. EERAM is non-volatile and behaves like a mixture between SRAM and Erasable Programmable ROM (EEPROM). Ultimately, I decided on: https://www.digikey.com/en/products/detail/microchip-technology/23LC1024-I-ST/3543085. This chip is a better choice than the ESP-PSRAM64 from before which, mistakenly, is a piece of PSRAM.
-
-* The Specific STM chip we will have is the STM32H723ZGT
