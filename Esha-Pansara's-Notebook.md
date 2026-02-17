@@ -1,3 +1,57 @@
+
+# Spring 2026
+
+## Week One
+### 01/15/2026
+* Completed the Welcome Quiz and Sub-team Preference quiz.
+* Chose to continue in the Navigation & Fault Detection Integration team.
+* Scheduled weekly virtual meetings with the team every Friday at 11:00 AM to discuss goals and progress.
+
+## Week Two
+### 01/21/2026
+* Updated slides for the Kick-off presentation.
+* Link to the presentation: [Team Presentation](https://docs.google.com/presentation/d/10szKsBx0qdGzfmpV2Ax1TgVzgRujGBB_KVIrR_q7PRk/edit?usp=drivesdk)
+* My slide contribution: 
+![alt](https://github.com/user-attachments/assets/a9267b23-4336-4817-9c6e-0439dc587d27)
+![alt](https://github.com/user-attachments/assets/3190537a-0bb3-4926-adcc-b011ed048c16)
+![alt](https://github.com/user-attachments/assets/5778d5be-1f4b-4cc3-a4cd-3c318e91a73c)
+![alt](https://github.com/user-attachments/assets/cd85e56d-7ddb-4649-8471-f9718699f484)
+
+## Week Three
+### 01/30/2026
+* Met on Discord to discuss team goals for the semester and review progress from the previous semester.
+* Assigned task: Prepare a detailed writeup by early next week including:
+  * Specific issues encountered
+  * Commands used
+  * Fixes attempted
+  * Versions of software and tools used
+
+## Week Four
+### 02/02/2026
+* Reviewed my notebook and compiled a technical document summarizing: Progress achieved, issues encountered, steps taken to resolve issues, and Software versions & configurations.
+* Link to document: [Google Doc](https://docs.google.com/document/d/1SFfjbh0KM8i-YD0HOZjdTUMt4K9lvwHhv0GMgH35GQo/edit?usp=sharing)
+
+## Week Five
+
+## Week Six
+
+## Week Seven
+
+## Week Eight
+
+## Week Nine
+
+## Week Ten
+
+## Week Eleven
+
+## Week Twelve
+
+## Week Thirteen
+
+## Week Fourteen
+
+
 # Fall 2025
 
 ## Week One
@@ -274,55 +328,3 @@ Following commands resolved the issue:
 
 ### 11/26/2025 - Personal Time
 * Created a repository and pushed the code. [My GitHub Repo](https://github.com/eshapansara/simple_gridlabd_example.git)
-
-# Spring 2026
-
-## Week One
-### 01/15/2026
-* Completed the Welcome Quiz and Sub-team Preference quiz.
-* Chose to continue in the Navigation & Fault Detection Integration team.
-* Scheduled weekly virtual meetings with the team every Friday at 11:00 AM to discuss goals and progress.
-
-## Week Two
-### 01/21/2026
-* Updated slides for the Kick-off presentation.
-* Link to the presentation: [Team Presentation](https://docs.google.com/presentation/d/10szKsBx0qdGzfmpV2Ax1TgVzgRujGBB_KVIrR_q7PRk/edit?usp=drivesdk)
-* My slide contribution: 
-![alt](https://github.com/user-attachments/assets/a9267b23-4336-4817-9c6e-0439dc587d27)
-![alt](https://github.com/user-attachments/assets/3190537a-0bb3-4926-adcc-b011ed048c16)
-![alt](https://github.com/user-attachments/assets/5778d5be-1f4b-4cc3-a4cd-3c318e91a73c)
-![alt](https://github.com/user-attachments/assets/cd85e56d-7ddb-4649-8471-f9718699f484)
-
-## Week Three
-### 01/30/2026
-* Met on Discord to discuss team goals for the semester and review progress from the previous semester.
-* Assigned task: Prepare a detailed writeup by early next week including:
-  * Specific issues encountered
-  * Commands used
-  * Fixes attempted
-  * Versions of software and tools used
-
-## Week Four
-### 02/02/2026
-* Reviewed my notebook and compiled a technical document summarizing: Progress achieved, issues encountered, steps taken to resolve issues, and Software versions & configurations.
-* Link to document: [Google Doc](https://docs.google.com/document/d/1SFfjbh0KM8i-YD0HOZjdTUMt4K9lvwHhv0GMgH35GQo/edit?usp=sharing)
-
-## Week Five
-
-## Week Six
-
-## Week Seven
-
-## Week Eight
-
-## Week Nine
-
-## Week Ten
-
-## Week Eleven
-
-## Week Twelve
-
-## Week Thirteen
-
-## Week Fourteen
