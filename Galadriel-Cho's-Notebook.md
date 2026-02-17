@@ -1,7 +1,7 @@
 # Spring 2026
 ## Week 5 - 02/07/2026
-- I decided to try working with the Raspberry Pi OS instead, since that's what we'll be working with. Followed along to this [tutorial](https://roboticsbackend.com/install-raspbian-desktop-on-a-virtual-machine-virtualbox/#Virtual_Machine_Name_and_type)... that unfortunately took a while
-<img alt="image" src="https://github.com/user-attachments/assets/3b8d0fb8-4517-44a9-b5dd-3ab9881e3ed8" />
+- I decided to try working with the Raspberry Pi OS instead, since that's what we'll be working with. Followed along to this [tutorial](https://roboticsbackend.com/install-raspbian-desktop-on-a-virtual-machine-virtualbox/#Virtual_Machine_Name_and_type)... installation took a while
+<img width="763" height="389" alt="image" src="https://github.com/user-attachments/assets/9672ed7b-5ca3-4705-aab7-8c255cd9ad6c" />
 
 ## Week 4 - 02/05/2026
 - Installed VirtualBox to run VM in, then created new Ubuntu Desktop 24.04.4 LTS VM
