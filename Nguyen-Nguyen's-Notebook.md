@@ -1,6 +1,6 @@
 # Documentation:
 ## NAV system
-**Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026)
+**Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026) \n
 https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
 
 * Create `ActionClient(self, NavigateToPose, 'navigate_to_pose')` that make this node an owner of a ROS action client that will take NavigationToPose object and send them to navigate_to_pose action server (which nav2 stack read from)
