@@ -1,3 +1,14 @@
+# Documentation:
+## NAV system
+**Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026)
+* Create `ActionClient(self, NavigateToPose, 'navigate_to_pose')` that make this node an owner of a ROS action client that will take NavigationToPose object and send them to navigate_to_pose action server (which nav2 stack read from)
+* Take inputs from terminal via fd stream and covert into float point value
+* Create `NavigateToPose.Goal()`  object and modify the goal coordinate base on the terminal inputs
+* `self.nav_to_pose_client.send_goal_async(goal_msg)` send the goal to to the navigate_to_pose action server
+* TODO: change taking input from terminal to a ROS node (via publisher subscriber) when fault detection team is able to sent information to ROS
+***
+
+
 # Spring 2025
 ### Week 1 (Jan 6 2025 - Jan 12 2025)
 
@@ -286,7 +297,6 @@ Individual Time:
 
 https://github.com/user-attachments/assets/8dfdf26f-a94e-4f9e-a855-3f04f073511d
 
-
 ### Week 8 (6 October - 12 October)
 
 Team meeting:
@@ -331,5 +341,3 @@ Individual time:
    * Attach it to WSL: `usbipd attach --wsl --busid <busid>`
    * Check VM: `lsusb` 
 <img width="1615" height="294" alt="image" src="https://github.com/user-attachments/assets/cc29feec-ec43-48f3-8ae7-5f33dd4ba431" />
-
-
