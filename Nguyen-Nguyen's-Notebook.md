@@ -11,7 +11,12 @@ link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publish
 * TODO: change taking input from terminal to a ROS node (via publisher subscriber) when fault detection team is able to sent information to ROS
 
 
-** 
+**keyboard.launch**
+* launch teleop_twist_keyboard ROS2 package
+
+**rviz2.launch**
+* launch rviz2 ROS2 package
+
 ***
 
 
