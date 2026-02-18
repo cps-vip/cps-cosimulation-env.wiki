@@ -9,6 +9,9 @@ link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publish
 * Create `NavigateToPose.Goal()`  object and modify the goal coordinate base on the terminal inputs
 * `self.nav_to_pose_client.send_goal_async(goal_msg)` send the goal to to the navigate_to_pose action server
 * TODO: change taking input from terminal to a ROS node (via publisher subscriber) when fault detection team is able to sent information to ROS
+
+
+** 
 ***
 
 
