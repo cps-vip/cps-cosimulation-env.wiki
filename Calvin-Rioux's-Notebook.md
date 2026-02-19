@@ -43,6 +43,7 @@ try python 3.10 without venv for global instance
 <img width="1222" height="735" alt="image" src="https://github.com/user-attachments/assets/2766bc95-8dcb-4001-aed7-eb8ca26ad0ad" />
 
 * after killing helics processes with pkill -9 helics, it now just gets stuck?
+<img width="1051" height="369" alt="image" src="https://github.com/user-attachments/assets/c30246b7-a5db-4651-ab73-3fb755054f30" />
 
 
 
