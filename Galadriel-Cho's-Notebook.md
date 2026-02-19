@@ -1,4 +1,24 @@
 # Spring 2026
+## Week 6 - 02/12/2026
+- Now that I had the Raspberry Pi OS running in my VM, I went on to experiment with setting up disk encryption!!
+
+The steps I took:
+1. Just in case I messed things up, I created and added a new virtual disk in VirtualBox. Running the lsblk (list block devices) command allowed me to double check that my process had worked (we can see it listed as sbd).
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3b67e647-3000-403e-807b-5e0558a836df" />
+<img width="437" height="199" alt="image" src="https://github.com/user-attachments/assets/ffba4bbc-6ae7-4174-960d-b11f9bed4db3" />
+
+2. Checked if I needed to install or update to cryptsetup (utility to set up disk encryption with dm-crypt)
+
+```
+sudo apt update
+sudo apt install cryptsetup
+```
+3. Initialized LUKS on the new disk. Pretty straightforward.
+<img width="496" height="147" alt="image" src="https://github.com/user-attachments/assets/c9235b57-05ab-4a2d-8379-977cbb03677f" />
+
+
+
 ## Week 5 - 02/07/2026
 - I decided to try working with the Raspberry Pi OS instead, since that's what we'll be working with. Followed along to this [tutorial](https://roboticsbackend.com/install-raspbian-desktop-on-a-virtual-machine-virtualbox/#Virtual_Machine_Name_and_type)... installation took a while
 <img width="763" height="389" alt="image" src="https://github.com/user-attachments/assets/9672ed7b-5ca3-4705-aab7-8c255cd9ad6c" />
