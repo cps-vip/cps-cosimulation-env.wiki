@@ -100,9 +100,9 @@ https://ieeexplore.ieee.org/document/8824887
 * Compare stability across temperatures to evaluate reliability and environmental sensitivity.
 
 ## Technical Notes
-** The Embedded Computing whitepaper highlighted how SRAM PUFs provide strong device uniqueness without requiring additional circuitry, which makes them suitable for low-power CPS nodes.
-** The IEEE paper provided a deeper look into PUF reliability metrics — such as intra-/inter-Hamming distance, environmental drift, and helper-data schemes — giving me a better understanding of what we’ll need to test later.
-** Based on the research and availability, we selected an SRAM chip whose startup state can be read directly, making it appropriate for capturing power-on patterns for PUF evaluation.
+* The Embedded Computing whitepaper highlighted how SRAM PUFs provide strong device uniqueness without requiring additional circuitry, which makes them suitable for low-power CPS nodes.
+* The IEEE paper provided a deeper look into PUF reliability metrics — such as intra-/inter-Hamming distance, environmental drift, and helper-data schemes — giving me a better understanding of what we’ll need to test later.
+* Based on the research and availability, we selected an SRAM chip whose startup state can be read directly, making it appropriate for capturing power-on patterns for PUF evaluation.
 
 # Week6(2/15 - 2/21)
 ## Meeting Summary
@@ -110,7 +110,7 @@ We focused on preparing for the midterm presentation. We discussed how to struct
 We also planned to study Rust, since Hayden mentioned it will be useful later when we start working closer to the hardware with Ros-helics. Also, we are waiting for the Raspberry pi to arrive.
 
 ## Technical Notes
-** Reviewed key Rust concepts: ownership, borrowing, lifetimes, match syntax, and memory-safe low-level code patterns.
-** Looked into how Rust can be used in embedded environments and how it interacts with hardware.
-** Drafted my midterm slide section on SRAM PUFs, prior research, and our planned experiments.
-** Verified chip documentation again while we wait for the Raspberry Pi to arrive so we can begin actual measurements once hardware is available.
+* Reviewed key Rust concepts: ownership, borrowing, lifetimes, match syntax, and memory-safe low-level code patterns.
+* Looked into how Rust can be used in embedded environments and how it interacts with hardware.
+* Drafted my midterm slide section on SRAM PUFs, prior research, and our planned experiments.
+* Verified chip documentation again while we wait for the Raspberry Pi to arrive so we can begin actual measurements once hardware is available.
