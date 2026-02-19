@@ -1,5 +1,18 @@
 # Spring 2026
 
+
+
+## Week 6
+
+Main language is gonna be RUST language 
+Possible tutorials :
+- https://www.w3schools.com/rust/
+- https://rustlings.rust-lang.org
+
+
+Planing on meeting up for the midterm presentations
+
+Some og
 ## Week 5
 Next steps 
 
