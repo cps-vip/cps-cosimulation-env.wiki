@@ -29,7 +29,7 @@
 * Step 5: Run `git submodule update --init --recursive` to initialize and update the git submodules `gridlab-d` and `HELICS`
 * Step 6: Run `nix develop` and `make all-install` 
 
-## Week 4 (2/9 - 2/15)
+## Week 5 (2/9 - 2/15)
 ### Followed [Install Docker Engine on Ubuntu](https://docs.docker.com/engine/install/ubuntu/#install-using-the-repository) and [How to Install Docker on Ubuntu Linux](https://www.youtube.com/watch?v=tjqd1Fxo6HQ) to download Docker on my virtual Linux machine (Ubuntu)
 * `$ sudo apt update`
 * `$ sudo apt install ca-certificates curl`
@@ -48,7 +48,7 @@
 * `$ sudo docker run hello-world`
 <img width="640" height="333" alt="Screenshot 2026-02-09 184709" src="https://github.com/user-attachments/assets/6d1e96e6-153d-4ae9-8d0f-e73baf73099c" />
 
-## Week 5 (2/16 - 2/22)
+## Week 6 (2/16 - 2/22)
 Nick helped me set up Git on Ubuntu and add an SSH key
 * `sudo apt update`
 * `sudo apt install git -y`
@@ -65,5 +65,4 @@ Furthered my interest in the PCB design process that the ROS-HELICS team was doi
 Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Output 5A) for power management.
 <img width="650" height="333" alt="image" src="https://github.com/user-attachments/assets/96a7af38-71aa-4d32-b03d-a0e668b08bb5" />
 
-
-## Week 6 (2/23 - 3/1)
+## Week 7 (2/23 - 3/1)
