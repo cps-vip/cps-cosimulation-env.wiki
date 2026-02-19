@@ -21,4 +21,27 @@ Hope to use applicable tools like ghidra, wireshark, and also learn rust & best 
 _Presenting_
 
 #### Tasks
-> 1/29 - Wrote script for goals slide
+- [X] - Wrote script for goals slide
+
+## Week 4
+#### Meeting Summary
+Feedback on getting started side channel attacks.
+
+#### Tasks
+- [X] - Researched Side Channel Attacks. [Side-Channel Analysis Attacks and Countermeasures](https://link.springer.com/chapter/10.1007/978-3-031-62205-2_4?fromPaywallRec=false)
+- [X] - Implemented a naive Side Channel Attack in rust. 
+
+## Week 5
+#### Meeting Summary
+presented the side channel attack to William. Look into AES.
+
+#### Tasks
+- [X] - Looked into AES.
+> 2/12 - Make a bunch of tests for characters and figure out which is more likely -> list
+
+## Week 6
+#### Meeting Summary
+x
+
+#### Tasks
+- [X] - Wrote script for goals slide
