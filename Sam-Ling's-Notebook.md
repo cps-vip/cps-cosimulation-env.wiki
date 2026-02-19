@@ -264,19 +264,25 @@ Thanksgiving break this week so not much progress made on debugging issue. Mainl
 
 ## SPRING 2026
 
-### Week 1: Intro to VIP spent time mainly talking with old teammates, went over usual introduction stuff for new people
+### Week 1: 
+Intro to VIP spent time mainly talking with old teammates, went over usual introduction stuff for new people
 
-### Week 2: Began looking into device security subteam after initial presentations. Seems pretty interesting and more in line with what I would like to learn. Spent the week researching stuff related to PUFs to add to kick off presentation.
+### Week 2: 
+Began looking into device security subteam after initial presentations. Seems pretty interesting and more in line with what I would like to learn. Spent the week researching stuff related to PUFs to add to kick off presentation.
 
-### Week 3: Gave kickoff presentation, continued to define scope for PUF subteam, mainly waiting for hardware to begin testing on
+### Week 3: 
+Gave kickoff presentation, continued to define scope for PUF subteam, mainly waiting for hardware to begin testing on
 
-### Week 4: https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf 
+### Week 4: 
+https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf 
 Read an article that Hayden provided. Paper mainly provided a quick overview of PUFs and why they are needed.
 
-### Week 5: https://ieeexplore.ieee.org/document/8824887
+### Week 5: 
+https://ieeexplore.ieee.org/document/8824887
 Read another article provided by Hayden. Paper mainly goes the the more technical aspects of PUFs and how to actually implement. Will definitely considers things from this paper once we get our hands on hardware.
 
-### Week 6: Talked to Will and set up some goals for when hardware is delivered next week. 
+### Week 6: 
+Talked to Will and set up some goals for when hardware is delivered next week. 
 Goals: Determine if the startup values are truly random, make sure they aren't zeroed, figure out how to configure code to do this
 
 
