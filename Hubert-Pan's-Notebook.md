@@ -48,16 +48,14 @@
 * `$ sudo docker run hello-world`
 <img width="640" height="333" alt="Screenshot 2026-02-09 184709" src="https://github.com/user-attachments/assets/6d1e96e6-153d-4ae9-8d0f-e73baf73099c" />
 
-Getting git set up on Ubuntu
-sudo apt update
-sudo apt install git -y
-git config --global user.name "username"
- git config --global user.email "email@email.com"
-ssh-keygen -t ed25519 -C "email@email.com"
-eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_ed25519
-cat ~/.ssh/id_ed25519.pub
-ssh -T git@github.com
-code .
-
 ## Week 5 (2/16 - 2/22)
+Nick helped me set up Git on Ubuntu and add an SSH key
+`sudo apt update`
+`sudo apt install git -y`
+`git config --global user.name "username"`
+`git config --global user.email "email@email.com"`
+`ssh-keygen -t ed25519 -C "email@email.com"`
+`eval "$(ssh-agent -s)"`
+`ssh-add ~/.ssh/id_ed25519`
+`cat ~/.ssh/id_ed25519.pub`
+`ssh -T git@github.com`
