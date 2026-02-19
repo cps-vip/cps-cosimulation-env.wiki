@@ -50,12 +50,13 @@
 
 ## Week 5 (2/16 - 2/22)
 Nick helped me set up Git on Ubuntu and add an SSH key
-`sudo apt update`
-`sudo apt install git -y`
-`git config --global user.name "username"`
-`git config --global user.email "email@email.com"`
-`ssh-keygen -t ed25519 -C "email@email.com"`
-`eval "$(ssh-agent -s)"`
-`ssh-add ~/.ssh/id_ed25519`
-`cat ~/.ssh/id_ed25519.pub`
-`ssh -T git@github.com`
+* `sudo apt update`
+* `sudo apt install git -y`
+* `git config --global user.name "username"`
+* `git config --global user.email "email@email.com"`
+* `ssh-keygen -t ed25519 -C "email@email.com"`
+* `eval "$(ssh-agent -s)"`
+* `ssh-add ~/.ssh/id_ed25519`
+* `cat ~/.ssh/id_ed25519.pub`
+* `ssh -T git@github.com`
+* `code .`
