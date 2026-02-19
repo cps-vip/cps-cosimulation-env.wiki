@@ -12,7 +12,10 @@ Possible tutorials :
 
 Planing on meeting up for the midterm presentations
 
-Some og
+
+We have  2 of STM32 delivered
+
+
 ## Week 5
 Next steps 
 
