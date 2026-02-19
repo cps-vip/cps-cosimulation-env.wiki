@@ -1,4 +1,14 @@
 # Spring 2026
+## Week 7 - 02/19/2026
+- Still no Raspberry Pis... :( Going to take some time to do some research into the Linux filesystem, device mapper system
+
+Notes:
+- Unix systems have a single directory tree, so all accessible storage must have an associated location to some location in the tree
+- Mounting is the act of associating a storage device to a particular location in the directory tree. Mounting also associates the device containing the data with a filesystem driver.
+
+Sources:
+[Mounting](https://unix.stackexchange.com/questions/3192/what-is-meant-by-mounting-a-device-in-linux)
+
 ## Week 6 - 02/12/2026
 - Now that I had the Raspberry Pi OS running in my VM, I went on to experiment with setting up disk encryption!!
 
