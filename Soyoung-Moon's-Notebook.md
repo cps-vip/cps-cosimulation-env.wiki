@@ -50,7 +50,7 @@ I refined my PUF section and added clearer explanations.
 
 # Week4 (2/1 - 2/7)
 ## Meeting Summary
-This week, I spent most of my time trying to understand what PUFs are and why they matter for our project. Hayden gave us some overall direction for the semester.
+I spent most of my time trying to understand what PUFs are and why they matter for our project. Hayden gave us some overall direction for the semester.
 We also talked a bit about what kinds of experiments we might run later on, like collecting SRAM startup patterns or testing reliability under different conditions. 
 
 ## Technical Notes
@@ -73,7 +73,7 @@ file:///Users/soyoungmoon/Downloads/s41597-023-02225-9.pdf
 
 # Week5(2/8 - 2/14)
 ## Meeting Summary 
-This week, our team moved past the basic understanding phase and started digging into more serious research on PUF implementations. I spent time reading through two key resources to get a clearer picture of practical PUF designs, real-world constraints, and what actually makes certain architectures more reliable than others.
+We moved past the basic understanding phase and started digging into more serious research on PUF implementations. I spent time reading through two key resources to get a clearer picture of practical PUF designs, real-world constraints, and what actually makes certain architectures more reliable than others.
 During our meeting, we also discussed which specific chip we should use for our first round of experiments, and by the end of the week we decided to move forward with an SRAM-based chip for our PUF work.
 
 https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf
