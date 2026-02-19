@@ -45,6 +45,8 @@ try python 3.10 without venv for global instance
 * after killing helics processes with pkill -9 helics, it now just gets stuck?
 <img width="1051" height="369" alt="image" src="https://github.com/user-attachments/assets/c30246b7-a5db-4651-ab73-3fb755054f30" />
 
+* running bash run_example.sh does bring up the gui so that part seems to be working
+
 
 
 
