@@ -47,3 +47,70 @@ I refined my PUF section and added clearer explanations.
 ## Technical Notes
 * I reviewed the full PUF section of our kickoff slides, including the mechanism, authentication flow, and limitations, and refined the explanations for SRAM-based device identity and key generation.
 * I also finalized the PUF Subteam Goals slide by checking the accuracy of each goal (authentication, key generation, reliability testing) and ensuring terminology and technical descriptions matched lecture content.
+
+# Week4 (2/1 - 2/7)
+## Meeting Summary
+This week, I spent most of my time trying to understand what PUFs are and why they matter for our project. Hayden gave us some overall direction for the semester.
+We also talked a bit about what kinds of experiments we might run later on, like collecting SRAM startup patterns or testing reliability under different conditions. 
+
+## Technical Notes
+https://www.synopsys.com/glossary/what-is-a-physical-unclonable-function.html
+file:///Users/soyoungmoon/Downloads/s41597-023-02225-9.pdf
+* A Physical Unclonable Function (PUF) uses tiny manufacturing differences in hardware to generate a unique fingerprint for each device.
+* For CPS devices, we mainly use SRAM PUFs, where each SRAM cell powers on to a predictable but device-unique 0 or 1 due to transistor mismatches.
+* These patterns can be used for:
+** device authentication
+** generating cryptographic keys
+** checking device integrity
+
+* The instructor outlined our direction:
+** Understand SRAM PUF behavior first.
+** Then look into how to stabilize PUF output (e.g., helper data, error correction).
+** Eventually try simple experiments on embedded devices.
+
+
+
+
+# Week5(2/8 - 2/14)
+## Meeting Summary 
+This week, our team moved past the basic understanding phase and started digging into more serious research on PUF implementations. I spent time reading through two key resources to get a clearer picture of practical PUF designs, real-world constraints, and what actually makes certain architectures more reliable than others.
+During our meeting, we also discussed which specific chip we should use for our first round of experiments, and by the end of the week we decided to move forward with an SRAM-based chip for our PUF work.
+
+https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf
+https://ieeexplore.ieee.org/document/8824887
+
+** Planned Steps After Receiving the SMPT32
+1. Write initial firmware for the SMPT32
+* Implement code to read SRAM startup values.
+* Ensure proper memory allocation for both the program and data buffers.
+* Confirm that the linker file has enough space allocated for reading raw memory regions.
+2. Randomness Generation & Collection
+* Create a simple program that extracts the raw randomness (startup pattern) from the chip.
+* Use a debugging cable to stream all captured bits from the SMPT32 to the laptop.
+* Save the raw bitstrings for later analysis.
+3. Statistical Analysis Pipeline
+* Develop a Python script to perform randomness and uniformity checks.
+4. Visual Analysis (Heatmap)
+* Generate a heatmap of the SRAM array to visualize spatial patterns.
+* Identify clusters where bits are consistently 0 or consistently 1, which may indicate manufacturing non-uniformity.
+* Mark “fuzzier” or less reliable regions and compare across multiple samples.
+5. Environmental Stress Testing
+* Apply temperature variation using a hair dryer or heat gun.
+* Observe whether specific bits flip under heat changes.
+* Compare stability across temperatures to evaluate reliability and environmental sensitivity.
+
+## Technical Notes
+** The Embedded Computing whitepaper highlighted how SRAM PUFs provide strong device uniqueness without requiring additional circuitry, which makes them suitable for low-power CPS nodes.
+** The IEEE paper provided a deeper look into PUF reliability metrics — such as intra-/inter-Hamming distance, environmental drift, and helper-data schemes — giving me a better understanding of what we’ll need to test later.
+** Based on the research and availability, we selected an SRAM chip whose startup state can be read directly, making it appropriate for capturing power-on patterns for PUF evaluation.
+
+# Week6(2/15 - 2/21)
+## Meeting Summary
+We focused on preparing for the midterm presentation. We discussed how to structure the flow of our presentation especially from PUF basics to the research we’ve done so far, our SRAM chip selection, and what we plan to test next.
+We also planned to study Rust, since Hayden mentioned it will be useful later when we start working closer to the hardware with Ros-helics. Also, we are waiting for the Raspberry pi to arrive.
+
+## Technical Notes
+** Reviewed key Rust concepts: ownership, borrowing, lifetimes, match syntax, and memory-safe low-level code patterns.
+** Looked into how Rust can be used in embedded environments and how it interacts with hardware.
+** Drafted my midterm slide section on SRAM PUFs, prior research, and our planned experiments.
+** Verified chip documentation again while we wait for the Raspberry Pi to arrive so we can begin actual measurements once hardware is available.
