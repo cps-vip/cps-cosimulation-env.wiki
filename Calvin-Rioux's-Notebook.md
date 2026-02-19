@@ -23,6 +23,18 @@
 * not even anything I changed so not sure what is going on. computer is at 100% memory
 <img width="227" height="123" alt="image" src="https://github.com/user-attachments/assets/dad90d34-6379-4f45-8325-dded042bdaba" />
 
+# 2/5 - 2/19
+* found a problem with the docker image where the wrong numpy version (2.4) is being used for the entire image and cannot be changed because of permission problems, while the correct version 1.26 is also installed but is not usable (this is my understanding)
+* sabina suggested some things:
+
+Things to try:
+move software directory from / to ~ (from os to home directory) and update all install paths in bashrc for helics and girdlabd
+make sure venv is activated
+try python 3.10 without venv for global instance
+
+* I will first look at editing the dockerfile to ensure the correct versions of everything are installed across the image, using a requirements.txt file
+* this would help if some installation installs and upgrades the numpy version as a dependency
+* if this doesnt work i will look into moving the directory and install paths since it does seem to be in the wrong spot
 
 
 
