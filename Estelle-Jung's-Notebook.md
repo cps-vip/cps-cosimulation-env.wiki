@@ -29,14 +29,14 @@ Feedback on getting started side channel attacks.
 
 #### Tasks
 - [X] - Researched Side Channel Attacks. [Side-Channel Analysis Attacks and Countermeasures](https://link.springer.com/chapter/10.1007/978-3-031-62205-2_4?fromPaywallRec=false)
-- [X] - Implemented a naive Side Channel Attack in rust. 
+- [X] - Implemented a naive Side Channel Attack in rust with Carter in person. 
 
 ## Week 5
 #### Meeting Summary
 presented the side channel attack to William. Look into AES.
 
 #### Tasks
-- [X] - Looked into AES.
+- [X] - Looked into AES. [AES](https://www.researchgate.net/profile/Ako-Abdullah/publication/317615794_Advanced_Encryption_Standard_AES_Algorithm_to_Encrypt_and_Decrypt_Data/links/59437cd8a6fdccb93ab28a48/Advanced-Encryption-Standard-AES-Algorithm-to-Encrypt-and-Decrypt-Data.pdf)
 > 2/12 - Make a bunch of tests for characters and figure out which is more likely -> list
 
 ## Week 6
@@ -44,4 +44,4 @@ presented the side channel attack to William. Look into AES.
 x
 
 #### Tasks
-- [X] - Wrote script for goals slide
+
