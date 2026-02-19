@@ -61,7 +61,8 @@ Nick helped me set up Git on Ubuntu and add an SSH key
 * `ssh -T git@github.com`
 * `code .`
 
-Furthered my interest in the PCB design process that the ROS-HELICS team was doing so I downloaded [KiCad](https://www.kicad.org/)
+Furthered my interest in the PCB design process that the ROS-HELICS team was doing so I downloaded [KiCad](https://www.kicad.org/).
+Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Output 5A) for power management.
 <img width="650" height="333" alt="image" src="https://github.com/user-attachments/assets/96a7af38-71aa-4d32-b03d-a0e668b08bb5" />
 
 
