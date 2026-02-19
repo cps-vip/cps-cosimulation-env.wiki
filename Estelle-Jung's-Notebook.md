@@ -28,7 +28,7 @@ _Presenting_
 Feedback on getting started side channel attacks.
 
 #### Tasks
-- [X] - Researched Side Channel Attacks. [Side-Channel Analysis Attacks and Countermeasures](https://link.springer.com/chapter/10.1007/978-3-031-62205-2_4?fromPaywallRec=false)
+- [X] - Researched Side Channel Attacks. [Introduction to Side-Channel Attacks](https://link.springer.com/chapter/10.1007/978-0-387-71829-3_2)
 - [X] - Implemented a naive Side Channel Attack in rust with Carter in person. 
 
 ## Week 5
