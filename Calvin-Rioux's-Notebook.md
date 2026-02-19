@@ -37,6 +37,12 @@ try python 3.10 without venv for global instance
 * if this doesnt work i will look into moving the directory and install paths since it does seem to be in the wrong spot
 * docker images just take so long to build on my computer so editing a building a new dockerfile is incredibly inefficient, I will see if I can edit the current image
 
+* Alright nevermind I made a new docker image with a force reinstall of numpy 1.26.3 at the end and it seemed to get rid of the 2.4 problem, activated venv, installed matplotlib with sudo /software/venv/bin/pip install matplotlib
+
+*now i have this: 
+<img width="1222" height="735" alt="image" src="https://github.com/user-attachments/assets/2766bc95-8dcb-4001-aed7-eb8ca26ad0ad" />
+
+
 
 
 # Fall 2025
