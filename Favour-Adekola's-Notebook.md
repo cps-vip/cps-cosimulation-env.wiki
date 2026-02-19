@@ -50,3 +50,5 @@
   * Test each board we were given for randomness
 
 * I already knew a good bit of Rust, so I will be looking into Embedded Rust and learning that.
+  * I will be learning following with this resource: [https://docs.rust-embedded.org/book/](https://docs.rust-embedded.org/book/)
+  * I recommend anyone learning Rust should use the standard Rust Book or The University of Brown Rust Book as well as following with practice examples using rustlings
