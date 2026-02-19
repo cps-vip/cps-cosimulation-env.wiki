@@ -262,6 +262,9 @@ Team Meeting: Discussing presentation
 
 Thanksgiving break this week so not much progress made on debugging issue. Mainly just spent time changing my section on the final paper.
 
+## SPRING 2026
+
+
 
 
 
