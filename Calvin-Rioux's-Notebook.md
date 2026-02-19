@@ -35,6 +35,7 @@ try python 3.10 without venv for global instance
 * I will first look at editing the dockerfile to ensure the correct versions of everything are installed across the image, using a requirements.txt file
 * this would help if some installation installs and upgrades the numpy version as a dependency
 * if this doesnt work i will look into moving the directory and install paths since it does seem to be in the wrong spot
+* docker images just take so long to build on my computer so editing a building a new dockerfile is incredibly inefficient, I will see if I can edit the current image
 
 
 
