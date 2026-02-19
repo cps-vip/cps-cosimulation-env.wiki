@@ -71,7 +71,7 @@ file:///Users/soyoungmoon/Downloads/s41597-023-02225-9.pdf
 
 
 
-# Week5(2/8 - 2/14)
+# Week5 (2/8 - 2/14)
 ## Meeting Summary 
 We moved past the basic understanding phase and started digging into more serious research on PUF implementations. I spent time reading through two key resources to get a clearer picture of practical PUF designs, real-world constraints, and what actually makes certain architectures more reliable than others.
 During our meeting, we also discussed which specific chip we should use for our first round of experiments, and by the end of the week we decided to move forward with an SRAM-based chip for our PUF work.
@@ -104,7 +104,7 @@ https://ieeexplore.ieee.org/document/8824887
 * The IEEE paper provided a deeper look into PUF reliability metrics — such as intra-/inter-Hamming distance, environmental drift, and helper-data schemes — giving me a better understanding of what we’ll need to test later.
 * Based on the research and availability, we selected an SRAM chip whose startup state can be read directly, making it appropriate for capturing power-on patterns for PUF evaluation.
 
-# Week6(2/15 - 2/21)
+# Week6 (2/15 - 2/21)
 ## Meeting Summary
 We focused on preparing for the midterm presentation. We discussed how to structure the flow of our presentation especially from PUF basics to the research we’ve done so far, our SRAM chip selection, and what we plan to test next.
 We also planned to study Rust, since Hayden mentioned it will be useful later when we start working closer to the hardware with Ros-helics. Also, we are waiting for the Raspberry pi to arrive.
