@@ -14,9 +14,25 @@ The steps I took:
 sudo apt update
 sudo apt install cryptsetup
 ```
-3. Initialized LUKS on the new disk. Pretty straightforward.
+3. Initialized LUKS on the new disk. Pretty straightforward! :)
 <img width="496" height="147" alt="image" src="https://github.com/user-attachments/assets/c9235b57-05ab-4a2d-8379-977cbb03677f" />
 
+4. Setting up the file system mount
+- ```sudo cryptsetup open /dev/sdb encrypted_disk```: 
+    - Used sudo since disk operations need root privilege. Gave unlocked mapping a new name
+- ```sudo mkfs.ext4 /dev/mapper/encrypted_disk```: Created ext4 file system within the disk.
+- ```sudo mkdir /mnt/encrypted```: Created new directory
+-```sudo mount /dev/mapper/encrypted_disk /mnt/encrypted```: Mounted the decrypted onto previously created file system onto the encrypted /mnt/encrypted-- now we can put stuff in our new file system by putting it in /mnt/encrypted/. Everything will be encrypted!!
+- ```sudo touch /mnt/encrypted/testfile.txt```: Created a file that is theoretically encrypted 
+
+5. Testing to make sure things work~ notice key word LUKS: success! :)
+
+<img width="650" height="259" alt="image" src="https://github.com/user-attachments/assets/14ab8a36-20d8-4714-a492-30168ba099a9" />
+
+
+
+Explorations to think about later...
+- how does the Linux device-mapper system work?
 
 
 ## Week 5 - 02/07/2026
