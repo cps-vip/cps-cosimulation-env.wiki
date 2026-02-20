@@ -78,7 +78,8 @@
 * research about  HELICS "lost comms" error and a GridLAB-D segmentation fault.
 
 ### 02/19/2026
-* Calvin identified that the Docker container had NumPy 2.x installed at the system level while my container had NumPy 1.26.4 installed.  * Mixed NumPy versions caused instability and runtime crashes.
+* Calvin identified that the Docker container had NumPy 2.x installed at the system level while my container had NumPy 1.26.4 installed.
+* Mixed NumPy versions caused instability and runtime crashes.
 * He created a modified Dockerfile with a new requirements file pinning the compatible version: Numpy 1.26.4
 * Built the new Docker image using: `docker build -f newFileName -t image_name`
 ![alt](https://github.com/user-attachments/assets/2703a97d-a5d5-4402-8923-5a3ed058b88e)
