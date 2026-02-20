@@ -75,7 +75,11 @@
 ![alt](https://github.com/user-attachments/assets/2c2bff02-c71d-469a-a028-3221201fab86)
 
 ### 02/17/2026
-* research about  HELICS "lost comms" error and a GridLAB-D segmentation fault.
+* Reviewed HELICS documentation on timeouts and broker disconnections:
+https://docs.helics.org/en/latest/user-guide/advanced_topics/timeouts.html#timeouts
+* Reviewed a GridLAB-D forum discussion on segmentation faults:
+https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
+* The issue referenced in the forum was resolved after GridLAB-D v4.2.x. Since the container was running v5.2.x, the segmentation fault was unlikely due to a version bug.
 
 ### 02/19/2026
 * Calvin identified that the Docker container had NumPy 2.x installed at the system level while my container had NumPy 1.26.4 installed.
