@@ -1,3 +1,15 @@
+# 2/12
+
+# 2/5
+
+
+# 1/29
+Begun looking at some good linux machines to use - refurbished mini PCs. 
+<img width="871" height="271" alt="Screenshot 2026-02-19 at 8 35 26 PM" src="https://github.com/user-attachments/assets/4cda0a8b-b2c8-4472-b61f-890b21cd04b8" />
+
+# 1/22
+Worked on Kickoff presentation, grayed out slides to cut down on time and reworded mission. 
+
 # 11/20
 Big update is editing/making final presentation --> below is plans for future
 
