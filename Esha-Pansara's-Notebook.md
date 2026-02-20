@@ -31,7 +31,7 @@
 * Reviewed my notebook and compiled a technical document summarizing: Progress achieved, issues encountered, steps taken to resolve issues, and Software versions & configurations.
 * Link to document: [Google Doc](https://docs.google.com/document/d/1SFfjbh0KM8i-YD0HOZjdTUMt4K9lvwHhv0GMgH35GQo/edit?usp=sharing)
 
-#### 02/05/2026 - Team Meeting
+### 02/05/2026 - Team Meeting
 * During the team meeting, I was advised to:
   * Add debug messages within each federate to verify that data was actually being transmitted and received via the HELICS broker.
   * Use gdb or additional instrumentation to observe whether federates were correctly progressing through time and handling publications/subscriptions.
@@ -47,7 +47,7 @@
 * Attempted to verify if the federates are actually communicating with each other by:
    * Adding additional debug print statements
    * Inspecting GridLAB-D behavior during runtime
-* However, this introduced additional runtime instability. The debugging approach did not show the issue clearly, and new errors appeared during execution.
+* However, this introduced additional runtime instability. The debugging approach did not show the issue clearly, and new errors appeared during execution: lost comms error and 1317 segmentation fault
 ![alt](https://github.com/user-attachments/assets/89c84a64-6137-4b42-bb4c-484a940e84a9)
 ![alt](https://github.com/user-attachments/assets/ce81b052-d112-4151-87d0-e7a56d0a64b9)
 ![alt](https://github.com/user-attachments/assets/ef7d34fe-2e6c-4d8b-82b1-6e018fb40a00)
