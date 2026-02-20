@@ -1878,11 +1878,11 @@ void loop() {
 >
 > I hereby pronounce **Elliot Kantor** to be my loyal steward, trusted intern, and occasional bringer-of-coffee for this glorious semester of the VIP.
 >
-> May he debug with courage, document with diligence, and respond to Slack messages with reasonable haste.
+> May he debug with courage, document with diligence, and respond to Discord messages with reasonable haste.
 >
 > Let it be known that his duties shall include (but not be limited to):
 >
-> * Nobly wrangling rogue commits
+> * Nobly wrangling rogue commits and mismanaged software packages
 > * Translating cryptic error messages from ancient machine dialects
 > * Asking “have you tried turning it off and on again?” at least once per week
 > * And standing bravely on the front lines of version control conflicts
@@ -1899,6 +1899,7 @@ void loop() {
 >
 > So declared. So documented. So committed.
 
+---
 
 Will's repo: https://github.com/SSL-A-Team/firmware/blob/main/control-board/src/motion/robot_controller.rs
 # Lipo charging and balancing
