@@ -47,7 +47,7 @@
 * Attempted to verify if the federates are actually communicating with each other by:
    * Adding additional debug print statements
    * Inspecting GridLAB-D behavior during runtime
-* However, this introduced additional runtime instability. The debugging approach did not isolate the issue clearly, and new errors appeared during execution.
+* However, this introduced additional runtime instability. The debugging approach did not show the issue clearly, and new errors appeared during execution.
 ![alt](https://github.com/user-attachments/assets/89c84a64-6137-4b42-bb4c-484a940e84a9)
 ![alt](https://github.com/user-attachments/assets/ce81b052-d112-4151-87d0-e7a56d0a64b9)
 ![alt](https://github.com/user-attachments/assets/ef7d34fe-2e6c-4d8b-82b1-6e018fb40a00)
