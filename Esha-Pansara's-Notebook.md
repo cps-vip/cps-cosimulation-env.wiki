@@ -65,24 +65,25 @@
 
 ## Week Six 
 ### 02/16/2026
-* To resolve the issue of Numpy and Scipy version, I did the following: 
-   * Created and activated a virtual environment and installed:
+* To resolve the NumPy/SciPy conflict, I manually created a Python virtual environment inside the container and installed:
    * Python 3.12
    * numpy 1.26.4
    * scipy 1.17.0
    * PYPOWER 5.1.16
-* After that the HELICS broker starts and the Relay federate successfully registers its subscriptions. 
-* The run after that  progressed further but failed later at runtime with a HELICS "lost comms" error and a GridLAB-D segmentation fault.
+* After that the HELICS broker initialized successfully and the Relay federate registered its subscriptions. 
+* The run after that progressed further but failed later at runtime with a HELICS "lost comms" error and a GridLAB-D segmentation fault.
 ![alt](https://github.com/user-attachments/assets/2c2bff02-c71d-469a-a028-3221201fab86)
 
 ### 02/17/2026
 * research about  HELICS "lost comms" error and a GridLAB-D segmentation fault.
 
 ### 02/19/2026
-* Calvin was able to identify the issue. The docker container has an older version of numpy: numpy 2.4 which was conflicting with the current version of 1.26.4 in our containers so he added a created a new Dockerfile with a new requirements file for getting the appor[rtae versions. 
-* Built the new image using Calvin's file with the command: `docker build -f newFileName -t image_name`
+* Calvin identified that the Docker container had NumPy 2.x installed at the system level while my container had NumPy 1.26.4 installed.  * Mixed NumPy versions caused instability and runtime crashes.
+* He created a modified Dockerfile with a new requirements file pinning the compatible version: Numpy 1.26.4
+* Built the new Docker image using: `docker build -f newFileName -t image_name`
 ![alt](https://github.com/user-attachments/assets/2703a97d-a5d5-4402-8923-5a3ed058b88e)
-* Ran the `run_example.sh` again and it finally worked for me. 
+* Resolved additional missing dependency (matplotlib) within the container and re-ran the `run_example.sh` 
+* The simulation initialized HELICS broker, registered federate subscriptions, advanced simulation time to completion, rendered voltage and load plots successfully.  
 ![alt](https://github.com/user-attachments/assets/7ae83b75-8ee2-4863-a337-72f33ef628ce)
 
 ## Week Seven
