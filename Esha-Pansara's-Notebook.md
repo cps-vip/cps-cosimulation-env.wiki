@@ -32,22 +32,59 @@
 * Link to document: [Google Doc](https://docs.google.com/document/d/1SFfjbh0KM8i-YD0HOZjdTUMt4K9lvwHhv0GMgH35GQo/edit?usp=sharing)
 
 #### 02/05/2026 - Team Meeting
-* I was advised to add debug messages or use gdb in each of the federates to show that they are actually receiving information
-* Me and Calvin were told to work together to recreate the issue I was experiencing last semester and use debugger/add debug statements to diagnose whether the federates are actually sending/recieving data via the HELICS broker. 
+* During the team meeting, I was advised to:
+  * Add debug messages within each federate to verify that data was actually being transmitted and received via the HELICS broker.
+  * Use gdb or additional instrumentation to observe whether federates were correctly progressing through time and handling publications/subscriptions.
+  * Work with Calvin to recreate the issue I experienced last semester.
+
+* The primary goal was to determine whether:
+  * The HELICS broker was functioning correctly.
+  * Federates were publishing and subscribing as expected.
+  * The failure occurred at the communication layer or deeper in the simulation stack
 
 ## Week Five
 ### 02/10/2026
-* Tried to debug to see if the federates are actually communicating with each other by adding debug messages and using gridladb. 
-* However, that led to even more issues. My debugging was not correct maybe. 
+* Attempted to verify if the federates are actually communicating with each other by:
+   * Adding additional debug print statements
+   * Inspecting GridLAB-D behavior during runtime
+* However, this introduced additional runtime instability. The debugging approach did not isolate the issue clearly, and new errors appeared during execution.
 ![alt](https://github.com/user-attachments/assets/89c84a64-6137-4b42-bb4c-484a940e84a9)
 ![alt](https://github.com/user-attachments/assets/ce81b052-d112-4151-87d0-e7a56d0a64b9)
 ![alt](https://github.com/user-attachments/assets/ef7d34fe-2e6c-4d8b-82b1-6e018fb40a00)
 
 ### 02/13/2026
-* Was advised to spin up a new docker contained from the docker registry 
+* To eliminate the possibility of environment contamination, I was advised to start from a fresh Docker container.
+* Installed Docker locally and pulled the CPS VIP Docker image. Source:[Joseph's Notebook](https://github.com/cps-vip/helics-dockerfiles/pkgs/container/cps-vip-vm)
+* Ran the `run_example.sh` in the new docker container but execution failed with NumPy and SciPy version errors.
+* The error indicated:
+  * SciPy required NumPy < 2.0
+  * The container had NumPy 2.x installed
+  * Modules compiled against NumPy 1.x were incompatible with NumPy 2.x
+![alt](https://github.com/user-attachments/assets/0e68d68b-e468-4ca6-8123-b3197f855cac)
+![alt](https://github.com/user-attachments/assets/ffd99fe6-08dd-40e2-b1f3-9dcfcbc6cb92)
+
 ## Week Six 
 ### 02/16/2026
-* 
+* To resolve the issue of Numpy and Scipy version, I did the following: 
+   * Created and activated a virtual environment and installed:
+   * Python 3.12
+   * numpy 1.26.4
+   * scipy 1.17.0
+   * PYPOWER 5.1.16
+* After that the HELICS broker starts and the Relay federate successfully registers its subscriptions. 
+* The run after that  progressed further but failed later at runtime with a HELICS "lost comms" error and a GridLAB-D segmentation fault.
+![alt](https://github.com/user-attachments/assets/2c2bff02-c71d-469a-a028-3221201fab86)
+
+### 02/17/2026
+* research about  HELICS "lost comms" error and a GridLAB-D segmentation fault.
+
+### 02/19/2026
+* Calvin was able to identify the issue. The docker container has an older version of numpy: numpy 2.4 which was conflicting with the current version of 1.26.4 in our containers so he added a created a new Dockerfile with a new requirements file for getting the appor[rtae versions. 
+* Built the new image using Calvin's file with the command: `docker build -f newFileName -t image_name`
+![alt](https://github.com/user-attachments/assets/2703a97d-a5d5-4402-8923-5a3ed058b88e)
+* Ran the `run_example.sh` again and it finally worked for me. 
+![alt](https://github.com/user-attachments/assets/7ae83b75-8ee2-4863-a337-72f33ef628ce)
+
 ## Week Seven
 
 ## Week Eight
