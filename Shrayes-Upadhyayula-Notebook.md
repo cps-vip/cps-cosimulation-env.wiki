@@ -1,7 +1,5 @@
-# 2/12
-
 # 2/5
-
+Got a bit sidetracked with CS 4117 project, but ended up ordering a machine and dual booted linux on my windows machine. 
 
 # 1/29
 Begun looking at some good linux machines to use - refurbished mini PCs. 
