@@ -41,7 +41,7 @@ presented the side channel attack to William. Look into AES.
 
 ## Week 6
 #### Meeting Summary
-x
+presented AES. Refine password checker. Think about black box and try to make it as realistic as possible. Make a binary files each and swap. Try to decrypt each other passwords using a script.
 
 #### Tasks
-
+- [ ] -  Make a more realistic password checker.
