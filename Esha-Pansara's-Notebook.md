@@ -31,10 +31,23 @@
 * Reviewed my notebook and compiled a technical document summarizing: Progress achieved, issues encountered, steps taken to resolve issues, and Software versions & configurations.
 * Link to document: [Google Doc](https://docs.google.com/document/d/1SFfjbh0KM8i-YD0HOZjdTUMt4K9lvwHhv0GMgH35GQo/edit?usp=sharing)
 
+#### 02/05/2026 - Team Meeting
+* I was advised to add debug messages or use gdb in each of the federates to show that they are actually receiving information
+* Me and Calvin were told to work together to recreate the issue I was experiencing last semester and use debugger/add debug statements to diagnose whether the federates are actually sending/recieving data via the HELICS broker. 
+
 ## Week Five
+### 02/10/2026
+* Tried to debug to see if the federates are actually communicating with each other by adding debug messages and using gridladb. 
+* However, that led to even more issues. My debugging was not correct maybe. 
+![alt](https://github.com/user-attachments/assets/89c84a64-6137-4b42-bb4c-484a940e84a9)
+![alt](https://github.com/user-attachments/assets/ce81b052-d112-4151-87d0-e7a56d0a64b9)
+![alt](https://github.com/user-attachments/assets/ef7d34fe-2e6c-4d8b-82b1-6e018fb40a00)
 
-## Week Six
-
+### 02/13/2026
+* Was advised to spin up a new docker contained from the docker registry 
+## Week Six 
+### 02/16/2026
+* 
 ## Week Seven
 
 ## Week Eight
