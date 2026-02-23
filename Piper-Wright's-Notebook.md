@@ -2,6 +2,19 @@
 
 # Week 6 Feb 16 - 20
 
+I met with Carter and Aly Aadil on Wednesday.
+
+I met with Carter and Estelle on Thursday to discuss what we're going to be doing with aes. 
+
+I created new python password checker functions, one that is meant to be vulnerable by returning as soon as it finds a mismatch, and one that shouldn't be because it checks every character even if it finds a mismatch so it's meant to be more constant-time. I made a measurement function that tries out both functions over a very large number of iterations in order to repeat the measurements a lot since a single timing measurement can be noisy and unreliable. I made the password "PASSWORD" and i tried out "PXXXXXXX" where there is a mismatch immediately so in the leaky function it exits immediately and I also tried out "PASSWORX" where it will only stop at the last character. I ran both of these in the leaky and non leaky functions to see the differences. There's also more detailed information made in the comments that can be found in password_checkers.py and measurement.py. Here were the results:
+
+<img width="568" height="140" alt="Screenshot 2026-02-22 at 7 58 16 PM" src="https://github.com/user-attachments/assets/24efcabd-c1e8-4ffe-b24a-83ad7c6499e3" />
+
+As 
+
+
+
+
 # Week 5 Feb 9 - Feb 13
 
 I looked into potential project ideas, and I think that we could potentially do a side channel attack with VMs since they share the same CPU. I also found [this](https://github.com/fbv81bp/Side_channels) github which shows some examples of side channel attacks in python, which we could potentially do. I also looked over some of the VM papers and websites, such as [Side-channel Attacks and Countermeasures in Cloud Services and Infrastructures](https://ieeexplore.ieee.org/document/9789783) and [Cross-VM side-channel attacks](https://blog.cryptographyengineering.com/2012/10/27/attack-of-week-cross-vm-timing-attacks/). The rest are in the google doc from last week. 
