@@ -352,3 +352,16 @@ Individual time:
    * Attach it to WSL: `usbipd attach --wsl --busid <busid>`
    * Check VM: `lsusb` 
 <img width="1615" height="294" alt="image" src="https://github.com/user-attachments/assets/cc29feec-ec43-48f3-8ae7-5f33dd4ba431" />
+
+
+### Feb 23 - Feb 29 2026
+Goal 1: finish mission 1, create a fault in gridlabd and generate a coordinate to send to ROS/NAV2 system to navigate to the coordinate
+
+Goal 2: Implement the hardware interface between ROS and hardware
+
+Progress:
+* Goal 1
+   * My current vm does not have HELICS install, so I upgrade/change my current vm to Elliot which is probably the most up-to-date vm with HELICS GRIDLABD and ROS2/NAV2
+   * Attempting to run Rick fault injection work with NAV2
+* Goal 2
+   * Waiting on the raspberry pi.
