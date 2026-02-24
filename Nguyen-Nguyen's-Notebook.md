@@ -1,5 +1,9 @@
 # Documentation:
 ## NAV system
+**Script**:
+* ROS2 sim launch: `ros2 launch vipnav launch_sim.launch.py`
+* NAV2 launch: `ros2 launch NAV2 launch_sim.launch.py`
+* Waypoint publisher launch: `
 **Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026)
 
 link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
@@ -362,6 +366,7 @@ Goal 2: Implement the hardware interface between ROS and hardware
 Progress:
 * Goal 1
    * My current vm does not have HELICS install, so I upgrade/change my current vm to Elliot which is probably the most up-to-date vm with HELICS GRIDLABD and ROS2/NAV2
+   * Successfully run NAV2 in Elliot VM
    * Attempting to run Rick fault injection work with NAV2
 * Goal 2
    * Waiting on the raspberry pi.
