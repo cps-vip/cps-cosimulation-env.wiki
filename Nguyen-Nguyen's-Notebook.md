@@ -2,7 +2,7 @@
 ## NAV system
 **Script**:
 * ROS2 sim launch: `ros2 launch vipnav launch_sim.launch.py`
-* NAV2 launch: `ros2 launch NAV2 launch_sim.launch.py`
+* NAV2 launch: `ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True`
 * Waypoint publisher launch: `ros2 launch vipnav waypoint_publisher.py`
 
 
