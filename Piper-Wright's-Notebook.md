@@ -12,6 +12,9 @@ but after adding the sleep it does, although it takes a long time:
 
 Everything done with python password checker up to this point is in [this commit](https://github.com/cps-vip/side-channel-attacks/tree/main/timing_attack_python). 
 
+I'm also working on making a python script that attacks the rust binary function, but right now it's guessing the password completely wrong:
+<img width="585" height="101" alt="Screenshot 2026-02-25 at 2 17 05 PM" src="https://github.com/user-attachments/assets/4dd58049-d0c3-4158-af6d-08ea46ba396e" />
+
 
 
 # Week 6 Feb 16 - 20
