@@ -356,3 +356,13 @@ int main(int argc, char *argv[]) {
 * Here are the recent commits for piperr:
 <img width="1319" height="474" alt="piperr" src="https://github.com/user-attachments/assets/107cba87-7679-46fb-bba5-98ea40fe7f02" />
 * When we merge these two branches, we will keep the build environment and directory structure from Networking_Team, while also keeping the DNP3 code from piperr. 
+* To-Do:
+- [ ] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
+- [ ] Begin working on Merging the Device Subteam's repos.
+- [X] Decide on whether we want to use Docker or Nix for standardized build environment.
+
+### Week of 02/22/2026
+* Me and Hubert met and finalized our Midterm slides. We added two more slides to the presentation for a more clear explanation on the branch merging tasks. Since the presentation got delayed by a week, we had more time to refine the slides and organize them. 
+* I recorded my voice over for some of the slides and embedded them into the presentation.
+* Did the peer evaluation.
+* This week me and Hubert began working on merging the branches, starting with the Networking_Team and piperr branches. We will start by 
