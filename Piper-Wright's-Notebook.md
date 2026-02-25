@@ -1,5 +1,17 @@
 # Spring 2026
 
+# Week 7
+- [X] make attacking script
+
+I made an attacking script that could crack the password of my vulnerable_check function:
+<img width="758" height="175" alt="Screenshot 2026-02-25 at 11 49 23 AM" src="https://github.com/user-attachments/assets/44c51178-80fc-4c52-bb75-89e0639cabe0" />
+I originally did not have a sleep timer but I added it because before, my attack script did not work as you can see here:
+<img width="507" height="155" alt="Screenshot 2026-02-25 at 11 50 05 AM" src="https://github.com/user-attachments/assets/e20ca3b0-458e-490e-9a31-0db4f39062fa" />
+but after adding the sleep it does, although it takes a long time:
+<img width="506" height="160" alt="Screenshot 2026-02-25 at 11 54 40 AM" src="https://github.com/user-attachments/assets/99aa37a4-daec-44ca-95f8-ef5175497400" />
+
+
+
 # Week 6 Feb 16 - 20
 
 I met with Carter and Aly Aadil on Wednesday.
@@ -10,7 +22,7 @@ I created new python password checker functions, one that is meant to be vulnera
 
 <img width="568" height="140" alt="Screenshot 2026-02-22 at 7 58 16 PM" src="https://github.com/user-attachments/assets/24efcabd-c1e8-4ffe-b24a-83ad7c6499e3" />
 
-As 
+As you can see, the difference in the leaky one is 41 ns and the difference in the less-leaky one is only 1 ns. I'm also going to make a graph visualization tool. I also want to make an attacking script that shows how the vulnerable password checker can be compromised using side channel attack.
 
 
 
