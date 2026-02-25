@@ -309,6 +309,7 @@ int main(int argc, char *argv[]) {
 
 # Spring 2026
 
+## January
 ### Week of 01/12/2026
 * First week of classes and first week back from my fall internship
 * Filled out the Sub-team preference and welcome quiz.
@@ -329,6 +330,7 @@ int main(int argc, char *argv[]) {
 - [ ] Begin working on Merging the Device Subteam's repos.
 - [ ] Decide on whether we want to use Docker or Nix for standardized build environment.
 
+## February 
 ### Week of 02/01/2026
 * Met with Hubert for our weekly meeting. We are currently focused on making sure our development environments are properly set up. Hubert has an Ubuntu VM installed on his machine and I am using MacOS. 
 * As of right now, my development environment is the same as it was in Spring 2025. I am still using the Debien VM for the networking tasks. However, the networking team moved over to a docker container last semester, so I will focus on switching over to that.
