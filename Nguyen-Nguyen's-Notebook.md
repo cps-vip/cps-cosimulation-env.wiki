@@ -7,7 +7,7 @@
 * Test trigger (fault injection): `python3 test_trigger.py`
 
 
-** Test_Trigger **: A HELICS publisher that randomly choose between 3 different target to cause fault and send that information to HELICS topic channel "Relay_Sim/fault_dispatch"
+**Test_Trigger**: A HELICS publisher that randomly choose between 3 different target to cause fault and send that information to HELICS topic channel "Relay_Sim/fault_dispatch"
 
 **Waypoint_Publisher**: A ROS-node/HELICS subscriber  that take a fault input from HELICS topic channel "Relay_Sim/fault_dispatch" and covert it to coordinate input to publish it to navigation stack (as of feb 17 2026). link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
 
