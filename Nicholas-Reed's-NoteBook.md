@@ -337,3 +337,22 @@ int main(int argc, char *argv[]) {
 - [ ] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
 - [ ] Begin working on Merging the Device Subteam's repos.
 - [ ] Decide on whether we want to use Docker or Nix for standardized build environment.
+
+### Week of 02/08/2026
+* Met with Hubert this week, although I was pretty busy so not that much work got done.
+* Helped Hubert set up docker and get his dev environment up and running. I went through the setup process again and updated all of my package management software. Goals remain the same.
+* To-Do:
+- [X] Make sure both me and Hubert have our development environments setup.
+- [ ] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
+- [ ] Begin working on Merging the Device Subteam's repos.
+- [ ] Decide on whether we want to use Docker or Nix for standardized build environment.
+
+
+### Week of 02/15/2026
+* Met with Hubert this week and we prepared the midterm slides. We also came up with our plan for merging the branches. 
+* Right now the Networking_Team branch and the piperr branch are the two most similar branches, they only broke off a couple months ago. So those two branches are what we're going to be focusing on for now. Piperr has the most up to date DNP3 code, while Networking_Team has the most up to date Build environment (Docker files) and directory structure. 
+* Here are the recent commits for Networking_Team:
+<img width="1360" height="463" alt="Networking_Team" src="https://github.com/user-attachments/assets/756df608-5e66-4892-99e2-7883ba4c9867" />
+
+* Here are the recent commits for piperr:
+<img width="1319" height="474" alt="piperr" src="https://github.com/user-attachments/assets/107cba87-7679-46fb-bba5-98ea40fe7f02" />
