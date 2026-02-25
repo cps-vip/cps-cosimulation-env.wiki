@@ -2,7 +2,7 @@
 ## NAV system
 **Script**:
 * ROS2 sim launch: `ros2 launch vipnav launch_sim.launch.py`
-* NAV2 launch: `ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True`
+* NAV2 launch: `ros2 launch vipnav navigation_launch.py use_sim_time:=True`
 * Waypoint publisher launch: `ros2 run vipnav waypoint_publisher.py`
 * Test trigger (fault injection): `python3 test_trigger.py`
 
@@ -376,6 +376,22 @@ Progress:
 
 https://github.com/user-attachments/assets/97a143ff-7571-4c19-9cc3-7b8b0f645b63
 
+   * updated to work with simple_gridlabd_example. Here are the step:
+
+      We need 3 terminal: for each terminal:
+      - cd `~/NAV2/src`
+      - `source install/setup.`
+
+      Start NAV2 stack:
+      -`ros2 launch vipnav launch_sim.launch.py`
+
+      Run simple_gridlabd_example + ros core:
+      -`bash ./cc_run_example.sh`
+
+      Run waypoint publisher:
+      -`bash ./cc_run_example.sh`
+
+https://github.com/user-attachments/assets/ca05839c-7c82-428d-8151-dd9fd1d1a389
 
 * Goal 2
    * Waiting on the raspberry pi.
