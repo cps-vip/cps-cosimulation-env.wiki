@@ -3,7 +3,7 @@
 **Script**:
 * ROS2 sim launch: `ros2 launch vipnav launch_sim.launch.py`
 * NAV2 launch: `ros2 launch NAV2 launch_sim.launch.py`
-* Waypoint publisher launch: `
+* Waypoint publisher launch: `ros2 launch vipnav waypoint_publisher.py`
 **Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026)
 
 link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
