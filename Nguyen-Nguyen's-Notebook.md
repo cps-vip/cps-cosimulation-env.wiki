@@ -4,15 +4,17 @@
 * ROS2 sim launch: `ros2 launch vipnav launch_sim.launch.py`
 * NAV2 launch: `ros2 launch nav2_bringup navigation_launch.py use_sim_time:=True`
 * Waypoint publisher launch: `ros2 launch vipnav waypoint_publisher.py`
+* Test trigger (fault injection): `python3 test_trigger.py`
 
 
-**Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026). link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
+** Test_Trigger **: A HELICS publisher that randomly choose between 3 different target to cause fault and send that information to HELICS topic channel "Relay_Sim/fault_dispatch"
+
+**Waypoint_Publisher**: A ROS-node/HELICS subscriber  that take a fault input from HELICS topic channel "Relay_Sim/fault_dispatch" and covert it to coordinate input to publish it to navigation stack (as of feb 17 2026). link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
 
 * Create `ActionClient(self, NavigateToPose, 'navigate_to_pose')` that make this node an owner of a ROS action client that will take NavigationToPose object and send them to navigate_to_pose action server (which nav2 stack read from)
-* Take inputs from terminal via fd stream and covert into float point value
+* Take inputs from HELICS via fd stream and covert into float point value
 * Create `NavigateToPose.Goal()`  object and modify the goal coordinate base on the terminal inputs
 * `self.nav_to_pose_client.send_goal_async(goal_msg)` send the goal to to the navigate_to_pose action server
-* TODO: change taking input from terminal to a ROS node (via publisher subscriber) when fault detection team is able to sent information to ROS
 
 
 **keyboard.launch**
@@ -358,6 +360,8 @@ Individual time:
 <img width="1615" height="294" alt="image" src="https://github.com/user-attachments/assets/cc29feec-ec43-48f3-8ae7-5f33dd4ba431" />
 
 
+***
+
 ### Feb 23 - Feb 29 2026
 Goal 1: finish mission 1, create a fault in gridlabd and generate a coordinate to send to ROS/NAV2 system to navigate to the coordinate
 
@@ -367,6 +371,11 @@ Progress:
 * Goal 1
    * My current vm does not have HELICS install, so I upgrade/change my current vm to Elliot which is probably the most up-to-date vm with HELICS GRIDLABD and ROS2/NAV2
    * Successfully run NAV2 in Elliot VM
-   * Attempting to run Rick fault injection work with NAV2
+   * Added a test_trigger to mimic a fault injection behavior and send it to waypoint_publisher via federate communication.
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/aa4e1f7c-1757-47bf-8074-ff074550437d" />
+
+https://github.com/user-attachments/assets/97a143ff-7571-4c19-9cc3-7b8b0f645b63
+
+
 * Goal 2
    * Waiting on the raspberry pi.
