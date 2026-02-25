@@ -373,3 +373,5 @@ int main(int argc, char *argv[]) {
 * I recorded my voice over for some of the slides and embedded them into the presentation.
 * Did the peer evaluation.
 * This week me and Hubert began working on merging the branches, starting with the Networking_Team and piperr branches. We will start by opening a new branch from Networking_Team, called "Device_Modeling" (This is because Networking_Team has the most up to date file structure). Then we will merge the piperr branch into Device_Modeling.
+
+## March
