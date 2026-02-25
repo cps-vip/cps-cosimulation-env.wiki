@@ -4,9 +4,9 @@
 * ROS2 sim launch: `ros2 launch vipnav launch_sim.launch.py`
 * NAV2 launch: `ros2 launch NAV2 launch_sim.launch.py`
 * Waypoint publisher launch: `ros2 launch vipnav waypoint_publisher.py`
-**Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026)
 
-link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
+
+**Waypoint_Publisher**: A ROS node that take a coordinate input and publish it to navigation stack (as of feb 17 2026). link: https://github.com/cps-vip/NAV2/blob/main/src/vipnav/node/waypoint_publisher.py
 
 * Create `ActionClient(self, NavigateToPose, 'navigate_to_pose')` that make this node an owner of a ROS action client that will take NavigationToPose object and send them to navigate_to_pose action server (which nav2 stack read from)
 * Take inputs from terminal via fd stream and covert into float point value
