@@ -355,4 +355,4 @@ int main(int argc, char *argv[]) {
 <img width="1360" height="463" alt="Networking_Team" src="https://github.com/user-attachments/assets/756df608-5e66-4892-99e2-7883ba4c9867" />
 * Here are the recent commits for piperr:
 <img width="1319" height="474" alt="piperr" src="https://github.com/user-attachments/assets/107cba87-7679-46fb-bba5-98ea40fe7f02" />
-*
+* When we merge these two branches, we will keep the build environment and directory structure from Networking_Team, while also keeping the DNP3 code from piperr. 
