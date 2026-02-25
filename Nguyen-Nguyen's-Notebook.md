@@ -379,7 +379,7 @@ https://github.com/user-attachments/assets/97a143ff-7571-4c19-9cc3-7b8b0f645b63
    * updated to work with simple_gridlabd_example. Here are the step:
 
       We need 3 terminal: for each terminal:
-      - cd `~/NAV2/src`
+      - `cd ~/NAV2/src`
       - `source install/setup.`
 
       Start NAV2 stack:
