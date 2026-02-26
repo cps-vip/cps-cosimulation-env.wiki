@@ -16,6 +16,8 @@ I'm also working on making a python script that attacks the rust binary function
 <img width="585" height="101" alt="Screenshot 2026-02-25 at 2 17 05 PM" src="https://github.com/user-attachments/assets/4dd58049-d0c3-4158-af6d-08ea46ba396e" />
 I realized I had a bug with the password length, so I pushed my changes in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/963e88ee2e9af522d87ede6222c9031509a5f786).
 
+Carter, Estelle, Aly Aadil and I met on Wednesday to work on the slides for the presentation. I'm going to be presenting password checker, Estelle will present AES, Carter will present goals and Aly Aadil will present tasks. 
+
 
 
 # Week 6 Feb 16 - 20
