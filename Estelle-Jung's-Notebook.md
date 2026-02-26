@@ -8,6 +8,7 @@ Interested in Security Team
 ## Week 2
 #### Meeting Summary
 Expanded on sub teams and foundational co-simulation code. Announced Kickoff presentation and divided into sub teams, where introductions were made.
+met up with the rest of the security sub team to work on slides.
 
 #### Tasks
 - [X] Finish Kickoff Presentation
@@ -22,10 +23,12 @@ _Presenting_
 
 #### Tasks
 - [X] - Wrote script for goals slide
+#### Notes
+Decided that side channel attacks are what i want to work on. Specifically timing based ones.
 
 ## Week 4
 #### Meeting Summary
-Feedback on getting started side channel attacks.
+Feedback on getting started side channel attacks. Hayden talked about how we should impl
 
 #### Tasks
 - [X] - Researched Side Channel Attacks. [Introduction to Side-Channel Attacks](https://link.springer.com/chapter/10.1007/978-0-387-71829-3_2)
