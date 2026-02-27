@@ -92,6 +92,13 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 ![alt](https://github.com/user-attachments/assets/7ae83b75-8ee2-4863-a337-72f33ef628ce)
 
 ## Week Seven
+### 02/26/2026
+* Cloned Elliot’s repository: https://github.com/elliotkantor/cosim-fault-injection inside the container and sourced the virtual environment using `./install_software.sh` command. 
+
+**Issues Encountered:**
+1. When running the simple_gridlabd_example using `bash ./cc_run_example.sh`,I received the error: “broker is unable to connect.”
+2. I am only getting the tele_twist_keyboard pop-up window for all 3 terminals, instead of the actual simulation.
+![alt](https://github.com/user-attachments/assets/bba4dfc3-5fd8-425c-aa0e-755fc0af8b0f)
 
 ## Week Eight
 
