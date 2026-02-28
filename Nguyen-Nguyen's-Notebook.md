@@ -395,3 +395,11 @@ https://github.com/user-attachments/assets/ca05839c-7c82-428d-8151-dd9fd1d1a389
 
 * Goal 2
    * Waiting on the raspberry pi.
+
+
+### Mar 2 - Mar 8 2026
+Goal 2: implement hardware interface between ROS2 and hardware controller
+    - This week I'm planning on looking into Rust, starting by reading and following the Rust booK: https://doc.rust-lang.org/book/title-page.html
+    - I'll also set up the raspberry pi in the meantime of learning Rust and C++
+
+Progress
