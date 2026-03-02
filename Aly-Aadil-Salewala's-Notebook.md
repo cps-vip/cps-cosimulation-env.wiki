@@ -1,16 +1,25 @@
-# 01/12/2026
-* Did the Welcome Quiz and Team Selection quiz
-* Went through the introduction presentation
-* Joined the Security Team
+# 02/12/2026
+* I ended up helping out for the Rust password checker. The Rust password checker was running and would assume that the password was a stored static string. It would check each character one after the next and would exit if there was anything that was not matching up. This was where the leak was present.
+<img width="539" height="399" alt="image" src="https://github.com/user-attachments/assets/bfe34009-70a0-438f-a0c3-20f44398eabf" />
 
-# 01/19/2026
-* Divided into subteams and made a means of communications
-* Worked on Kickoff Presentation
+
+# 02/05/2026
+* We have decided to work on a password checker using a side-channel analysis of the time it takes to check a password and log in. We are splitting into two groups. One group, Carter and Estelle, will work on using Rust in order to execute this attack. Piper and I are using python to the same effect. The idea is to use a password checker that terminates when it finds a faulty character in a password. If we guess more correct values, it will take longer to terminate telling us that at least a few of our characters are correct.
+* Did team-meeting to discuss preliminary ideas.
 
 # 01/26/2026
 * Finished up slides for Kickoff Presentation, divided the slides up and recorded the audio for the slides
 * Set up meeting time for team and had our first meeting online, and decided on a time to meet in person each week
 * Gave each person a responsibility to work on and started initial research
+
+# 01/19/2026
+* Divided into subteams and made a means of communications
+* Worked on Kickoff Presentation
+
+# 01/12/2026
+* Did the Welcome Quiz and Team Selection quiz
+* Went through the introduction presentation
+* Joined the Security Team
 
 # 08/21/2025
 * Joined the Cyber-Physical Systems Discord
