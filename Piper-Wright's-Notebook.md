@@ -18,7 +18,8 @@ I realized I had a bug with the password length, so I pushed my changes in [this
 
 Carter, Estelle, Aly Aadil and I met on Wednesday to work on the slides for the presentation. I'm going to be presenting password checker, Estelle will present AES, Carter will present goals and Aly Aadil will present tasks. 
 
-
+At the presentation, we were told that we need to present our statistics better, such as for the sample size and the sleep time, and to use graphs to present.
+We need to work on creating a password checker that doesn't need sleep.
 
 # Week 6 Feb 16 - 20
 
