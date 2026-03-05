@@ -158,3 +158,25 @@ spring break, no device modeling team meeting
 * sources:
      * https://www.design-reuse.com/article/61177-understanding-physical-unclonable-function-puf-/
      * https://www.synopsys.com/glossary/what-is-sram-puf.html
+
+## Week 3: 1/29-2/5
+* Wasn't able to get much done this week due to interview prep (had interview on 2/5 so I was preparing for it the majority of this week).
+
+## Week 4: 2/5-2/12
+* Did research into the 2 papers that Hayden sent
+     * [sram puf overview](https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf)
+          * Attacks with probes and side channel attacks have not led to any leakage of sensitive information
+          * Doesn't require much space (only a few dozen bytes are needed to create a unique identifier)
+     * [poc for sram puf](https://ieeexplore.ieee.org/document/8824887)
+          * Must choose more reliable cells in memory so that the key generation is consistent across every startup.
+* Team decided to pivot to using STM32 microcontroller instead of Raspberry Pi, since it'll be a few weeks before we are all able to get Pi's to use.
+
+## Week 5: 2/12-2/19
+* Started learning Rust through Rustlings so that we individually have the skill set to work with the microcontroller.
+* Got through sections 00-04 (up to primitive types) on Rustlings.
+
+## Week 6: 2/19-2/26
+* Midterm presentation- worked on editing the status of our team's goals, as well as the overview slide for our subteam and the introduction for device security team.
+
+## Week 7: 2/26-3/5
+* Continued to learn Rust, got through to section 07 (structs).
