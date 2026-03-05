@@ -47,6 +47,17 @@ try python 3.10 without venv for global instance
 
 * running bash run_example.sh does bring up the gui so that part seems to be working
 
+# 2/19 - 2/29
+
+* Ended up making a new Dockerfile with a requirements.txt file to ensure the right versions of everything was installed. 
+* Elliot also made a new setup so I will be using that going forwards instead of mine
+* Nguyen managed to get a demo of mission 1 running, I also got it to run by following the steps from discord and his notebook
+* Midterm Presentation went well, I only did some minor editing of fault injection slides and removed some old ones that had been presented multiple times
+* talked to Will about new things to look at, he mentioned Kalman Filtering to put together lidar data, imu, and quadrature encoder data.
+* SLAM toolbox has it built in but I think there are still things to look at.
+
+# 2/29 - 3/5
+
 
 
 
