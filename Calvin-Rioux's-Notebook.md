@@ -57,7 +57,9 @@ try python 3.10 without venv for global instance
 * SLAM toolbox has it built in but I think there are still things to look at.
 
 # 2/29 - 3/5
-
+* did some research on what we might need to do to get the sensors working with the robot:
+* it is a mess right now mostly just for me, I will put a cleaner version directly in here after team meeting friday
+https://docs.google.com/document/d/1aA47y-PS2dQ4PWOCDMu9FoP6a4s9Oqpdw96ri589OAM/edit?usp=sharing
 
 
 
