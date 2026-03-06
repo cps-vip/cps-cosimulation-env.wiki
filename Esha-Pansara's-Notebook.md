@@ -96,9 +96,23 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 * Cloned Elliot’s repository: https://github.com/elliotkantor/cosim-fault-injection inside the container and sourced the virtual environment using `./install_software.sh` command. 
 
 **Issues Encountered:**
-1. When running the simple_gridlabd_example using `bash ./cc_run_example.sh`,I received the error: “broker is unable to connect.”
+1. When running the  ting `bash ./cc_run_example.sh`,I received the error: “broker is unable to connect.”
 2. I am only getting the tele_twist_keyboard pop-up window for all 3 terminals, instead of the actual simulation.
 ![alt](https://github.com/user-attachments/assets/bba4dfc3-5fd8-425c-aa0e-755fc0af8b0f)
+
+### 02/27/2026
+* The issue encountered yesterday was resolved after Nguyen realized that the HELICS branch had not been merged, which caused the error. Once the branch was merged, the error was resolved.
+* While running simple_gridlabd_example, several dependency issues occurred, specifically the errors `nav2_route not found` and `twist_mux not found`.
+![alt](https://github.com/user-attachments/assets/de4f21a6-1ec8-4f32-8d86-fc9b872ec062)
+![alt](https://github.com/user-attachments/assets/3550610f-e89d-4ed7-ab57-f99652861034)
+
+* Solution: Installed the missing ROS packages:
+   * `sudo apt install ros-jazzy-nav2-route`
+   * `sudo apt install ros-jazzy-twist-mux`
+
+#### Team meeting
+* I was assigned the task of writing documentation starting from installing Docker to running Mission Room 1 using Elliot’s and Nguyen’s code.
+* Between Elliot’s code and Nguyen’s code, I need to add the necessary components to resolve the Python issues that occur after sourcing the .venv from Elliot’s repository.
 
 ## Week Eight
 
