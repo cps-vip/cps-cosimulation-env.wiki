@@ -67,6 +67,7 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 
 ## Week 7 (2/23 - 3/1)
 * Mainly worked on finalizing the midterm presentation this week
+* In order to merge the branches, we first went through the commit history in the "piperr" and "Device_modeling_subteam01" branches and found that they split off after October 31, 2025
 <img width="1062" height="300" alt="Screenshot 2026-02-25 110802" src="https://github.com/user-attachments/assets/e3d3ff48-323f-497c-99f3-3544c819cb52" />
 <img width="1062" height="300" alt="Screenshot 2026-02-25 110828" src="https://github.com/user-attachments/assets/56f9c40a-8e7e-4033-a798-a3e64ed6ce9b" />
 
