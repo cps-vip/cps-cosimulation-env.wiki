@@ -73,7 +73,8 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 * Because these two are the most similar and relevant branches, we will focus on merging them first
 
 ## Week 8 (3/2 - 3/8)
-<img width="1604" height="765" alt="Screenshot 2026-02-25 111610" src="https://github.com/user-attachments/assets/cc4f56c9-2732-49be-b9e5-9081614902bf" />
-
+* We found that the "Networking_team" branch split off after January 30, 2025 so merging this branch with the other two will be more challenging.
+<img width="950" height="600" alt="Screenshot 2026-02-25 111610" src="https://github.com/user-attachments/assets/cc4f56c9-2732-49be-b9e5-9081614902bf" />
+* In order to merge these branches, I began familiarizing myself with Git Push and Pull commands through this [tutorial](https://www.datacamp.com/tutorial/git-push-pull)
 
 ## Week 9 (3/9 - 3/15)
