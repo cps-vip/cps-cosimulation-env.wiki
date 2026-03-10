@@ -52,3 +52,40 @@
 * I already knew a good bit of Rust, so I will be looking into Embedded Rust and learning that.
   * I will be learning following with this resource: [https://docs.rust-embedded.org/book/](https://docs.rust-embedded.org/book/)
   * I recommend anyone learning Rust should use the standard Rust Book or The University of Brown Rust Book as well as following with practice examples using rustlings
+
+## Week 7
+
+* We worked on midterm presentation; I helped present and write slides for the PUF sub team.
+
+* I started going through the Embedded Rust and [Embassy](https://embassy.dev/book/#_getting_started) book and setting up my embedded rust environment
+  * The important steps were to:
+    1. Install Rustup (Install Rust and Cargo)
+    2. Install ST-Link Drivers (This is what your computer uses to recognize the STM32 connection)
+    3. Install probe-rs via cargo (This is what lets your computer view the logs/memory of the STM32)
+  * THIS LIST MAY NOT BE COMPREHENSIVE (I also ran this on Windows) LOOK AT THE RUST BOOK, EMBEDDED RUST BOOK, AND EMBASSY BOOK FOR BETTER DETAILS ON WHAT TO INSTALL
+
+## Week 8
+* I ran an example project on the Embassy book to test board compilation, and everything functioned properly. I was able to blink the LED on the board.
+  * Cargo run uses .cargo/config.toml to specify probe-rs should run binary for the hardware.
+
+* I made a demo project that read a word of memory from the STM32's SRAM4. 
+  * The template was taken from the Embassy STM32 example project (For our specific board).
+  * A word for the STM32 is 16 bits, so every memory address stores 16 bits.
+  * memory.x has the starting location and size of all memory addresses on the STM32
+
+* Hayden gave the task of:
+  * Try and Write the data into a file.
+    * Maybe attempt to Pipe terminal into a file or Check if there's a way to log directly into a file
+  * Print out all memory, do this multiple times
+  * Compare bits across runs.
+  * Count # of times it flips between 0 and 1 for a bit. (Keep track of which bit this is too)
+  * Compare across different boards.
+
+## Week 9
+* I made a more in-depth project to instead start to dump the bottom half of memory into logs, doing 20 trials for each STM32
+  * During development I ran into error where the probe was logging data only at around the 130th memory address instead of starting at the first address. I fixed this by adding a bit of delay (500 ms) to the start of the program so that the debugger would not interfere with any of the activity of the logging. I found out that Real-Time Transfer (RTT) to transfer data from the STM32 to the host computer runs into these issues with programs, so being able to wait until the board is prepared to send data is a typical fix.
+  * Trying to perform logging without the debugger would also cause errors (ASCII character nonsense being printed to the files), so I stuck with running everything with the logs.
+
+* I made a GitHub repository for the PUF subteam and posted my code and the data there, so that other could also work on it.
+
+
