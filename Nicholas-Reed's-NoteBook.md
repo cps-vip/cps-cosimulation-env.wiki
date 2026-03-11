@@ -375,4 +375,33 @@ int main(int argc, char *argv[]) {
 * This week me and Hubert began working on merging the branches, starting with the Networking_Team and piperr branches. We will start by opening a new branch from Networking_Team, called "Device_Modeling" (This is because Networking_Team has the most up to date file structure). Then we will merge the piperr branch into Device_Modeling.
 * I am also showing Hubert how to use Git. I showed him the git documentation for reference: [Git Learning Website](https://git-scm.com/learn)
 
+* To-Do:
+- [X] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
+- [ ] Create new branch for device modeling team work (device_modeling_team).
+- [ ] Merge piperr and Networking_team branches into device_modeling_team.
+- [ ] Merge device_modeling_subteam01 branch into device_modeling_team. 
+
 ## March
+### Week of 03/01/2026
+
+* This week I was not able to do much work due to exams. Me and Hubert were also not able to meet due to unforeseen circumstances. I looked at  the recent commits in the piperr and Networking_team branches to try and get an idea of how I can merge the two. 
+
+* To-Do:
+- [X] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
+- [ ] Create new branch for device modeling team work (device_modeling_team).
+- [ ] Merge piperr and Networking_team branches into device_modeling_team.
+- [ ] Merge device_modeling_subteam01 branch into device_modeling_team. 
+
+### Week of 03/08/2026
+
+* Me and Hubert met this week and began working on merging the repos. The first thing I did was create a new branch, this one is called "device_modeling_team" and will be the new branch where all of the device modeling work will take place in. The device_modeling_team branch is a duplicate of the Networking_team branch; however, I made sure to add submodules for HELICS and gridlab-d:
+
+<img width="959" height="356" alt="Screenshot 2026-03-11 at 5 39 59 PM" src="https://github.com/user-attachments/assets/9819632c-9a11-4a5f-82e9-313e65a2b94b" />  
+
+* After that, we built the docker image, ran the docker container, and then ran the setup script. This was done on Hubert's Ubuntu VM since I use apple silicone and Kaden mentioned there being issues with that hardware, we decided to try running the setup script on his computer.
+
+* To-Do:
+- [X] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
+- [X] Create new branch for device modeling team work (device_modeling_team).
+- [ ] Merge piperr and Networking_team branches into device_modeling_team.
+- [ ] Merge device_modeling_subteam01 branch into device_modeling_team.  
