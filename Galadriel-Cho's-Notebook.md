@@ -1,4 +1,9 @@
 # Spring 2026
+## Week 9 - 03/05/2026
+- Still occupied by personal matters, but I got to start with Rustlings
+- Installed and set up Rustlings
+## Week 8 - 02/26/2026
+- Had to rush home for family matters. ODS letter sent by email to instructors.
 ## Week 7 - 02/19/2026
 - Still no Raspberry Pis... :( Going to take some time to do some research into the Linux filesystem, device mapper system
 
