@@ -12,6 +12,7 @@ Notes while going through Rustlings/Rust book
 - constants are bound to a name and not allowed to change-- they're ALWAYS immutable.
   - can be declared in any scope
   - valid for entire time a program runs, within the scope of where they were declared
+  - types must be explicitly declared
 - shadowing: you can declare a new variable with the same name as a previous variable. the first variable is shadowed by the second, the second variable takes any use of the variable name to itself until it itself is shadowed or the scope ends.
   - different from mut because we effectively create a new variable when we use the let keyword again-- can change type of the variable
 
