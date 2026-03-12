@@ -6,6 +6,7 @@
 Ideas:
 
 Remote SSH Resources:
+https://pidiylab.com/full-disk-encryption-raspberry-pi-headless-unlock/
 https://github.com/ViRb3/pi-encrypted-boot-ssh 
 
 ## Week 9 - 03/05/2026
