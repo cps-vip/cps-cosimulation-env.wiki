@@ -1,7 +1,17 @@
 # Spring 2026
+## Week 10 - 03/12/2026
+- Finally got a physical Raspberry Pi!! :))
+- Looking into methods of unlocking a disk-encrypted headless RPi 5
+
+Ideas:
+
+Remote SSH Resources:
+https://github.com/ViRb3/pi-encrypted-boot-ssh 
+
 ## Week 9 - 03/05/2026
 - Still occupied by personal matters, but I got to start with Rustlings
 - Installed and set up Rustlings
+- Completed some Rustlings exercises (all of 00_intro, 01_variables,
 
 Notes while going through Rustlings/Rust book
 - Metaprogramming: writing computer programs that write or manipulate other programs (or themselves) as data. [Stack Overflow thread](https://stackoverflow.com/questions/514644/what-exactly-is-metaprogramming)
