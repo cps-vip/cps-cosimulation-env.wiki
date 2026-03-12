@@ -5,6 +5,7 @@
 ## Week 8 - 02/26/2026
 - Had to rush home for family matters. ODS letter sent by email to instructors.
 ## Week 7 - 02/19/2026
+- Created slides for Device Security Disk Encryption subteam
 - Still no Raspberry Pis... :( Going to take some time to do some research into the Linux filesystem, device mapper system
 
 Notes:
