@@ -2,6 +2,19 @@
 ## Week 9 - 03/05/2026
 - Still occupied by personal matters, but I got to start with Rustlings
 - Installed and set up Rustlings
+
+Notes while going through Rustlings/Rust book
+- Metaprogramming: writing computer programs that write or manipulate other programs (or themselves) as data. [Stack Overflow thread](https://stackoverflow.com/questions/514644/what-exactly-is-metaprogramming)
+- Calling a macro in Rust-- name!()
+- Rust is an ahead-of-time compiled language
+- Cargo: Rust's build system and package manager. Builds code, downloads libraries, and builds these libraries.
+- In Rust, variables are immutable by default. Make variables mutable by adding `mut` in front of the variable name (we are not allowed to mutate a variable's type)
+- constants are bound to a name and not allowed to change-- they're ALWAYS immutable.
+  - can be declared in any scope
+  - valid for entire time a program runs, within the scope of where they were declared
+- shadowing: you can declare a new variable with the same name as a previous variable. the first variable is shadowed by the second, the second variable takes any use of the variable name to itself until it itself is shadowed or the scope ends.
+  - different from mut because we effectively create a new variable when we use the let keyword again-- can change type of the variable
+
 ## Week 8 - 02/26/2026
 - Had to rush home for family matters. ODS letter sent by email to instructors.
 ## Week 7 - 02/19/2026
