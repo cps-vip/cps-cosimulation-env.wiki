@@ -79,3 +79,9 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 * In order to merge these branches, I began familiarizing myself with Git Push and Pull commands through this [tutorial](https://www.datacamp.com/tutorial/git-push-pull)
 
 ## Week 9 (3/9 - 3/15)
+* Met with Nick and went through the process of creating the new branch (device_modeling_team)
+* Followed these steps to build the Docker image and run the Docker container
+<img width="670" height="240" alt="image" src="https://github.com/user-attachments/assets/d216769f-7329-46fc-8483-f87d5a19be5e" />
+
+* Running ./setup.sh errored
+<img width="950" height="500" alt="Screenshot 2026-03-11 222816" src="https://github.com/user-attachments/assets/ef462150-d718-4b2a-b4f3-10f9785406ee" />
