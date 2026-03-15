@@ -403,3 +403,11 @@ Goal 2: implement hardware interface between ROS2 and hardware controller
     - I'll also set up the raspberry pi in the meantime of learning Rust and C++
 
 Progress
+### Mar 9 - Mar 15
+Raspberry Pi schematic:
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/98222ec1-0070-4ae2-b2ae-91f9ca896560" />
+
+STM-32 Schematic:
+
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/72e4732a-6fa0-48a3-a135-28650883e7b7" />
