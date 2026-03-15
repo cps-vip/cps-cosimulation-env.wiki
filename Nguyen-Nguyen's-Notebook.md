@@ -415,6 +415,8 @@ Problem I encountered:
 
           - `sudo nano /etc/systemd/resolved.conf` write to resolved.conf file (Set: DNS=8.8.8.8 Set: FallbackDNS=1.1.1.1)
           - `sudo systemctl restart systemd-resolved`
+  2) Didn't have serial permission 🙁
+     - Fix: either use sudo before every cargo.... or `sudo usermod -a -G dialout $USER` to set current permission (need to reboot).
 
 Raspberry Pi schematic:
 
