@@ -404,6 +404,18 @@ Goal 2: implement hardware interface between ROS2 and hardware controller
 
 Progress
 ### Mar 9 - Mar 15
+Setting up the Pi:
+  - using instruction from here to ssh to the pi: https://github.com/cps-vip/raspi/wiki (used vscode remote desktop extension)
+
+Problem I encountered:
+  1) I couldn't access the internet 🤔
+     - ping 8.8.8.8 work but ping google.com didn't so it a DNS problem
+     - After digging around, Pi didn't have DNS server/config set up so it couldn't resolve any domain 
+     - Fix: 
+
+          - `sudo nano /etc/systemd/resolved.conf` write to resolved.conf file (Set: DNS=8.8.8.8 Set: FallbackDNS=1.1.1.1)
+          - `sudo systemctl restart systemd-resolved`
+
 Raspberry Pi schematic:
 
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/98222ec1-0070-4ae2-b2ae-91f9ca896560" />
