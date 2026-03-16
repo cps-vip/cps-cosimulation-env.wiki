@@ -424,4 +424,4 @@ Raspberry Pi schematic:
 
 STM-32 Schematic:
 
-<img width="1200" height="550" alt="image" src="https://github.com/user-attachments/assets/72e4732a-6fa0-48a3-a135-28650883e7b7" />
+<img width="1100" height="550" alt="image" src="https://github.com/user-attachments/assets/72e4732a-6fa0-48a3-a135-28650883e7b7" />
