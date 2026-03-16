@@ -110,11 +110,19 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
    * `sudo apt install ros-jazzy-nav2-route`
    * `sudo apt install ros-jazzy-twist-mux`
 
-#### Team meeting
+### 02/27/2026: Team meeting
 * I was assigned the task of writing documentation starting from installing Docker to running Mission Room 1 using Elliot’s and Nguyen’s code.
 * Between Elliot’s code and Nguyen’s code, I need to add the necessary components to resolve the Python issues that occur after sourcing the .venv from Elliot’s repository.
 
 ## Week Eight
+
+### 03/02/2026
+#### GOAL: 
+* Add necessary components to fill the gap between Nguyen's and Elliot's repositories/code. 
+* Write documentation from the installation of docker step to running Mission 1.
+* Explain the concepts and architecture in the documentation.
+
+
 
 ## Week Nine
 
