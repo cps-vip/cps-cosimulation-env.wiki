@@ -1,6 +1,21 @@
 # Spring 2026
 
-# Week 7
+#Week 10 March 16 - 20
+
+#Week 9 March 9 - 13
+
+I met with Estelle, Carter, and Aly Aadil Monday to discuss progress and our next plans. I was extremely busy last week and wasn't able to do much for VIP. Estelle said she had started working on Rust password checker that doesn't use sleep by using blackbox, and we decided I would try to figure out how to do it without using sleep or blackbox. 
+
+
+Fill rest out later
+
+#Week 8 March 2 - 6
+
+I met with Estelle on Wednesday to discuss what to do next. In the presentation, we had decided to work on reverse engineering binaries. However, we also need to work on making a password checker in Rust that doesn't use sleep(), so we thought we would focus on that first. 
+
+
+
+# Week 7 Feb 23 - 27
 - [X] make attacking script
 
 I made an attacking script that could crack the password of my vulnerable_check function:
