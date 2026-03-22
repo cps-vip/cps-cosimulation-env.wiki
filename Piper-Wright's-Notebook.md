@@ -6,6 +6,12 @@
 
 I met with Estelle, Carter, and Aly Aadil Monday to discuss progress and our next plans. I was extremely busy last week and wasn't able to do much for VIP. Estelle said she had started working on Rust password checker that doesn't use sleep by using blackbox, and we decided I would try to figure out how to do it without using sleep or blackbox. 
 
+I've been working on making a Rust password checker without using sleep() and a script that can attack it to recover the password. 
+
+The issue with not using sleep() is that the timing gap gets very small. So instead of amplifying the checker I need to amplify the measurement in the attacker. The black box prevents compiler optimizations that could remove the timing differences we are trying to measure. I’m not sure if it’s possible to make and attacking script that can attack a normal password checker that doesn’t use sleep, doesn’t use black box, or doesn’t do anything similar to prevent compiler optimizations, but I’m going to try to make one. If it doesn’t work then I will have to alter the password checker. 
+
+I wasn't able to get that working. I'm going to use write_volatile and read_volatile instead. This tells the compiler to do the memory operation but not to optimize straight away. It is different from black box because black box works by pretending a value escapes to an unknown outside caller so the compiler can't optimize based on knowing a value and volatile works by making the actual memory operation mandatory. 
+
 
 Fill rest out later
 
