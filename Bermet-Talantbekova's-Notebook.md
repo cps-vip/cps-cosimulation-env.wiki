@@ -15,6 +15,8 @@ For each board folder (1724_SRAM4_data and 5223_SRAM4_data), it reads all .bits 
 
 
 <img width="421" height="224" alt="image" src="https://github.com/user-attachments/assets/aa65b7de-27c5-4d92-9039-6ba947093e76" />
+<img width="432" height="220" alt="image" src="https://github.com/user-attachments/assets/cb3891bc-7876-4e76-acea-2451adbd47e5" />
+
 
 <img width="409" height="256" alt="image" src="https://github.com/user-attachments/assets/f3307b89-38c4-4029-a058-049fb4ecbdc6" />
 
