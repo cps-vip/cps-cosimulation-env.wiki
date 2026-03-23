@@ -5,18 +5,16 @@
 
 Experiment 1 - SRAM Startup Pattern Stability
 Measure SRAM bits at power-up and check stability across multiple boots. 
+
 Experiment 2 - Environmental Stress Effects
 Test SRAM under different temperatures (cold, normal, hot) and voltages; see if bits flip.
 Experiment  3 - Randomness Test
 Use SRAM dumps to check if bits form a good random number source
 
 
-Task 1 - Learn Rust and Embedded Rust
-Status: In progress. Team members are individually learning Rust using Rustlings
-Task 2 - Run Experiments on the STM32 SRAM:
-Run a series of experiments to validate the randomness and quality of the STM32 SRAM in preparation to building a PUF.
-Task 3 - Develop a PUF-Based Key Generation System:
-Implement SRAM-PUF–derived key generation on a Raspberry Pi STM32 and use the keys to protect stored data.
+Task 1 - Learn Rust and Embedded Rust --> Status: In progress. Team members are individually learning Rust using Rustlings
+Task 2 - Run Experiments on the STM32 SRAM: --> Run a series of experiments to validate the randomness and quality of the STM32 SRAM in preparation to building a PUF.
+Task 3 - Develop a PUF-Based Key Generation System: --> Implement SRAM-PUF–derived key generation on a Raspberry Pi STM32 and use the keys to protect stored data.
 
 
 ## Week 6
