@@ -1,5 +1,13 @@
 # Spring 2026
 
+## Week 9 
+
+Main goal is to write python script to parse out all of the logger info in the text files and leave just the memory in bits instead of bytes
+
+<img width="1105" height="194" alt="image" src="https://github.com/user-attachments/assets/e135a33b-9b3f-4784-a2e8-67e23fb3069d" />
+
+
+
 ## Week 8- Week 14
 
 <img width="254" height="97" alt="image" src="https://github.com/user-attachments/assets/1a841ee7-1367-4de8-b9dc-7ce0363a4dba" />
