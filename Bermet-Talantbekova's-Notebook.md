@@ -9,7 +9,7 @@ Main goal is to write python script to parse out all of the logger info in the t
 Successfully converted 
 
 <img width="821" height="181" alt="image" src="https://github.com/user-attachments/assets/acebc77c-9490-4a90-b357-0cf6b1e1b059" />
-<img width="821" height="181" alt="image" src="https://github.com/user-attachments/assets/acebc77c-9490-4a90-b357-0cf6b1e1b059" />
+
 
 
 ## Week 8- Week 14
