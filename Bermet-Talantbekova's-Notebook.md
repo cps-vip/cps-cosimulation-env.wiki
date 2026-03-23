@@ -1,5 +1,16 @@
 # Spring 2026
 
+## Week 8- Week 14
+
+<img width="254" height="97" alt="image" src="https://github.com/user-attachments/assets/1a841ee7-1367-4de8-b9dc-7ce0363a4dba" />
+
+
+We have done
+
+Dump SRAM contents (specifically bottom half of 4th SRAM on STM32)
+Run it ~20 times per board
+Collect logs (memory dumps in files)
+Separate data by board (using 4-digit labels)
 
 ## Week 7
 
