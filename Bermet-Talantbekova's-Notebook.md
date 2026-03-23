@@ -8,9 +8,9 @@
 We have done
 
 Dump SRAM contents (specifically bottom half of 4th SRAM on STM32)
-Run it ~20 times per board
-Collect logs (memory dumps in files)
-Separate data by board (using 4-digit labels)
+ Run it ~20 times per board
+ Collect logs (memory dumps in files)
+ Separate data by board (using 4-digit labels)
 
 ## Week 7
 
