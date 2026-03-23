@@ -1,15 +1,25 @@
 # Spring 2026
 
+
+
 ## Week 10 
 
 Main goal is to write program to count how many times a bit is a 0 vs a 1 for each bit then compare across runs on the same board and runs across different boards. 
 For each board folder (1724_SRAM4_data and 5223_SRAM4_data), it reads all .bits files, counts zeros and ones per bit position, and writes a CSV file with columns:
 
 - bit_position (index of the bit, starting at 0)
-- zeros_count (how many trials had a 0 at this bit)
+- zeros_count (how many trials had a 0 at this bit in 20 trials)
 - ones_count (how many trials had a 1)
-- majority ('0', '1', or 'equal')
+- majority ('0', '1', or 'equal' on 20 trials)
 - stability (fraction of trials where the majority value occurs)
+
+
+<img width="421" height="224" alt="image" src="https://github.com/user-attachments/assets/aa65b7de-27c5-4d92-9039-6ba947093e76" />
+
+<img width="409" height="256" alt="image" src="https://github.com/user-attachments/assets/f3307b89-38c4-4029-a058-049fb4ecbdc6" />
+
+- match = yes → both boards have the same majority (both 0 or both 1).
+- match = no → the majority values differ (one board has 0, the other has 1).
 
 ## Week 9 
 
