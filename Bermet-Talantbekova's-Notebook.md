@@ -4,6 +4,8 @@
 
 ## Week 10 
 
+All scripts and CVS can be found on https://github.com/btalantbekova3/pufs/tree/bermet/puf_memory_analyzer under Bermet branch.
+
 Main goal is to write program to count how many times a bit is a 0 vs a 1 for each bit then compare across runs on the same board and runs across different boards. 
 For each board folder (1724_SRAM4_data and 5223_SRAM4_data), it reads all .bits files, counts zeros and ones per bit position, and writes a CSV file with columns:
 
