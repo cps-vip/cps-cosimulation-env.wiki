@@ -1,8 +1,21 @@
 # Spring 2026
 
+## Week 10 
+
+Main goal is to write program to count how many times a bit is a 0 vs a 1 for each bit then compare across runs on the same board and runs across different boards. 
+For each board folder (1724_SRAM4_data and 5223_SRAM4_data), it reads all .bits files, counts zeros and ones per bit position, and writes a CSV file with columns:
+
+- bit_position (index of the bit, starting at 0)
+- zeros_count (how many trials had a 0 at this bit)
+- ones_count (how many trials had a 1)
+- majority ('0', '1', or 'equal')
+- stability (fraction of trials where the majority value occurs)
+
 ## Week 9 
 
 Main goal is to write python script to parse out all of the logger info in the text files and leave just the memory in bits instead of bytes
+
+Files are located in https://github.com/cps-vip/pufs
 
 <img width="1105" height="194" alt="image" src="https://github.com/user-attachments/assets/e135a33b-9b3f-4784-a2e8-67e23fb3069d" />
 
