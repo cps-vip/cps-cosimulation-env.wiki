@@ -15,6 +15,9 @@ For each board folder (1724_SRAM4_data and 5223_SRAM4_data), it reads all .bits 
 
 Main goal is to write python script to parse out all of the logger info in the text files and leave just the memory in bits instead of bytes
 
+<img width="797" height="484" alt="image" src="https://github.com/user-attachments/assets/90c7c726-d2f9-4f1f-ad82-4835b9797b0c" />
+
+
 Files are located in https://github.com/cps-vip/pufs
 
 <img width="1105" height="194" alt="image" src="https://github.com/user-attachments/assets/e135a33b-9b3f-4784-a2e8-67e23fb3069d" />
