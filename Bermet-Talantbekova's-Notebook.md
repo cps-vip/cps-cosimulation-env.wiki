@@ -3,10 +3,10 @@
 
 ## Week 7
 
-Experiment 1 - SRAM Startup Pattern Stability
+> Experiment 1 - SRAM Startup Pattern Stability
 Measure SRAM bits at power-up and check stability across multiple boots. 
 
-Experiment 2 - Environmental Stress Effects
+> Experiment 2 - Environmental Stress Effects
 Test SRAM under different temperatures (cold, normal, hot) and voltages; see if bits flip.
 Experiment  3 - Randomness Test
 Use SRAM dumps to check if bits form a good random number source
