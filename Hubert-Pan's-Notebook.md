@@ -85,3 +85,9 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 
 * Running ./setup.sh errored
 <img width="950" height="500" alt="Screenshot 2026-03-11 222816" src="https://github.com/user-attachments/assets/ef462150-d718-4b2a-b4f3-10f9785406ee" />
+
+## Week 10 (3/16 - 3/22)
+* 
+
+## Week 11 (3/23 - 3/29)
+* Spring Break
