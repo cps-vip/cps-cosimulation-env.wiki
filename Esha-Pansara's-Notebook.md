@@ -92,7 +92,7 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 ![alt](https://github.com/user-attachments/assets/7ae83b75-8ee2-4863-a337-72f33ef628ce)
 
 ## Week Seven
-### 02/26/2026
+### 02/24/2026
 * Cloned Elliot’s repository: https://github.com/elliotkantor/cosim-fault-injection inside the container and sourced the virtual environment using `./install_software.sh` command. 
 
 **Issues Encountered:**
@@ -100,7 +100,7 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 2. I am only getting the tele_twist_keyboard pop-up window for all 3 terminals, instead of the actual simulation.
 ![alt](https://github.com/user-attachments/assets/bba4dfc3-5fd8-425c-aa0e-755fc0af8b0f)
 
-### 02/27/2026
+### 02/26/2026
 * The issue encountered yesterday was resolved after Nguyen realized that the HELICS branch had not been merged, which caused the error. Once the branch was merged, the error was resolved.
 * While running simple_gridlabd_example, several dependency issues occurred, specifically the errors `nav2_route not found` and `twist_mux not found`.
 ![alt](https://github.com/user-attachments/assets/de4f21a6-1ec8-4f32-8d86-fc9b872ec062)
@@ -115,14 +115,28 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 * Between Elliot’s code and Nguyen’s code, I need to add the necessary components to resolve the Python issues that occur after sourcing the .venv from Elliot’s repository.
 
 ## Week Eight
-
 ### 03/02/2026
 #### GOAL: 
 * Add necessary components to fill the gap between Nguyen's and Elliot's repositories/code. 
 * Write documentation from the installation of docker step to running Mission 1.
 * Explain the concepts and architecture in the documentation.
 
+* While running `ros2 run vipnav waypoint_publisher.py`, I kept getting the error for no module named 'yaml'.
+![text](https://github.com/user-attachments/assets/597fb969-385c-44ec-8cad-1d7a4a5c0d5b)
+* I tried installing it using `sudo apt install python3-yaml` but it kept giving the saem error even after sucessful installation. 
+* Referred to this resource: https://stackoverflow.com/questions/50868322/importerror-no-module-named-yaml and https://github.com/knadh/tg-archive/issues/127. 
+* tried using `pip install pyyaml` which was a suggestion from the websites and that worked. 
 
+### 03/05/2026
+* While running Ngyuyen's code, I kept getting the error of Broker not being able to conenct while running the example and Broker responding with error when running `ros2 run vipnav waypoint_publisher.py`. 
+![alt](https://github.com/user-attachments/assets/7b3ce872-7251-4170-97e9-dd1ec66e837b)
+* Solution: Ngyuyen advised that I dont need to run `ros2 launch vipnav launch_sim.launch.py` when running `bash ./cc_run_example.sh `because `bash ./cc_run_example.sh` should run the ros code for you.
+
+### 03/06/2026
+* Was advised to also describe and explain the architecture of the system so that all the newcomers can get an understanding of things through the documentation 
+* Worked on the documentation and wrote the following about the architecture. 
+![alt](https://github.com/user-attachments/assets/036b0fed-3433-472a-8c1a-eec7dd33fde0)
+![alt](https://github.com/user-attachments/assets/25b35330-1a1e-4168-9614-234fbaa5c100)
 
 ## Week Nine
 
