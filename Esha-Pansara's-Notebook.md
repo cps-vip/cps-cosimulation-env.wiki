@@ -161,8 +161,55 @@ Then use rviz to set goal pose.
 * Worked on the documentation and included the images of each terminal as advised to do during the team meating so that everyone can be set up quickly when they run the commands.
 
 ## Week Ten
+### 03/16/2026
+* Scheduled a meeting with Nguyen to troubleshoot the issue where the green navigation path was not appearing in RViz.
+* During the call, I learned how to properly use:
+   * 2D Pose Estimate (to set the robot’s initial pose)
+   * 2D Goal Pose (to assign a navigation target)
+* Despite correctly using these tools, the issue persisted.
+* Upon further discussion, we identified that the root cause was the use of an outdated Docker image.
+* The team had updated the environment but I had not been informed of the latest changes.
+* As a result, I needed to reconfigure the entire setup using the updated repository: [cosim-fault-injection repository](https://github.com/elliotkantor/cosim-fault-injection)
+* Nguyen also advised modifying the Dockerfile to fix a known ROS key expiration issue, which prevents `apt-get update` from working properly.
 
-## Week Eleven - Spring Break
+* Dockerfile Fix (ROS Key Issue)
+RUN rm -f /usr/share/keyrings/ros-archive-keyring.gpg \
+&& curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key \
+    | gpg --dearmor -o /usr/share/keyrings/ros-archive-keyring.gpg \
+&& echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] \
+    http://packages.ros.org/ros2/ubuntu noble main" \
+    > /etc/apt/sources.list.d/ros2.list
+
+* Docker Setup Commands
+`docker build -t cps_cosim .`
+`docker run -d \`
+`-v /absolute/path/to/cosim-fault-injection/software:/home/ubuntu/software \`
+`-p 8060:80 \`
+`--name cps cps_cosim`
+
+### 03/19/2026
+* Encountered an issue when trying to access the ROS workspace: 
+    * Error: “No such file or directory” for ~/ros2_ws
+* Fix:
+`mkdir -p ~/ros2_ws/src`
+`cd ~/ros2_ws`
+* This manually initializes the ROS2 workspace structure required for building packages.
+
+
+Git Authentication Issue
+* While cloning: git clone https://github.com/ros-teleop/twist_mux.git, Git repeatedly prompted for credentials and failed authentication, even with correct login details.
+* Root Cause: Git was attempting to use cached credentials or password authentication, which is no longer supported by GitHub.
+* Fix:
+`git config --global --unset credential.helper`
+`git clone https://github.com/ros-teleop/twist_mux.git`
+* After clearing the credential helper, the repository cloned successfully.
+
+### 03/20/2026
+* No team meeting was held.
+* Continued documenting setup steps and troubleshooting procedures for the updated simulation environment.
+
+## Week Eleven 
+Spring Break
 
 ## Week Twelve
 
