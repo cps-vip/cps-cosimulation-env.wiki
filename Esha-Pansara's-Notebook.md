@@ -168,10 +168,6 @@ alongside `bash ./cc_run_example.sh`.
 
 ### 03/12/2026
 
-🔍 Troubleshooting
-
-
-
 * Ngyuyen advised me to run simulation independently i.e run `ros2 launch vipnav launch_sim.launch.py` and launch navigation stack separately without the bash ./cc command.
 * After following this approach the green path stopped appearing in RViz
 
