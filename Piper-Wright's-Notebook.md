@@ -2,6 +2,26 @@
 
 # Week 10 March 16 - 20
 
+I worked on my password checker with volatile. I started with having number of iterations in this loop 
+
+<img width="636" height="220" alt="Screenshot 2026-03-29 at 10 41 27 PM" src="https://github.com/user-attachments/assets/9ab2f671-f6df-4bd2-bc93-b5ff06123db2" />
+in the vulnerable function be 500, but that wasn't high enough because this was the result:
+
+<img width="704" height="330" alt="Screenshot 2026-03-29 at 10 42 32 PM" src="https://github.com/user-attachments/assets/32c88eab-ca4b-40a0-8d6f-190f7369a4a9" />
+so even though I am not using sleep() I've still had to artificially increase the time difference. I increased the number of iterations to 50,000. I got this result which is closer:
+
+<img width="1046" height="441" alt="Screenshot 2026-03-29 at 10 43 50 PM" src="https://github.com/user-attachments/assets/aa0d97b8-7cc5-4449-899e-08220e052df8" />
+
+So I increased samples, which is the number of times I measure the same guess. I increased it to 101. Somehow this made my guess even worse. I changed sample size to 201 and changed the code so that it throws out the very first values and the last ones. So, I'm now using a trimmed mean. This worked. 
+
+<img width="981" height="465" alt="Screenshot 2026-03-29 at 10 46 55 PM" src="https://github.com/user-attachments/assets/bceac8d2-e941-4bd2-afb2-4686c23278d3" />
+
+Next I can work on changing number of samples and number of iterations so that it's as little as possible. However I also want to stop working on password checkers and work on something else instead. 
+
+I added the changes in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/c7d7547354e6c921701a6b6de2b4ddda2cb34ace).
+
+
+
 # Week 9 March 9 - 13
 
 I met with Estelle, Carter, and Aly Aadil Monday to discuss progress and our next plans. I was extremely busy last week and wasn't able to do much for VIP. Estelle said she had started working on Rust password checker that doesn't use sleep by using blackbox, and we decided I would try to figure out how to do it without using sleep or blackbox. 
