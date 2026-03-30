@@ -117,24 +117,39 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 ## Week Eight
 ### 03/02/2026
 #### GOAL: 
-* Add necessary components to fill the gap between Nguyen's and Elliot's repositories/code. 
-* Write documentation from the installation of docker step to running Mission 1.
-* Explain the concepts and architecture in the documentation.
+* Integrate and bridge gaps between: Nguyen’s implementation and Elliot’s repository/codebase
+* Develop step-by-step documentation covering: Docker setup, Environment installation, Execution of Mission 1
+* Clearly explain system architecture and underlying concepts for new users
 
-* While running `ros2 run vipnav waypoint_publisher.py`, I kept getting the error for no module named 'yaml'.
+Issue: Missing yaml Module
+* While running:`ros2 run vipnav waypoint_publisher.py`, encountered error: ModuleNotFoundError: No module named 'yaml'
 ![text](https://github.com/user-attachments/assets/597fb969-385c-44ec-8cad-1d7a4a5c0d5b)
-* I tried installing it using `sudo apt install python3-yaml` but it kept giving the saem error even after sucessful installation. 
-* Referred to this resource: https://stackoverflow.com/questions/50868322/importerror-no-module-named-yaml and https://github.com/knadh/tg-archive/issues/127. 
-* tried using `pip install pyyaml` which was a suggestion from the websites and that worked. 
+* Attempted to install using system package manager:
+`sudo apt install python3-yaml`
+* Despite successful installation, the error persisted.
+* Reviewed external resources: https://stackoverflow.com/questions/50868322/importerror-no-module-named-yaml and https://github.com/knadh/tg-archive/issues/127. 
+* Installing PyYAML via pip resolved the issue. Command used: `pip install pyyaml`
+* Root cause:The Python environment used by ROS was not linked to the system-installed package (python3-yaml). Installing via pip ensured the module was available in the active Python environment
+
 
 ### 03/05/2026
-* While running Ngyuyen's code, I kept getting the error of Broker not being able to conenct while running the example and Broker responding with error when running `ros2 run vipnav waypoint_publisher.py`. 
+Issue: HELICS Broker Connection Failure
+* While running Ngyuyen's code, broker failed to connect and errors appeared when executing: `ros2 run vipnav waypoint_publisher.py`. 
 ![alt](https://github.com/user-attachments/assets/7b3ce872-7251-4170-97e9-dd1ec66e837b)
 * Solution: Ngyuyen advised that I dont need to run `ros2 launch vipnav launch_sim.launch.py` when running `bash ./cc_run_example.sh `because `bash ./cc_run_example.sh` should run the ros code for you.
 
+* Root Cause: The issue occurred due to conflicting launch processes. I was manually running: `ros2 launch vipnav launch_sim.launch.py`
+alongside `bash ./cc_run_example.sh`.
+* However, `cc_run_example.sh` already launches required ROS nodes and starts the necessary simulation components
+* Fix: Removed redundant launch command and only executed: `bash ./cc_run_example.sh`. This resolved the broker connection issue
+
 ### 03/06/2026
-* Was advised to also describe and explain the architecture of the system so that all the newcomers can get an understanding of things through the documentation 
-* Worked on the documentation and wrote the following about the architecture. 
+* Advised to include a clear explanation of system architecture for onboarding new team members
+* Focused on documenting:
+  * Interaction between HELICS and ROS2
+  * Role of each component (simulation, control center, navigation stack)
+  * Data flow between subsystems
+  * Added diagrams to improve clarity and usability of documentation
 ![alt](https://github.com/user-attachments/assets/036b0fed-3433-472a-8c1a-eec7dd33fde0)
 ![alt](https://github.com/user-attachments/assets/25b35330-1a1e-4168-9614-234fbaa5c100)
 
@@ -181,24 +196,25 @@ RUN rm -f /usr/share/keyrings/ros-archive-keyring.gpg \
     > /etc/apt/sources.list.d/ros2.list
 
 * Docker Setup Commands
-`docker build -t cps_cosim .`
-`docker run -d \`
-`-v /absolute/path/to/cosim-fault-injection/software:/home/ubuntu/software \`
-`-p 8060:80 \`
-`--name cps cps_cosim`
+  * `docker build -t cps_cosim .`
+  * `docker run -d \`
+  * `-v /absolute/path/to/cosim-fault-injection/software:/home/ubuntu/software \`
+  * `-p 8060:80 \`
+  * `--name cps cps_cosim`
 
 ### 03/19/2026
 * Encountered an issue when trying to access the ROS workspace: 
     * Error: “No such file or directory” for ~/ros2_ws
+![alt](https://github.com/user-attachments/assets/d67672dc-59d2-4aae-878a-f352df3c63a3)
 * Fix:
-`mkdir -p ~/ros2_ws/src`
-`cd ~/ros2_ws`
+  * `mkdir -p ~/ros2_ws/src`
+  * `cd ~/ros2_ws`
 * This manually initializes the ROS2 workspace structure required for building packages.
-
 
 Git Authentication Issue
 * While cloning: git clone https://github.com/ros-teleop/twist_mux.git, Git repeatedly prompted for credentials and failed authentication, even with correct login details.
 * Root Cause: Git was attempting to use cached credentials or password authentication, which is no longer supported by GitHub.
+![alt](https://github.com/user-attachments/assets/9abe3cfe-323f-438d-b52d-818f2539ec4b)
 * Fix:
 `git config --global --unset credential.helper`
 `git clone https://github.com/ros-teleop/twist_mux.git`
