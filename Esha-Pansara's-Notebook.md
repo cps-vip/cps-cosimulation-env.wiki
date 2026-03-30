@@ -139,10 +139,30 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 ![alt](https://github.com/user-attachments/assets/25b35330-1a1e-4168-9614-234fbaa5c100)
 
 ## Week Nine
+### 03/10/2026
+* Continued working on the integration. 
+* I was able to reach the step where I had every terminal working perfectly while integrating Elliot's and Nguyen's work. 
+* While running the robot in Rviz, I was confused as to how to make it move in Gazebo Sim since the robot wasn't moving in the Gazebo Sim but it was making the green path and showing the coordinates being defined in the terminal. I asked Ngyuyen but he could not respond back since he was busy.
+![alt](https://github.com/user-attachments/assets/5f9018ba-2097-46ed-a2b2-c4bbf7825d62)
+![alt](https://github.com/user-attachments/assets/f24676bc-43d5-432d-a191-330d6ed1fb44)
+* So, in the meantime, I reviewed some resources to try to resolve the issue: 
+  * https://www.youtube.com/watch?v=laWn7_cj434&t=1130s 
+  * https://www.youtube.com/watch?v=HJAE5Pk8Nyw&t=4664s
+
+### 03/12/2026
+* Ngyuyen responded and told me to use to try running vipnav launch_sim by itself  + navigation stack without the bash ./cc stuff 
+Then use rviz to set goal pose. 
+* I tried that and the green path stopped showing up after doing these steps. 
+* Reviewed RViz resources to understand how to resolve this: 
+  * https://wiki.ros.org/rviz
+  * https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-Custom-Display/RViz-Custom-Display.html
+  * https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html
+### 03/13/2026
+* Worked on the documentation and included the images of each terminal as advised to do during the team meating so that everyone can be set up quickly when they run the commands.
 
 ## Week Ten
 
-## Week Eleven
+## Week Eleven - Spring Break
 
 ## Week Twelve
 
