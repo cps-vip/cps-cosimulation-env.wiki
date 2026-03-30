@@ -1,5 +1,9 @@
 # Spring 2026
 
+# Week 12 - March 30 - April 3
+
+# Week 11 - Spring Break
+
 # Week 10 March 16 - 20
 
 I worked on my password checker with volatile. I started with having number of iterations in this loop 
@@ -20,7 +24,7 @@ Next I can work on changing number of samples and number of iterations so that i
 
 I added the changes in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/c7d7547354e6c921701a6b6de2b4ddda2cb34ace).
 
-
+We did not meet this week because of conflicting schedules. We messaged each other with updates instead. 
 
 # Week 9 March 9 - 13
 
