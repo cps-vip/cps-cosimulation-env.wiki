@@ -121,7 +121,7 @@ https://sourceforge.net/p/gridlab-d/discussion/842562/thread/099ea09a75/
 * Develop step-by-step documentation covering: Docker setup, Environment installation, Execution of Mission 1
 * Clearly explain system architecture and underlying concepts for new users
 
-Issue: Missing yaml Module
+#### Issue: Missing yaml Module
 * While running:`ros2 run vipnav waypoint_publisher.py`, encountered error: ModuleNotFoundError: No module named 'yaml'
 ![text](https://github.com/user-attachments/assets/597fb969-385c-44ec-8cad-1d7a4a5c0d5b)
 * Attempted to install using system package manager:
@@ -133,7 +133,7 @@ Issue: Missing yaml Module
 
 
 ### 03/05/2026
-Issue: HELICS Broker Connection Failure
+#### Issue: HELICS Broker Connection Failure
 * While running Ngyuyen's code, broker failed to connect and errors appeared when executing: `ros2 run vipnav waypoint_publisher.py`. 
 ![alt](https://github.com/user-attachments/assets/7b3ce872-7251-4170-97e9-dd1ec66e837b)
 * Solution: Ngyuyen advised that I dont need to run `ros2 launch vipnav launch_sim.launch.py` when running `bash ./cc_run_example.sh `because `bash ./cc_run_example.sh` should run the ros code for you.
@@ -155,25 +155,35 @@ alongside `bash ./cc_run_example.sh`.
 
 ## Week Nine
 ### 03/10/2026
-* Continued working on the integration. 
-* I was able to reach the step where I had every terminal working perfectly while integrating Elliot's and Nguyen's work. 
-* While running the robot in Rviz, I was confused as to how to make it move in Gazebo Sim since the robot wasn't moving in the Gazebo Sim but it was making the green path and showing the coordinates being defined in the terminal. I asked Ngyuyen but he could not respond back since he was busy.
+* Continued integrating Nguyen’s and Elliot’s systems
+* Successfully reached a stage where all required terminals were running and no runtime errors were present.
+#### Issue: Robot Not Moving in Gazebo
+* Robot generated a green path in RViz and the coordinates were being updated correctly. However, the robot did not move in Gazebo.
+* This indicated that navigation stack was functioning, path planning was successful but execution was not occurring.
 ![alt](https://github.com/user-attachments/assets/5f9018ba-2097-46ed-a2b2-c4bbf7825d62)
 ![alt](https://github.com/user-attachments/assets/f24676bc-43d5-432d-a191-330d6ed1fb44)
-* So, in the meantime, I reviewed some resources to try to resolve the issue: 
+* I reviewed some resources to try to resolve the issue: 
   * https://www.youtube.com/watch?v=laWn7_cj434&t=1130s 
   * https://www.youtube.com/watch?v=HJAE5Pk8Nyw&t=4664s
 
 ### 03/12/2026
-* Ngyuyen responded and told me to use to try running vipnav launch_sim by itself  + navigation stack without the bash ./cc stuff 
-Then use rviz to set goal pose. 
-* I tried that and the green path stopped showing up after doing these steps. 
-* Reviewed RViz resources to understand how to resolve this: 
-  * https://wiki.ros.org/rviz
-  * https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-Custom-Display/RViz-Custom-Display.html
-  * https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html
+
+🔍 Troubleshooting
+
+
+
+* Ngyuyen advised me to run simulation independently i.e run `ros2 launch vipnav launch_sim.launch.py` and launch navigation stack separately without the bash ./cc command.
+* After following this approach the green path stopped appearing in RViz
+
+* Reviewed RViz configuration and behavior using official resources:
+  * [RViz documentation](https://wiki.ros.org/rviz)
+  * [RViz tutorial](https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-Custom-Display/RViz-Custom-Display.html)
+  * [RViz User guide](https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html)
+* Focused on understanding proper initialization of robot pose and visualization settings in RViz
+
 ### 03/13/2026
-* Worked on the documentation and included the images of each terminal as advised to do during the team meating so that everyone can be set up quickly when they run the commands.
+* Continued refining documentation. Incorporated screenshots of each terminal and step-by-step execution steps.
+* Purpose of this is to improve onboarding experience for new users, ensure reproducibility of setup and execution and reduce setup time and common errors. 
 
 ## Week Ten
 ### 03/16/2026
@@ -211,13 +221,13 @@ RUN rm -f /usr/share/keyrings/ros-archive-keyring.gpg \
   * `cd ~/ros2_ws`
 * This manually initializes the ROS2 workspace structure required for building packages.
 
-Git Authentication Issue
+#### Git Authentication Issue
 * While cloning: git clone https://github.com/ros-teleop/twist_mux.git, Git repeatedly prompted for credentials and failed authentication, even with correct login details.
 * Root Cause: Git was attempting to use cached credentials or password authentication, which is no longer supported by GitHub.
 ![alt](https://github.com/user-attachments/assets/9abe3cfe-323f-438d-b52d-818f2539ec4b)
 * Fix:
-`git config --global --unset credential.helper`
-`git clone https://github.com/ros-teleop/twist_mux.git`
+  * `git config --global --unset credential.helper`
+  * `git clone https://github.com/ros-teleop/twist_mux.git`
 * After clearing the credential helper, the repository cloned successfully.
 
 ### 03/20/2026
