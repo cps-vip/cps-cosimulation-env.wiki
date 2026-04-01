@@ -404,4 +404,12 @@ int main(int argc, char *argv[]) {
 - [X] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
 - [X] Create new branch for device modeling team work (device_modeling_team).
 - [ ] Merge piperr and Networking_team branches into device_modeling_team.
-- [ ] Merge device_modeling_subteam01 branch into device_modeling_team.  
+- [ ] Merge device_modeling_subteam01 branch into device_modeling_team. 
+
+### Week of 03/15/2026
+
+### Week of 03/22/2026
+* This was spring break, so I did not do any work on the project.
+
+### Week of 03/29/2026
+* Me and Hubert met to work on the project. I continued working on merging the branches while he was working on getting his Raspberry Pie working. Hubert was running into an issue, every time he tried entering the password for the Raspberry Pie he got the following message: `ping: google.com: Temporary failure in name resolution`
