@@ -87,7 +87,14 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 <img width="950" height="500" alt="Screenshot 2026-03-11 222816" src="https://github.com/user-attachments/assets/ef462150-d718-4b2a-b4f3-10f9785406ee" />
 
 ## Week 10 (3/16 - 3/22)
-* 
+* Received the Raspberry Pi this week and attempted to complete the [network setup](https://github.com/cps-vip/raspi/wiki/Network-Setup)
+* A networking bug was discovered in the original Raspberry Pi image
+* Followed Hayden's instructions to reimage the Raspberry Pi by downloading the new image and unzipping the new image file
+* Inserted the Raspberry Pi's microSD card into my computer
+* Downloaded [balenaEtcher](https://etcher.balena.io/) to write the new image onto the microSD card
+* Attempted the network setup instructions again and ran into this error
+<img width="5503" height="186" alt="Screenshot 2026-04-01 115543" src="https://github.com/user-attachments/assets/85ced59f-a794-442c-91ba-9678ea856c5a" />
+
 
 ## Week 11 (3/23 - 3/29)
 * Spring Break
