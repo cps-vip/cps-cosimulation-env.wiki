@@ -415,6 +415,8 @@ int main(int argc, char *argv[]) {
 ### Week of 03/29/2026
 * Me and Hubert met to work on the project. I continued working on merging the branches while he was working on getting his Raspberry Pie working. Hubert was running into an issue, every time he tried entering the password for the Raspberry Pie he got the following message: `ping: google.com: Temporary failure in name resolution`
 * The Networking_Team and Piperr branch are now fully merged into the device_modeling_team branch. I used git cherry-pick to do this and no errors showed up on my end. All changed were pushed to github:
-`git cherry-pick d425252
+```
+git cherry-pick d425252
 git cherry-pick 2c97a33
-git cherry-pick f8e3dc4`
+git cherry-pick f8e3dc4
+```
