@@ -398,13 +398,14 @@ int main(int argc, char *argv[]) {
 
 <img width="959" height="356" alt="Screenshot 2026-03-11 at 5 39 59 PM" src="https://github.com/user-attachments/assets/9819632c-9a11-4a5f-82e9-313e65a2b94b" />  
 
-* After that, we built the docker image, ran the docker container, and then ran the setup script. This was done on Hubert's Ubuntu VM since I use apple silicone and Kaden mentioned there being issues with that hardware, we decided to try running the setup script on his computer.
+* After that, we built the docker image, ran the docker container, and then ran the setup script. This was done on Hubert's Ubuntu VM since I use apple silicone and Kaden mentioned there being issues with that hardware, we decided to try running the setup script on his computer. The setup script worked, although we still ran into the same issues with the build environment. 
 
 * To-Do:
 - [X] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
 - [X] Create new branch for device modeling team work (device_modeling_team).
 - [ ] Merge piperr and Networking_team branches into device_modeling_team.
 - [ ] Merge device_modeling_subteam01 branch into device_modeling_team. 
+- [ ] Get Raspberry Pies working 
 
 ### Week of 03/15/2026
 * Me and Hubert were not able to meet this week due to exams and scheduling issues.
