@@ -95,6 +95,9 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 * Attempted the network setup instructions again and ran into this error
 <img width="503" height="186" alt="Screenshot 2026-04-01 115543" src="https://github.com/user-attachments/assets/85ced59f-a794-442c-91ba-9678ea856c5a" />
 
-
 ## Week 11 (3/23 - 3/29)
 * Spring Break
+
+## Week 12 (3/30 - 4/5)
+* Met with Nick and merged the piperr branch into our new device_modeling_team branch
+<img width="634" height="204" alt="Screenshot 2026-04-01 121618" src="https://github.com/user-attachments/assets/40e61e87-2d04-4af2-964d-db79583fee32" />
