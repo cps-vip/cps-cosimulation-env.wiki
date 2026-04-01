@@ -93,7 +93,7 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 * Inserted the Raspberry Pi's microSD card into my computer
 * Downloaded [balenaEtcher](https://etcher.balena.io/) to write the new image onto the microSD card
 * Attempted the network setup instructions again and ran into this error
-<img width="5503" height="186" alt="Screenshot 2026-04-01 115543" src="https://github.com/user-attachments/assets/85ced59f-a794-442c-91ba-9678ea856c5a" />
+<img width="503" height="186" alt="Screenshot 2026-04-01 115543" src="https://github.com/user-attachments/assets/85ced59f-a794-442c-91ba-9678ea856c5a" />
 
 
 ## Week 11 (3/23 - 3/29)
