@@ -1,7 +1,9 @@
 # Spring 2026
 
 
+## Week 11
 
+Across all trial get the average stability 
 ## Week 10 
 
 All scripts and CVS can be found on https://github.com/btalantbekova3/pufs/tree/bermet/puf_memory_analyzer under Bermet branch.
