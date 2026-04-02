@@ -101,3 +101,8 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 ## Week 12 (3/30 - 4/5)
 * Met with Nick and merged the piperr branch into our new device_modeling_team branch
 <img width="634" height="204" alt="Screenshot 2026-04-01 121618" src="https://github.com/user-attachments/assets/40e61e87-2d04-4af2-964d-db79583fee32" />
+
+* Troubleshooted the Raspberry Pi network issues in class, but still faced the same issues
+<img width="937" height="156" alt="image" src="https://github.com/user-attachments/assets/002036e8-3b08-4688-a3ec-eb169dab11ca" />
+<img width="697" height="248" alt="image" src="https://github.com/user-attachments/assets/eb45fb84-df39-41eb-8f49-8847362c7ac6" />
+
