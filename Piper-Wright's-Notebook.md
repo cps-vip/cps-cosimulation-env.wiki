@@ -6,6 +6,8 @@ Carter, Aly Aadil and I met on Monday. We are planning on moving from password c
 
 After the Thursday class, Carter sent some notes, including to simulate chipwhisperer tutorials using simulated data, and also to get some statistics from the password timing attacks. 
 
+I'm going to try different number of samples for the volatile password checker attack. I'm going to make a graph of samples vs success rate, and samples vs average attack time. 
+
 # Week 11 - Spring Break
 
 # Week 10 March 16 - 20
