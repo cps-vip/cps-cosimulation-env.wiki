@@ -2,6 +2,10 @@
 
 # Week 12 - March 30 - April 3
 
+Carter, Aly Aadil and I met on Monday. We are planning on moving from password checker to AES. We will be writing an attack on Aly Aadil's vulnerable AES function. We are also planning on asking for a Chipwhisperer to do more side channel analysis. 
+
+After the Thursday class, Carter sent some notes, including to simulate chipwhisperer tutorials using simulated data, and also to get some statistics from the password timing attacks. 
+
 # Week 11 - Spring Break
 
 # Week 10 March 16 - 20
