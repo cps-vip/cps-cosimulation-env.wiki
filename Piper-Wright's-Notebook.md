@@ -8,6 +8,8 @@ After the Thursday class, Carter sent some notes, including to simulate chipwhis
 
 I'm going to try different number of samples for the volatile password checker attack. I'm going to make a graph of samples vs success rate, and samples vs average attack time. 
 
+I've started working on getting some statistics for the volatile password checker attack (mostly running the attack many times using different numbers of samples). Next week I'll finish up and show the statistics.
+
 # Week 11 - Spring Break
 
 # Week 10 March 16 - 20
