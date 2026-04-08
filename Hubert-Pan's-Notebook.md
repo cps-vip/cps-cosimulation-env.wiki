@@ -108,5 +108,4 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 
 ## Week 13 (4/6 - 4/12)
 * j
-<img width="988" height="248" alt="image" src="https://github.com/user-attachments/assets/052996e9-69d6-4c4a-a36d-01bf0d3171a0" />
-<img width="1457" height="734" alt="image" src="https://github.com/user-attachments/assets/052996e9-69d6-4c4a-a36d-01bf0d3171a0" />
+<img width="1040" height="524" alt="image" src="https://github.com/user-attachments/assets/7636cea5-0c12-4ad7-8a4a-f4dedb2b2eef" />
