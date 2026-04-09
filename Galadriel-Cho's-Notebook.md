@@ -1,6 +1,7 @@
 # Spring 2026
 ## Week 13-14 - 04/02/2026
-- I have struggled in vain :( Jude and I followed the setup steps together and have not succeeded in connecting to the VNC server
+- I have struggled in vain :( Jude and I followed the setup steps together and connecting to the VNC server did not succeed
+- Next, I attempted to connect via Remote Desktop Connection. I received the error message "already have another console session in progress" error. I restarted my computer but no improvements were made
 
 ## Week 12 - 03/26/2026
 Spring break!! :)
