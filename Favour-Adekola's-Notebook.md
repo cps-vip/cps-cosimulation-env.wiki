@@ -86,6 +86,22 @@
   * During development I ran into error where the probe was logging data only at around the 130th memory address instead of starting at the first address. I fixed this by adding a bit of delay (500 ms) to the start of the program so that the debugger would not interfere with any of the activity of the logging. I found out that Real-Time Transfer (RTT) to transfer data from the STM32 to the host computer runs into these issues with programs, so being able to wait until the board is prepared to send data is a typical fix.
   * Trying to perform logging without the debugger would also cause errors (ASCII character nonsense being printed to the files), so I stuck with running everything with the logs.
 
-* I made a GitHub repository for the PUF subteam and posted my code and the data there, so that other could also work on it.
+* I made a GitHub repository for the PUF sub team and posted my code and the data there, so that other could also work on it.
+
+## Week 10
+* Started on research for Error Correction Codes(ECCs). 
+  * Mainly getting all of my information from this paper: [Comparing ECCs](https://www.researchgate.net/publication/375121303_A_Comprehensive_Comparison_of_Fuzzy_Extractor_Schemes_Employing_Different_Error_Correction_Codes#pfd)
+
+## Week 11
+* Spring Break, Not Much work done outside of research
+
+## Week 12
+* Started on a template for a fuzzy extractor via Rust. A lot of the implementation can't really be done until a proper ECC scheme is decided.
+* Hayden gave tips on how to decide what ECC should be used. We need a measure of our average bit instability and a measure of Intra-chip Hamming Distance. (I still have no clue if these terms refer to the same thing or not)
+
+## Week 13
+* Recorded 20 more trials for both the 1724 and 5223 STM32s 
+* Edited the PUF analysis python scripts to help us also get a reading of average bit instability for the board and the intra-chip hamming distance as a percentage. 
+* Hayden Confirmed that BCH codes would be a strong ECC for our use case and so I will be moving forward on trying to find the parameters for this.
 
 
