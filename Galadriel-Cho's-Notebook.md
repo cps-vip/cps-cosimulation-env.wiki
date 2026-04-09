@@ -1,10 +1,17 @@
 # Spring 2026
+## Week 13-14 - 04/02/2026
+
+
+## Week 12 - 03/26/2026
+Spring break!! :)
+
+## Week 11 - 03/19/2026
+- Working on setting up the physical RPI... ran into issues with setting it up. I followed instructions for the  [network setup](https://github.com/cps-vip/raspi/wiki/Network-Setup) and the [remote desktop setup](https://github.com/cps-vip/raspi/wiki/Remote-Desktop-Setup) for me, running noVNC hasn't been successful. I just get a timeout (refused to connect) message.
+
 ## Week 10 - 03/12/2026
 - Finally got a physical Raspberry Pi!! :))
 - Looking into methods of unlocking a disk-encrypted headless RPi 5
-
-Ideas:
-
+- While it would be most  ideal to have the RPI unlock itself upon bootup with something like the TPM, our RPIs do not have one
 Remote SSH Resources:
 https://pidiylab.com/full-disk-encryption-raspberry-pi-headless-unlock/
 https://github.com/ViRb3/pi-encrypted-boot-ssh 
