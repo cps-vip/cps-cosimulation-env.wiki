@@ -109,3 +109,19 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 ## Week 13 (4/6 - 4/12)
 * Followed the same steps in Week 9, ./setup.sh reached 48% and then started sending fatal error messages
 <img width="1040" height="524" alt="image" src="https://github.com/user-attachments/assets/7636cea5-0c12-4ad7-8a4a-f4dedb2b2eef" />
+
+* Followed instructions in the # helpdesk channel in the discord
+* Run using **Admin** Powershell on Windows
+`netsh advfirewall firewall add rule name="ICMP Allow" protocol=icmpv4:8,any dir=in action=allow`
+`Restart-Service SharedAccess`
+`Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters" -Name "IPEnableRouter" -Value 1`
+
+some combo of the instructions, disabling sharing, unplugging, plugging back in, enabling sharing again
+<img width="1090" height="365" alt="Screenshot 2026-04-09 154306" src="https://github.com/user-attachments/assets/31fd0164-0927-4f73-8227-13bd536ca6f1" />
+
+<img width="1087" height="295" alt="Screenshot 2026-04-09 154759" src="https://github.com/user-attachments/assets/5ec565ec-b7c9-4557-aabb-4a74ade5a586" />
+
+## Week 14 (4/13 - 4/19)
+* Sam worked through it
+<img width="680" height="460" alt="Screenshot 2026-04-09 161713" src="https://github.com/user-attachments/assets/ecff3a5f-fc5a-4929-bd31-cd022e3205da" />
+<img width="573" height="442" alt="Screenshot 2026-04-09 161750" src="https://github.com/user-attachments/assets/f1c8ae16-09ee-41e6-a4ee-45d81ac4bbdf" />
