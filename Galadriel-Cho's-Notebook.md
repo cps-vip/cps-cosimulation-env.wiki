@@ -1,6 +1,6 @@
 # Spring 2026
 ## Week 13-14 - 04/02/2026
-
+- I have struggled in vain :( Jude and I followed the setup steps together and have not succeeded in connecting to the VNC server
 
 ## Week 12 - 03/26/2026
 Spring break!! :)
