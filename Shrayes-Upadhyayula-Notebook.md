@@ -1,3 +1,25 @@
+#3/30-4/3
+Locklier's work was mostly focused on Angular Velocity (ANGVEL) as the primary target, but he also points to Message Rate (MSGRATE) as a way to catch packet glitches when a MITM attack stops and restarts traffic with its own data. The other features he talksa bout are -  ROS Publisher and Subscriber counts (ROSPUBC/ROSSUBC). Since the attacker has to jump in and start publishing and subscribing to the topics, you get a clear spike the moment they go active.
+
+Locklier talks about implementing across diverse network topologies. One idea I had is a simple hierarchical tree topology of ROS2 distributed over DDS
+* Layered Structure. Sensors and actuators (leaves) connect to intermediate regional controllers (branches), which aggregate data for a central mission planner (root).
+* Traffic Isolation. DDS Partitions and Domain IDs isolate high-frequency local control traffic at the bottom of the tree from global telem that's at the top.
+* Inter-Level Routing. DDS Routing Services bridge different subnets across the hierarchy, so only the necessary data will move between leaves and the root.
+* Scalability. This hierarchy prevents network saturation by containing local traffic spikes and ensures that a failure in one branch does not crash the entire system.
+
+A hierarchical tree topology could restrict ARP attacks to a single broadcast domain because ARP broadcasts are not typically forwarded by the routers or gateways connecting different branches. This segmentation prevents an attacker in one branch from poisoning the ARP caches of devices in other parts of the hierarchy, effectively containing the threat to a specific subnet.
+
+#3/5-3/12
+Reviewed William Locklier’s thesis - https://www.proquest.com/docview/3263585187?fromopenview=true&pq-origsite=gscholar&sourcetype=Dissertations%20&%20Theses -  on detecting MITM attacks in simulated environments. 
+He used a hardware-in-the-loop testbed that integrated Gazebo sensors with Raspberry Pi nodes to show "real" traffic, akin  to our planned physical environment. 
+
+His scenario involved an attacker node performing ARP spoofing to intercept UDP traffic between a master and slave robot. Once intercepted, the attacker negated the angular velocity, he used msg.angular.z,  of the movement commands. Will look into this more. 
+
+#2/12-2/19
+-Becoming a bit unfeasible to do the planned physical MITM attack, so shifted towards more architecture work /research on it based on the current lit. 
+
+-According to [Ryu et al](https://csi.dgist.ac.kr/HOME/csi/data/upload/2025101621472768f0e95fa4555.pdf), the standard Simple Participant Discovery Protocol (SPDP) and Simple Endpoint Discovery Protocol (SEDP) transmit discovery information entirely in plaintext. This exposure of participant identifiers and unicast locators directly creates the attack surface for cross-layer exploits. Since ARP protocol follows "last-writer-wins" logic, we can poison the cache of a target node without even needing to send an initial ARP request. This is why attackers can identify node existence and target specific IP/MAC addresses w/o requiring any encryption keys or certificates.
+
 # 2/5
 Got a bit sidetracked with CS 4117 project, but ended up ordering a machine and dual booted linux on my windows machine. 
 
