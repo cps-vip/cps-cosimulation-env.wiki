@@ -1,4 +1,5 @@
-#3/30-4/3
+# 3/30-4/3
+
 Locklier's work was mostly focused on Angular Velocity (ANGVEL) as the primary target, but he also points to Message Rate (MSGRATE) as a way to catch packet glitches when a MITM attack stops and restarts traffic with its own data. The other features he talksa bout are -  ROS Publisher and Subscriber counts (ROSPUBC/ROSSUBC). Since the attacker has to jump in and start publishing and subscribing to the topics, you get a clear spike the moment they go active.
 
 Locklier talks about implementing across diverse network topologies. One idea I had is a simple hierarchical tree topology of ROS2 distributed over DDS
