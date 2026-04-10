@@ -10,14 +10,14 @@ Locklier talks about implementing across diverse network topologies. One idea I 
 
 A hierarchical tree topology could restrict ARP attacks to a single broadcast domain because ARP broadcasts are not typically forwarded by the routers or gateways connecting different branches. This segmentation prevents an attacker in one branch from poisoning the ARP caches of devices in other parts of the hierarchy, effectively containing the threat to a specific subnet.
 
-#3/5-3/12
+# 3/5-3/12
 
 Reviewed William Locklier’s thesis - https://www.proquest.com/docview/3263585187?fromopenview=true&pq-origsite=gscholar&sourcetype=Dissertations%20&%20Theses -  on detecting MITM attacks in simulated environments. 
 He used a hardware-in-the-loop testbed that integrated Gazebo sensors with Raspberry Pi nodes to show "real" traffic, akin  to our planned physical environment. 
 
 His scenario involved an attacker node performing ARP spoofing to intercept UDP traffic between a master and slave robot. Once intercepted, the attacker negated the angular velocity, he used msg.angular.z,  of the movement commands. Will look into this more. 
 
-#2/12-2/19
+# 2/12-2/19
 
 -Becoming a bit unfeasible to do the planned physical MITM attack, so shifted towards more architecture work /research on it based on the current lit. 
 
