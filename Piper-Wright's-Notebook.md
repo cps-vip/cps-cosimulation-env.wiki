@@ -1,5 +1,7 @@
 # Spring 2026
 
+# Week 14 - April 13 - April 17
+
 # Week 13 - April 6 - April 10
 
 We did not meet this week. I've been working on getting stats for my volatile password timing attack. I changed the code so that it will run the attack 20 times each time the file is run, and output the stats to a .csv file. I ran this several times (with the 20 times each) but with different sample sizes. The number of samples is the number of timing measurements that the program takes for one candidate guess. The more samples, the longer it will take to run. I ran this with 201, 101, 50, 10, and 1 samples. I noticed that with all numbers of samples, it is possible for the program to guess the password correctly, but that with lower numbers of samples, it becomes heavily dependent on the amount of noise from my computer. For example, when I ran it with number of samples = 1, at first it was guessing the password correctly:
@@ -25,6 +27,21 @@ I've added the main data file to the repo in [this commit](https://github.com/cp
 * gap_ns - difference between highest timing and second highest. bigger gap is better (means you are more sure)
 * was_correct - boolean val for if the chosen character is correct
 * partial_guess - currently built guess password
+
+Here are the results for the different runs for each number of samples:
+
+<img width="609" height="176" alt="Screenshot 2026-04-11 at 12 19 25 PM" src="https://github.com/user-attachments/assets/7011a3c6-7fb6-4205-9541-fbb1a2bc1405" />
+
+
+The results are not perfect (the percentage correct does not go up in accordance with sample size) because of varying runtime noise from other applications on my computer. But in general, the more samples, the greater the accuracy. I may run them again later and try to do it without runtime noise, however it is difficult to have no noise because with more samples it takes longer and it's more difficult to prevent noise for a long time. [Here](https://github.com/cps-vip/side-channel-attacks) is the file that includes runtimes. 
+
+Here is a graph plotting the full password recovery rate (y axis) vs number of samples (x axis):
+
+<img width="744" height="269" alt="Screenshot 2026-04-11 at 1 13 09 PM" src="https://github.com/user-attachments/assets/ee9ef79d-7ba1-4a4f-b8c3-d155ab28efb3" />
+
+And here is a graph plotting average total runtime per run (y axis) vs number of samples (x axis):
+
+<img width="759" height="271" alt="Screenshot 2026-04-11 at 1 13 59 PM" src="https://github.com/user-attachments/assets/0d93d54b-f419-4e55-b029-dedb5605cc6d" />
 
 
 
