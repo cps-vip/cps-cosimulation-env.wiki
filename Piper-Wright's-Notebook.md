@@ -4,11 +4,13 @@
 
 We did not meet this week. I've been working on getting stats for my volatile password timing attack. I changed the code so that it will run the attack 20 times each time the file is run, and output the stats to a .csv file. I ran this several times (with the 20 times each) but with different sample sizes. The number of samples is the number of timing measurements that the program takes for one candidate guess. The more samples, the longer it will take to run. I ran this with 201, 101, 50, 10, and 1 samples. I noticed that with all numbers of samples, it is possible for the program to guess the password correctly, but that with lower numbers of samples, it becomes heavily dependent on the amount of noise from my computer. For example, when I ran it with number of samples = 1, at first it was guessing the password correctly:
 
-<img width="785" height="242" alt="Screenshot 2026-04-10 at 8 28 28 PM" src="https://github.com/user-attachments/assets/5d32ec66-c173-4554-9d5b-888986281841" />
+<img width="777" height="188" alt="Screenshot 2026-04-10 at 8 31 53 PM" src="https://github.com/user-attachments/assets/0d2cc9d3-c7bf-42e4-9973-d4945d69bb16" />
+
 
 but when I googled something on Chrome, it started failing badly:
 
-<img width="811" height="239" alt="Screenshot 2026-04-10 at 8 29 06 PM" src="https://github.com/user-attachments/assets/dcd4b409-0777-4334-baa6-777d2b284b9b" />
+<img width="769" height="185" alt="Screenshot 2026-04-10 at 8 32 10 PM" src="https://github.com/user-attachments/assets/8021e586-d9a4-4254-869b-fbc5f7052c95" />
+
 
 Having a greater sample size makes the program much more tolerant to noise. If I am doing something on my computer while running the program with a greater sample size, it is much more likely to be closer to guessing the password or to actually correctly guess the password than if I were doing it with a smaller sample size. 
 
