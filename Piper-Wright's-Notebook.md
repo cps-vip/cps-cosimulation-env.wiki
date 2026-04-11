@@ -14,7 +14,20 @@ but when I googled something on Chrome, it started failing badly:
 
 Having a greater sample size makes the program much more tolerant to noise. If I am doing something on my computer while running the program with a greater sample size, it is much more likely to be closer to guessing the password or to actually correctly guess the password than if I were doing it with a smaller sample size. 
 
-I've added the main data file to the repo in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/8cb6b8bf6680b4770cf331dff2ddc8e0adc74c3c). 
+I've added the main data file to the repo in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/8cb6b8bf6680b4770cf331dff2ddc8e0adc74c3c). The data is in this format: samples,run,position,chosen_char,correct_char,chosen_score_ns,second_char,second_score_ns,gap_ns,was_correct,partial_guess. 
+* samples - number of timing measurements taken for one candidate guess before computing its score
+* run - which run you're on (there's 20 total)
+* chosen_char - character that was picked as best guess for that position in that run
+* correct_char - the actual correct character at that position
+* chosen_score_ns - the timing score for the chosen character in ns (the trimmed one)
+* second_char - character with second highest timing score
+* second_score_ns - timing score for second highest
+* gap_ns - difference between highest timing and second highest. bigger gap is better (means you are more sure)
+* was_correct - boolean val for if the chosen character is correct
+* partial_guess - currently built guess password
+
+
+
 
 
 # Week 12 - March 30 - April 3
