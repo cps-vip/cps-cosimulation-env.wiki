@@ -14,6 +14,8 @@ but when I googled something on Chrome, it started failing badly:
 
 Having a greater sample size makes the program much more tolerant to noise. If I am doing something on my computer while running the program with a greater sample size, it is much more likely to be closer to guessing the password or to actually correctly guess the password than if I were doing it with a smaller sample size. 
 
+I've added the main data file to the repo in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/8cb6b8bf6680b4770cf331dff2ddc8e0adc74c3c). 
+
 
 # Week 12 - March 30 - April 3
 
