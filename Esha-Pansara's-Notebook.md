@@ -234,8 +234,40 @@ RUN rm -f /usr/share/keyrings/ros-archive-keyring.gpg \
 Spring Break
 
 ## Week Twelve
+### 04/01/2026
+* Added final touches to the documentation and completed it.
+* Need to check with the team on what I can help with next.
+
+### 04/03/2026 - Team Meeting
+* Was advised to upload the documentation to the NAV2 repository.
+* Elliot suggested working on documentation for Kalman Filter/SLAM or contributing to SLAM development with Calvin.
+
+### 04/03/2026 - Personal Time
+* Added the documentation to the NAV2 repository README: https://github.com/cps-vip/NAV2
+* Reviewed Calvin and Nguyen's notebook entries to understand their progress and determine where I can contribute next.
+* Reached out to Nguyen to see if he needs help documenting background information on Kalman Filter/SLAM.
 
 ## Week Thirteen
+### 04/08/2026 - Personal Time
+* Researched SLAM and Kalman Filters to build foundational knowledge. Reviewed the following resources:
+  * https://www.mathworks.com/discovery/slam.html
+  * https://kalmanfilter.net/
+  * https://www.youtube.com/watch?v=IFeCIbljreY
+
+### 04/10/26 - Team Meeting 
+* Elliot clarified what should be included in the documentation:
+
+* Key Points to Cover:
+
+  * Introduction
+  * Explanation of SLAM (what it is and how it works)
+  * Overview of navigation algorithms
+  * Explanation of Kalman Filtering
+  * Discussion of covariance, parameters, topics, and system behavior (including speed considerations)
+  * How SLAM and Kalman Filtering relate to the robot we are building
+
+* Next Steps:
+  * Start with a deeper understanding of Kalman Filtering before moving on to SLAM
 
 ## Week Fourteen
 
