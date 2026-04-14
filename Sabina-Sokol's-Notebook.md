@@ -2059,7 +2059,9 @@ Status was brief - Esha and Calvin attended without Elliot/Sabina present.
 The team is designing a custom PCB for a differential-drive mobile robot with encoder feedback, motor control, and sensor integration.
 
 **Motor Drive PCB Layout**
+
 <img width="501" height="521" alt="image" src="https://github.com/user-attachments/assets/1529b17b-2be7-4837-8873-5ce9cb9a5d25" />
+
 <img width="466" height="448" alt="image" src="https://github.com/user-attachments/assets/8eb52d56-0abd-476b-a5f1-9c518a71b8e9" />
 
 ### Power Management
@@ -2070,18 +2072,24 @@ The team is designing a custom PCB for a differential-drive mobile robot with en
 - **Supplier:** https://www.digikey.com/en/products/detail/texas-instruments/LM25117PMHX-NOPB/2754367
 
 **5V Power Supply Rail Design**
-![5V Buck Converter Overview](images/image-26.png)
-![5V Buck Converter Schematic Detail](images/image-25.png)
-![5V Buck Converter Reference Circuit](images/image-30.png)
+
+<img width="541" height="65" alt="image" src="https://github.com/user-attachments/assets/2b9e91d7-2fba-4d9c-9a1f-2cb205c11f8a" />
+
+<img width="735" height="295" alt="image" src="https://github.com/user-attachments/assets/0f9d5d3b-94ac-47af-ab45-86e90405f160" />
+
+<img width="1428" height="622" alt="image" src="https://github.com/user-attachments/assets/d623008e-3cf5-44ab-aad2-082e6343bd24" />
 
 #### 3.3V Buck Converter
 - **Component:** LM25117
 - **TI Product Page:** https://www.ti.com/product/LM25117
 
 **3.3V Power Supply Rail Design**
-![3.3V Buck Converter Topology](images/image-27.png)
-![3.3V Buck Converter Pin Configuration](images/image-28.png)
-![3.3V Buck Converter Circuit Design](images/image-29.png)
+
+<img width="743" height="280" alt="image" src="https://github.com/user-attachments/assets/1e5e43b0-5b44-49a3-801a-90d976803642" />
+
+<img width="565" height="59" alt="image" src="https://github.com/user-attachments/assets/900da611-c201-4c06-83b0-6f38e512f12a" />
+
+<img width="1452" height="607" alt="image" src="https://github.com/user-attachments/assets/4d3f123b-f33e-4a6e-abf0-7aa0ca084db1" />
 
 ### Motor & Control Components
 
