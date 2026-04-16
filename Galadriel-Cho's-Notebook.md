@@ -1,7 +1,22 @@
 # Spring 2026
-## Week 13-14 - 04/02/2026
+## Week 13-14 - 04/02/2026 - 04/09/2026
 - I have struggled in vain :( Jude and I followed the setup steps together and connecting to the VNC server did not succeed
 - Next, I attempted to connect via Remote Desktop Connection. I received the error message "already have another console session in progress" error. I restarted my computer but no improvements were made
+
+I also ran the following commands from Hayden's investigation:
+
+```netsh advfirewall firewall add rule name="ICMP Allow" protocol=icmpv4:8,any dir=in action=allow```
+
+```Restart-Service SharedAccess```
+
+```Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters" -Name "IPEnableRouter" -Value 1```
+
+I restarted my computer, and then ran:
+
+```Set-NetConnectionProfile -InterfaceAlias "Wi-Fi" -NetworkCategory Private```
+
+After that, I restarted my computer again. Unfortunately, I still wasn't able to connect to the RPi :(
+
 
 ## Week 12 - 03/26/2026
 Spring break!! :)
