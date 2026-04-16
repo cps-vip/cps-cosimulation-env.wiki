@@ -28,6 +28,8 @@ Spring break!! :)
 - Finally got a physical Raspberry Pi!! :))
 - Looking into methods of unlocking a disk-encrypted headless RPi 5
 - While it would be most  ideal to have the RPI unlock itself upon bootup with something like the TPM, our RPIs do not have one
+- So, after a conversation with Hayden, we decided that for now a good goal to have for the end of semester is to disk encrypt a physical Raspberry Pi and then remotely unlock it via SSH
+
 Remote SSH Resources:
 https://pidiylab.com/full-disk-encryption-raspberry-pi-headless-unlock/
 https://github.com/ViRb3/pi-encrypted-boot-ssh 
