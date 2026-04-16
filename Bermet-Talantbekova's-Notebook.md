@@ -9,7 +9,13 @@ Final presentation demo and preparation for the report
 
 ## Week 13 
 An additional set of 20 trials was completed on both the 1724 and 5223 STM32 boards, further expanding the dataset and improving the overall reliability of the measurements. Increasing the number of trials helps reduce the impact of randomness and provides a clearer picture of the stability and repeatability of the PUF responses across multiple evaluations.
+
+
+
 Alongside data collection, the existing Python scripts used for PUF analysis were significantly enhanced. The updated scripts now compute more detailed metrics, including the average bit instability for each board and the intra-chip Hamming distance represented as a percentage. These additions make it easier to quantify how much variation exists within a single device over time, which is crucial for understanding noise characteristics and determining how much error correction will be required in later stages.
+
+
+
 Following a discussion with Hayden, it was confirmed that BCH codes are a well-suited choice for the error-correcting component of the system due to their effectiveness in handling random bit errors commonly observed in PUF outputs. With this direction established, the next phase will focus on selecting appropriate BCH parameters, such as block size and error correction capability, based on the instability metrics gathered from the experiments. This will enable a more informed and optimized implementation of the fuzzy extractor moving forward.
 
 ## Week 12
