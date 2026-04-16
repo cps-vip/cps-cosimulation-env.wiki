@@ -129,4 +129,4 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 <img width="680" height="460" alt="Screenshot 2026-04-09 161713" src="https://github.com/user-attachments/assets/ecff3a5f-fc5a-4929-bd31-cd022e3205da" />
 <img width="573" height="442" alt="Screenshot 2026-04-09 161750" src="https://github.com/user-attachments/assets/f1c8ae16-09ee-41e6-a4ee-45d81ac4bbdf" />
 
-* Network setup, Reboot, Powershell commands, reboot
+* Disable sharing, reboot, Network setup, Reboot, Powershell commands, reboot
