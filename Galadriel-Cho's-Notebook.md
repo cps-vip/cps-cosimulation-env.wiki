@@ -1,4 +1,7 @@
 # Spring 2026
+## Week 15 - 04/16/2026
+- Hayden reflashed the SD card of my Raspberry Pi-- there had been a bug in the network setup causing the RPI to not have an IP address.
+
 ## Week 13-14 - 04/02/2026 - 04/09/2026
 - I have struggled in vain :( Jude and I followed the setup steps together and connecting to the VNC server did not succeed
 - Next, I attempted to connect via Remote Desktop Connection. I received the error message "already have another console session in progress" error. I restarted my computer but no improvements were made
