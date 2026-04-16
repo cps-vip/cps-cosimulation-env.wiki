@@ -1,6 +1,7 @@
 # Spring 2026
 ## Week 15 - 04/16/2026
 - Hayden reflashed the SD card of my Raspberry Pi-- there had been a bug in the network setup causing the RPI to not have an IP address.
+- It worked!! I was finally able to remote into the Pi's desktop via the guide on the wiki
 
 ## Week 13-14 - 04/02/2026 - 04/09/2026
 - I have struggled in vain :( Jude and I followed the setup steps together and connecting to the VNC server did not succeed
