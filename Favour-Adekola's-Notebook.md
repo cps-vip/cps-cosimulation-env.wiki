@@ -107,8 +107,11 @@
 
 
 ## Week 14
-* Created a script (find_bch_parameters.py) to find the parameters for BCH that fits our target for our probability to fail. It uses a cumulative binomial distribution to determine the maximum probability failure and how many bits that will need to be corrected in order to achieve the failure rate desired by a given parameter input. This is important to find the parameter `t` which is how many bits we will need to correct to get our desired outcome. We originally ran this code using the average bit instability as the Bit Error Rate (BER), but switched to the intra-chip hamming distance since we thought that this was a value more representative of the BER.
+* Created a script (find_bch_parameters.py) to find the parameters for BCH that fits our target for our probability to fail. It uses a cumulative binomial distribution to determine the maximum probability failure and how many bits that will need to be corrected in order to achieve the failure rate desired by a given parameter input. This is important to find the parameter `t` which is how many bits we will need to correct to get our desired outcome. We originally ran this code using the average bit instability as the Bit Error Rate (BER), but switched to the intra-chip hamming distance since 
+we thought that this was a value more representative of the BER.
+
 <img width="257" height="96" alt="image" src="https://github.com/user-attachments/assets/f17d82d2-0b2b-4173-aa12-be07b6a9bd50" />
+
   * `block_sizes` represent the total block of memory (in bits) we will use to build our helper data to correct our codeword.
   * `target_bits` represents the number of bits we can expect to retrieve at the specified error rate
   * `my_ber` represents the bit error rate for the SRAM chip being tested
