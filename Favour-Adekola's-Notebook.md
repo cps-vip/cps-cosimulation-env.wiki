@@ -103,5 +103,19 @@
 * Recorded 20 more trials for both the 1724 and 5223 STM32s 
 * Edited the PUF analysis python scripts to help us also get a reading of average bit instability for the board and the intra-chip hamming distance as a percentage. 
 * Hayden Confirmed that BCH codes would be a strong ECC for our use case and so I will be moving forward on trying to find the parameters for this.
+  *  BCH is parametrizable, so you can adjust it based on your needs, with the caveat that it looks like the size and computational complexity increases the more bits you need to correct.
 
+
+## Week 14
+* Created a script (find_bch_parameters.py) to find the parameters for BCH that fits our target for our probability to fail. It uses a cumulative binomial distribution to determine the maximum probability failure and how many bits that will need to be corrected in order to achieve the failure rate desired by a given parameter input. This is important to find the parameter `t` which is how many bits we will need to correct to get our desired outcome. We originally ran this code using the average bit instability as the Bit Error Rate (BER), but switched to the intra-chip hamming distance since we thought that this was a value more representative of the BER.
+<img width="257" height="96" alt="image" src="https://github.com/user-attachments/assets/f17d82d2-0b2b-4173-aa12-be07b6a9bd50" />
+  * `block_sizes` represent the total block of memory (in bits) we will use to build our helper data to correct our codeword.
+  * `target_bits` represents the number of bits we can expect to retrieve at the specified error rate
+  * `my_ber` represents the bit error rate for the SRAM chip being tested
+  * `max_p_fail` represents the maximum failure you wish to see from the resulting BCH ECC. 
+
+* Created a script (test_bch_correction.py) to check how our parameters of BCH perform on our tested recorded trials of the SRAM. It uses the python bchlib to access an encoder to first generate helper data using an arbitrary secret key and the input PUF. This helper data will then be used for the reproduction phase to take a single noisy trial, XOR with helper data, BCH-correct back to the enrolled secret. A limitation of the BCH library is that certain parameters will not accurately create a proper BCH object. For instance, attempting to use `t` > 64 will cause an error as the library caps `t` to 64 for better performance. Since we plan on using this library on embedded devices, it is important that we stay within a `t` range that can run at acceptable speeds while accounting for the error. 
+
+
+## Week 15
 
