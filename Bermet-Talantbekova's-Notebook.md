@@ -4,8 +4,6 @@
 
 Final presentation demo and preparation for the report
 
-## Week 14
-
 
 ## Week 13 
 An additional set of 20 trials was completed on both the 1724 and 5223 STM32 boards, further expanding the dataset and improving the overall reliability of the measurements. Increasing the number of trials helps reduce the impact of randomness and provides a clearer picture of the stability and repeatability of the PUF responses across multiple evaluations.
