@@ -120,9 +120,13 @@ we thought that this was a value more representative of the BER.
 
 * Created a script (test_bch_correction.py) to check how our parameters of BCH perform on our tested recorded trials of the SRAM. It uses the python bchlib to access an encoder to first generate helper data using an arbitrary secret key and the reference PUF/Bitstring. This helper data will then be used for the reproduction phase to take a single noisy trial, XOR with helper data, BCH-correct back to the enrolled secret. A limitation of the BCH library is that certain parameters will not accurately create a proper BCH object. For instance, attempting to use `t` > 64 will cause an error as the library caps `t` to 64 for better performance. Since we plan on using this library on embedded devices, it is important that we stay within a `t` range that can run at acceptable speeds while accounting for the error. 
   * We originally used single trial enrollment to build our helper data, but as discovered by https://ieeexplore.ieee.org/document/8824887 it results in a larger Bit Error Rate since one trial can vary immensely from every other trial. The second approach we decided on was also used in the paper, majority vote. Majority Vote essentially says that each bit should take the value that occurs most often among all 40 trials. This is essentially the average, most common basis for our PUF with minimized error among all trials. It has a lower BER than the one trial comparison. 
+
 **Single Trial Reference Bit String**
+
 <img width="363" height="573" alt="image" src="https://github.com/user-attachments/assets/8092f9f4-103d-4219-b8c8-be8d7ca6a750" />
+
 **Majority Vote Reference Bit String**
+
 <img width="358" height="572" alt="image" src="https://github.com/user-attachments/assets/110b83bb-bf81-48d1-99e9-abe14c1049d0" />
 
 * We noticed that the failure rate of our initial parameter finding script did not line up with the results of the test script. I discovered that the issue was that our understanding of the BER was wrong. Intra-chip Hamming distance is not the Bit Error Rate, but rather a function of the bit error rate. I am still confused on the specifics, but the intra-chip hamming distance is more like a measure of variance to describe the chip as a whole. The average bit instability is a measure of how likely a single bit may be in its minority state. The Bit Error Rate is the error we notice when comparing a reference bit string to other bit strings.
