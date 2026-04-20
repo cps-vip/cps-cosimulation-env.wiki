@@ -112,6 +112,7 @@ we thought that this was a value more representative of the BER.
 
 <img width="257" height="96" alt="image" src="https://github.com/user-attachments/assets/f17d82d2-0b2b-4173-aa12-be07b6a9bd50" />
 
+* Here's the input for the parameter finding script:
   * `block_sizes` represent the total block of memory (in bits) we will use to build our helper data to correct our codeword.
   * `target_bits` represents the number of bits we can expect to retrieve at the specified error rate
   * `my_ber` represents the bit error rate for the SRAM chip being tested
