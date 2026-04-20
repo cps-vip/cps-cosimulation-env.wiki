@@ -246,3 +246,11 @@ Week 1-3 (1/12 - 1/29)
 ### TODO:
 - look into gazebo and ROS2/Helics connection
 
+Week 4-5 (2/5 - 2/12)
+- With others working on mission 1, decided to go back to thermal camera from previous semesters to try and implement different faults
+- https://gazebosim.org/api/sensors/6/thermalcameraigngazebo.html
+Built in gazebo thermal camera can be used to scan for high heat signatures.
+- I^2*R is equal to heat produced by current I and resistance R, which can be used to calculate a simulated temperature.
+
+### TODO:
+- have a HELICS federate monitor Gridlab-D for a simulated temp
