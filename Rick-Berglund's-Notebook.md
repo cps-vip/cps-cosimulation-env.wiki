@@ -322,16 +322,14 @@ Week 8 (2/26 - 3/5)
 <img width="968" height="842" alt="Screenshot 2026-04-20 190246" src="https://github.com/user-attachments/assets/6b226fa0-d97d-401c-a01d-131b7e177e57" />
 - created HELICS federate to monitor for thermal faults: 
 ```python
-#!/usr/bin/env python3
+!/usr/bin/env python3
 import helics as h
 import time
 
-# Simulated thermal properties
 AMBIENT_TEMP = 25.0 # Celsius
 CRITICAL_TEMP = 35.0 # Celsius (Threshold for fault dispatch)
 HEATING_COEFFICIENT = 0.05 # Rate of heating per Ampere above rating
 
-# Substation coordinate map
 SUBSTATION_MAP = {
     "Feeder_Node": (2.0, -2.0)
 }
