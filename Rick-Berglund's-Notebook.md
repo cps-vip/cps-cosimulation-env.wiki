@@ -260,6 +260,7 @@ Week 6-7 (2/12 - 2/26)
 - looked into completed mission 1 and was able to replicate on my end
 - I was running into the yaml problem as listed so used `pip install pyyaml` readme
 - started to try and implement the heat sensor into the mission 1.
+- Refined slides on the midterm presentation and deleted old things.
 
 - This xacro file adds the thermal sensor to the robot
 `<?xml version="1.0"?>
@@ -314,3 +315,9 @@ Week 6-7 (2/12 - 2/26)
 ###TODO: 
 - add a transformer that will heat up into the world
 - write the HELICS federate to subscribe to GridLab-D
+
+Week 8 (2/26 - 3/5)
+- added transformer to obstacles.world (see: https://github.com/cps-vip/NAV2/tree/feature/helics-bridge-heat/src/vipnav/worlds)
+- transformer is properly showing up in RVIZ and gazebo environment (the black box shown below)
+<img width="968" height="842" alt="Screenshot 2026-04-20 190246" src="https://github.com/user-attachments/assets/6b226fa0-d97d-401c-a01d-131b7e177e57" />
+ 
