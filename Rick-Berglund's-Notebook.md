@@ -321,7 +321,7 @@ Week 8 (2/26 - 3/5)
 - transformer is properly showing up in RVIZ and gazebo environment (the black box shown below)
 <img width="968" height="842" alt="Screenshot 2026-04-20 190246" src="https://github.com/user-attachments/assets/6b226fa0-d97d-401c-a01d-131b7e177e57" />
 - created HELICS federate to monitor for thermal faults:
-`
+```py
 #!/usr/bin/env python3
 import helics as h
 import time
@@ -379,9 +379,9 @@ def main():
                 
     h.helicsFederateDisconnect(fed)
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()
-`
+```
 
 
 
