@@ -338,3 +338,13 @@ Week 9 (3/5 - 3/12)
 
 ### TODO:
 - create broker to successfully connect and run everything
+
+Week 10 (3/12 - 3/19)
+- Created run_thermal.sh file to use instead of cc_run_example.sh as outlined for Mission 1. To run use:
+```bash
+cd ~/software/cosim-fault-injection/simple_gridlabd_example
+bash ./run_thermal.sh
+```
+- make sure to add this file into Elliot's repo described in READMe for mission 1.
+``
+
