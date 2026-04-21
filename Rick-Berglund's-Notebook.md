@@ -326,4 +326,10 @@ Week 8 (2/26 - 3/5)
 ###TODO:
 - edit the waypoint publisher for mission one to accept thermal fault
 
- 
+Week 9 (3/5 - 3/12)
+- updated waypoint publisher to not only accept thermal faults but also optimized to be able to accept location name or coordinates: https://github.com/cps-vip/NAV2/blob/feature/helics-bridge-heat/src/vipnav/node/waypoint_publisher.py 
+- This connects to HELICS as the final federate and listens for cc/thermal_fault message.
+- waypoint_publisher acts as the ROS2 action client to NAV2
+- using the architecture as described for mission 1, successfully listens for thermal faults:
+<img width="807" height="541" alt="Screenshot 2026-04-20 231005" src="https://github.com/user-attachments/assets/97adb18a-b0de-4918-8333-f564f9d874c1" />
+
