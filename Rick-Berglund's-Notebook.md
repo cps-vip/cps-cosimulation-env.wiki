@@ -321,65 +321,9 @@ Week 8 (2/26 - 3/5)
 - transformer is properly showing up in RVIZ and gazebo environment (the black box shown below)
 <img width="968" height="842" alt="Screenshot 2026-04-20 190246" src="https://github.com/user-attachments/assets/6b226fa0-d97d-401c-a01d-131b7e177e57" />
 - created HELICS federate to monitor for thermal faults: 
-```python
-`!/usr/bin/env python3
-import helics as h
-import time
+<img width="863" height="1160" alt="image" src="https://github.com/user-attachments/assets/faa25198-7c25-4c83-8bb4-582eb9e11fb3" />
 
-AMBIENT_TEMP = 25.0 # Celsius
-CRITICAL_TEMP = 35.0 # Celsius (Threshold for fault dispatch)
-HEATING_COEFFICIENT = 0.05 # Rate of heating per Ampere above rating
-
-SUBSTATION_MAP = {
-    "Feeder_Node": (2.0, -2.0)
-}
-
-def main():
-    fedinfo = h.helicsCreateFederateInfo()
-    h.helicsFederateInfoSetCoreTypeFromString(fedinfo, "zmq")
-    h.helicsFederateInfoSetCoreInitString(fedinfo, "--federates=1")
-    fed = h.helicsCreateValueFederate("Thermal_Monitor_Fed", fedinfo)
-`
-    sub_current = h.helicsFederateRegisterSubscription(fed, "IEEE_123_feeder_0/currentA", "A")
-    pub_fault = h.helicsFederateRegisterPublication(fed, "cc/thermal_fault", h.HELICS_DATA_TYPE_STRING, "")
-    
-    h.helicsFederateEnterExecutingMode(fed)
-    
-    current_time = 0.0
-    sim_temperature = AMBIENT_TEMP
-    fault_dispatched = False
-
-    print("Starting Thermal Monitor...")
-
-    while h.helicsFederateGetState(fed) == h.HELICS_STATE_EXECUTION:
-        current_time = h.helicsFederateRequestTime(fed, current_time + 1)
-        
-        if h.helicsInputIsUpdated(sub_current):
-            current_str = h.helicsInputGetString(sub_current)
-            try:
-                magnitude = abs(complex(current_str.replace('i', 'j'))) 
-                
-                if magnitude > 50.0:
-                    sim_temperature += (magnitude - 50.0) * HEATING_COEFFICIENT
-                else:
-                    sim_temperature = max(AMBIENT_TEMP, sim_temperature - 1.0)
-                    
-                print(f"[Time {current_time}] Transformer_A Temp: {sim_temperature:.1f} °C")
-
-                if sim_temperature >= CRITICAL_TEMP and not fault_dispatched:
-                    x, y = SUBSTATION_MAP["Feeder_Node"]
-                    h.helicsPublicationPublishString(pub_fault, f"{x},{y}")
-                    print(f"CRITICAL HEAT DETECTED! Dispatching robot to {x},{y}")
-                    fault_dispatched = True
-
-            except ValueError:
-                pass
-                
-    h.helicsFederateDisconnect(fed)
-
-if __name__ == '__main__':
-    main()
-```
-
+###TODO:
+- edit the waypoint publisher for mission one to accept thermal fault
 
  
