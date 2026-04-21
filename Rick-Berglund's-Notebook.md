@@ -322,7 +322,7 @@ Week 8 (2/26 - 3/5)
 <img width="968" height="842" alt="Screenshot 2026-04-20 190246" src="https://github.com/user-attachments/assets/6b226fa0-d97d-401c-a01d-131b7e177e57" />
 - created HELICS federate to monitor for thermal faults: 
 ```python
-!/usr/bin/env python3
+`!/usr/bin/env python3
 import helics as h
 import time
 
@@ -339,7 +339,7 @@ def main():
     h.helicsFederateInfoSetCoreTypeFromString(fedinfo, "zmq")
     h.helicsFederateInfoSetCoreInitString(fedinfo, "--federates=1")
     fed = h.helicsCreateValueFederate("Thermal_Monitor_Fed", fedinfo)
-
+`
     sub_current = h.helicsFederateRegisterSubscription(fed, "IEEE_123_feeder_0/currentA", "A")
     pub_fault = h.helicsFederateRegisterPublication(fed, "cc/thermal_fault", h.HELICS_DATA_TYPE_STRING, "")
     
