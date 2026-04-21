@@ -310,3 +310,7 @@ Week 6-7 (2/12 - 2/26)
     </gazebo>
 
 </robot>`
+
+###TODO: 
+- add a transformer that will heat up into the world
+- write the HELICS federate to subscribe to GridLab-D
