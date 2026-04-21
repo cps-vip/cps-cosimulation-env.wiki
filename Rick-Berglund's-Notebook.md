@@ -332,4 +332,9 @@ Week 9 (3/5 - 3/12)
 - waypoint_publisher acts as the ROS2 action client to NAV2
 - using the architecture as described for mission 1, successfully listens for thermal faults:
 <img width="807" height="541" alt="Screenshot 2026-04-20 231005" src="https://github.com/user-attachments/assets/97adb18a-b0de-4918-8333-f564f9d874c1" />
+- currently running into errors with getting everything connected as seen below:
+<img width="804" height="437" alt="Screenshot 2026-04-20 224328" src="https://github.com/user-attachments/assets/d0a3e3c3-4aa3-4797-b995-600c52e96da7" />
+<img width="800" height="434" alt="Screenshot 2026-04-20 224400" src="https://github.com/user-attachments/assets/843b62bd-5074-4000-b277-05e4778080a8" />
 
+### TODO:
+- create broker to successfully connect and run everything
