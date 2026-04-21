@@ -254,3 +254,59 @@ Built in gazebo thermal camera can be used to scan for high heat signatures.
 
 ### TODO:
 - have a HELICS federate monitor Gridlab-D for a simulated temp
+
+Week 6-7 (2/12 - 2/26)
+- Not as much progress due to midterm and recovering from surgery
+- looked into completed mission 1 and was able to replicate on my end
+- I was running into the yaml problem as listed so used `pip install pyyaml` readme
+- started to try and implement the heat sensor into the mission 1.
+
+- This xacro file adds the thermal sensor to the robot
+`<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+    <joint name="thermal_camera_joint" type="fixed">
+        <parent link="chassis"/> <child link="thermal_camera_link"/>
+        <origin xyz="0.15 0 0.2" rpy="0 0 0"/> 
+    </joint>
+
+    <link name="thermal_camera_link">
+        <visual>
+            <geometry>
+                <box size="0.02 0.05 0.03"/>
+            </geometry>
+            <material name="black"/>
+        </visual>
+        <collision>
+            <geometry>
+                <box size="0.02 0.05 0.03"/>
+            </geometry>
+        </collision>
+        <inertial>
+            <mass value="0.1"/>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+        </inertial>
+    </link>
+
+    <gazebo reference="thermal_camera_link">
+        <sensor name="thermal_camera" type="thermal">
+            <camera>
+                <horizontal_fov>1.047</horizontal_fov>
+                <image>
+                    <width>320</width>
+                    <height>240</height>
+                    <format>L8</format> </image>
+                <clip>
+                    <near>0.1</near>
+                    <far>100.0</far>
+                </clip>
+            </camera>
+            <always_on>1</always_on>
+            <update_rate>10.0</update_rate>
+            <visualize>true</visualize>
+            <topic>/thermal_camera/image_raw</topic>
+        </sensor>
+    </gazebo>
+
+</robot>`
