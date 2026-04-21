@@ -349,4 +349,7 @@ bash ./run_thermal.sh
 - am still running into issues with getting the navigation started; no commands are being sent but everything is up and running:
 <img width="802" height="293" alt="Screenshot 2026-04-21 005256" src="https://github.com/user-attachments/assets/9ad5a9a7-d5fb-4b27-82b1-f6892a32e85a" />
 
+### TODO:
+- try and make a manual fault injector to see if problem persists
+- figure out RVIZ displays
 
