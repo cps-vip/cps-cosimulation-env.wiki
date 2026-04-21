@@ -353,3 +353,9 @@ bash ./run_thermal.sh
 - try and make a manual fault injector to see if problem persists
 - figure out RVIZ displays
 
+Week 11 (3/18 - 3/26)
+- spring break :)
+
+Week 12-13 (4/2 - 4/16)
+
+
