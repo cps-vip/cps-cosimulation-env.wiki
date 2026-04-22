@@ -522,5 +522,8 @@ Terminal 5: manual trigger
 cd ~/ros2_ws/src/NAV2/src/vipnav/node
 python3 test_trigger.py
 ```
+<img width="1918" height="909" alt="Screenshot 2026-04-20 191237" src="https://github.com/user-attachments/assets/acdda395-bcf4-45df-b5cb-25507888a5a0" />
 
+- This graph shows the change in voltage and load, which gives the value needed to calculate the simulated temperature
+- Added a slide on the final presentation about the thermal camera and adaptation to mission 1
 
