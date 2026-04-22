@@ -527,3 +527,7 @@ python3 test_trigger.py
 - This graph shows the change in voltage and load, which gives the value needed to calculate the simulated temperature
 - Added a slide on the final presentation about the thermal camera and adaptation to mission 1
 
+### TODO:
+- final presentation
+- peer reviews
+- final notebook snapshot
