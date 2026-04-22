@@ -464,4 +464,4 @@ if __name__ == '__main__':
     main()
 ```
 - one thing to note is that the calculation for simulated heat in the file above is ` if magnitude > 50.0:
-                    sim_temperature += (magnitude - 50.0) * HEATING_COEFFICIENT` 
+                    sim_temperature += (magnitude - 50.0) * HEATING_COEFFICIENT`, which is a linear approximation; a realistic ohmic heating calculation could be more accurate: `sim_temperature += (magnitude**2 * R_VALUE) * HEATING_COEFFICIENT`
