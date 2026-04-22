@@ -463,4 +463,5 @@ def main():
 if __name__ == '__main__':
     main()
 ```
-
+- one thing to note is that the calculation for simulated heat in the file above is ` if magnitude > 50.0:
+                    sim_temperature += (magnitude - 50.0) * HEATING_COEFFICIENT` 
