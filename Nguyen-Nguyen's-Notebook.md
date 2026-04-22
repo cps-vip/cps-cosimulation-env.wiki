@@ -425,3 +425,18 @@ Raspberry Pi schematic:
 STM-32 Schematic:
 
 <img width="1100" height="550" alt="image" src="https://github.com/user-attachments/assets/72e4732a-6fa0-48a3-a135-28650883e7b7" />
+
+### April
+
+After getting 2 raspberry pi with broken serial pins, I was able to get serial communication going using Rust:
+
+<img width="2890" height="600" alt="Screenshot 2026-04-21 224640" src="https://github.com/user-attachments/assets/8b9f25db-803c-43cc-b15b-d769272aa86c" />
+
+
+However, rclrs (community ros support for rust) was a lot worse than expect so I switch to C++. This picture show a velocity node that:
+* Get Robot forward and rotational velocity from NAV2 via cmd/vel
+* Calculate wheel velocity
+* Send wheel command to STM32 via Serial communication
+
+<img width="2048" height="600" alt="Untitled" src="https://github.com/user-attachments/assets/02ff1d37-5b0a-4df7-9029-0e5ae0e17038" />
+
