@@ -467,10 +467,20 @@ if __name__ == '__main__':
                     sim_temperature += (magnitude - 50.0) * HEATING_COEFFICIENT`, which is a linear approximation; a realistic ohmic heating calculation could be more accurate: `sim_temperature += (magnitude**2 * R_VALUE) * HEATING_COEFFICIENT`
 - also ensured that the RVIZ displays are properly setup like for mission 1, but adding Marker as well as the thermal camera image which can be found in the by topic tab: 
 <img width="319" height="132" alt="Screenshot 2026-04-20 183958" src="https://github.com/user-attachments/assets/9b88dfde-fcce-492f-aa8c-6bdc0d1a278b" />
+
 - there are also instances where errors can occur due to zombie programs such as in the screenshot below:
 <img width="780" height="473" alt="Screenshot 2026-04-21 011519" src="https://github.com/user-attachments/assets/9159deb2-8bea-4f8c-984e-def793f6df0b" />
-- make sure to run `pkill` for any scripts run and helics/gridlabd; making a clean rebuild may also help if there are any faulty cached scripts: `cd ~/ros2_ws
+
+- make sure to run `pkill` for any scripts run and helics/gridlabd; making a clean rebuild may also help if there are any faulty cached scripts: 
+```bash
+cd ~/ros2_ws
 rm -rf build/vipnav install/vipnav
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install --packages-select vipnav
-`
+```
+### TODO:
+- work on updating presentation/notebook
+- create manual trigger to test thermal faults due to some lags in faults
+
+Week 14 (4/16 - 4/23)
+
