@@ -483,4 +483,11 @@ colcon build --symlink-install --packages-select vipnav
 - create manual trigger to test thermal faults due to some lags in faults
 
 Week 14 (4/16 - 4/23)
+- created test_trigger.py which can be found: https://github.com/cps-vip/NAV2/blob/feature/helics-bridge-heat/src/test_trigger.py
+- running the file looks like:
+<img width="802" height="86" alt="Screenshot 2026-04-21 004833" src="https://github.com/user-attachments/assets/625bad26-b6e5-458c-88ec-7a8874f539af" />
+
+- this works, allowing for a fault to be detected and a route to be planned for the robot:
+<img width="804" height="547" alt="Screenshot 2026-04-21 001944" src="https://github.com/user-attachments/assets/2b605466-2583-4fee-a946-0ac8915a9709" />
+
 
