@@ -130,3 +130,5 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 <img width="573" height="442" alt="Screenshot 2026-04-09 161750" src="https://github.com/user-attachments/assets/f1c8ae16-09ee-41e6-a4ee-45d81ac4bbdf" />
 
 * Reboot, Powershell commands, reboot, disable sharing, unplug, plug back in, enable sharing
+
+* Network setup, Powershell commands, try testing, disable sharing on wifi, powershell commands, try testing, turn on sharing and network setup, powershell commands, try testing
