@@ -253,12 +253,10 @@ Spring Break
   * https://www.mathworks.com/discovery/slam.html
   * https://kalmanfilter.net/
   * https://www.youtube.com/watch?v=IFeCIbljreY
-
-### 04/10/26 - Team Meeting 
-* Elliot clarified what should be included in the documentation:
+   * Elliot clarified what should be included in the documentation:
 
 * Key Points to Cover:
-
+ing t
   * Introduction
   * Explanation of SLAM (what it is and how it works)
   * Overview of navigation algorithms
@@ -270,8 +268,14 @@ Spring Break
   * Start with a deeper understanding of Kalman Filtering before moving on to SLAM
 
 ## Week Fourteen
+###04/14/2026
+* Watched few videos about SLAM and Kalman filtering
+  * https://www.youtube.com/watch?v=xqjVTE7QvOg
+  * https://www.youtube.com/watch?v=ZaiA3hWaRzE
+  * https://www.youtube.com/watch?v=mwn8xhgNpFY&list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr
 
-
+### 04/17/2026 
+* Started document
 # Fall 2025
 
 ## Week One
