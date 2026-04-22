@@ -357,5 +357,8 @@ Week 11 (3/18 - 3/26)
 - spring break :)
 
 Week 12-13 (4/2 - 4/16)
-
+- Referencing the mission 1 flow, adapted the `cc_run_example.sh` with a simplified version:
+```python
+#hi
+```
 
