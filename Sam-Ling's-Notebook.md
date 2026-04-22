@@ -291,6 +291,13 @@ Read another article provided by Hayden. Paper mainly goes the the more technica
 Talked to Will and set up some goals for when hardware is delivered next week. 
 Goals: Determine if the startup values are truly random, make sure they aren't zeroed, figure out how to configure code to do this
 
+### Week 7:
+Mainly worked on the midterm presentation with the group.
+
+Team began learning Rust with
+https://rustlings.rust-lang.org/
+
+Next tasks are to dump SRAM contents for further analysis.
 
 
 
