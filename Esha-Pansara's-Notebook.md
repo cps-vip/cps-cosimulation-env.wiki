@@ -268,14 +268,18 @@ ing t
   * Start with a deeper understanding of Kalman Filtering before moving on to SLAM
 
 ## Week Fourteen
-###04/14/2026
-* Watched few videos about SLAM and Kalman filtering
+### 04/14/2026
+* Watched several videos on SLAM and Kalman filtering:
   * https://www.youtube.com/watch?v=xqjVTE7QvOg
   * https://www.youtube.com/watch?v=ZaiA3hWaRzE
   * https://www.youtube.com/watch?v=mwn8xhgNpFY&list=PLn8PRpmsu08pzi6EMiYnR-076Mh-q3tWr
 
 ### 04/17/2026 
-* Started document
+* Started documenting about SLAM and Kalman Filtering
+* Google doc link:[Documentation](https://docs.google.com/document/d/1jWZ2Cb5mhipwzyweq9cUrpoAng1n-qMsaZkHEEmAbtI/edit?usp=sharing)
+
+## Week Fifteen
+
 # Fall 2025
 
 ## Week One
