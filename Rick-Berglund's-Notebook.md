@@ -401,5 +401,5 @@ cd ..
 
 echo "Grid simulation started! The broker is now paused and waiting for your Waypoint Publisher to join."
 ```
-- Adding this along with thermal_fault_monitor.py
+- Adding this along with thermal_fault_monitor.py from screenshot abov
 
