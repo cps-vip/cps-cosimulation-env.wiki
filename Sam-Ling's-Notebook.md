@@ -324,6 +324,12 @@ Group is deciding on which ECC method to use. Getting most of our ideas from thi
 Overall a slower week coming out of spring break for everyone.
 
 ### Week 13: 
+Other members are looking into BCH for Error Correction. 
+I wanted to look more into spatial analysis in order to confirm that the randomness is indeed spread out evenly across the blocks.
+
+<img width="359" height="329" alt="Screenshot 2026-04-23 at 1 25 23 PM" src="https://github.com/user-attachments/assets/2bdf013a-fc09-4755-a7f9-979c1121d95d" />
+
+Picture above shows that the blocks are all roughly .5 uniformity and have high average stabilities.
 
 
 
