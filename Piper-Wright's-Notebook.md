@@ -34,7 +34,7 @@ I have also set up an overnight run with varying samples, trying samples - 1, 10
 
 I met with Carter, Aly Aadil and Estelle on Wednesday. We talked about getting some more stats for the volatile attack and turning it into a two-file attack. We also talked about how the attack is very dependent on the amount of noise, regardless of number of samples. 
 
-I did not have a lot of time to work on it this week. 
+I did not have a lot of time to work on it this week. I'll be showing most of my stats results next week and doing some extra runs and visualizations next week. 
 
 # Week 13 - April 6 - April 10
 
