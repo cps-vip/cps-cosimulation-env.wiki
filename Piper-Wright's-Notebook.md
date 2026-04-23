@@ -44,7 +44,7 @@ and here is the overal success rate (fully guessed password) for each number of 
 
 <img width="884" height="659" alt="Screenshot 2026-04-23 at 11 34 37 AM" src="https://github.com/user-attachments/assets/d447f2ab-2630-4066-8a06-0d47721283ae" />
 
-
+Carter, Aly Aadil and I met one more time before the presentation on Thursday. We finalized our slides and I added my audio to the slides as I will be in a different class during the presentation. 
 
 
 # Week 14 - April 13 - April 17
