@@ -316,6 +316,15 @@ Made a script that analyzes bit bias, results seem like the boards are very well
 
 https://github.com/Sling38/sam
 
+### Week 11:
+Spring break, not much done
+
+### Week 12:
+Group is deciding on which ECC method to use. Getting most of our ideas from this paper https://www.researchgate.net/publication/375121303_A_Comprehensive_Comparison_of_Fuzzy_Extractor_Schemes_Employing_Different_Error_Correction_Codes
+Overall a slower week coming out of spring break for everyone.
+
+### Week 13: 
+
 
 
 
