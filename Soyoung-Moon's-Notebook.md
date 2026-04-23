@@ -68,9 +68,6 @@ file:///Users/soyoungmoon/Downloads/s41597-023-02225-9.pdf
 ** Then look into how to stabilize PUF output (e.g., helper data, error correction).
 ** Eventually try simple experiments on embedded devices.
 
-
-
-
 # Week 5 (2/8 - 2/14)
 ## Meeting Summary 
 We moved past the basic understanding phase and started digging into more serious research on PUF implementations. I spent time reading through two key resources to get a clearer picture of practical PUF designs, real-world constraints, and what actually makes certain architectures more reliable than others.
@@ -125,8 +122,6 @@ I helped prepare and present the slides for the midterm presentation. I also sta
 
 <img width="624" height="124" alt="Screenshot 2026-04-22 at 9 10 01 PM" src="https://github.com/user-attachments/assets/6f228390-c6d2-4572-81d2-b417f05faf0e" />
 
-
-
 # Week 8 (3/1 - 3/7)
 ## Meeting Summary
 This week, we focused on confirming that our development setup was working correctly and planning how to begin collecting SRAM data. After verifying that the Embassy workflow could run on the STM32 board, the next step was to start reading SRAM contents and think about how to log and compare those outputs across runs.
@@ -136,9 +131,6 @@ I successfully ran an Embassy example project and used it to confirm that the bo
 
 <img width="383" height="167" alt="Screenshot 2026-04-22 at 9 12 24 PM" src="https://github.com/user-attachments/assets/f5e35652-7fef-4ab1-92f5-00480c8a7395" />
 
-
-
-
 # Week 9 (3/8 - 3/14)
 ## Meeting Summary
 The main focus this week was automating SRAM dumping and gathering enough data to begin more meaningful analysis. We aimed to repeatedly collect SRAM startup data from each board and organize it in a way that would make later processing easier.
@@ -146,8 +138,6 @@ The main focus this week was automating SRAM dumping and gathering enough data t
 
 ## Technical Notes
 I expanded the earlier memory-reading project into a more complete setup that dumped the bottom half of SRAM4 and collected 20 trials for each STM32 board. During this process, I ran into an RTT logging problem where the output started around the 130th memory address instead of the beginning. I fixed this by adding a 500 ms startup delay so the debugger would not interfere with the earliest part of execution. I also noticed that trying to log without the debugger caused corrupted ASCII-style output, so I continued using the probe-based workflow. In addition, I helped organize the project by uploading the code and collected data to the team GitHub repository.
-
-
 
 # Week 10 (3/15 - 3/21)
 ## Meeting Summary
@@ -158,11 +148,9 @@ Python scripts were developed to process the collected `.bits` files for each bo
 
 <img width="419" height="201" alt="Screenshot 2026-04-22 at 9 11 13 PM" src="https://github.com/user-attachments/assets/89c24a0b-6a02-40f9-9182-60ffb58e921d" />
 
-
 # Week 11 (3/22 - 3/28)
 ## Meeting Summary
 Spring break, so there was not much active project work during this week.
-
 
 ## Technical Notes
 Although there was no major development or experimentation, I continued reviewing ECC-related material in the background.
@@ -187,7 +175,6 @@ This week was mainly focused on BCH parameter selection and evaluating whether t
 
 ## Technical Notes
 I created a script called `find_bch_parameters.py` to estimate BCH parameters that would satisfy a target failure probability. The script used a cumulative binomial distribution to determine how many bit errors would need to be corrected under different settings. At first, we treated intra-chip Hamming distance as if it were the bit error rate, but later realized that this was not the correct interpretation. After revisiting the definitions, it became clear that average bit instability was the more appropriate quantity to use when reasoning about BER. I also created a second script, `test_bch_correction.py`, to test how well BCH correction performed on our recorded SRAM trials using `bchlib`. This script simulated both enrollment and reproduction, using helper data generated from a reference bitstring and a secret key. We compared a single-trial reference against a majority-vote reference and found that majority voting gave more stable results. Based on the test outputs, the observed error count generally stayed around 30 bits or below, which helped guide the selection of the BCH correction capability.
-
 
 # Week 15 (4/19 - 4/25)
 ## Meeting Summary
