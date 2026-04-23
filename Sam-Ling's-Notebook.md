@@ -299,6 +299,12 @@ https://rustlings.rust-lang.org/
 
 Next tasks are to dump SRAM contents for further analysis.
 
+### Week 8:
+This week a script was made to dump SRAM contents.
+- We collected ~20 logs separated by board number
+<img width="295" height="61" alt="Screenshot 2026-04-21 at 10 47 11 PM" src="https://github.com/user-attachments/assets/27ce6d7c-ec99-4357-87a5-e67be0a60715" />
+
+
 
 
 
