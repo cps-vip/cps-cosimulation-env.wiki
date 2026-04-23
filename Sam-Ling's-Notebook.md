@@ -304,6 +304,21 @@ This week a script was made to dump SRAM contents.
 - We collected ~20 logs separated by board number
 <img width="295" height="61" alt="Screenshot 2026-04-21 at 10 47 11 PM" src="https://github.com/user-attachments/assets/27ce6d7c-ec99-4357-87a5-e67be0a60715" />
 
+### Week 9:
+Raspberry PIs were handed out. Began following Hayden's documentation on getting it setup but we ended up deciding to use the STM32's instead. 
+Began doing research on how we can analyze the current dumps. 
+- Planning on making a script that counts the ratio of 0s and 1s to make sure that there is no bias.
+
+### Week 10:
+
+Made a script that analyzes bit bias, results seem like the boards are very well balanced.
+<img width="351" height="169" alt="Screenshot 2026-04-22 at 10 24 05 PM" src="https://github.com/user-attachments/assets/4292f748-c68c-4324-8028-24143cef71e1" />
+
+https://github.com/Sling38/sam
+
+
+
+
 
 
 
