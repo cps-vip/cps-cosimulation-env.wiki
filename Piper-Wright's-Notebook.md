@@ -3,7 +3,31 @@
 
 We have the presentation on Thursday.
 
-I met with Carter and Aly Aadil on Wednesday to discuss the presentation. I'm going to be working on the password checker part, Carter will do AES and Aly Aadil will work on the goals
+I met with Carter and Aly Aadil on Wednesday to discuss the presentation. I'm going to be working on the password checker part, Carter will do AES and Aly Aadil will work on the goals slide. 
+
+I've been working on gathering stats all week and running things overnight, which dump into csv files to get more stats. I've been working with both a volatile password checker attack in one file, and one that is separated into a password checker .rs file and an attacker .rs file. You can see that one [here](https://github.com/cps-vip/side-channel-attacks/commit/7a376ecf2a4134f6faeadb5622378ffe8f0c2d12) but I didn't run a lot of stats on it because, aside from just doing a lot of runs, I was also working on the number of iterations needed for do_per_char_work (more on that later) for the amplification and the number of samples (the number of times the attacker measures how long check_password takes for a single candidate character before computing its score) and to get these stats it made more sense to do it in one single file because the point of having two files is to have a blackbox, but the things I am changing are in the actual password checker. 
+
+I added the stats files from an overnight run of the separate file volatile password checker in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/f5e307e0d4fe720dc5813ee6e21f25f46a718235). 
+
+One of the things I measured was number of iterations for do_per_char_work. This is a function that runs every time a character matches, there is a loop of chained multiply-add operations on that character’s byte value to amplify the timing difference. I ran it with 20 runs and 101 samples, and changed the number of do_per_char_work iterations to be 50000, 10000, 1000, 500, 50, 20, and 1. The results showed that 100 iterations is the minimum viable threshold to get mostly correct results. 10000 iterations is needed for a 100% success rate. 
+
+I added the csv stats files for do_per_char_work in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/efa6cc9657ca7f86f4e1f0c64ecc80d9f46c3c72). 
+
+I added the visualization images (using python visualisation script that uses the CSV output) for do_per_char_work in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/448bb52639a225bd2cd37781f632cccf7127ea19). Here are also some of the images. This one shows the number of iterations for do_per_char_work vs the per character success rate, which really shows how much we need the amplification to accurately guess the password:
+
+<img width="960" height="720" alt="fig_iters_char_accuracy" src="https://github.com/user-attachments/assets/c327991f-2be5-419b-b631-583177bb78b8" />
+
+The average gap is the average difference in nanoseconds between the timing score of the character the attacker picked as best and the timing score of the second best character. A bigger gap means the attacker is more confident (the correct chracter stands out more clearly from the noise) and the gap being closer to 0 would mean it's more of a random guess. Here is a graph showing this:
+
+<img width="805" height="606" alt="Screenshot 2026-04-23 at 12 24 37 AM" src="https://github.com/user-attachments/assets/1141dbd1-9bed-4b20-a0d6-58b3b3825d29" />
+
+The rest of the images can be found [here](https://github.com/cps-vip/side-channel-attacks/tree/main/timing_attack_volatile).
+
+I also tried removing do_per_char_work entirely and the attack failed completely so it's definitely necessary to have some kind of amplification. 
+
+I have also set up an overnight run with varying samples, trying samples - 1, 10, 20, 50, 100, 200 and fixed number of iterations = 10000 and runs = 50 which output to sample_sweep_stats.csv and sample_sweep_position_stats.csv to make more visualizations for the presentation in the morning when it finishes running. 
+
+
 
 
 # Week 14 - April 13 - April 17
