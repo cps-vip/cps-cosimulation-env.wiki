@@ -1,6 +1,16 @@
 # Spring 2026
+# Week 15
+
+We have the presentation on Thursday.
+
+I met with Carter and Aly Aadil on Wednesday to discuss the presentation. I'm going to be working on the password checker part, Carter will do AES and Aly Aadil will work on the goals
+
 
 # Week 14 - April 13 - April 17
+
+I met with Carter, Aly Aadil and Estelle on Wednesday. We talked about getting some more stats for the volatile attack and turning it into a two-file attack. We also talked about how the attack is very dependent on the amount of noise, regardless of number of samples. 
+
+I did not have a lot of time to work on it this week. 
 
 # Week 13 - April 6 - April 10
 
