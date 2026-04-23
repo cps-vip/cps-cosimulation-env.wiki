@@ -169,6 +169,9 @@ This week, we collected additional data to make our analysis more reliable and s
 ## Technical Notes
 We recorded 20 more trials for both the 1724 and 5223 STM32 boards, bringing the dataset to a larger and more reliable size. I updated the Python analysis scripts so they could report additional metrics, including average bit instability and intra-chip Hamming distance as a percentage. After discussing the results with Hayden, we decided that BCH codes would be a strong fit for this project because they are well suited for correcting the kind of random bit errors commonly seen in SRAM PUF outputs. From there, the next goal became finding BCH parameters that matched the noise characteristics of our data.
 
+<img width="425" height="138" alt="Screenshot 2026-04-22 at 9 17 37 PM" src="https://github.com/user-attachments/assets/a86b16be-a2f6-4f4d-b3f2-b03953cbc42f" />
+
+
 # Week 14 (4/12 - 4/18)
 ## Meeting Summary
 This week was mainly focused on BCH parameter selection and evaluating whether the fuzzy extractor approach would work with our measured SRAM behavior. A big part of the week involved refining our interpretation of the metrics so that the ECC design would be based on the right assumptions.
