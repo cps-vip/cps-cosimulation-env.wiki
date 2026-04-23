@@ -310,7 +310,6 @@ Began doing research on how we can analyze the current dumps.
 - Planning on making a script that counts the ratio of 0s and 1s to make sure that there is no bias.
 
 ### Week 10:
-
 Made a script that analyzes bit bias, results seem like the boards are very well balanced.
 <img width="351" height="169" alt="Screenshot 2026-04-22 at 10 24 05 PM" src="https://github.com/user-attachments/assets/4292f748-c68c-4324-8028-24143cef71e1" />
 
@@ -323,13 +322,19 @@ Spring break, not much done
 Group is deciding on which ECC method to use. Getting most of our ideas from this paper https://www.researchgate.net/publication/375121303_A_Comprehensive_Comparison_of_Fuzzy_Extractor_Schemes_Employing_Different_Error_Correction_Codes
 Overall a slower week coming out of spring break for everyone.
 
-### Week 13: 
+### Week 13/14: 
 Other members are looking into BCH for Error Correction. 
 I wanted to look more into spatial analysis in order to confirm that the randomness is indeed spread out evenly across the blocks.
 
 <img width="359" height="329" alt="Screenshot 2026-04-23 at 1 25 23 PM" src="https://github.com/user-attachments/assets/2bdf013a-fc09-4755-a7f9-979c1121d95d" />
 
 Picture above shows that the blocks are all roughly .5 uniformity and have high average stabilities.
+
+https://github.com/Sling38/sam
+
+Spent rest of the week with presentation and final report write up.
+
+
 
 
 
