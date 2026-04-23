@@ -312,6 +312,8 @@ Week 6-7 (2/12 - 2/26)
 
 </robot>`
 
+- note: the thermal camera is very small, so it's hard to see
+
 ###TODO: 
 - add a transformer that will heat up into the world
 - write the HELICS federate to subscribe to GridLab-D
@@ -526,6 +528,7 @@ python3 test_trigger.py
 
 - This graph shows the change in voltage and load, which gives the value needed to calculate the simulated temperature
 - Added a slide on the final presentation about the thermal camera and adaptation to mission 1
+- for RVIZ can be helpful to increase size of lasers to see pathing and obstacles easier
 
 ### TODO:
 - final presentation
