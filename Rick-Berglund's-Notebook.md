@@ -529,7 +529,7 @@ python3 test_trigger.py
 - This graph shows the change in voltage and load, which gives the value needed to calculate the simulated temperature
 - Added a slide on the final presentation about the thermal camera and adaptation to mission 1
 - for RVIZ can be helpful to increase size of lasers to see pathing and obstacles easier
-- be careful using `pkill` to kill faulty programs; `pkill` closed my VM...
+- be careful using `pkill` to kill faulty programs; `pkill python` closed my VM...
 
 ### TODO:
 - final presentation
