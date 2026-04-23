@@ -27,6 +27,23 @@ I also tried removing do_per_char_work entirely and the attack failed completely
 
 I have also set up an overnight run with varying samples, trying samples - 1, 10, 20, 50, 100, 200 and fixed number of iterations = 10000 and runs = 50 which output to sample_sweep_stats.csv and sample_sweep_position_stats.csv to make more visualizations for the presentation in the morning when it finishes running. 
 
+I added the sample stats in [this commit](https://github.com/cps-vip/side-channel-attacks/commit/1264c4db289a39b922b6a7df04f8b0d26a2b614a). 
+
+Here are the results of the overnight run:
+
+<img width="520" height="124" alt="Screenshot 2026-04-23 at 11 25 38 AM" src="https://github.com/user-attachments/assets/62e4437a-193e-47b9-a5a2-2fe34a8a15b8" />
+
+I added the pictures for the graphs after running a visualizer script [here](https://github.com/cps-vip/side-channel-attacks/commit/ed18ec464eaad4d44ee8b160abf989b4a8c26b8c). 
+
+Here is the most relevant one, showing the per character accuracy for each number of samples:
+
+<img width="887" height="663" alt="Screenshot 2026-04-23 at 11 29 07 AM" src="https://github.com/user-attachments/assets/930d265c-be2c-4010-9139-c28a3a1cd7f5" />
+
+
+and here is the overal success rate (fully guessed password) for each number of samples:
+
+<img width="884" height="659" alt="Screenshot 2026-04-23 at 11 34 37 AM" src="https://github.com/user-attachments/assets/d447f2ab-2630-4066-8a06-0d47721283ae" />
+
 
 
 
