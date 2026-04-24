@@ -87,10 +87,15 @@
   * Trying to perform logging without the debugger would also cause errors (ASCII character nonsense being printed to the files), so I stuck with running everything with the logs.
 
 * I made a GitHub repository for the PUF sub team and posted my code and the data there, so that other could also work on it.
+  * [PUF GITHUB](https://github.com/cps-vip/pufs)
 
 ## Week 10
 * Started on research for Error Correction Codes(ECCs). 
   * Mainly getting all of my information from this paper: [Comparing ECCs](https://www.researchgate.net/publication/375121303_A_Comprehensive_Comparison_of_Fuzzy_Extractor_Schemes_Employing_Different_Error_Correction_Codes#pfd)
+    * The ECC is the core of the fuzzy extractor. Its job is to fix the bits that changed between the first and second measurements. The paper compares several types of ECCs to see which ones work best in different scenarios.
+    * Once you get past all the math and proofs the paper argues that there is no perfect code. The best ECC depends on three trade-offs between 1) Reliability vs. Security, 2) Complexity, and 3) Error Distribution.
+    * In other words the ECC we chose needs to be able to correct a certain number of bit flips without removing jeopardizing the benefit of having a random PUF, it needs to be capable of running on the STM32 in a timely fashion, and it should account for the pattern of errors we see in our SRAM which are randomly distributed across the memory unit.
+  
 
 ## Week 11
 * Spring Break, Not Much work done outside of research
