@@ -256,7 +256,6 @@ Spring Break
    * Elliot clarified what should be included in the documentation:
 
 * Key Points to Cover:
-ing t
   * Introduction
   * Explanation of SLAM (what it is and how it works)
   * Overview of navigation algorithms
@@ -279,6 +278,12 @@ ing t
 * Google doc link:[Documentation](https://docs.google.com/document/d/1jWZ2Cb5mhipwzyweq9cUrpoAng1n-qMsaZkHEEmAbtI/edit?usp=sharing)
 
 ## Week Fifteen
+### 04/21/2026
+* Asked Ngyuyen if he wants me to record a video of Mission 1 demo for the final presentation.
+* Continued working on the documentation for SLAM and Kalman Filtering
+
+### 04/22/2026
+* Reviewed the presentation slides: [Sping 2026 Slides](https://docs.google.com/presentation/d/1DjNzSlFu3sj4AKV1He4fN7eNkFFtDZo3Ykp5cvmlUk8/edit?slide=id.g3d818702ec0_0_17#slide=id.g3d818702ec0_0_17) to see if I need to add anything 
 
 # Fall 2025
 
