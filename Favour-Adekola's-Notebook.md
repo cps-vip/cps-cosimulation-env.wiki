@@ -97,11 +97,29 @@
 
 ## Week 12
 * Started on a template for a fuzzy extractor via Rust. A lot of the implementation can't really be done until a proper ECC scheme is decided.
+
+<img width="587" height="440" alt="image" src="https://github.com/user-attachments/assets/67ef7197-abbc-4b23-bd5b-033987fe9ada" />
+
+* How I understand the Fuzzy Extractor currently:
+  * Generate (Also called Enrollment) - Where we use an Error Correction Code to create helper data to help make a noisy signal into a constant, valid signal.
+    * Input: Raw PUF
+    * Process: Use ECC to build a codeword, the helper data is the XOR of the PUF and the codeword.
+    * Output: Helper data
+  * Reproduce - Build our constant Key with the helper data
+    * Input: raw PUF and the Helper Data
+    * Process: XOR with helper data, run a ECC decoding algorithm to obtain the key
+    * Output: Constant Key
+
 * Hayden gave tips on how to decide what ECC should be used. We need a measure of our average bit instability and a measure of Intra-chip Hamming Distance. (I still have no clue if these terms refer to the same thing or not)
 
 ## Week 13
 * Recorded 20 more trials for both the 1724 and 5223 STM32s 
-* Edited the PUF analysis python scripts to help us also get a reading of average bit instability for the board and the intra-chip hamming distance as a percentage. 
+* Edited the PUF analysis python scripts (analyze_bit_stability.py) to help us also get a reading of average bit instability for the board and the intra-chip hamming distance as a percentage.
+
+<img width="425" height="184" alt="image" src="https://github.com/user-attachments/assets/17300868-24dc-4ee1-b810-7a2ddbf00de4" />
+
+<img width="524" height="344" alt="image" src="https://github.com/user-attachments/assets/e6bd8723-ffde-4ccd-813e-78fd7b63da40" />
+
 * Hayden Confirmed that BCH codes would be a strong ECC for our use case and so I will be moving forward on trying to find the parameters for this.
   *  BCH is parametrizable, so you can adjust it based on your needs, with the caveat that it looks like the size and computational complexity increases the more bits you need to correct.
 
@@ -142,3 +160,18 @@ we thought that this was a value more representative of the BER.
 You'll notice that the error seems to cap out at around 30. If we bring `t` to be greater than or equal to 30 then we will pass all trials as test cases.
 
 * We noticed that the failure rate of our initial parameter finding script did not line up with the results of the test script. I discovered that the issue was that our understanding of the BER was wrong. Intra-chip Hamming distance is not the Bit Error Rate, but rather a function of the bit error rate. I am still confused on the specifics, but the intra-chip hamming distance is more like a measure of variance to describe the chip as a whole. The average bit instability is a measure of how likely a single bit may be in its minority state. The Bit Error Rate is the error we notice when comparing a reference bit string to other bit strings.
+
+## Week 15
+
+* I helped make slides for the PUF team for the final presentation and presented some of the slides dealing with error correction codes and BCH. 
+  * We were asked a question on if we had any data on the weakness of the PUF. This can be achieved by looking through our bit match analysis for the per board trials that we performed and just getting a general statistic from the board. We ideally want the boards to have around 50% difference in bits.
+  * Additionally, Since the Fuzzy Extractor flow in test_bch_correction.py is going to be a common scheme across PUF material, future presentations would benefit from having a diagram or flowchart explaining the algorithm which would be better than trying to walk through the code. I recommend the diagram having some sort of toy example that you manually rearrange the bits for. Maybe a Fuzzy Extractor where the secret is a singular character which could be achieved with BCH parameter where m = 7 (127 bit block). 
+
+* Moving forward, the PUF team should focus on implementing the fuzzy extractor script onto the STM32s, so that enrollment and reproduction can occur in real time. The bchlib used in the python library should be the same library used for Rust implementation, and I believe it is optimized for use on embedded devices by default (https://lib.rs/crates/bchlib). 
+ * Additionally, currently, the Bit Error Rate is very large for a block size of 511. If we attempted to use BCH using the parameters `n`=511 and `t`=23 we would see a 40% failure rate from the 1723 board and a 28% failure rate from the 5223 board. To combat this, we should increase the block size used for the fuzzy extractor as well as increase the number of bits corrected. We can only increase `t` proportional to the size of `n` to a limit of 64. There may be a way to increase `t` past 64, but that may have adverse effects on the efficiency of the BCH implementation provided by the library
+
+  * Another means to improve the Bit Error Rate would be to "manually" pick out the more stable bits from the PUF when we look to achieve a random PUF for reproduction. Generation/Enrollment will also need to be tweaked so that our majority vote is only focused on bits that are stable. The [PAPER](https://ieeexplore.ieee.org/document/8824887) uses an approach to make the bits behave in a Ternary fashion. This means that for unstable bits they mark it as an X to have the computer avoid using it for their PUF implementation. Using the information from these two bullet points would help build a more reliable PUF that could actually be used for consistent key generation. 
+
+* As another project, the PUF team can look into building their understanding of SRAM PUFs by testing them in a variety of conditions and environments. This could be cooling the temperature in a freezer/fridge, using a blow dryer to increase the temperature, or playing around with voltages going through the STM32 to try and get varying bit readings. Ideally, we would want our PUF to be stable across environmental conditions. This is more important for the Robot since it could need to communicate with the Grid from a variety of locations. We do not want the Robot to lose its ability to authenticate using its PUF. 
+
+Overall, it was a great semester, and I enjoyed working on the PUF team. Good luck all who read this in the future. Sorry for the vagueness in the beginning of the semester.
