@@ -279,11 +279,12 @@ Spring Break
 
 ## Week Fifteen
 ### 04/21/2026
-* Asked Ngyuyen if he wants me to record a video of Mission 1 demo for the final presentation.
-* Continued working on the documentation for SLAM and Kalman Filtering
+* Asked Nguyen if he would like me to record a video of the Mission 1 demo for the final presentation.
+* Continued working on the documentation for SLAM and Kalman filtering.
 
 ### 04/22/2026
-* Reviewed the presentation slides: [Sping 2026 Slides](https://docs.google.com/presentation/d/1DjNzSlFu3sj4AKV1He4fN7eNkFFtDZo3Ykp5cvmlUk8/edit?slide=id.g3d818702ec0_0_17#slide=id.g3d818702ec0_0_17) to see if I need to add anything 
+* Reviewed the presentation slides: [Spring 2026 Slides](https://docs.google.com/presentation/d/1DjNzSlFu3sj4AKV1He4fN7eNkFFtDZo3Ykp5cvmlUk8/edit?slide=id.g3d818702ec0_0_17#slide=id.g3d818702ec0_0_17) to determine if I needed to add anything.
+* Determined that no additions were necessary, as I was contributing to the documentation for Mission 1 execution.
 
 # Fall 2025
 
