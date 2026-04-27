@@ -132,8 +132,11 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 
 ## Week 15 (4/20 - 4-26)
 * Completed and presented Final Presentation
-* Here are the steps to get Network Setup working for Raspberry Pi (For Windows OS)
+* Successfully cloned the cps-cosimulation-env repo in to the Raspberry Pi
+<img width="949" height="204" alt="Screenshot 2026-04-22 172509" src="https://github.com/user-attachments/assets/4bc722bc-25a1-4426-8eea-50e994e0355d" />
+
+### Steps to get Network Setup working for Raspberry Pi (For Windows OS)
 * First, follow the network setup instructions and execute the Powershell commands in Administrator Powershell
-* Then, try testing (which probably won't work), then disable sharing for wifi and execute the Powershell commands again
+* Then, try testing (which probably won't work), then disable sharing for wifi and follow network setup instructions and execute the Powershell commands again
 * Try testing it (which probably won't work again), then turn on sharing for wifi and follow the network setup instructions and execute Powershell commands
 * Try testing it and hopefully it will work now
