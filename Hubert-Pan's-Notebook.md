@@ -125,10 +125,15 @@ Found this component (Buck Switching Regulator IC Positive Adjustable 0.6V 1 Out
 <img width="1087" height="295" alt="Screenshot 2026-04-09 154759" src="https://github.com/user-attachments/assets/5ec565ec-b7c9-4557-aabb-4a74ade5a586" />
 
 ## Week 14 (4/13 - 4/19)
+* Focused on getting the Raspberry Pi Network Setup working
 * Sam worked through it and got it to work using some combination of the commands, disabling sharing, unplugging the pi, plugging pi back in, enabling sharing again
 <img width="680" height="460" alt="Screenshot 2026-04-09 161713" src="https://github.com/user-attachments/assets/ecff3a5f-fc5a-4929-bd31-cd022e3205da" />
 <img width="573" height="442" alt="Screenshot 2026-04-09 161750" src="https://github.com/user-attachments/assets/f1c8ae16-09ee-41e6-a4ee-45d81ac4bbdf" />
 
-* Reboot, Powershell commands, reboot, disable sharing, unplug, plug back in, enable sharing
-
-* Network setup, Powershell commands, try testing, disable sharing on wifi, powershell commands, try testing, turn on sharing and network setup, powershell commands, try testing
+## Week 15 (4/20 - 4-26)
+* Completed and presented Final Presentation
+* Here are the steps to get Network Setup working for Raspberry Pi (For Windows OS)
+* First, follow the network setup instructions and execute the Powershell commands in Administrator Powershell
+* Then, try testing (which probably won't work), then disable sharing for wifi and execute the Powershell commands again
+* Try testing it (which probably won't work again), then turn on sharing for wifi and follow the network setup instructions and execute Powershell commands
+* Try testing it and hopefully it will work now
