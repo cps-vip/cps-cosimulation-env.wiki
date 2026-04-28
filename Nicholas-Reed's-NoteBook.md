@@ -421,3 +421,15 @@ git cherry-pick d425252
 git cherry-pick 2c97a33
 git cherry-pick f8e3dc4
 ```
+* To-Do:
+- [X] Merge piperr and Networking_team branches into device_modeling_team.
+- [ ] Merge device_modeling_subteam01 branch into device_modeling_team. 
+- [ ] Get Raspberry Pies working 
+
+## April
+### Week of 04/05/2026
+* Met with Hubert and we began making plans to integrate the changes in the Device Modeling subteams branch into ours (device_modeling_subteam01). This is the trickiest part of the process, as the device modeling subteam branch has an outdated build environment and a completely different 
+
+### Week of 04/12/2026
+
+### Week of 04/19/2026
