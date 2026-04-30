@@ -203,9 +203,9 @@ spring break, no device modeling team meeting
 ## Week 11: 3/26-4/2
 * Got back from spring break, picked up from where I left off on Rustlings and finished section 09 (strings). 
 * Did more research into BCH
-* BCH can be used with SHA256 to hash it into a usable key, with AES-128 for encryption and HMAC-SHA256 for authentication. 
-* BCH(127,15,53) configuration can correct up to 20.5% of noisy bits, creating a 128-bit key.
-     * [https://eprint.iacr.org/2017/991.pdf](https://eprint.iacr.org/2017/991.pdf)
+     * BCH can be used with SHA256 to hash it into a usable key, with AES-128 for encryption and HMAC-SHA256 for authentication. 
+     * BCH(127,15,53) configuration can correct up to 20.5% of noisy bits, creating a 128-bit key.
+          * [https://eprint.iacr.org/2017/991.pdf](https://eprint.iacr.org/2017/991.pdf)
 
 ## Week 12: 4/2-4/9
 * Started putting together notes and findings for the final presentation slides. Looked back on the past semester's work, started coordinating with teammates to start splitting up parts for the final presentation.
