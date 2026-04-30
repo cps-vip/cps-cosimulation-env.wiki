@@ -180,3 +180,39 @@ spring break, no device modeling team meeting
 
 ## Week 7: 2/26-3/5
 * Continued to learn Rust, got through to section 07 (structs).
+* Spent some time going back over earlier sections like ownership and borrowing, since memory management is important in Rust
+* Did some additional research into how SRAM PUF responses vary across temperature conditions, since it can affect startup values and introduce more bit errors than expected
+          * Building a larger error correction margin into the fuzzy extractor or pre-selecting only the most stable cells helps with this problem
+          * [https://arxiv.org/html/2603.15320](https://arxiv.org/html/2603.15320)
+
+## Week 8: 3/5-3/12
+* Continued working through Rustlings, got through to section 08 (enums) and starting to get a better idea of how Rust handles data types differently from the languages I'm used to using
+* Did some more reading into fuzzy extractors and how they're used in PUF key generation to correct for bit errors that happen between power cycles
+          * Since SRAM PUF responses aren't perfectly stable between startups, the fuzzy extractor takes the noisy response and reproduces a consistent cryptographic key using helper data that is stored separately
+          * This is going to be important for our project since the key needs to be the same every time the device authenticates to the SCADA system.
+          * [https://arxiv.org/abs/1907.12144](https://arxiv.org/abs/1907.12144)
+
+## Week 9: 3/12-3/19
+* Started looking into BCH error correction for our key generation, since it can be tuned to specific needs
+* To configure BCH, we need to work backwards from the maximum acceptable failure rate (the probability the key can't be reconstructed) and the bit error rate (the average percentage of bits that flip between power cycles)
+         * [https://link.springer.com/article/10.1007/s13389-020-00223-w](https://link.springer.com/article/10.1007/s13389-020-00223-w)
+
+## Week 10: 3/19-3/26
+* Spring break
+
+## Week 11: 3/26-4/2
+* Got back from spring break, picked up from where I left off on Rustlings and finished section 09 (strings). 
+* Did more research into BCH
+* BCH can be used with SHA256 to hash it into a usable key, with AES-128 for encryption and HMAC-SHA256 for authentication. 
+* BCH(127,15,53) configuration can correct up to 20.5% of noisy bits, creating a 128-bit key.
+         * [https://eprint.iacr.org/2017/991.pdf](https://eprint.iacr.org/2017/991.pdf)
+
+## Week 12: 4/2-4/9
+* Started putting together notes and findings for the final presentation slides. Looked back on the past semester's work, started coordinating with teammates to start splitting up parts for the final presentation.
+
+## week 13: 4/9-4/16
+* Went home for personal family reasons, wasn't able to get much done this week.
+
+## Week 14: 4/16-4/23
+* Final week, preparing for final presentation
+* Worked on slides for security subteam introduction, PUF team goals and description of the purpose of our subteam, and the status of our tasks.
