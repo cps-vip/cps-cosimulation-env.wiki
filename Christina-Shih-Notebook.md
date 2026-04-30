@@ -182,8 +182,8 @@ spring break, no device modeling team meeting
 * Continued to learn Rust, got through to section 07 (structs).
 * Spent some time going back over earlier sections like ownership and borrowing, since memory management is important in Rust
 * Did some additional research into how SRAM PUF responses vary across temperature conditions, since it can affect startup values and introduce more bit errors than expected
-          * Building a larger error correction margin into the fuzzy extractor or pre-selecting only the most stable cells helps with this problem
-          * [https://arxiv.org/html/2603.15320](https://arxiv.org/html/2603.15320)
+     * Building a larger error correction margin into the fuzzy extractor or pre-selecting only the most stable cells helps with this problem
+     * [https://arxiv.org/html/2603.15320](https://arxiv.org/html/2603.15320)
 
 ## Week 8: 3/5-3/12
 * Continued working through Rustlings, got through to section 08 (enums) and starting to get a better idea of how Rust handles data types differently from the languages I'm used to using
