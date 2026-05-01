@@ -82,7 +82,7 @@ Only the root partition can be encrypted so on the SD card you end up with two p
 
 On the Pi specifically, you need to edit config.txt to tell the firmware to actually load the initramfs, and edit cmdline.txt to point the kernel to the encrypted root device. The big problem for headless setups is that there's no keyboard to type the LUKS passphrase at boot.
 
-Our Pi 5 wont have a TPM so there's no way to have it auto-unlock itself, SSH unlock is the best option for now.
+Our Pi 5 wont have a TPM so I do not know how to have it auto-unlock itself, SSH unlock seems like the best option for now.
 
 Sources: https://pidiylab.com/full-disk-encryption-raspberry-pi-headless-unlock/
 https://github.com/ViRb3/pi-encrypted-boot-ssh
