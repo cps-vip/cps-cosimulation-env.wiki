@@ -24,6 +24,14 @@
 
 **Week of 1-29**
 
+Formally joined Disk Encryption subteam, and did basic background research on disk encryption, specifically for raspberry pi.
+
+Studied LUKS architecture: two-level key hierarchy (master key + user keys), anti-forensic splitter, salt + key derivation functions, iteration count tuning
+
+Compared LUKS1 vs LUKS2 header formats and discussed why LUKS2 is now the default in cryptsetup.
+
+Sources: The original LUKS spec (https://gitlab.com/cryptsetup/cryptsetup/-/wikis/LUKS-standard/on-disk-format.pdf), the cryptsetup FAQ (https://gitlab.com/cryptsetup/cryptsetup/-/wikis/FrequentlyAskedQuestions), dm-crypt page (https://wiki.archlinux.org/title/Dm-crypt)
+
 **Week of 1-22**
 
 Switched from networking subteam to device security subteam.
