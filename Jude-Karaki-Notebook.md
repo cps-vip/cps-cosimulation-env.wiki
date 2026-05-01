@@ -25,6 +25,7 @@
 **Week of 1-29**
 
 **Week of 1-22**
+
 Switched from networking subteam to device security subteam.
 
 Will decide what specific team within device security I will join next week.
