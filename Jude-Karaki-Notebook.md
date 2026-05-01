@@ -25,6 +25,15 @@
 **Week of 1-29**
 
 **Week of 1-22**
+Switched from networking subteam to device security subteam.
+
+Will decide what specific team within device security I will join next week.
+
+Either PUF, Side Channel, or Disk Encryption subteams, leaning towards side channel or disk encryption.
+
+Will do preliminary research on each of the teams and what type of work they would entail.
+
+Deleted remaining files from time in network subteam, if I need to set the VM back up later I will follow Kaden tutorials again.
 
 ------------------------------
 Start of Spring 2026 Semester
