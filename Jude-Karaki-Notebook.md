@@ -58,10 +58,15 @@ Familiarized myself with the network setup and remote desktop setup instructions
 Some possible ways we could go about this that I found after some basic research:
 
 SSH unlock using Dropbear embedded in the initramfs
+
 Setting up a lightweight web server in initramfs to unlock via browser
+
 Using a USB keyboard briefly just for unlock then removing it
+
 Network-Based Disk Encryption (NBDE) using a key server like Tang/Clevis to auto-unlock when on a trusted network
+
 Storing the key on a removable USB drive that gets plugged in at boot
+
 
 I am not sure which of these is most viable. I will discuss each of these options with Hayden once we can properly get the Pi set up and I have a bit better understanding of what the process would look like for each.
 
