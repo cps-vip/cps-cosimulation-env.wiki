@@ -428,7 +428,7 @@ git cherry-pick f8e3dc4
 
 ## April
 ### Week of 04/05/2026
-* Met with Hubert and we began making plans to integrate the changes in the Device Modeling subteams branch into ours (device_modeling_subteam01). This is the trickiest part of the process, as the device modeling subteam branch has an outdated build environment and a completely different 
+* Met with Hubert and we began making plans to integrate the changes in the Device Modeling subteams branch into ours (device_modeling_subteam01). This is the trickiest part of the process, as the device modeling subteam branch has an outdated build environment and a completely different directory structure. My approach is to manually go through both branches and backtrack to the point where they split off from each other. From there, I decided o 
 
 ### Week of 04/12/2026
 
