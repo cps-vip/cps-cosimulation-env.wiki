@@ -1,3 +1,34 @@
+**Week of 4-23**
+
+**Week of 4-16**
+
+**Week of 4-9**
+
+**Week of 4-2**
+
+**Week of 3-26: Spring Break**
+
+**Week of 3-19**
+
+**Week of 3-12**
+
+**Week of 3-5**
+
+**Week of 2-26**
+
+**Week of 2-19**
+
+**Week of 2-12**
+
+**Week of 2-5**
+
+**Week of 1-29**
+
+**Week of 1-22**
+
+------------------------------
+Start of Spring 2026 Semester
+------------------------------
 Week of - 4/24/2025
 
 No class, finals week. Finalized notebook by reformatting all weeks to have the same syntax (same spacing between entries, confirmed all dates, compared wiki entries with rubric on Canvas). I finished my portion of the final paper by restructuring and confirming all content in the executive summary portion.
