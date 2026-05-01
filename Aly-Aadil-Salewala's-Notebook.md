@@ -1,3 +1,14 @@
+# 04/23/2026
+* Prepared for the final presentation.
+* Made the slides. Practiced the slides.
+
+# 04/16/2026
+* I built a differential timing oracle in Rust that uses raw RDTSC cycle counting with _mm_lfence memory fences on both sides of the check, giving me cycle-accurate measurements instead of relying on system timers
+* From there I implemented a z-score filter that throws out any samples beyond 3 standard deviations before taking the median, which strips out OS jitter and cache noise that would otherwise drown the signal
+* I then built off that to do a character-by-character password recovery — for each position I measure every candidate in the charset against a baseline character, subtract the medians, and pick whichever character produces the largest positive timing delta, recovering the secret one byte at a time
+<img width="665" height="418" alt="image" src="https://github.com/user-attachments/assets/ae11cf7e-8f07-474a-8d9f-03d568539345" />
+* Alas it was not working correctly so I had to scrap it, but fortunately one of my other team members was able to get something similar working that we were able to use to get meaningful statistics from.
+
 # 04/09/2026
 * We discussed using the chip whisperer to work out another side channel attack. We weren't fully sure about what we would have to implement in order to pull off a side channel attack with the chip whisperer, so this meeting we decided that we would do research and then bring up the idea with the professors.
 <img width="755" height="406" alt="image" src="https://github.com/user-attachments/assets/cb58414c-6455-41a3-814e-649d615f4577" />
@@ -5,14 +16,14 @@
 - Focuses on power analysis using a device's power consumption as well as voltage and clock glitching attacks that briefly disrupt power or clock signals to cause unintended behavior like skipping a password check
 - Primarily used to evaluate security of integrated circuits like microcontrollers and its open-source nature fosters collaboration across the hardware security community
 - The Nano version uses a dedicated 8-bit ADC chip interfaced to a SAM4S microcontroller to sample the power rail and feed data back to the software for timing and frequency analysis while the target runs its algorithms
-- A CPA attack on the Nano has been demonstrated to successfully extract a full AES 128-bit secret key by capturing power traces and correlating them with the Hamming weight of the S-box output — which ties directly into what we're doing with the code
+- A CPA attack on the Nano has been demonstrated to successfully extract a full AES 128-bit secret key by capturing power traces and correlating them with the Hamming weight of the S-box output, which ties directly into what we're doing with the code
 - Ships with Jupyter-based documentation covering password bypass and AES attacks
 - Modular design lets it run on other hardware like FPGA boards
 - Power consumption model is based on Hamming distance of data being processed relative to a constant reference state
 - SPA works when the leak is obvious enough for visual inspection, DPA and CPA use statistical analysis across many measurements
 - Can also capture EM emissions from a target device which leak keys the same way power does
 - Supports electromagnetic fault injection too where EM pulses are injected to induce faults
-- The correlation attack in our code — computing SBOX[pt[i] XOR key_guess], grabbing Hamming weight, running Pearson correlation against timing — is the exact same methodology ChipWhisperer uses in hardware, just simulated in software instead of pulled physically off a real chip's power rail
+- The correlation attack in our code, computing SBOX[pt[i] XOR key_guess], grabbing Hamming weight, running Pearson correlation against timing — is the exact same methodology ChipWhisperer uses in hardware, just simulated in software instead of pulled physically off a real chip's power rail
 
 * I have pasted my research into the wiki because that seemed like the easiest thing to do.
 
