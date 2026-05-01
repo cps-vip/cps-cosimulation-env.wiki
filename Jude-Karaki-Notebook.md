@@ -14,19 +14,61 @@
 
 **Week of 3-5**
 
+Got it working after reinstallation and followed through steps Gala went through to set up disk encryption experimentation on the raspberry pi os within the VM.
+
+1. Added new virtual disk and ran lsblk command to see that the device was added properly.
+2. Ran update and installation for cryptsetup before proceeding.
+3. Ran sudo cryptsetup luksFormat /dev/sdb (sdb name of added device) to start luks. Had to use sudo since all disk ops needed kernel access.
+4. Set up the file system mount by using cryptsetup open, giving the new mapping a name, creating a new ext4 on the disk, and mounted the decrypted disk onto the new file system so that anything put in the encrypted file system would then be encrypted. 
+
 **Week of 2-26**
+
+Still attempting to follow rasp pi OS tutorial and cannot get it to accept set credentials on ssh.
+
+Tried to restart and ended up reinstalling over the weekend. 
+
+In the meantime did more research on how the disk encryption process would translate from the VM OS to the physical device. Found that same cryptsetup/LUKS commands work but kernel modules and boot process differ. 
+
+The physical Pi uses its own bootloader and the firmare loads from the SD cards partition before the kernel which means we have to leave /boot unencrypted.
 
 **Week of 2-19**
 
+Followed Rasp Pi OS tutorial as well https://roboticsbackend.com/install-raspbian-desktop-on-a-virtual-machine-virtualbox/#Virtual_Machine_Name_and_type
+
+Installation was about 3 hours and was unable to make significant progress afterward. Will ask about how to use it more effectively next class.
+
+We are waiting for physical headless raspberry pi that were ordered to arrive so that after we figure out disk encryption on rasp pi OS we can apply knowledge to physical raspberry pi.
+
 **Week of 2-12**
 
+Installed VirtualBox; created Ubuntu Desktop 24.04 LTS VM with minimal resources (2 GB RAM, 1 core, 15 GB disk)
+
+Helped troubleshot black screen issue by switching graphics controller to VBoxSVGA, increasing video memory, disabling 3D acceleration, and booting in safe graphics mode.
+
+Did general Vbox research:
+
+VirtualBox = free, open-source hypervisor for running virtual machines on your host OS
+
+Safe environment to experiment with disk encryption before touching a physical Pi
+
+lsblk inside the VM to verify virtual disks are recognized before encrypting
+
 **Week of 2-5**
+
+Read through paper Galadriel found about LUKS disk encryption: [paper on full disk encryption with LUKS](https://eprint.iacr.org/2016/274.pdf)
+
+Did research on raspberry pi emulation and how to use headless raspberry.
+
+Headless = no monitor, keyboard, or mouse — all interaction over the network
+Pre-configure before first boot via Raspberry Pi Imager: set hostname, enable SSH, add Wi-Fi credentials, set username/password.
+
+Key tools: raspi-config, cryptsetup, dropbear-initramfs, initramfs-tools
 
 **Week of 1-29**
 
 Formally joined Disk Encryption subteam, and did basic background research on disk encryption, specifically for raspberry pi.
 
-Studied LUKS architecture: two-level key hierarchy (master key + user keys), anti-forensic splitter, salt + key derivation functions, iteration count tuning
+Studied LUKS architecture: two-level key hierarchy (master key + user keys), anti-forensic splitter, salt + key derivation functions, iteration count tuning.
 
 Compared LUKS1 vs LUKS2 header formats and discussed why LUKS2 is now the default in cryptsetup.
 
