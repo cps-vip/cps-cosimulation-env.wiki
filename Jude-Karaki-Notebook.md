@@ -1,25 +1,111 @@
 **Week of 4-23**
 
+Presented final presentation and spoke with team about possible paths forward next semester. 
+
+Main takeaways:
+Need more SD cards.
+Figure out step by step plan to achieve basic disk encryption on the headless pi.
+Need to figure out workaround for VNC server error, never ended up working on my computer.
+Do more research on LUKS and develop a better understanding of the actual disk encryption processes and algorithms.
+
+
 **Week of 4-16**
+
+Primarily worked on slides for final presentation and communicated with group about what needs to be done before the end of the semester. Attempted to bypass VNC error again but could not get it to work for my PC. Still waiting for my own SD card to attempt to try with my own pi outside of class.
 
 **Week of 4-9**
 
+Was not able to attend in person today, did general research and reviewed gala's notebook for more information while staying in discord in case anything needed to be discussed. 
+
+Did more research on the errors we had been struggling with:
+
+Usually caused by VNC server not running on the Pi, no IP address, or firewall blocking the connection
+
+The "already another console session" error happens when something else is using the display session, like a local login or a hanging remote session
+
+The firewall and routing commands we tried were meant to allow ping traffic, enable IP forwarding, and set Wi-Fi to Private so Windows would be less restrictive
+
+After more reading it seems like most of these issues trace back to the Pi not having a proper IP address, which would explain why the Windows-side fixes didn't help
+
+Sources:
+
+https://help.realvnc.com/hc/en-us/articles/360002249917-VNC-Server-on-Raspberry-Pi-Troubleshooting
+https://www.raspberrypi.com/documentation/computers/remote-access.html
+
 **Week of 4-2**
+
+Tried to help figure out VNC error we have been struggling with that is not letting us connect our raspberry pi to the VNC server.
+
+Also attempted Remote Desktop Connection but had no luck as it was saying there was already another console session so we could not start one. Attempted on both of our computers but no difference. 
+
+Also tried these commands as recommended: 
+netsh advfirewall firewall add rule name="ICMP Allow" protocol=icmpv4:8,any dir=in action=allow
+
+Restart-Service SharedAccess
+
+Set-ItemProperty -Path "HKLM:\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters" -Name "IPEnableRouter" -Value 1
+
+Set-NetConnectionProfile -InterfaceAlias "Wi-Fi" -NetworkCategory Private
 
 **Week of 3-26: Spring Break**
 
 **Week of 3-19**
 
+Was not able to get my own physical Pi, so I will just follow along with the group's documentation until I can get one.
+
+Familiarized myself with the network setup and remote desktop setup instructions that were given to us. Also did more research on the possible ways we could go about unlocking the headless Pi and set new goals with Hayden to have the physical pi encrypted and be able to remotely unlock it by the end of the semester.
+
+Some possible ways we could go about this that I found after some basic research:
+
+SSH unlock using Dropbear embedded in the initramfs
+Setting up a lightweight web server in initramfs to unlock via browser
+Using a USB keyboard briefly just for unlock then removing it
+Network-Based Disk Encryption (NBDE) using a key server like Tang/Clevis to auto-unlock when on a trusted network
+Storing the key on a removable USB drive that gets plugged in at boot
+
+I am not sure which of these is most viable. I will discuss each of these options with Hayden once we can properly get the Pi set up and I have a bit better understanding of what the process would look like for each.
+
+
 **Week of 3-12**
+
+Still waiting to get my own physical headless rasp pi and decided to do more research on takeaways from last week:
+
+Pi boots differently from a regular computer, it uses its own GPU firmware to read the boot partition before the kernel even loads
+Because of this, the boot partition has to stay unencrypted and formatted as FAT32 so the firmware can read it. 
+
+Only the root partition can be encrypted so on the SD card you end up with two partitions: one small unencrypted boot partition and one LUKS-encrypted root partition
+
+On the Pi specifically, you need to edit config.txt to tell the firmware to actually load the initramfs, and edit cmdline.txt to point the kernel to the encrypted root device. The big problem for headless setups is that there's no keyboard to type the LUKS passphrase at boot.
+
+Our Pi 5 wont have a TPM so there's no way to have it auto-unlock itself, SSH unlock is the best option for now.
+
+Sources: https://pidiylab.com/full-disk-encryption-raspberry-pi-headless-unlock/
+https://github.com/ViRb3/pi-encrypted-boot-ssh
+https://www.raspberrypi.com/documentation/computers/configuration.html
+https://wiki.archlinux.org/title/Dm-crypt/Specialties#Remote_unlocking_of_root_(or_other)_partition
 
 **Week of 3-5**
 
 Got it working after reinstallation and followed through steps Gala went through to set up disk encryption experimentation on the raspberry pi os within the VM.
 
-1. Added new virtual disk and ran lsblk command to see that the device was added properly.
-2. Ran update and installation for cryptsetup before proceeding.
-3. Ran sudo cryptsetup luksFormat /dev/sdb (sdb name of added device) to start luks. Had to use sudo since all disk ops needed kernel access.
-4. Set up the file system mount by using cryptsetup open, giving the new mapping a name, creating a new ext4 on the disk, and mounted the decrypted disk onto the new file system so that anything put in the encrypted file system would then be encrypted. 
+Added new virtual disk in VirtualBox Settings → Storage, confirmed with lsblk showing new device as sdb 
+
+Ran sudo apt update and sudo apt install cryptsetup to get encryption tooling ready
+
+Initialized LUKS on the new disk with sudo cryptsetup luksFormat /dev/sdb — needed sudo for kernel-level disk access
+
+Opened the encrypted volume with sudo cryptsetup open /dev/sdb encrypted_disk to create a mapping under /dev/mapper/
+
+Created ext4 filesystem on the unlocked volume with sudo mkfs.ext4 /dev/mapper/encrypted_disk
+
+Created mount point with sudo mkdir /mnt/encrypted
+
+Mounted decrypted volume with sudo mount /dev/mapper/encrypted_disk /mnt/encrypted — anything written to /mnt/encrypted/ is now automatically encrypted on disk
+
+Verified encryption was working by checking LUKS headers with sudo cryptsetup luksDump /dev/sdb
+
+Key takeaway: the encryption/decryption is transparent to the user once the volume is unlocked — files look normal inside /mnt/encrypted/ but are ciphertext on the actual disk
+In the meantime did more research on how this process would translate from VM to physical Pi — boot chain differences, partition layout constraints, and the need for initramfs-based unlock on a headless device
 
 **Week of 2-26**
 
