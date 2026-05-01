@@ -1,3 +1,37 @@
+# 04/09/2026
+* We discussed using the chip whisperer to work out another side channel attack. We weren't fully sure about what we would have to implement in order to pull off a side channel attack with the chip whisperer, so this meeting we decided that we would do research and then bring up the idea with the professors.
+<img width="755" height="406" alt="image" src="https://github.com/user-attachments/assets/cb58414c-6455-41a3-814e-649d615f4577" />
+* - ChipWhisperer is a fully open-source toolchain for hardware security research built around a capture board and a target board, made by NewAE Technology Inc.
+- Focuses on power analysis using a device's power consumption as well as voltage and clock glitching attacks that briefly disrupt power or clock signals to cause unintended behavior like skipping a password check
+- Primarily used to evaluate security of integrated circuits like microcontrollers and its open-source nature fosters collaboration across the hardware security community
+- The Nano version uses a dedicated 8-bit ADC chip interfaced to a SAM4S microcontroller to sample the power rail and feed data back to the software for timing and frequency analysis while the target runs its algorithms
+- A CPA attack on the Nano has been demonstrated to successfully extract a full AES 128-bit secret key by capturing power traces and correlating them with the Hamming weight of the S-box output — which ties directly into what we're doing with the code
+- Ships with Jupyter-based documentation covering password bypass and AES attacks
+- Modular design lets it run on other hardware like FPGA boards
+- Power consumption model is based on Hamming distance of data being processed relative to a constant reference state
+- SPA works when the leak is obvious enough for visual inspection, DPA and CPA use statistical analysis across many measurements
+- Can also capture EM emissions from a target device which leak keys the same way power does
+- Supports electromagnetic fault injection too where EM pulses are injected to induce faults
+- The correlation attack in our code — computing SBOX[pt[i] XOR key_guess], grabbing Hamming weight, running Pearson correlation against timing — is the exact same methodology ChipWhisperer uses in hardware, just simulated in software instead of pulled physically off a real chip's power rail
+
+* I have pasted my research into the wiki because that seemed like the easiest thing to do.
+
+# 04/02/2026
+<img width="649" height="407" alt="image" src="https://github.com/user-attachments/assets/63238efe-1bc5-4492-a3da-7e5b86ddae5d" />
+* I looped over all 256 possible key byte candidates and for each one computed what the Hamming weight should be if that guess were correct.
+* I then built off that to run a Pearson correlation between those predicted weights and the actual oracle timings I'd collected, scoring every guess.
+* The guess with the highest correlation score I flagged as the recovered key byte — which collapses what would be a 2¹²⁸ brute-force search down to just 16 × 256 operations.
+
+# 03/26/2026
+* 
+<img width="750" height="840" alt="image" src="https://github.com/user-attachments/assets/e90a572a-8e64-4229-9444-21a3d60219bc" />
+* I built a timing oracle that XORs the plaintext byte with the key byte, then runs it through the S-box to extract the Hamming weight as my leakage signal.
+* From there, I used that Hamming weight to construct a data-dependent timing delay, directly mimicking the cache-miss behavior you'd see in real hardware.
+* I then layered in Gaussian noise on top of that to simulate CPU jitter, so the signal is realistic but still statistically recoverable with enough samples.
+
+# 02/26/2026 - 03/19/2026
+* I was busy with religious obligations in the month of Ramadan, I spoke with Sam about this in class briefly.
+
 # 02/19/2026
 * Met in the group meeting and discussed the possible side channel attacks against AES-128.
 * We need to do some research into AES and how to compromise it and what we can do, as well as what would be an AES implementation that we can create that would be vulnerable to attack in a reasonable amount of time.
