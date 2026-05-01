@@ -75,7 +75,7 @@ I am not sure which of these is most viable. I will discuss each of these option
 
 Still waiting to get my own physical headless rasp pi and decided to do more research on takeaways from last week:
 
-Pi boots differently from a regular computer, it uses its own GPU firmware to read the boot partition before the kernel even loads
+Pi boots differently from a regular computer, it uses its own GPU firmware to read the boot partition before the kernel even loads.
 Because of this, the boot partition has to stay unencrypted and formatted as FAT32 so the firmware can read it. 
 
 Only the root partition can be encrypted so on the SD card you end up with two partitions: one small unencrypted boot partition and one LUKS-encrypted root partition
