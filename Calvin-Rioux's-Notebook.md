@@ -61,7 +61,46 @@ try python 3.10 without venv for global instance
 * it is a mess right now mostly just for me, I will put a cleaner version directly in here after team meeting friday
 https://docs.google.com/document/d/1aA47y-PS2dQ4PWOCDMu9FoP6a4s9Oqpdw96ri589OAM/edit?usp=sharing
 
+# 3/5 - 3/12
+* focus is on nav2's robot_localization packages
+* info is here: https://docs.nav2.org/setup_guides/odom/setup_robot_localization.html
+* make a yaml file for the EKF, includes matrices in this form:
+imu0: demo/imu
+        imu0_config: [false, false, false,
+                      false, false, false,
+                      false, false, false,
+                      false, false, true,
+                      false, false, false]
+* where it just chooses which values to use from the sensor input
+* some values are useful and others not, for IMU you would only use vyaw for example
+* looking at transfering data from Sabina's microcontroller here https://github.com/fizzyforever101/robot_pid_controller/blob/master/src/main.rs into data usable by the ros node
+# 3/12 - 3-19
+* looked through pages for hardware used to get these covariance estimates:
+BNO055 Covariances:
+- Accel variance: (0.015)² = 2.25e-4 m²/s⁴
+- Gyro variance: (0.00244)² = 5.95e-6 rad²/s²
+- Orientation variance: (2° × π/180)² = (0.0349)² = 1.22e-3 rad²
+* to use in the yaml file according to this https://docs.ros.org/en/melodic/api/robot_localization/html/preparing_sensor_data.html and other pages
 
+# 4/2 - 4/9
+* https://github.com/methylDragon/ros-sensor-fusion-tutorial
+* looked through this tutorial to get an idea of everything I need, as well as trying to get a working demo, with dummy data for now
+* kalman filtering vs no filtering:
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/f2853c07-e3db-4106-9e50-d0b5ece6a1c0" /> 
+<img width="1787" height="884" alt="image" src="https://github.com/user-attachments/assets/52d22692-ad19-4cf2-84fc-4442560edc2e" />
+
+# 4/9 - 4/23
+* looking to implement the robot_localization along with slam for a simulated robot with covariance matrices and data 
+* made a yaml file with measurements from the pages of the hardware used here:
+Quadrature: https://www.amazon.com/Taiss-Incremental-Encoder-Voltage-Warranty%EF%BC%89600P/dp/B07MX1SYXB/ref=ast_sto_dp_puis?th=1
+IMU: https://www.adafruit.com/product/4646
+LIDAR: https://www.adafruit.com/product/4010
+
+
+# 4/23 - 4/30
+* setting up for final presentation, not much to report since I mostly did research but I made a slide 
+<img width="1076" height="610" alt="image" src="https://github.com/user-attachments/assets/ef47c741-a043-491f-99a9-51b50753f0a8" />
+* still working on putting everything together, unable to get slam connected so there aren't any visual results for right now.
 
 # Fall 2025
 
