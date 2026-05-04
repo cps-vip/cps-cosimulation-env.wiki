@@ -41,10 +41,29 @@ presented the side channel attack to William. Look into AES.
 #### Tasks
 - [X] - Looked into AES. [AES](https://www.researchgate.net/profile/Ako-Abdullah/publication/317615794_Advanced_Encryption_Standard_AES_Algorithm_to_Encrypt_and_Decrypt_Data/links/59437cd8a6fdccb93ab28a48/Advanced-Encryption-Standard-AES-Algorithm-to-Encrypt-and-Decrypt-Data.pdf)
 > 2/12 - Make a bunch of tests for characters and figure out which is more likely -> list
+Hamming weight is simply the count of 1 bits in a binary number. For example, the number 13 in binary is 1101, so its Hamming weight is 3. This function takes an array of numbers and returns a same-shaped array where each value has been replaced by its bit count. In the context of the CPA attack, this is used to predict how much power the device consumed — more 1 bits generally means more power drawn.
 
 ## Week 6
 #### Meeting Summary
-presented AES. Refine password checker. Think about black box and try to make it as realistic as possible. Make a binary files each and swap. Try to decrypt each other passwords using a script.
+Told to refine password checker. Think about black box and try to make it as realistic as possible. Make a binary files each and swap. Try to decrypt each other passwords using a script. Finish making up the slides on AES.
 
 #### Tasks
 - [ ] -  Make a more realistic password checker.
+
+## Week 7
+#### Meeting Summary
+presented on AES. 
+
+#### Tasks
+Implemented single_byte_attack() and changed hamming_weight() in AES-128-CPA.py (our proof of concept on AES Correlation Power Analysis Attack):
+<img width="873" height="410" alt="image" src="https://github.com/user-attachments/assets/9ac93ea9-5ed4-4d7f-a19b-86e2fa230280" />
+
+Since each key byte is 8 bits, there are only 256 possible values (0–255). The single_byte_attack() tries all of them. First it makes a Hypothesis "guess". It XORs the known plaintext with the guess, then passes it through the AES S-Box (a fixed substitution table that's part of AES). This mimics what the real device is doing internally. Then it calculates the power usage by calculating the Hamming weight (number of 1-bits) of that intermediate result. More 1-bits typically means more power drawn, this is the physical assumption the whole attack rests on. We then compare this calculated power usage with the actual power used via pearson correlation. Where a high correlation means the guess is correct. After testing all 256 guesses, we return  the byte with the highest absolute correlation and its correlation value.
+
+
+<img width="784" height="449" alt="image" src="https://github.com/user-attachments/assets/9b8c6811-f59d-45ff-9813-1d8cb4416ecf" />
+
+​In the old code: np.array(dtype=np.int32) is invalid, np.array() requires actual data as its first argument, not just a dtype keyword.  Addditionally, calling np.append inside a loop is a well-known NumPy anti-pattern. Unlike a Python list's .append(), np.append doesn't modify the array in place. It instead creates a brand new array in memory on every single iteration. With thousands of traces, this means thousands of unnecessary memory allocations, making it very slow.
+
+We solve these issues by flattening the input into a simple 1D sequence so it can iterate over individual numbers regardless of the input's original shape. We then uses a Python list comprehension to collect all the bit counts, building a plain Python list first is the right call here because lists actually do support efficient appending. Finally, we convert that completed list into a NumPy array in one shot and reshapes it back to match the original input's dimensions. One allocation instead of thousands.
+
