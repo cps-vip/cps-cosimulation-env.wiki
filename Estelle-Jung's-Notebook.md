@@ -103,8 +103,33 @@ N/A
 ## Week 12
 #### Meeting Summary
 Could not meet with teammates as I was out of the country until Tuesday night. They discussed focusing work more on AES and expressed interest in obtaining a Chipwhisper for actual power rather than generated. During the meeting was suggested to  work on chipwhisperer tutorials using simulated data. We were encouraged to gather lots of statistics for the final presentation.
+
 #### Tasks
 Looked into [ChipWhisperer](https://hackaday.io/project/956-chipwhisperer-security-research):
 ChipWhisperer is an open-source hardware and software platform built specifically for side-channel attacks and fault injection research. From a security perspective it matters because it lowers the barrier to performing attacks that were previously only feasible in well-funded labs. Making it both a valuable research tool and a demonstration of how accessible hardware-level cryptographic attacks have become.
-The platform is primarily used for two attack classes. Power analysis, which is what the CPA code in this project implements, and fault injection — where faults are deliberately induced in a target device's operation while simultaneously monitoring side-channel information to exploit potential vulnerabilities. A key hardware design decision that makes it effective is its synchronous capture method — this reduces the required sample rate, lowers data storage requirements, and improves trace synchronization, which directly addresses the noise and timing problems that make software-based side-channel work so difficult (O'Flynn, C., & Chen, Z. D. (2014)). [Source](https://www.semanticscholar.org/paper/ChipWhisperer:-An-Open-Source-Platform-for-Hardware-O'Flynn-Chen/4ba08aba88acc0b7045c4507bb41bc403a92457f)
+
+The platform is primarily used for two attack classes. Power analysis, which is what the CPA code in this project implements, and fault injection, where faults are deliberately induced in a target device's operation while simultaneously monitoring side-channel information to exploit potential vulnerabilities. A key hardware design decision that makes it effective is its synchronous capture method, this reduces the required sample rate, lowers data storage requirements, and improves trace synchronization, which directly addresses the noise and timing problems that make software-based side-channel work so difficult (O'Flynn, C., & Chen, Z. D. (2014)). [Source](https://www.semanticscholar.org/paper/ChipWhisperer:-An-Open-Source-Platform-for-Hardware-O'Flynn-Chen/4ba08aba88acc0b7045c4507bb41bc403a92457f)
+
+## Week 13
+#### Meeting Summary
+We did not meet this week due to conflicting schedules and decided to just continue to work on our subtasks. 
+
+#### Tasks
+made an updated password checker to work on black box and no sleep implementation under timing attack refined: password_checker.rs
+
+<img width="645" height="153" alt="image" src="https://github.com/user-attachments/assets/c5b6df14-c28b-497b-a936-407d6f817c9f" />
+
+<img width="689" height="281" alt="image" src="https://github.com/user-attachments/assets/01042977-199c-45c2-b971-0402e91aabd8" />
+
+<img width="846" height="413" alt="image" src="https://github.com/user-attachments/assets/63a346c2-24e2-4244-b0c4-35cea682a626" />
+
+The function vulnerable_check_password() first checks length, which is an immediate and intentional leak. If your attempt is the wrong length it returns instantly, telling the attacker exactly how long the real password is. From there it compares bytes one at a time and returns false the moment it finds a mismatch. This early exit is the central vulnerability. A correct first character means the loop runs one iteration longer than a wrong one, and that extra iteration costs measurable time. Each additional correct character adds another iteration's worth of work, giving the attacker a clear signal to climb toward the correct password one character at a time.
+
+We use black_box() to prevent Rust complier to optimize code. Without black_box(), it would look at the comparison loop, determine that SECRET is a compile-time constant, and potentially optimize away the entire character-by-character structure. Collapsing it into a single branch or even a constant. black_box() tells the compiler "treat this value as if it could be anything at runtime, don't optimize around it." It's applied to both the attempt bytes and the secret bytes during comparison, and will be applied inside do_per_char_work() to keep the accumulator from being precomputed.
+
+## Week 14
+#### Meeting Summary
+Met with Carter, Aly, and Estelle on Wednesday and discussed how we could get more statistics for Piper;s volatile attack and then turning it into a two-file attack. I mentioned I was not done implementing my version of the attack and will need more time before I could implement statistics
+
+#### Tasks
 
