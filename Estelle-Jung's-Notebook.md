@@ -77,16 +77,34 @@ Removing it and replacing it with precise, hardware-level or cycle-accurate timi
 #### Tasks
 Was preoccupied by school work.
 
-## Week 8
+## Week 9
 #### Meeting Summary
-Met with Piper on Wednesday and discussed what to do next. We were suggested to work on making separate password checker programs, exchanging binaries, and then reverse engineering them. But our first and foremost goal is to optimize the code so that sleep() isnt use, costing milliseconds of cost rather than the microseconds we should realistically be targeting at this level of analysis.
+Met with Carter, Piper, Aly and discussed tasks being implemented. I expressed intent on working on a blackbox version in Rust of the Password checker. Piper mentioned working on the password checker without using sleep and blackbox.
 
-Relying on sleep() as a timing mechanism is a fundamental accuracy problem in side-channel work. It introduces arbitrary, OS-controlled delays that dwarf the actual signal you're trying to measure. Power traces and timing differences in real cryptographic operations happen on the scale of nanoseconds to microseconds. sleep() operates in milliseconds at best, and inconsistently at that, since the OS can delay or extend it depending on system load. This means the timing data collected while sleep() is present is essentially noise, making any correlation analysis unreliable before it even starts.
-
-Removing it and replacing it with precise, hardware-level or cycle-accurate timing is a necessary first step before any of the more advanced work.
 #### Tasks
 Implemented attack_full_key() in AES-128-CPA.py:
 <img width="1023" height="497" alt="image" src="https://github.com/user-attachments/assets/7b525ab9-0ab3-4038-aa81-f37da61a8ea9" />
 attack_full_key() is the top-level function that ties everything together. AES-128 uses a 16-byte key, and since each byte is independent at this stage of encryption, we can crack each one separately. The function loops through all 16 byte positions and calls single_byte_attack() on each one. The best guess and its correlation value are returned, stored into recovered_key, and printed alongside the actual known byte so correctness can be verified at a glance. Once all 16 bytes are recovered, the full key is returned as a single array.
 
 For each byte it shows the recovered value, the true value, a Y/N match indicator, and the correlation score. This makes it easy to spot which bytes the attack is confident about and which may have been weakly correlated, giving a quick diagnostic view of the attack's overall quality before doing anything further.
+
+## Week 10
+#### Meeting Summary
+Busy from exams and deadlines right before break. Discussed via text on progress of subtasks.
+#### Tasks
+N/A
+
+## Week 11
+#### Meeting Summary
+Spring Break
+#### Tasks
+N/A
+
+## Week 12
+#### Meeting Summary
+Could not meet with teammates as I was out of the country until Tuesday night. They discussed focusing work more on AES and expressed interest in obtaining a Chipwhisper for actual power rather than generated. During the meeting was suggested to  work on chipwhisperer tutorials using simulated data. We were encouraged to gather lots of statistics for the final presentation.
+#### Tasks
+Looked into [ChipWhisperer](https://hackaday.io/project/956-chipwhisperer-security-research):
+ChipWhisperer is an open-source hardware and software platform built specifically for side-channel attacks and fault injection research. From a security perspective it matters because it lowers the barrier to performing attacks that were previously only feasible in well-funded labs. Making it both a valuable research tool and a demonstration of how accessible hardware-level cryptographic attacks have become.
+The platform is primarily used for two attack classes. Power analysis, which is what the CPA code in this project implements, and fault injection — where faults are deliberately induced in a target device's operation while simultaneously monitoring side-channel information to exploit potential vulnerabilities. A key hardware design decision that makes it effective is its synchronous capture method — this reduces the required sample rate, lowers data storage requirements, and improves trace synchronization, which directly addresses the noise and timing problems that make software-based side-channel work so difficult (O'Flynn, C., & Chen, Z. D. (2014)). [Source](https://www.semanticscholar.org/paper/ChipWhisperer:-An-Open-Source-Platform-for-Hardware-O'Flynn-Chen/4ba08aba88acc0b7045c4507bb41bc403a92457f)
+
