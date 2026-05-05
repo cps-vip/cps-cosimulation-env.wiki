@@ -122,14 +122,18 @@ made an updated password checker to work on black box and no sleep implementatio
 <img width="689" height="281" alt="image" src="https://github.com/user-attachments/assets/01042977-199c-45c2-b971-0402e91aabd8" />
 
 <img width="846" height="413" alt="image" src="https://github.com/user-attachments/assets/63a346c2-24e2-4244-b0c4-35cea682a626" />
+<img width="865" height="389" alt="image" src="https://github.com/user-attachments/assets/205f415e-e55e-49a1-97cd-1c37a0e8e45e" />
+
 
 The function vulnerable_check_password() first checks length, which is an immediate and intentional leak. If your attempt is the wrong length it returns instantly, telling the attacker exactly how long the real password is. From there it compares bytes one at a time and returns false the moment it finds a mismatch. This early exit is the central vulnerability. A correct first character means the loop runs one iteration longer than a wrong one, and that extra iteration costs measurable time. Each additional correct character adds another iteration's worth of work, giving the attacker a clear signal to climb toward the correct password one character at a time.
 
-We use black_box() to prevent Rust complier to optimize code. Without black_box(), it would look at the comparison loop, determine that SECRET is a compile-time constant, and potentially optimize away the entire character-by-character structure. Collapsing it into a single branch or even a constant. black_box() tells the compiler "treat this value as if it could be anything at runtime, don't optimize around it." It's applied to both the attempt bytes and the secret bytes during comparison, and will be applied inside do_per_char_work() to keep the accumulator from being precomputed.
-
+We use black_box() to prevent Rust complier to optimize code. Without black_box(), it would look at the comparison loop, determine that SECRET is a compile-time constant, and potentially optimize away the entire character-by-character structure. Collapsing it into a single branch or even a constant. black_box() tells the compiler "treat this value as if it could be anything at runtime, don't optimize around it." It's applied to both the attempt bytes and the secret bytes during comparison, and also applied inside do_per_char_work() to keep the accumulator from being precomputed.
+The main loop reads password attempts line by line from stdin and prints either "user authenticated!" or "password is incorrect" to stdout. The attacker runs this binary as a subprocess, writes a guess, starts a timer, and stops it when a response comes back. They never read the source, they just measure wall time. Correct characters produce longer response times because more iterations of do_per_char_work() execute before the early exit fires.
+sleep() was the original stand-in for per-character cost but it has two fatal problems: OS-controlled so it's inconsistent, and millisecond delays are absurdly large compared to real cryptographic operations. do_per_char_work() replaces it with a tight arithmetic loop that runs 50,000 iterations of a linear congruential generator, a standard pseudorandom number formula.
 ## Week 14
 #### Meeting Summary
-Met with Carter, Aly, and Estelle on Wednesday and discussed how we could get more statistics for Piper;s volatile attack and then turning it into a two-file attack. I mentioned I was not done implementing my version of the attack and will need more time before I could implement statistics
+Met with Carter, Aly, and Piper on Wednesday and discussed how we could get more statistics for Piper's volatile attack and then turning it into a two-file attack. I mentioned I was not done implementing my version of the attack and will need more time before I could implement statistics.
 
 #### Tasks
+<img width="853" height="394" alt="image" src="https://github.com/user-attachments/assets/68a65ba8-828e-4e6c-b631-555a4c500e64" />
 
