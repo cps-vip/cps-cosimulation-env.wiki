@@ -147,6 +147,7 @@ it sorts all 800 samples, trims the top and bottom 40, and takes the median of w
 
 I added CandidateStats to track each candidate's full distribution and wrote welch_t() to compute a Welch t-statistic between the top two candidates, essentially asking how likely the gap between them is to be real rather than chance. A t-value above 3.5 would mean I could commit confidently.
 I restructured the attack into rounds. Each round checks the t-statistic between first and second place: if it's below the threshold, collect more samples for the top three and try again. crack_char() runs this loop up to MAX_ROUNDS times before committing to whoever is ahead.
+<img width="800" height="636" alt="image" src="https://github.com/user-attachments/assets/f840ec78-a378-4ffe-981f-5bdd9fb0f1f2" />
 
 The results:
 
