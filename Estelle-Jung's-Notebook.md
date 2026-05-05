@@ -159,7 +159,7 @@ Baseline median:    36400ns
 1-correct median:   34300ns
 Gap:                0ns
 
-The one-correct measurement came back faster than baseline, which shouldn't be possible. The noise on individual measurements was simply larger than the signal itself. No amount of statistics recovers a signal smaller than the noise floor of the instrument.It recovered Zn#kM which is not r4ndomP@ss.As Piper mentioned before a general-purpose OS is just too noisy and a bad environment to measure nanosecond differences.
+The one-correct measurement came back faster than baseline, which shouldn't be possible. The noise on individual measurements was simply larger than the signal itself. No amount of statistics recovers a signal smaller than the noise floor of the instrument.It recovered Zn#kM which is not r4ndomP@ss. As Piper mentioned before a general-purpose OS is just too noisy and a bad environment to measure nanosecond differences.
 
 ## Week 15
 #### Meeting Summary
