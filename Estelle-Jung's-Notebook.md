@@ -161,3 +161,8 @@ Gap:                0ns
 
 The one-correct measurement came back faster than baseline, which shouldn't be possible. The noise on individual measurements was simply larger than the signal itself. No amount of statistics recovers a signal smaller than the noise floor of the instrument.It recovered Zn#kM which is not r4ndomP@ss.As Piper mentioned before a general-purpose OS is just too noisy and a bad environment to measure nanosecond differences.
 
+## Week 15
+#### Meeting Summary
+Presentation is on Thursday, presented the results and limitations of Piper's implementation of the timing attack where she amplifies Do_per_char_work() to see just how much is necessary to get the correct character.
+#### Tasks
+Our next goals is to do tutorials and be able to implement attacks and defenses using devices like the ChipWhisperer.
