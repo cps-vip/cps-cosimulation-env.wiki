@@ -135,21 +135,17 @@ sleep() was the original stand-in for per-character cost but it has two fatal pr
 Met with Carter, Aly, and Piper on Wednesday and discussed how we could get more statistics for Piper's volatile attack and then turning it into a two-file attack. I mentioned I was not done implementing my version of the attack and will need more time before I could implement statistics.
 
 #### Tasks
-Writing attacker, I started simple: Spawn the checker, send a guess, measure wall time, pick the slowest candidate. One measurement per character, move on.
-
-It didn't work. Most likely because a single timing measurement on a general-purpose OS carries too much noise (e.g. scheduler jitter, cache misses, pipe latency) which can trivializes the ~100–200ns signal I was after. I needed more data points.
-
-
+Writing attacker, I started simple: Spawn the checker, send a guess, measure wall time, pick the slowest candidate. One measurement per character, move on. It didn't work. Most likely because a single timing measurement on a general-purpose OS carries too much noise (e.g. scheduler jitter, cache misses, pipe latency) which can trivializes the ~100–200ns signal I was after. I needed more data points.
 
 I collected 800 samples per candidate and averaged them, hoping noise would cancel out. It helped, but looking it up, it seems OS jitter tends to cluster rather than cancel, a busy system biases entire batches of measurements in the same direction. Single outliers could also drag the mean far from the true value. The password was still wrong, but the same wrong answers started appearing consistently, which at least told me the noise had structure.
-
-To fight outliers I wrote measure_candidate(): it sorts all 800 samples, trims the top and bottom 40, and takes the median of what's left. More stable, but stability isn't accuracy. I still had no way to know whether the winner was genuinely faster or just got lucky.
+To fight outliers I wrote measure_candidate(): 
+<img width="607" height="234" alt="image" src="https://github.com/user-attachments/assets/079caa4d-c3d8-4382-9b8d-e421e33071c7" />
+it sorts all 800 samples, trims the top and bottom 40, and takes the median of what's left. More stable, but stability isn't accuracy. I still had no way to know whether the winner was genuinely faster or just got lucky.
 
 <img width="711" height="427" alt="image" src="https://github.com/user-attachments/assets/edbb27ff-d6e8-4fb6-b812-f2852fb651b2" />
 <img width="541" height="129" alt="image" src="https://github.com/user-attachments/assets/d4a610d0-7bdc-43f3-bbe8-c85dd780044c" />
 
 I added CandidateStats to track each candidate's full distribution and wrote welch_t() to compute a Welch t-statistic between the top two candidates, essentially asking how likely the gap between them is to be real rather than chance. A t-value above 3.5 would mean I could commit confidently.
-
 I restructured the attack into rounds. Each round checks the t-statistic between first and second place: if it's below the threshold, collect more samples for the top three and try again. crack_char() runs this loop up to MAX_ROUNDS times before committing to whoever is ahead.
 
 The results:
@@ -157,21 +153,11 @@ The results:
 round 0: best='1' mean=46364ns  runner-up='Z' mean=44964ns  t=0.77
 round 1: best='W' mean=42854ns  runner-up='Y' mean=42066ns  t=0.28
 
-The t-values never approached 3.5, and the best candidate kept changing each round. The framework was working: it seems there's nothing reliable to find.
-
-
-
-I added a calibration step upfront: 200 samples each of zero correct characters versus one correct character, compared directly:
+The t-values never approached 3.5, and the best candidate kept changing each round. The framework was working: it seems there's nothing reliable to find.I added a calibration step upfront: 200 samples each of zero correct characters versus one correct character, compared directly:
 
 Baseline median:    36400ns
 1-correct median:   34300ns
 Gap:                0ns
 
-The one-correct measurement came back faster than baseline, which shouldn't be possible. The noise on individual measurements was simply larger than the signal itself. No amount of statistics recovers a signal smaller than the noise floor of the instrument.
-
-It recovered Zn#kM which is not r4ndomP@ss. 
-
-
-
-As Piper mentioned before a general-purpose OS is just too noisy and a bad environment to measure nanosecond differences.
+The one-correct measurement came back faster than baseline, which shouldn't be possible. The noise on individual measurements was simply larger than the signal itself. No amount of statistics recovers a signal smaller than the noise floor of the instrument.It recovered Zn#kM which is not r4ndomP@ss.As Piper mentioned before a general-purpose OS is just too noisy and a bad environment to measure nanosecond differences.
 
