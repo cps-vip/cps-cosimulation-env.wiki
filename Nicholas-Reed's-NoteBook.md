@@ -415,6 +415,7 @@ int main(int argc, char *argv[]) {
 
 ### Week of 03/29/2026
 * Me and Hubert met to work on the project. I continued working on merging the branches while he was working on getting his Raspberry Pie working. Hubert was running into an issue, every time he tried entering the password for the Raspberry Pie he got the following message: `ping: google.com: Temporary failure in name resolution`
+* Since we decided to use the docker build environment, we needed to pull the all of the database methods and DNP3 code from Piperr. Since we split our branch off from the Networking Subteams work, the Docker build environment is already there.
 * The Networking_Team and Piperr branch are now fully merged into the device_modeling_team branch. I used git cherry-pick to do this and no errors showed up on my end. All changed were pushed to github:
 ```
 git cherry-pick d425252
@@ -432,6 +433,8 @@ git cherry-pick f8e3dc4
 * After looking through both codebases, I decided to start off with updating the documentation, since it would only require making a few changes and simple git commands. Adding the RTU is also pretty simple since it was only recently added to the device modeling subteam. Using git cherry-pick, I completely replaced all of the documentation in the our git branch with the progress made by the device modeling subteam. 
 
 <img width="290" height="556" alt="Screenshot 2026-04-23 at 9 31 04 AM" src="https://github.com/user-attachments/assets/374d011f-dcd5-4799-a928-42746fed9eb5" />
+
+* The next step is going to be integrating the changes to the process level. This includes the base process device class, as well as some of the transformers (see the above screenshot). 
 
 ### Week of 04/12/2026
 
