@@ -428,7 +428,10 @@ git cherry-pick f8e3dc4
 
 ## April
 ### Week of 04/05/2026
-* Met with Hubert and we began making plans to integrate the changes in the Device Modeling subteams branch into ours (device_modeling_subteam01). This is the trickiest part of the process, as the device modeling subteam branch has an outdated build environment and a completely different directory structure. My approach is to manually go through both branches and backtrack to the point where they split off from each other. From there, I will try to manually review both code bases and determine
+* Met with Hubert and we began making plans to integrate the changes in the Device Modeling subteams branch into ours (device_modeling_subteam01). This is the trickiest part of the process, as the device modeling subteam branch has an outdated build environment and a completely different directory structure. My approach is to manually go through both branches and backtrack to the point where they split off from each other. From there, I will try to manually review both code bases and merge them together. 
+* After looking through both codebases, I decided to start off with updating the documentation, since it would only require making a few changes and simple git commands. Adding the RTU is also pretty simple since it was only recently added to the device modeling subteam. Using git cherry-pick, I completely replaced all of the documentation in the our git branch with the progress made by the device modeling subteam. 
+
+<img width="290" height="556" alt="Screenshot 2026-04-23 at 9 31 04 AM" src="https://github.com/user-attachments/assets/374d011f-dcd5-4799-a928-42746fed9eb5" />
 
 ### Week of 04/12/2026
 
