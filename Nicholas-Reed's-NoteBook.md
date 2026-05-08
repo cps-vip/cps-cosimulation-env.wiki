@@ -415,7 +415,13 @@ int main(int argc, char *argv[]) {
 
 ### Week of 03/29/2026
 * Me and Hubert met to work on the project. I continued working on merging the branches while he was working on getting his Raspberry Pie working. Hubert was running into an issue, every time he tried entering the password for the Raspberry Pie he got the following message: `ping: google.com: Temporary failure in name resolution`
-* Since we decided to use the docker build environment, we needed to pull the all of the database methods and DNP3 code from Piperr. Since we split our branch off from the Networking Subteams work, the Docker build environment is already there.
+* Since we decided to use the docker build environment, we needed to pull the all of the database methods and DNP3 code from Piperr. Since we split our branch off from the Networking Subteams work, the Docker build environment is already there:
+
+<img width="1174" height="725" alt="Screenshot 2026-04-22 at 5 38 41 PM" src="https://github.com/user-attachments/assets/ada7b4dd-4604-4e42-b5ef-bbfbc0891397" />
+
+<img width="689" height="650" alt="Screenshot 2026-04-22 at 5 47 18 PM" src="https://github.com/user-attachments/assets/5ea2d51b-66e8-457e-b7d5-b8a198ed993c" />
+
+
 * The Networking_Team and Piperr branch are now fully merged into the device_modeling_team branch. I used git cherry-pick to do this and no errors showed up on my end. All changed were pushed to github:
 ```
 git cherry-pick d425252
