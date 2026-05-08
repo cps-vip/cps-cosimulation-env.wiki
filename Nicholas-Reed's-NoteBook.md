@@ -398,7 +398,7 @@ int main(int argc, char *argv[]) {
 
 <img width="959" height="356" alt="Screenshot 2026-03-11 at 5 39 59 PM" src="https://github.com/user-attachments/assets/9819632c-9a11-4a5f-82e9-313e65a2b94b" />  
 
-* After that, we built the docker image, ran the docker container, and then ran the setup script. This was done on Hubert's Ubuntu VM since I use apple silicone and Kaden mentioned there being issues with that hardware, we decided to try running the setup script on his computer. The setup script worked, although we still ran into the same issues with the build environment. 
+* After that, we spent some time trying to build the docker image. All of this was pretty easy since the steps are laid out in the README, and we were able to successfully run the docker container. However, we ran into some errors when trying to run the setup script. This was done on Hubert's Ubuntu VM since I use apple silicone and Kaden mentioned there being issues with that hardware. 
 
 * To-Do:
 - [X] Read Docker setup instructions (Kaden's last git commit in Networking_team branch).
@@ -408,7 +408,11 @@ int main(int argc, char *argv[]) {
 - [ ] Get Raspberry Pies working 
 
 ### Week of 03/15/2026
-* Me and Hubert were not able to meet this week due to exams and scheduling issues.
+* Me and Hubert were not able to meet this week due to exams and scheduling issues. I was also not able to complete any work this week.
+* To-Do:
+- [ ] Merge piperr and Networking_team branches into device_modeling_team.
+- [ ] Merge device_modeling_subteam01 branch into device_modeling_team. 
+- [ ] Get Raspberry Pies working 
 
 ### Week of 03/22/2026
 * This was spring break, so I did not do any work on the project.
@@ -459,6 +463,7 @@ git cherry-pick f8e3dc4
 <img width="823" height="199" alt="Screenshot 2026-04-23 at 10 01 41 AM" src="https://github.com/user-attachments/assets/e6958fc7-235f-446c-84ea-71a7ce04fe2a" />
 
 * Since we can't test anything right now, it is hard to see if there are any other situations like this one; however, this is the only one I saw when going through the codebase. The only thing left for this semester will be working on the final presentation. 
+* I also updated the README so that the instructions are a little more clear. 
 * To-Do:
 - [X] Merge device_modeling_subteam01 branch into device_modeling_team. 
 - [ ] Get Raspberry Pies working (Will be pushed to next semester).
@@ -466,4 +471,6 @@ git cherry-pick f8e3dc4
 
 ### Week of 04/19/2026
 
-* This week we met and began working on the Final Presentation slides. 
+* This week we met and began working on the Final Presentation slides. The most important task to complete next semester is to get a working build and test the simulation environment. There might be some debugging needed since we merged the branches without doing any tests. From there, the next task is to finish the python extension library and integrate DNP3 into the device models, as well as finishing the RTU. 
+* For completing the Python Extension library, it would be best to look at Kaden's last notebook entry, as he has a lot of detail on what needs to be done. I would also recommend completing this first since finishing the RTU will likely take an entire semester.
+* After finishing the slides, I submitted them and Hubert presented.
