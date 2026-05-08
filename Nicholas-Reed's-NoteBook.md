@@ -422,7 +422,7 @@ int main(int argc, char *argv[]) {
 <img width="689" height="650" alt="Screenshot 2026-04-22 at 5 47 18 PM" src="https://github.com/user-attachments/assets/5ea2d51b-66e8-457e-b7d5-b8a198ed993c" />
 
 
-* The Networking_Team and Piperr branch are now fully merged into the device_modeling_team branch. I used git cherry-pick to do this and no errors showed up on my end. All changed were pushed to github:
+* I used git cherry-pick to integrate all of the changes from Piperr into the device modeling branch and no errors showed up on my end:
 ```
 git cherry-pick d425252
 git cherry-pick 2c97a33
@@ -440,8 +440,30 @@ git cherry-pick f8e3dc4
 
 <img width="290" height="556" alt="Screenshot 2026-04-23 at 9 31 04 AM" src="https://github.com/user-attachments/assets/374d011f-dcd5-4799-a928-42746fed9eb5" />
 
-* The next step is going to be integrating the changes to the process level. This includes the base process device class, as well as some of the transformers (see the above screenshot). 
+* The next step is going to be integrating the changes to the process level. This includes the base process device class, as well as some of the transformers (see the above screenshot). This is where it becomes more tricky since the directory structure has changed.
+* We are also continuing to have issues with the Raspberry Pi, as well as with the Docker environment. Therefore, we have not been able to build and test the simulation environment. 
+* To-Do:
+- [ ] Merge device_modeling_subteam01 branch into device_modeling_team. 
+- [ ] Get Raspberry Pies working
 
 ### Week of 04/12/2026
 
+* This week Hubert managed to get the Raspberry Pi working on his machine. However, when we tried testing the simulation environment, we ran into more errors. More specifically, we ran into Github permissions errors when Hubert tried to clone the repo onto the Raspberry Pi. Unfortunately, we will likely have to skip testing. 
+* The focus this week is on integrating the base process device class and the transformers. We needed to ensure that we merge the changes made from the device modeling team while not overwriting the changes to the build system. To accomplish this, I used the specific commit hashes to pull the changes from device modeling, while leaving the current directory structure and build system. There were no merge conflicts, and the changes were pushed to github:
+
+<img width="1181" height="259" alt="Screenshot 2026-05-08 at 3 04 44 AM" src="https://github.com/user-attachments/assets/bd0eee20-5823-4274-88e9-607e4ed25932" />
+
+* After completing the merge, I went through each of the files in the codebase to make sure everything was correct and noticed that the process device base class is importing a module that does not exist in the same file path anymore. In the previous directory structure, the DNP3 logic was inside of the src directory, however, it is now separate: 
+
+ 
+<img width="823" height="199" alt="Screenshot 2026-04-23 at 10 01 41 AM" src="https://github.com/user-attachments/assets/e6958fc7-235f-446c-84ea-71a7ce04fe2a" />
+
+* Since we can't test anything right now, it is hard to see if there are any other situations like this one; however, this is the only one I saw when going through the codebase. The only thing left for this semester will be working on the final presentation. 
+* To-Do:
+- [X] Merge device_modeling_subteam01 branch into device_modeling_team. 
+- [ ] Get Raspberry Pies working (Will be pushed to next semester).
+- [ ] Finish the Final Presentation.
+
 ### Week of 04/19/2026
+
+* This week we met and began working on the Final Presentation slides. 
