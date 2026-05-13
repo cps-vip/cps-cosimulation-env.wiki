@@ -49,7 +49,7 @@
   - [[Maria Cymbalyuk's Notebook|Maria-Cymbalyuk's-Notebook]]
   - [[Natalie Ajemian's Notebook|Natalie-Ajemian's-Notebook]]
   - [[Quintin's notebook|Quintin's-notebook]]
-  - [[Rahil's Notebook.|Rahil's-Notebook.]]
+  - [[Rahil's Notebook|Rahil's-Notebook.]]
   - [[Raj Patel Notebook|Raj-Patel-Notebook]]
   - [[Reva Hajarnis Notebook|Reva-Hajarnis-Notebook]]
   - [[Rossy's Notebook|Rossy's-Notebook]]
