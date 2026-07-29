@@ -111,8 +111,8 @@ Next steps
 
 
 VIP
-  Steps once we recieve SMPT32 
-Write code SMPT32, make sure to have good memory allocation both for the program,  
+Steps once we recieve SMPT32
+Write code SMPT32, make sure to have good memory allocation both for the program, 
 - Randomness !!
 - Create a program that creates the randomness
 - Get content of the more out of laptop —> Via debugging cable to print all bits—>  use  Python  script to read the statistical analysis
