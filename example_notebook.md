@@ -168,9 +168,9 @@ Did some research on FPGAs. Our budget is $150 for a couple of dev boards.
 - Planned out the architecture.
 
 #### Plan:
-- ROs will be placed within a design that contains a RO controller, a UART module, and a microblaze CPU
+- ROs will be placed within a design that contains a RO controller, a UART module, and a MicroBlaze CPU
 - RO controller will be in charge of turning RO off and on and counting oscillations
-- Microblaze CPU will run C code that will be in charge of processing commands calculating the frequency of the ROs, and sending data to UART module
+- MicroBlaze CPU will run C code that will be in charge of processing commands calculating the frequency of the ROs, and sending data to UART module
 - UART will receive commands for CPU to process and send data from the CPU to the pi.
 
 [Insert diagram of architecture here]
@@ -178,18 +178,188 @@ Did some research on FPGAs. Our budget is $150 for a couple of dev boards.
 #### Assignments:
 Sam: Working on Pi program to receive UART data from FPGA
 Will: Working on Hardware design
-Me: Working on Software control software to run on Microblaze CPU 
+Me: Working on the RO control/measurement software to run on MicroBlaze CPU 
 
-## Week 9-12
+## Week 9
+### Entry 1
+- Planned out a simple handshake protocol for receiving commands:
+    
+    1. Read UART buffer until we get the ASCII `ACK` character (0x06)
+    2. Send the `ACK` character back to the Pi to confirm that we successfully received the message
+    3. If the Pi doesn't get the `ACK` character, it can assume that the message wasn't received and either throw an error or try again.
+
+- Learned how to initialize the UART hardware in software [insert link to code here]():
+```C
+#include "xil_printf.h"
+#include "xparameters.h"
+#include "xstatus.h"
+#include "xuartlite.h"
+#include "xuartlite_i.h"
+#include "xil_io.h"
+#include "xil_types.h"
+#define UARTLITE_DEVICE_ID	XPAR_UARTLITE_0_DEVICE_ID
+XUartLite UartLite;	// Instance of the UartLite Device
+
+
+/*
+ * This function initializes the command
+ * structure such that commands can be
+ * received from the UART line. It should
+ * be called prior to any other command function.
+ * Parameters:
+ * 	None
+ * Returns:
+ * 	s32, XST_SUCCESS for success
+ * 		 XST_FAILURE for error
+ */
+s32 command_init() {
+	s32 status; // Error checking variable
+
+	// Initialize the UARTLite device
+	status = XUartLite_Initialize(&UartLite, UARTLITE_DEVICE_ID);
+	if (status != XST_SUCCESS) {
+		xil_printf("XUartLite_Initialize failed\r\n");
+		return status;
+	}
+
+	return XST_SUCCESS;
+}
+```
+
+### Entry 2
+- Implemented handshake in the `command_get` function ([insert link to code here]()):
+```C
+XUartLite UartLite;	// Instance of the UartLite Device
+u8 next_char = DEFAULT_COMMAND;	// Variable to hold the next character
+s32 recieved;		// Variable for checking if data was received
+s32 count = 0;		// Variable to hold the current number of characters sent
+char old_cmd[COMMAND_BUFFER_SIZE];
+
+/*
+ * This function returns the most recent
+ * command received. This function also
+ * performs handshaking across the UART
+ * with the sender of the commands. As
+ * such this function may not return
+ * until the proper acknowledge signal
+ * is received.
+ * Parameters:
+ *  char[BUFFER_SIZE] cmd: A char array that
+ *  					   will contain the most
+ *  					   recent command upon
+ *  					   return.
+ * Returns:
+ * 	s32, XST_SUCCESS for success
+ * 		 XST_FAILURE for error
+ */
+s32 command_get(char cmd[COMMAND_BUFFER_SIZE]) {
+	// Get new data from the UART
+	recieved = XUartLite_Recv(&UartLite, &next_char, sizeof(next_char));
+
+	if(recieved) { // Check if anything new was received
+		while(next_char != ACK_SYMBOL) { // wait for the return acknowledge signal
+			if(recieved) {
+				cmd[count] = next_char;
+				count++;
+			}
+			if(count >= COMMAND_BUFFER_SIZE) {
+				return XST_FAILURE;
+			}
+			recieved = XUartLite_Recv(&UartLite, &next_char, sizeof(next_char));
+		}
+		for(int i = count; i < COMMAND_BUFFER_SIZE; i++) {
+			cmd[i] = '\0';
+		}
+		count = 0;
+		next_char = DEFAULT_COMMAND; // reset the ack variable
+		clear_input(); //clears the rx fifo
+		xil_printf("%c", ACK_SYMBOL); // send the acknowledge signal
+
+	}
+
+	return XST_SUCCESS;
+}
+
+```
+
+- Waiting to meet with Sam to test the handshaking protocol with the python code he wrote for the pi ([insert link to Sam's code here]())
+
+## Week 10-13
 
 (Skipping for brevity)
 
-## Week 13
-
-### Entry 1
-- realized flaw in our design. The AES key is sent over plain text to the Pi. We need to instead send it over an encrypted channel to prevent potential wire snooping.
-
 ## Week 14
 
+### Entry 1
+- We realized a security flaw in our design. The AES key is sent over plaintext to the Pi. We need to instead send it over an encrypted channel to prevent potential wire snooping.
+- In addition to generating an AES key, we also must generate a 4096 bit RSA key to establish a encrypted channel via [diffie-hellman](https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange).
+- This will require increasing the number of ROs in our PUF from 256+1 to 256+4096+1
+
+### Entry 2
+
+- Went through several tutorials to try and learn Diffie-Hellman:
+    - https://codesignal.com/learn/courses/foundations-of-encryption-for-tls/lessons/practical-diffie-hellman-key-exchange
+    - https://www.geeksforgeeks.org/computer-networks/implementation-diffie-hellman-algorithm/
+    - https://www.khanacademy.org/computing/computer-science/cryptography/modern-crypt/v/diffie-hellman-key-exchange-part-1
+
+- C implementation from geeksforgeeks:
+```
+/* This program calculates the Key for two persons
+using the Diffie-Hellman Key exchange algorithm */
+#include <math.h>
+#include <stdio.h>
+
+// Power function to return value of a ^ b mod P
+long long int power(long long int a, long long int b,
+                    long long int P)
+{
+    if (b == 1)
+        return a;
+
+    else
+        return (((long long int)pow(a, b)) % P);
+}
+
+// Driver program
+int main()
+{
+    long long int P, G, x, a, y, b, ka, kb;
+
+    // Both the persons will be agreed upon the
+    // public keys G and P
+    P = 23; // A prime number P is taken
+    printf("The value of P : %lld\n", P);
+
+    G = 5; // A primitive root for P, G is taken
+    printf("The value of G : %lld\n\n", G);
+
+    // Alice will choose the private key a
+    a = 4; // a is the chosen private key
+    printf("The private key a for Alice : %lld\n", a);
+    x = power(G, a, P); // gets the generated key
+
+    // Bob will choose the private key b
+    b = 3; // b is the chosen private key
+    printf("The private key b for Bob : %lld\n\n", b);
+    y = power(G, b, P); // gets the generated key
+
+    // Generating the secret key after the exchange
+    // of keys
+    ka = power(y, a, P); // Secret key for Alice
+    kb = power(x, b, P); // Secret key for Bob
+
+    printf("Secret key for the Alice is : %lld\n", ka);
+    printf("Secret Key for the Bob is : %lld\n", kb);
+
+    return 0;
+}
+```
+- Learned that [ECDH](https://en.wikipedia.org/wiki/Elliptic-curve_Diffie%E2%80%93Hellman) is a secure implementation of DH
+- An efficient implementation of ECDH in C: https://github.com/kokke/tiny-ECDH-c
+
 ## Week 15
+
+- Worked on some slides for our upcoming presentation.
+- Here's the RO PUF slide I worked on.
+![RO PUF with ROs hooked up to counters to measure frequency. A single bit is obtained by comparing the frequencies of two ROs.](images/example_notebook/image-1.png)
 
