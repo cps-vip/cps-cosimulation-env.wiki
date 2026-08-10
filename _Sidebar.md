@@ -1,4 +1,5 @@
 # [[Home]]
+- [[Example Notebook|Example-Notebook]]
 - [[Notebook Tips|Notebook-Tips]]
 
 <details open>

@@ -43,4 +43,4 @@ This is a bash code snippet
 ```
 
 - Include links to code when helpful.
-    - __links should not replace embedded code snippets or pictures__. They can exist simultaneously.
+    - __links should not replace embedded code snippets or pictures__. They can (and should) exist simultaneously.
