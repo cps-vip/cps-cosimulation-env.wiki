@@ -115,6 +115,7 @@ Did some research on FPGAs. Our budget is $150 for a couple of dev boards.
 
 ### Entry 2
 
+- Worked on our team's Kickoff Presentation
 - Did some a [tutorial on verilog](https://chipverify.com/tutorials/verilog)
     - Learned about Modules, ports, and how to instantiate modules w/ ports.
     - learned different data types like the `integer`, `wire`, `reg`, and vectors (`reg vector [15:0]`)
