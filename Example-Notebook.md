@@ -2,7 +2,7 @@
 
 This notebook is given as an example of the quality needed to get an A for a **2 credit hour** student. It has the following features (taken from the rubric):
 
-- Average of 2-3 entries per week.
+- Average of 2 entries per week.
     - Each entry represents **2-3 hours of work *outside of class***
 - Notebook content describes technical work in a way that is detailed and clear.
     - Notebook details should be sufficient to allow a new student to pick up exactly where the notebook leaves off without needing any resources *not referenced in your notebook*.
@@ -10,7 +10,41 @@ This notebook is given as an example of the quality needed to get an A for a **2
     - Supporting material includes links, diagrams, and code blocks.
 - Includes any important notes from any meetings (both in and out of class) that is relevant to current tasks/goals.
 
-As mentioned, this notebook shows the quality we expect for a _2 credit hour_ student. 1 credit hour students are expected to 1-2 entries per week, while 3 credit hour students are expected to have 3 or more entries per week.
+As mentioned, this notebook shows the quality we expect for a _2 credit hour_ student. 1 credit hour students are expected to an average of 1 entry per week, while 3 credit hour students are expected to have an average of 3 entries per week.
+
+# Expected Formatting for Weekly Checks
+
+Starting Fall 2026, we will implement a weekly check for notebooks to make sure they are up to date. **This will be 5% of your grade.** This will be done via a python script that is run at the beginning of class, so make sure your notebooks are up-to-date before class starts. 
+
+To get credit, **it must be formatted in markdown the following way:**
+
+```markdown
+# Fall/Spring 20xx
+
+## Week 1
+
+### Entry 1
+This week I...
+
+### Entry 2
+We had a team meeting where we...
+
+## Week 2
+...
+```
+
+We will expect the current semester on top, with the weeks and entries in ascending order (i.e. week/entry 1 at the top).
+**To get full credit each week, each entry must have a text and at least one supporting artifact (an image, link, or code block).** 
+
+**We will also be keeping track of the average entries per week and compare that to the number of credit hours you are taking:**
+
+| # of Credit Hours | Average # of Weekly Entries  |
+|-------------------|-------------------------------|
+| 1                 | 1                             |
+| 2                 | 2                             |
+| 3                 | 3                             |
+
+A manual, in-depth analysis of the quality of your notebook will still occur both at the middle and end of the semester. 
 
 # Fall 20XX
 
