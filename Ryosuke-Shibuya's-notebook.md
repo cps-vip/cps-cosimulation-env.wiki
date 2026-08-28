@@ -1,8 +1,6 @@
-# Fall 20XX
+# Fall 2026
 
 ## Week 1
-
-**Note: This example notebook is for a new student. Returning students should use the first week entries to provide a summary/background of their work last semester. This summary should give new students/instructors enough of a technical background of your previous work that they can understand the rest of your work you plan on doing this semester**
 
 ### Entry 1
 
