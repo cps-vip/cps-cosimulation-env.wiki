@@ -191,6 +191,7 @@ Overall, it was a great semester, and I enjoyed working on the PUF team. Good lu
 * Expressed interest in the ROS/HELICS team for this semester
 * Started thinking about what sort of work I would want to do this semester and decided that I wanted to work mainly on software dealing with robot autonomy, if possible, but understand there will be a lot of work done on just general integration software across the physical robot, the simulation, sensors, etc.
 * Looked for some of the past members of the ROS/HELICS team to gather resources for a notebook deep dive later in the week.
+  * Sabina, Elliot, Esha, and Calvin
 
 ### Entry 2
 * Began reading through Sabina's Notebook to see where the team left off and what work was left to accomplish. I only took notes on the software side since that's where I expect to do most of my work.
