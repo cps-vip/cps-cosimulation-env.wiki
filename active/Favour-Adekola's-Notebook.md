@@ -181,3 +181,23 @@ You'll notice that the error seems to cap out at around 30. If we bring `t` to b
 * As another project, the PUF team can look into building their understanding of SRAM PUFs by testing them in a variety of conditions and environments. This could be cooling the temperature in a freezer/fridge, using a blow dryer to increase the temperature, or playing around with voltages going through the STM32 to try and get varying bit readings. Ideally, we would want our PUF to be stable across environmental conditions. This is more important for the Robot since it could need to communicate with the Grid from a variety of locations. We do not want the Robot to lose its ability to authenticate using its PUF. 
 
 Overall, it was a great semester, and I enjoyed working on the PUF team. Good luck all who read this in the future. Sorry for the vagueness in the beginning of the semester.
+
+# Fall 2026
+
+## Week 1
+
+### Entry 1
+* Present for the Class Meeting where Hayden discussed the syllabus and overall VIP project
+* Expressed Interest in the ROS/HELICS team for this semester
+
+### Entry 2
+* Began reading through Sabina's Notebook to see where the team left off and what work was left to accomplish. I only took notes on the software side since that's where I expect to do most of my work.
+  * Sabina noted that she wanted to complete rotary encoder integration and testing with the STM32
+  * Need enable bidirectional odometry tracking and to tune the Motor PID Loops
+  * Work to be done on the Sensor Fusion side to get positional estimates from Encoder and IMU (Process and Measurement noise covariance definitions)
+  * Need to transition from Simulated LiDAR to the physical LiDAR devices
+  * The actual Simulation will most likely need a programmatic way to place waypoints at fault locations instead of having a manual/GUI methodology of doing so.
+* The Key Repositories I will have to look through later to confirm the necessity of the above work would be:
+  * Embedded Firmware: https://github.com/fizzyforever101/robot_pid_controller
+  * Mission 1 Simulation: https://github.com/cps-vip/cosim-fault-injection
+  * NAV2 Integration: https://github.com/cps-vip/NAV2
