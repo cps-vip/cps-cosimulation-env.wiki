@@ -50,6 +50,7 @@
   - [[Reva Hajarnis Notebook|Reva-Hajarnis-Notebook]]
   - [[Rick Berglund's Notebook|Rick-Berglund's-Notebook]]
   - [[Rossy's Notebook|Rossy's-Notebook]]
+  - [[Ryosuke Shibuya's Notebook|Ryosuke Shibuya's Notebook]]
   - [[Sabina Sokol's Notebook|Sabina-Sokol's-Notebook]]
   - [[Safiy Malik Notebook|Safiy-Malik-Notebook]]
   - [[Sam Ling's Notebook|Sam-Ling's-Notebook]]
