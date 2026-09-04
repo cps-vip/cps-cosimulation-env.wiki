@@ -1,3 +1,85 @@
+# Fall 2026 
+
+## Week One
+
+### Entry 1
+### Entry 2
+
+## Week Two
+
+### Entry 1
+### Entry 2
+
+## Week Three
+
+### Entry 1
+### Entry 2
+
+## Week Four
+
+### Entry 1
+### Entry 2
+
+## Week Five
+
+### Entry 1
+### Entry 2
+
+## Week Six
+
+### Entry 1
+### Entry 2
+
+## Week Seven
+
+### Entry 1
+### Entry 2
+
+## Week Eight
+
+### Entry 1
+### Entry 2
+
+## Week Nine
+
+### Entry 1
+### Entry 2
+
+## Week Ten
+
+### Entry 1
+### Entry 2
+
+## Week Eleven 
+
+### Entry 1
+### Entry 2
+
+## Week Twelve
+
+### Entry 1
+### Entry 2
+
+## Week Thirteen
+
+### Entry 1
+### Entry 2
+
+## Week Fourteen 
+
+### Entry 1
+### Entry 2
+
+## Week Fifteen
+
+### Entry 1
+### Entry 2
+
+## Week Sixteen
+
+### Entry 1
+### Entry 2
+
 
 # Spring 2026
 
