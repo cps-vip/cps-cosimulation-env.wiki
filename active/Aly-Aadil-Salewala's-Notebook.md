@@ -1,4 +1,4 @@
-#08/31/2026
+# 08/31/2026
 * Completed the welcome quiz and sub-team selection quiz
 * Attended class
 * Met teammates and worked on setting a meeting outside of class
