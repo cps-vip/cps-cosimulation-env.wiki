@@ -9,3 +9,14 @@
 - Joined the Discord, and created this notebook for tracking progress. 
 
 Note: I'm one credit hour student, so there will usually be one entry. 
+
+## Week 2
+
+### Entry 1
+
+- Second week of class. Team meeting was to illustrate components of cyber physical system and getting to know which subteam each person will be in.
+- Read the powerpoint slides to understand components of power system simulator for device modelling.
+
+
+
+Note: I'm one credit hour student, so there will usually be one entry. 
