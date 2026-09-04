@@ -12,6 +12,7 @@
   - [[Estelle Jung's Notebook|Estelle-Jung's-Notebook]]
   - [[Favour Adekola's Notebook|Favour-Adekola's-Notebook]]
   - [[Galadriel Cho's Notebook|Galadriel-Cho's-Notebook]]
+  - [[Ryosuke Shibuya's Notebook|Ryosuke Shibuya's Notebook]]
 </details>
 
 <details>
