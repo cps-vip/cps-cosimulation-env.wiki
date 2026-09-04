@@ -1,3 +1,8 @@
+#08/31/2026
+* Completed the welcome quiz and sub-team selection quiz
+* Attended class
+* Met teammates and worked on setting a meeting outside of class
+
 # 04/23/2026
 * Prepared for the final presentation.
 * Made the slides. Practiced the slides.
