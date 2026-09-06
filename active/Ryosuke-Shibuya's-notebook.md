@@ -22,8 +22,7 @@ Note: I'm one credit hour student, so there will usually be one entry.
 ```bash
 #!/bin/bash
 
-ls ~/Downloads/*.zip
-rm ~/Downloads/*.zip
+
 ```
 
 
