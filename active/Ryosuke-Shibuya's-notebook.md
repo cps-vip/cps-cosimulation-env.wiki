@@ -19,16 +19,23 @@ Note: I'm one credit hour student, so there will usually be one entry.
 - Installed linux and learnt about its structure. It was my computer -> windows -> WSL -> Ubuntu 26.04 LTS -> Bash
 - Went over [this Linux tutorial](https://ryanstutorials.net/linuxtutorial/). Learnt commands such as pwd, mkdir, mv, cat, ls, file, ls -a, cd to navigate linux
 
+- Bash command example:
 ```bash
 ryosuke_shibuya@Lenovo:~$ mkdir practice
 ryosuke_shibuya@Lenovo:~$ cd practice
 ryosuke_shibuya@Lenovo:~$ cd..
 ryosuke_shibuya@Lenovo:~$ pwd 
-
-
-
+ryosuke_shibuya@Lenovo:~$ ls 
 
 ```
+
+- Terminal output example:
+```log
+This is a bash code snippet
+```
+
+- Include links to code when helpful.
+    - __links should not replace embedded code snippets or pictures__. They can (and should) exist simultaneously.
 
 
 
