@@ -17,6 +17,8 @@ Note: I'm one credit hour student, so there will usually be one entry.
 - Second week of class. Team meeting was to illustrate components of cyber physical system and getting to know which subteam each person will be in.
 - Read the powerpoint slides to understand components of power system simulator for device modelling.
 - Installed linux and learnt about its structure. It was my computer -> windows -> WSL -> Ubuntu 26.04 LTS -> Bash
+- Went over [this Linux tutorial](https://ryanstutorials.net/linuxtutorial/).
+
 
 
 
