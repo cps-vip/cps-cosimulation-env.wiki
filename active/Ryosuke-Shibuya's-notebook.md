@@ -26,11 +26,15 @@ ryosuke_shibuya@Lenovo:~$ cd practice
 ryosuke_shibuya@Lenovo:~$ cd..
 ryosuke_shibuya@Lenovo:~$ pwd 
 ryosuke_shibuya@Lenovo:~$ ls 
-
+ryosuke_shibuya@Lenovo:~$ touch message.txt
+ryosuke_shibuya@Lenovo:~$ echo "This is a bash code snippet" > message.txt
+ryosuke_shibuya@Lenovo:~$ cat message.txt
 ```
 
 - Terminal output example:
 ```log
+/home/ryosuke_shibuya
+practice
 This is a bash code snippet
 ```
 
