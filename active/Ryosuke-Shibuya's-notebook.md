@@ -19,4 +19,3 @@ Note: I'm one credit hour student, so there will usually be one entry.
 
 
 
-Note: I'm one credit hour student, so there will usually be one entry. 
