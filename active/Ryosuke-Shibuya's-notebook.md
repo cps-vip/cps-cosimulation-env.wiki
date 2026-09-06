@@ -23,7 +23,7 @@ Note: I'm one credit hour student, so there will usually be one entry.
 ```bash
 ryosuke_shibuya@Lenovo:~$ mkdir practice
 ryosuke_shibuya@Lenovo:~$ cd practice
-ryosuke_shibuya@Lenovo:~$ cd..
+ryosuke_shibuya@Lenovo:~/practice$ cd..
 ryosuke_shibuya@Lenovo:~$ pwd 
 ryosuke_shibuya@Lenovo:~$ ls 
 ryosuke_shibuya@Lenovo:~$ touch message.txt
