@@ -3,7 +3,13 @@
 ## Week One
 
 ### Entry 1
+* Attended the first class meeting, where Hayden presented the syllabus and explained the goals of our VIP and the different teams available. 
+* Expressed interest in joining the Device Security team. 
+* Researched members from previous semesters to learn about the progress they have made till now. Identified the following members: 
+  * Piper, Favour, Estelle, Galadriel, Christina
+
 ### Entry 2
+* 
 
 ## Week Two
 
