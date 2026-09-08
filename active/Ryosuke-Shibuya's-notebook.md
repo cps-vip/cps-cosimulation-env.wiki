@@ -43,6 +43,6 @@ This is a bash code snippet
 ### Entry 1
 - Went over github tutorial [GitHub tutorial](https://docs.github.com/en/get-started/using-github/hello-world). Created repository, created branches, modified README file, pulled request, and merged the request. 
 - switched a team from Device Modelling to ROS/HELICS.
-- Created a python virtual environment and installed HELICS. Went over [HELICS Quick Start] (https://docs.helics.org/en/latest/quick_start/quick_start_index.html#install-helics-and-the-python-language-binding)
+- Created a python virtual environment and installed HELICS. Went over [HELICS Quick Start](https://docs.helics.org/en/latest/quick_start/quick_start_index.html#install-helics-and-the-python-language-binding)
 
 
