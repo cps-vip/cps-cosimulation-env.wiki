@@ -38,7 +38,10 @@ practice
 This is a bash code snippet
 ```
 
+## Week 3
 
+### Entry 1
+- Went over github tutorial [GitHub tutorial](https://docs.github.com/en/get-started/using-github/hello-world). Created repository, created branches, modified README file, pulled request, and merged the request. 
 
 
 
