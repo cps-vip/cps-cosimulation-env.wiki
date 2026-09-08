@@ -19,7 +19,7 @@
 * Disk Encryption: A technology that converts personal information into unreadable code, that can only be accessed by password. Reference: [Link](https://www.miradore.com/blog/hard-drive-encryption-full-disk-encryption/)
 * Side Channel Attacks: A security exploit that uses information leaked by a system, such as timing, to extract sensitive information or secrets. Reference:[Link](https://en.wikipedia.org/wiki/Fault_injection)
 * Fault injection: Intentionally adding faults to see how systems behave when stressed. Fuzzing is a type of fault injection. Reference: [Link](https://en.wikipedia.org/wiki/Fault_injection)
-* I will wait until next week to see which sub teams within Device Security are available this semester. I will go through other members'  notebooks to learn more about their work and decide which team I would like to join.
+* I will wait until next week to see which sub teams within Device Security are available this semester. I will go through other members'  notebooks and final presentation to learn more about their work and decide which team I would like to join.
 
 ## Week Two
 
