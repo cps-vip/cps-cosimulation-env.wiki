@@ -42,6 +42,7 @@ This is a bash code snippet
 
 ### Entry 1
 - Went over github tutorial [GitHub tutorial](https://docs.github.com/en/get-started/using-github/hello-world). Created repository, created branches, modified README file, pulled request, and merged the request. 
+- switched a team from Device Modelling to ROS/HELICS.
 
 
 
