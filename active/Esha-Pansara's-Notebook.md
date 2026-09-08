@@ -6,10 +6,20 @@
 * Attended the first class meeting, where Hayden presented the syllabus and explained the goals of our VIP and the different teams available. 
 * Expressed interest in joining the Device Security team. 
 * Researched members from previous semesters to learn about the progress they have made till now. Identified the following members: 
-  * Piper, Favour, Estelle, Galadriel, Christina
+  * Piper, Favour, Estelle, Galadriel, Carter
 
 ### Entry 2
-* 
+* Found out that previous members were woking on the following topics:
+  * Favour, Soyound: Physical Unclonable Functions(PUFs)
+  * Galadriel: Disk Encryption
+  * Estelle, Carter, Piper, Aly Aadil: Side channel attacks
+  * Bermet: Fault Injection
+* To decide which topic I would to work on, I researched to all of these topics since I am new to all of them. I included the mentioning definitions below just for my own reference and then explored each topic in more depth using the provided links. 
+* PUFs: A mechanism that uses variations of a device to output unique identifier to a given input, which makes the device difficult to replicate. Reference: [Link](https://www.synopsys.com/glossary/what-is-a-physical-unclonable-function.html)
+* Disk Encryption: A technology that converts personal information into unreadable code, that can only be accessed by password. Reference: [Link](https://www.miradore.com/blog/hard-drive-encryption-full-disk-encryption/)
+* Side Channel Attacks: A security exploit that uses information leaked by a system, such as timing, to extract sensitive information or secrets. Reference:[Link](https://en.wikipedia.org/wiki/Fault_injection)
+* Fault injection: Intentionally adding faults to see how systems behave when stressed. Fuzzing is a type of fault injection. Reference: [Link](https://en.wikipedia.org/wiki/Fault_injection)
+* I will wait until next week to see which sub teams within Device Security are available this semester. I will go through other members'  notebooks to learn more about their work and decide which team I would like to join.
 
 ## Week Two
 
