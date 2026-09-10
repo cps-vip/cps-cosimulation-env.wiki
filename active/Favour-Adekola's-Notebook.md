@@ -201,6 +201,24 @@ Overall, it was a great semester, and I enjoyed working on the PUF team. Good lu
   * Need to transition from Simulated LiDAR to the physical LiDAR devices
   * The actual Simulation will most likely need a programmatic way to place waypoints at fault locations instead of having a manual/GUI methodology of doing so.
 * The Key Repositories I will have to look through later to confirm the necessity of the above work would be:
-  * Embedded Firmware: https://github.com/fizzyforever101/robot_pid_controller
+  * Embedded Firmware: https://github.com/cps-vip/robot_pid_controller
   * Mission 1 Simulation: https://github.com/cps-vip/cosim-fault-injection
   * NAV2 Integration: https://github.com/cps-vip/NAV2
+
+## Week 2
+
+### Entry 1
+* Looked at previous Final Presentation and Kickoff Presentation and began noting some changes to make before the Kickoff Presentation this year.
+  * Mission 1 focused on getting simulations live and running and work on Mission 2 of getting the robot running physically had begun. 
+  * Focus for this semester should be to demonstrate an autonomous, physical robot that navigates a real-world environment using onboard sensors and algorithms, directly responding to fault injection events triggered within the HELICS/GridLAB-D co-simulation stack.
+  * A successful Mission 2 contains 4 main features:
+    * Physical Locomotion & Low-Level Control: The differential-drive base drives stably under closed-loop PID control on the STM32, backed by clean quadrature encoder feedback (no erratic count spikes) and hardware PWM.  
+    * Bidirectional Serial Bridge: The Raspberry Pi ROS 2 node reliably receives encoder telemetry from the STM32 and publishes velocity target converted to whatever the STM32 can read.  
+    * Real-World Sensing & SLAM: The physical 360° LIDAR and IMU maps an indoor environment via SLAM and tracks robot pose
+    * End-to-End Co-Simulation Response: When a fault is triggered in the GridLAB-D reliability module inside Docker, the Control Center federate transmits the target coordinates to the physical Raspberry Pi, commanding the real robot to autonomously drive to that inspection waypoint
+
+### Entry 2
+* I started making my way through the ROS/HELICS repositories. Spent time trying to get everything running locally and this is the process I went through:
+  1) Cloned the Key repos I identified in Week 2
+  2) Followed README in NAV2 Repo for initialization help. It wasn't very clear at first, but I had to add my own Dockerfile to the repo to add in any of the code they said we should add in. Continued to create the Docker Image.
+* I got stuck at this point since I was encountering not very descriptive errors working with getting the Cosim up and running with NAV2 as well, so I called it for the day and worked on getting a indepth setup plan using Gemini and seeing if it can find anything wrong with my current setup to match up with the instructions provided by the repositories.
