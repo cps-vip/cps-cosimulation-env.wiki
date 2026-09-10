@@ -24,7 +24,25 @@
 ## Week Two
 
 ### Entry 1
+* During class, I expressed that I was not sure regarding what sub team to join, but after further research, I have decided to move forward with side-channel attacks.
+* Began reading through Estelle's notebook to see where she left off last semester: 
+  * Team explored 2 types of side-channel attacks: timing attacks and power analysis attacks, including using Correlation Power analysis (CPA) with AES-128.
+  * The timing attack involved a password checker that leaked information through differences in execution time. Team found out that measurements on general purpose computer were too noisy to recover the password but eventually achieved black box recovery using timing information. 
+* Also went over Carter's notebook:
+  * He worked on timing attack and AES-128 using simulated power traces. 
+  * Worked on black box password recovery using timing information. 
+  * Team decided to move from simulated attacks to ChipWhisper for hardware experiments.
+* Repository that I need to look through: https://github.com/fbv81bp/Side_channels
+
 ### Entry 2
+* Reviewed Piper's notebook o understand her progress. :
+  * Learned that she developed a vulnerable password checker and attack script using timing differences. 
+  * To make the attacks more reliable, she tested different sample sizes and CPU work iteration. 
+* Reviewed Aly's notebook to understand his work:
+  * Developed a password timing attack and worked on AES-128
+  * Mentioned about statistical filtering and cycle accurate timing measurement to reduce noise. 
+* Repository that I need to look through: https://github.com/cps-vip/side-channel-attacks
+* Plan to explore Rust, since I am not familiar with it and work through the team's existing simulations to understand time attacks and CPA. 
 
 ## Week Three
 
