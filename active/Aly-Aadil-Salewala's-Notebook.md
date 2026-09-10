@@ -1,7 +1,16 @@
-# 08/31/2026
+# Fall 2026
+
+## 08/31/2026
+### Entry 1
 * Completed the welcome quiz and sub-team selection quiz
 * Attended class
 * Met teammates and worked on setting a meeting outside of class
+
+## 09/07/2026
+### Entry 1
+* Spoke with Hayden and Sam about getting more info about the hardware that was procured for the side-channels sub-team of the device security team
+* Coordinated a time for meeting outside of class
+
 
 # 04/23/2026
 * Prepared for the final presentation.
