@@ -43,6 +43,9 @@
   * Mentioned about statistical filtering and cycle accurate timing measurement to reduce noise. 
 * Repository that I need to look through: https://github.com/cps-vip/side-channel-attacks
 * Plan to explore Rust, since I am not familiar with it and work through the team's existing simulations to understand time attacks and CPA. 
+* I explored this Linux tutorial: https://ryanstutorials.net/linuxtutorial/ to brush up my knowledge about basic lLinux commands like pwd, echo, cat, rmdir, ls, etc. 
+![Linux Tutorial](https://github.com/user-attachments/assets/6fd7a922-ccbb-4cf7-a2b9-fd2d43beb459)
+* Found resources for learning Rust next week: https://rust-cli.github.io/book/index.html, https://www.w3schools.com/rust/
 
 ## Week Three
 
