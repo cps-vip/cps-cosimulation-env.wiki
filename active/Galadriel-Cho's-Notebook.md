@@ -1,3 +1,13 @@
+# Fall 2026
+## Week 1
+### Entry 1
+- First week of class, chose to stick with device security team again.
+## Week 2
+### Entry 1
+- Decided on doing disk encryption again. Once I get a Raspberry Pi, I think a good goal for this semester is to set up disk encryption that is unlocked via SSH. Goal for this week is to do research on how to do that.
+## Week 3
+### Entry 1
+
 # Spring 2026
 ## Week 15 - 04/16/2026
 - Hayden reflashed the SD card of my Raspberry Pi-- there had been a bug in the network setup causing the RPI to not have an IP address.
