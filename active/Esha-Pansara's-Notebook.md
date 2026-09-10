@@ -14,36 +14,39 @@
   * Galadriel: Disk Encryption
   * Estelle, Carter, Piper, Aly Aadil: Side channel attacks
   * Bermet: Fault Injection
-* To decide which topic I would to work on, I researched to all of these topics since I am new to all of them. I included the mentioning definitions below just for my own reference and then explored each topic in more depth using the provided links. 
+* To decide which topic I would like to work on, I researched to all of these topics since I am new to all of them. I included the brief definitions below for my own reference and then explored each topic in more depth using the provided links. 
 * PUFs: A mechanism that uses variations of a device to output unique identifier to a given input, which makes the device difficult to replicate. Reference: [Link](https://www.synopsys.com/glossary/what-is-a-physical-unclonable-function.html)
 * Disk Encryption: A technology that converts personal information into unreadable code, that can only be accessed by password. Reference: [Link](https://www.miradore.com/blog/hard-drive-encryption-full-disk-encryption/)
-* Side Channel Attacks: A security exploit that uses information leaked by a system, such as timing, to extract sensitive information or secrets. Reference:[Link](https://en.wikipedia.org/wiki/Fault_injection)
+* Side Channel Attacks: A security exploit that uses information leaked by a system, such as timing, to extract sensitive information or secrets. Reference:[Link](https://en.wikipedia.org/wiki/Side-channel_attack)
 * Fault injection: Intentionally adding faults to see how systems behave when stressed. Fuzzing is a type of fault injection. Reference: [Link](https://en.wikipedia.org/wiki/Fault_injection)
-* I will wait until next week to see which sub teams within Device Security are available this semester. I will go through other members'  notebooks and final presentation to learn more about their work and decide which team I would like to join.
+* I will review the previous members' notebooks and final presentation to better understand the different projects before deciding which Device Security sub team I would like to join.
 
 ## Week Two
 
 ### Entry 1
-* During class, I expressed that I was not sure regarding what sub team to join, but after further research, I have decided to move forward with side-channel attacks.
+* During class, I expressed that I was not sure which subteam to join, but after further research, I have decided to move forward with side-channel attacks.
 * Began reading through Estelle's notebook to see where she left off last semester: 
-  * Team explored 2 types of side-channel attacks: timing attacks and power analysis attacks, including using Correlation Power analysis (CPA) with AES-128.
+  * The team explored 2 types of side-channel attacks: timing attacks and power analysis attacks, including using Correlation Power analysis (CPA) with AES-128.
   * The timing attack involved a password checker that leaked information through differences in execution time. Team found out that measurements on general purpose computer were too noisy to recover the password but eventually achieved black box recovery using timing information. 
-* Also went over Carter's notebook:
+* I also reviewed Carter's notebook:
   * He worked on timing attack and AES-128 using simulated power traces. 
-  * Worked on black box password recovery using timing information. 
-  * Team decided to move from simulated attacks to ChipWhisper for hardware experiments.
-* Repository that I need to look through: https://github.com/fbv81bp/Side_channels
+  * Worked on black-box password recovery using timing information. 
+  * The team decided to move from simulated attacks to hardware experiments using ChipWhisper.
+* Next Steps: 
+  * Review the side channel repository: https://github.com/fbv81bp/Side_channels
+  * Understand how existing timing-attack simulation works. 
+  * Begin learning Rust so I can understand and eventually work with the existing code.
 
 ### Entry 2
-* Reviewed Piper's notebook o understand her progress. :
+* Reviewed Piper's notebook to understand her progress:
   * Learned that she developed a vulnerable password checker and attack script using timing differences. 
   * To make the attacks more reliable, she tested different sample sizes and CPU work iteration. 
 * Reviewed Aly's notebook to understand his work:
   * Developed a password timing attack and worked on AES-128
   * Mentioned about statistical filtering and cycle accurate timing measurement to reduce noise. 
-* Repository that I need to look through: https://github.com/cps-vip/side-channel-attacks
-* Plan to explore Rust, since I am not familiar with it and work through the team's existing simulations to understand time attacks and CPA. 
-* I explored this Linux tutorial: https://ryanstutorials.net/linuxtutorial/ to brush up my knowledge about basic lLinux commands like pwd, echo, cat, rmdir, ls, etc. 
+* Repository that I need to review: https://github.com/cps-vip/side-channel-attacks
+* I plan to explore Rust because I am not familiar with the language. I will work through the team's existing simulations to understand timing attacks and CPA. 
+* I explored this Linux tutorial: https://ryanstutorials.net/linuxtutorial/ to refresh my knowledge about basic Linux commands like pwd, echo, cat, rmdir, ls, etc. 
 ![Linux Tutorial](https://github.com/user-attachments/assets/6fd7a922-ccbb-4cf7-a2b9-fd2d43beb459)
 * Found resources for learning Rust next week: https://rust-cli.github.io/book/index.html, https://www.w3schools.com/rust/
 
