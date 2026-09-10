@@ -185,10 +185,10 @@ Relevant to power grid security for authenticating sensors, meters, or embedded 
 Side channels = unintended information leaks from a physical system while it operates — things like power consumption, timing, electromagnetic emissions, or sound.
 Side-channel attacks exploit these leaks to extract secrets (like encryption keys) without breaking the actual cryptographic algorithm.
 On the defense side, this subteam likely studies how to detect/prevent such leaks; on the attack side, how such leaks could be exploited on grid hardware.
-*FPGA (Field-Programmable Gate Array)
-> A type of reconfigurable hardware chip — unlike a normal processor, you can "rewire" its logic circuits for a custom task.
-> Often used in embedded/industrial control systems (like those in power grids) for speed and customization.
-> This subteam probably focuses on implementing and testing security mechanisms (encryption, PUFs, etc.) directly on FPGA hardware, and/or studying FPGA-specific vulnerabilities.
-Disk Encryption
+* FPGA (Field-Programmable Gate Array)
+A type of reconfigurable hardware chip — unlike a normal processor, you can "rewire" its logic circuits for a custom task.
+Often used in embedded/industrial control systems (like those in power grids) for speed and customization.
+This subteam probably focuses on implementing and testing security mechanisms (encryption, PUFs, etc.) directly on FPGA hardware, and/or studying FPGA-specific vulnerabilities.
+* Disk Encryption
 Protecting data stored on physical drives/storage media so it's unreadable without the correct key.
 In a power grid context, likely relevant to securing data logs, firmware, or control system storage from tampering or theft.
