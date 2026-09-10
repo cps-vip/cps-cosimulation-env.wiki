@@ -5,7 +5,7 @@
 
 <details open>
 <summary><b>Active Notebooks</b></summary>
-
+  - [[Txaber Trevino's Notebook|Txaber-Trevino's-Notebook]]
   - [[Aly Aadil Salewala's Notebook|Aly-Aadil-Salewala's-Notebook]]
   - [[Carter Pattison's Notebook|Carter-Pattison's-Notebook]]
   - [[Esha Pansara's Notebook|Esha-Pansara's-Notebook]]
