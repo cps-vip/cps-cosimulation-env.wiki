@@ -171,11 +171,11 @@ Our next goals is to do tutorials and be able to implement attacks and defenses 
 # Fall 2026
 
 ## Week 1
-###Entry 1
+### Entry 1
 Was absent due to not signing up for class. But introduction slides contain same information from pervious semester, describing high level power grid a cyber physical simulation.
 
 ## Week 2
-###Entry 1
+### Entry 1
 Described the sub teams. As I am interested in the security side, I am deciding between PUFs, Side channels, FPGA, Disk Encryption, and Side channel attacks.
 * PUFs (Physically Unclonable Functions)
 Hardware-based "fingerprints" — tiny manufacturing variations in a chip that are unique to that specific piece of hardware and can't be replicated, even by the same manufacturer.
