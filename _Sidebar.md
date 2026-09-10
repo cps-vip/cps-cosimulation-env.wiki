@@ -14,6 +14,7 @@
   - [[Galadriel Cho's Notebook|Galadriel-Cho's-Notebook]]
   - [[Ryosuke Shibuya's Notebook|Ryosuke Shibuya's Notebook]]
   - [[Prisha Baravkar's Notebook|Prisha-Baravkar's-Notebook]]
+  - [[Rishika Vunnama's Notebook|Rishika-Vunnama's-Notebook]]
 </details>
 
 <details>
