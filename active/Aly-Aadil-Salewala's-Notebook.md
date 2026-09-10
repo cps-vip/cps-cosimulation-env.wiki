@@ -10,7 +10,14 @@
 ### Entry 1
 * Spoke with Hayden and Sam about getting more info about the hardware that was procured for the side-channels sub-team of the device security team
 * Coordinated a time for meeting outside of class
+<img width="1500" height="820" alt="image" src="https://github.com/user-attachments/assets/06f2f508-cdbb-4e92-8320-a1c74746d881" />
 
+### Entry 2
+* Followed up with Hayden Cook for information about the ChipWhisperer and any other hardware procured for the team
+<img width="1122" height="431" alt="image" src="https://github.com/user-attachments/assets/4502f31c-5aa8-4d35-a415-1681f79664aa" />
+
+* Accidentally emailed the William Stuckey by mistake about the prior topic
+* Completed and submitted the Notebook Self-Evaluation
 
 # 04/23/2026
 * Prepared for the final presentation.
