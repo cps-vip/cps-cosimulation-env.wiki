@@ -51,5 +51,6 @@ For example, the flow for the detecting overheated transformer is
 3. If temperature exceeds the threshold, then send the command to ROS2 via HELICS
 4. ROS2 translate the fault to the map coordinate and send it to NAV2 action server
 5. Robot navigates through simulated world, and finds the faulty transformer. It does 360 degrees rotation to capture the temperature using sesnsor
+
 Other important matters for the robots are robot hardware for ground traversal, and PCBs and serial communication between RPi and STM32. Kalman filtering is the another ask.
 
