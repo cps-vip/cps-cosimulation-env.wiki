@@ -44,5 +44,12 @@ This is a bash code snippet
 - Went over github tutorial [GitHub tutorial](https://docs.github.com/en/get-started/using-github/hello-world). Created repository, created branches, modified README file, pulled request, and merged the request. 
 - switched a team from Device Modelling to ROS/HELICS.
 - Created a python virtual environment and installed HELICS. Went over [HELICS Quick Start](https://docs.helics.org/en/latest/quick_start/quick_start_index.html#install-helics-and-the-python-language-binding)
-
+- team meeting happened on Friday to discuss about the kick off presentation. Looked over the slides from previous semesters and learnt that important components are integrating GridLabD, HELICS, ROS, NAV2, to simulate fault, detect fault and send the commanding signal to the robot to navigate to the faulty equipment, respectively.
+For example, the flow for the detecting overheated transformer is 
+1. The GridlabD continuously publish the line current via HELICS
+2. The thermal monitor Python federate calculates the temperature of the transformer using the current
+3. If temperature exceeds the threshold, then send the command to ROS2 via HELICS
+4. ROS2 translate the fault to the map coordinate and send it to NAV2 action server
+5. Robot navigates through simulated world, and finds the faulty transformer. It does 360 degrees rotation to capture the temperature using sesnsor
+Other important matters for the robots are robot hardware for ground traversal, and PCBs and serial communication between RPi and STM32. Kalman filtering is the another ask.
 
