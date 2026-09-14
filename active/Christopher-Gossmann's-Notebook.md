@@ -37,3 +37,16 @@
 * One possible project would be to compile small programs with known authentication or key-handling behavior, remove their symbols, and compare manual analysis with agent-assisted analysis.
 * I would want the agent to support its findings with function addresses and program evidence. I could then check whether its interpretation actually matches the program’s behavior, while recording false positives, time spent, and how much help it needed.
 * Thinking about this, this could also combine with side-channel analysis. The agent could identify a suspected secret-dependent routine, and I could use measurements to test whether that routine actually leaks information.
+
+## Week 3
+
+### Entry 1
+
+* My goal this week was to prepare for my meeting with Esha and identify a realistic side-channel project that we could work on together this semester.
+* I reviewed the [side-channel repository](https://github.com/cps-vip/side-channel-attacks) (https://github.com/cps-vip/side-channel-attacks), the co-simulation environment, and the kickoff presentation materials. The previous team already implemented password timing attacks in Python and Rust, along with simulated AES correlation power analysis.
+* The saved experiments showed that password recovery became less reliable as the deliberately added work decreased. With 101 samples per candidate, the recorded iteration sweep had 20 successful recoveries out of 20 at 10,000 work iterations, but only one out of 20 at 500 iterations. These are the previous semester's team’s saved results, which we still need to reproduce.
+* Based on this, I narrowed down a possible project: inspect how a compiled authentication check behaves, measure its timing leakage, and evaluate a constant-time comparison as a defense.
+* I am interested in both sides of this work. Assembly and debugging could help explain the execution path, while the measurement scripts could show whether an observer can actually distinguish the timing differences.
+* I looked into [dudect](https://github.com/oreparaz/dudect) (https://github.com/oreparaz/dudect) for statistical timing testing and [BearSSL’s explanation of constant-time cryptography](https://www.bearssl.org/constanttime.html) (https://www.bearssl.org/constanttime.html). These helped understand why looking at code alone is not enough prove that it resists timing attacks.
+* I think that doing the experiment on a Raspberry Pi could be very good, but we don't know yet about hardware availability.
+* A possible initial division is for me to focus on the target, assembly inspection, and defense, while Esha focuses on the measurement harness and analysis. We would reproduce the baseline together and review each other’s work, but we still need to agree on this division during our meeting.
