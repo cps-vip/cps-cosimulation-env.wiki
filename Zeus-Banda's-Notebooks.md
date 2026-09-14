@@ -7,7 +7,7 @@
 ## Week 2
 ### Entry 1
 * Gave Carter and the greater team a list of articles that I have been collecting to understand the state of the art in finding vulnerabilities in PLCs using AI/ML.
-* Reviewed the article here: arxiv.org/pdf/2605.02346 (APIOT)
+* Reviewed the article here: https://arxiv.org/pdf/2605.02346 (APIOT)
   - APIOT automates vulnerability discovery, exploitation, mitigation, and verification in OT environments through a purple team framework.
   - It achieved 90% mission success on emulated Cortex-M3 and Cortex-M4F targets with intentionally vulnerable CoAP and Modbus application parsers.
   - A controlled ablation showed that its rule-based overseer improved reliability to 100%.
