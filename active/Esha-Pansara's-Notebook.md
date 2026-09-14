@@ -53,6 +53,14 @@
 ## Week Three
 
 ### Entry 1
+* Started learning Rust from https://rust-lang.org/learn/
+* Completed Chapters 1-3 covering: 
+  * Rust setup, Cargo, variables, data types, functions, control flow, and basic I/O
+  * Built and ran the Guessing Game using Cargo 
+  * Leaned basic Rust concepts: let, mut, String, match, loops, and libraries
+![Rust](https://github.com/user-attachments/assets/6889f856-854b-4c0a-b85e-54fd274c9404)
+![Rust](https://github.com/user-attachments/assets/2285fb83-e338-4a42-b192-c44e1ec83e7b)
+
 ### Entry 2
 
 ## Week Four
