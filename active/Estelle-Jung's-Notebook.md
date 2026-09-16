@@ -196,3 +196,11 @@ This subteam probably focuses on implementing and testing security mechanisms (e
 Protecting data stored on physical drives/storage media so it's unreadable without the correct key.
 In a power grid context, likely relevant to securing data logs, firmware, or control system storage from tampering or theft.
 [Wikipedia](https://en.wikipedia.org/wiki/Disk_encryption)
+
+## Week 3
+### Entry 1
+Read more into PUFs and reviewed previous semester's members. Read this [white paper](https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf ) referenced by the old members. This paper described how an SRAM PUF is reliable in nature by each chip's cells are unique making the chip irreproducible, the cells on the device are consistent as they have a preferred start up state and the key is only extractable once powered on, making it secure. While consistent there is a small degree of noise and to correct this, we implement error correction. This is achieved through an _enrollment_ and _reconstruction phase_. The _enrollment phase_ is a one time phase in which the First response is mapped to a codeword and this mapping is stored as the _activation code_ also known as the _helper data_. The AC does not reveal the key and only valid for key reconstruction of the specific chip. When authenticating the device, a new instantiation of the PUF runs and then the actual PUF key without noise is extracted from the AC. This is known as the _reconstruction phase_. 
+<img width="675" height="195" alt="image" src="https://github.com/user-attachments/assets/812e484d-d8a5-4a3c-a5b0-860ed362968b" />
+
+### Entry 2
+Worked on the slides to accurately depict what a PUF does to those with 0 prior knowledge and the short and long terms goals of the PUF subteam.
