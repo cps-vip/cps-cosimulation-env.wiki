@@ -50,3 +50,12 @@
 * I looked into [dudect](https://github.com/oreparaz/dudect) (https://github.com/oreparaz/dudect) for statistical timing testing and [BearSSL’s explanation of constant-time cryptography](https://www.bearssl.org/constanttime.html) (https://www.bearssl.org/constanttime.html). These helped understand why looking at code alone is not enough prove that it resists timing attacks.
 * I think that doing the experiment on a Raspberry Pi could be very good, but we don't know yet about hardware availability.
 * A possible initial division is for me to focus on the target, assembly inspection, and defense, while Esha focuses on the measurement harness and analysis. We would reproduce the baseline together and review each other’s work, but we still need to agree on this division during our meeting.
+
+### Entry 2
+
+* My goal for this entry was to finalize our side-channel project direction with Esha and prepare our goals and tasks for the kickoff presentation.
+* We agreed to focus on demonstrating a realistic timing attack against a naive password checker and implementing a constant-time version of the same program as a countermeasure.
+* We plan to reproduce an existing attack first, then reduce and remove the deliberately added delays or workloads to investigate whether password recovery is still possible.
+* We organized the work into three tasks: review and refine the existing checker, develop and evaluate the timing attack, and implement and test the countermeasure.
+* I am interested in inspecting the compiled comparison in assembly to understand its early-exit behavior and connect that behavior to our measurements. We also want to distinguish timing measured directly around the function from response times observed through a separate process.
+* I collected supporting resources, including [BearSSL’s explanation of constant-time cryptography](https://www.bearssl.org/constanttime.html) (https://www.bearssl.org/constanttime.html) and [dudect’s statistical timing-testing approach](https://github.com/oreparaz/dudect) (https://github.com/oreparaz/dudect).
