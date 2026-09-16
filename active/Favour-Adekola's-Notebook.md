@@ -222,3 +222,11 @@ Overall, it was a great semester, and I enjoyed working on the PUF team. Good lu
   1) Cloned the Key repos I identified in Week 2
   2) Followed README in NAV2 Repo for initialization help. It wasn't very clear at first, but I had to add my own Dockerfile to the repo to add in any of the code they said we should add in. Continued to create the Docker Image.
 * I got stuck at this point since I was encountering not very descriptive errors working with getting the Cosim up and running with NAV2 as well, so I called it for the day and worked on getting a indepth setup plan using Gemini and seeing if it can find anything wrong with my current setup to match up with the instructions provided by the repositories.
+
+## Week 3
+
+### Entry 1
+Had a 15-minute team meeting discussing what changes we should make for the Kickoff presentation. I explained we should focus the semester on Mission 2 work and that our presentation will start with showcasing what Mission 1 would leave off on and then move into what we need to do to accomplish Mission 2 work.
+
+### Entry 2
+Worked on the Kickoff presentation. Made the general ordering of the slides as well as the GNC slides and Fault Integration slides. I'm from a aerospace background when it comes to robotics, so I refer to the autonomy algorithms like path planning and navigation as Guidance Navigation & Control (GNC).
