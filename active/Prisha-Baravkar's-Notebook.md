@@ -41,3 +41,24 @@ Movies
 prishab@Prishas-MacBook-Air-2 ~ % file Desktop/ROPUFInfo.pdf
 Desktop/ROPUFInfo.pdf: PDF document, version 1.7
 ```
+
+## Week 3
+
+### Entry 1
+This week, we did not have a full group meeting as our instructors were out for a conference. However, the device security subteam did meet up to discuss roles and split the tasks for the slides. I worked with Estelle on researching and completing the Kickoff slides for PUFs, as this is the project we will be working on together for the rest of the semester. 
+
+Estelle has been working on this VIP in the previous semester, so they guided me to some great resources to catch up on the progress so far. In my slides, I included a short introduction to PUFs, key advantages and potential challenges that we might face, as listed below. Estelle prepared the long and short term goals, as well as subteam tasks. 
+
+Introduction: A PUF is a physical object that provides a unique identifier, equivalent to a digital fingerprint, as the output of a challenge-response mechanism. It uses microscopic variations in a chip that occur during manufacturing (which are fully random and uncontrollable) to produce a response. Used in device security to prevent cloning, and provide extremely high accuracy for chip authentication. 
+
+Advantages: 
+* Compared to cryptographic keys which are vulnerable to extraction, PUFs are not stored in memory, so cannot be stolen or extracted. 
+* Unclonable to even the manufacturer so no issues with data leaks, copies and reprogramming as the PUF response is totally random.  
+* Fully tamper resistant as probing or delayering a chip will alter its microstructure, and effectively change the PUF response. 
+
+Potential Challenges: 
+* Noise – PUF responses can be affected by environmental factors (temperature, aging, etc) so the same challenge can only guarantee a response which is 95% identical (unusable as a key). Needs error-correction. 
+* Limited control – fully ‘random’ PUF responses may be subject to systemic bias or little variation, which can produce correlated responses across chips. 
+
+
+
