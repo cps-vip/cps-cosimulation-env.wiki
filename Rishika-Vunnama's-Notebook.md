@@ -20,3 +20,19 @@ To inform myself about the sub-team, I also looked at the Spring 2026 Final Pres
 I also worked on the Linux/Bash tutorial shown in the announcements this week to develop fundamental skills in this area. This is a screenshot of me using pwd, ls, and cmd:
 
 <img width="1443" height="747" alt="Screenshot 2026-09-10 at 4 14 40 AM" src="https://github.com/user-attachments/assets/ce8cd85f-20c2-45bb-b3e2-556aebac1e49" />
+
+## Week 3
+
+### Entry 3
+
+This week we did not have an in-person class and instead had an extra week to work on our kick-off presentation. The ROS/HELICS sub team had their first meeting this week in order to discuss the Kick-Off presentation. I made my efforts to better understand where the team left off in its work.
+
+In order to understand the sub team, I looked into the git-hub repos to understand their work. Some highlights include:
+- The CAD model of the robot currently (PCB design has many remaining tasks to complete)
+- The NAV2 GitHub repository
+- The Robot PID controller repository
+
+I decided to focus on PCB design in this sub team which involves designing, building, and testing the substation inspection robot. Some skills that I needed to improve in order to give my best on this sub team include C++, HELICS, ROS2, GridLAB-D, CAD, Electronics. To get further in improving my skills, I familiarized myself with the current CAD model and looked into each piece shown. Here is a picture of the full robot below:
+
+<img width="958" height="742" alt="Screenshot 2026-09-17 at 4 22 50 AM" src="https://github.com/user-attachments/assets/06864fbc-f034-4ab2-b554-0a1aeebe701e" />
+
