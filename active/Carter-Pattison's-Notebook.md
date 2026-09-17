@@ -16,6 +16,8 @@
 
 * Organized teams and presentation for the device security subteam.
 * Created and assigned slides for kickoff presentation. 
+* Recorded my slides for the presentation.
+* Scheduled meeting time with Zeus.
 
 
 # Spring 2026
