@@ -23,3 +23,9 @@ During this week, I first looked at the final presentation the old ROS/HELICS te
 I was mainly focused on understanding the architecture and the different components of the robot which made me delve into the Kalman Filtering "rabbit-hole" and spent quite a lot of time understanding and reading through this paper: https://eceweb1.rutgers.edu/~gajic/pdffiles/519KalmanFiltering/kalman1960.pdf
 
 We did not hold a group meeting but we established times for the upcoming weeks to be Fridays at 3:15pm
+
+## Week 3
+
+### Entry 1
+
+After the weekly meeting, we decided on reusing the presentation from last year while changing our focus on mainly mission 2. We split the Kickoff presentation and polished so everything is up to date to this new point of view. My main focus was the mission 2 slides including the Robot Design part as I will be working with Aditi and Rishika on the CAD models and PCB design. Decided that the robot needs an electronics unit and that a better cad model needs to be done. I checked out the model made on onshape last year and looked up some inpiration for future models. I made a sketch and sent it to the team.
