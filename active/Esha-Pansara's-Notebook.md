@@ -60,9 +60,14 @@
   * Leaned basic Rust concepts: let, mut, String, match, loops, and libraries
 ![Rust](https://github.com/user-attachments/assets/6889f856-854b-4c0a-b85e-54fd274c9404)
 ![Rust](https://github.com/user-attachments/assets/2285fb83-e338-4a42-b192-c44e1ec83e7b)
+* My team met in class for the team Kickoff presentation. We decided to split into subteams based on different topics. Christopher, Aly Aadil and I decided to work on Side-channel attacks and agreed to meet on Mondays at 2PM to share updates and discuss our progress.
+* Worked on my slide for the side channel attack team goals. I did not include the hardware attack goal yet because we did not want to overcommit at this stage and wanted to focus on our initial software-based attack goals first.  
+![My slide](https://github.com/user-attachments/assets/fca7d92d-c38e-4687-848f-cac81e717c7a)
+
 
 ### Entry 2
-* Reviewed the existing timing attack implementations in the team repo: https://github.com/cps-vip/side-channel-attacks
+* Reviewed the existing timing attack implementations in the team repo: `https://github.com/cps-vip/side-channel-attacks` to have a deeper understanding of the team's previous work. 
+* Started with the Rust implementations and will conitnue reviewing the reminaing timing attack and Python files over the weekend. 
 #### 1. Rust Timing attack:`timing_attack_rust/src/main.rs`
 * The implementation uses a vulnerable password checker that compares the password one byte at a time. 
 * A 9 ms artificial delay is added after every correctly matched character. If it sees an incorrect character, it returns false.
