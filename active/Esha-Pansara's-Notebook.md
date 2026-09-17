@@ -63,6 +63,7 @@
 * My team met in class for the team Kickoff presentation. We decided to split into subteams based on different topics. Christopher, Aly Aadil and I decided to work on Side-channel attacks and agreed to meet on Mondays at 2PM to share updates and discuss our progress.
 * Worked on my slide for the side channel attack team goals. I did not include the hardware attack goal yet because we did not want to overcommit at this stage and wanted to focus on our initial software-based attack goals first.  
 ![My slide](https://github.com/user-attachments/assets/fca7d92d-c38e-4687-848f-cac81e717c7a)
+* Completed the notebook self-evaluation and submitted it on Canvas. 
 
 
 ### Entry 2
@@ -89,6 +90,7 @@
 * Trimmed mean is used in side-channel analysis in order to isolate the leakages from the target execution operation (e.g., the AES encryption interval) ([Source](https://dl.acm.org/doi/full/10.1145/3569577)).
 * Compares candidate timings and chooses the character with the longest time. 
 * Eventually, it calculates the gap between the best and the 2nd best candidates to evaluate the strength of the result. 
+
 
 ## Week Four
 
