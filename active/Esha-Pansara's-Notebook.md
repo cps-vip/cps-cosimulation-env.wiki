@@ -67,7 +67,7 @@
 
 
 ### Entry 2
-* Reviewed the existing timing attack implementations in the team repo: `https://github.com/cps-vip/side-channel-attacks` to have a deeper understanding of the team's previous work. 
+* Reviewed the existing timing attack implementations in the team repo: https://github.com/cps-vip/side-channel-attacks to have a deeper understanding of the team's previous work. 
 * Started with the Rust implementations and will conitnue reviewing the reminaing timing attack and Python files over the weekend. 
 #### 1. Rust Timing attack:`timing_attack_rust/src/main.rs`
 * The implementation uses a vulnerable password checker that compares the password one byte at a time. 
