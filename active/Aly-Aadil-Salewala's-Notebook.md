@@ -19,6 +19,14 @@
 * Accidentally emailed the William Stuckey by mistake about the prior topic
 * Completed and submitted the Notebook Self-Evaluation
 
+## 09/14/2026
+### Entry 1
+* Worked on Slides for Kickoff Presentation
+* Recorded audio for Kickoff Presentation
+* Joined side-channels sub-sub-team
+* <img width="55" height="53" alt="image" src="https://github.com/user-attachments/assets/6e542c17-ef61-47dc-945e-dbcc00bc0e37" />
+
+
 # 04/23/2026
 * Prepared for the final presentation.
 * Made the slides. Practiced the slides.
