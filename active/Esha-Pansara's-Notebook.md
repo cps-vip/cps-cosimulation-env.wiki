@@ -62,6 +62,28 @@
 ![Rust](https://github.com/user-attachments/assets/2285fb83-e338-4a42-b192-c44e1ec83e7b)
 
 ### Entry 2
+* Reviewed the existing timing attack implementations in the team repo: https://github.com/cps-vip/side-channel-attacks
+#### 1. Rust Timing attack:`timing_attack_rust/src/main.rs`
+* The implementation uses a vulnerable password checker that compares the password one byte at a time. 
+* A 9 ms artificial delay is added after every correctly matched character. If it sees an incorrect character, it returns false.
+* Attack tests each possible character and measures execution time. 
+* The character with longest time is selected and added to the known password and this repeats until the password is recovered. 
+* Uses sleep() function to observer the timing side channel but does not represent a real attack. 
+
+#### 2. Refined Rust Password Checker: `timing_attack_refined_rust/password_checker.rs`
+* This implementation replaces the artificial sleep() function with CPU based work using do_per_char_work().
+* It uses black_box() and #[inline(never)] to reduce compiler optimizations which affects the timing. 
+* It still uses early-exit comparision so the timing side channel remains. 
+* The program reads password attempts from stdin, allowing an external attacker to interact with the checker. 
+* So now: Instead of sleep() it does CPU work and conitnues the comparison.
+
+#### 3. Volatile Timing Attack: `timing_attack_volatile/src/main.rs`
+* It uses read_volatile() and write_volatile() to prevent the compiler from removing the CPU work. 
+* Also, it uses multiple timing samples instead of relying on one measurement.
+* Removes the highest and lowest 20% of measurement and averages the rest of the measurements, also known as _trimmed mean_. 
+* Trimmed mean is used in side-channel analysis in order to isolate the leakages from the target execution operation (e.g., the AES encryption interval) ([Source](https://dl.acm.org/doi/full/10.1145/3569577)).
+* Compares candidate timings and chooses the character with the longest time. 
+* Eventually, it calculates the gap between the best and the 2nd best candidates to evaluate the strength of the result. 
 
 ## Week Four
 
