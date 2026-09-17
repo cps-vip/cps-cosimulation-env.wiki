@@ -1,3 +1,23 @@
+# Fall 2026
+## Week 1
+### Entry 1
+
+* Met new members of the VIP.
+* Reviewed old work, and researched future work described in presentation.
+* Looked into Jesus's PLC Work
+
+## Week 2
+### Entry 1
+
+* Contacted by Jesus, read papers and suggested material to further understand his work.
+
+## Week 3
+### Entry 1
+
+* Organized teams and presentation for the device security subteam.
+* Created and assigned slides for kickoff presentation. 
+
+
 # Spring 2026
 # Week 1
 - Joined VIP Discord
