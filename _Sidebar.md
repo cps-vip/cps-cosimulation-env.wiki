@@ -5,16 +5,20 @@
 
 <details open>
 <summary><b>Active Notebooks</b></summary>
+
+  - [[Aditi Kulkarni's Notebook|Aditi-Kulkarni's-Notebook]]
   - [[Aly Aadil Salewala's Notebook|Aly-Aadil-Salewala's-Notebook]]
   - [[Carter Pattison's Notebook|Carter-Pattison's-Notebook]]
+  - [[Christopher Gossmann's Notebook|Christopher-Gossmann's-Notebook]]
   - [[Esha Pansara's Notebook|Esha-Pansara's-Notebook]]
   - [[Estelle Jung's Notebook|Estelle-Jung's-Notebook]]
   - [[Favour Adekola's Notebook|Favour-Adekola's-Notebook]]
   - [[Galadriel Cho's Notebook|Galadriel-Cho's-Notebook]]
-  - [[Ryosuke Shibuya's Notebook|Ryosuke Shibuya's Notebook]]
   - [[Prisha Baravkar's Notebook|Prisha-Baravkar's-Notebook]]
   - [[Rishika Vunnama's Notebook|Rishika-Vunnama's-Notebook]]
+  - [[Ryosuke Shibuya's notebook|Ryosuke-Shibuya's-notebook]]
   - [[Txaber Trevino's Notebook|Txaber-Trevino's-Notebook]]
+  - [[Zeus Banda's Notebook|Zeus-Banda's-Notebook]]
 </details>
 
 <details>
@@ -53,7 +57,6 @@
   - [[Reva Hajarnis Notebook|Reva-Hajarnis-Notebook]]
   - [[Rick Berglund's Notebook|Rick-Berglund's-Notebook]]
   - [[Rossy's Notebook|Rossy's-Notebook]]
-  - [[Ryosuke Shibuya's Notebook|Ryosuke Shibuya's Notebook]]
   - [[Sabina Sokol's Notebook|Sabina-Sokol's-Notebook]]
   - [[Safiy Malik Notebook|Safiy-Malik-Notebook]]
   - [[Sam Ling's Notebook|Sam-Ling's-Notebook]]
