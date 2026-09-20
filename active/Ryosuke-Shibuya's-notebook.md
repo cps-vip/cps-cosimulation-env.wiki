@@ -54,3 +54,7 @@ For example, the flow for the detecting overheated transformer is
 
 Other important matters for the robots are robot hardware for ground traversal, and PCBs and serial communication between RPi and STM32. Kalman filtering is the another ask.
 
+
+## Week 4
+
+### Entry 1
