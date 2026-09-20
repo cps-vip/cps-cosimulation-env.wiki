@@ -58,3 +58,4 @@ Other important matters for the robots are robot hardware for ground traversal, 
 ## Week 4
 
 ### Entry 1
+- Went over NAV2 repository (https://github.com/cps-vip/NAV2).
