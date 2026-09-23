@@ -59,3 +59,65 @@
 * We organized the work into three tasks: review and refine the existing checker, develop and evaluate the timing attack, and implement and test the countermeasure.
 * I am interested in inspecting the compiled comparison in assembly to understand its early-exit behavior and connect that behavior to our measurements. We also want to distinguish timing measured directly around the function from response times observed through a separate process.
 * I collected supporting resources, including [BearSSL’s explanation of constant-time cryptography](https://www.bearssl.org/constanttime.html) (https://www.bearssl.org/constanttime.html) and [dudect’s statistical timing-testing approach](https://github.com/oreparaz/dudect) (https://github.com/oreparaz/dudect).
+
+## Week 4
+
+### Entry 1
+
+* I started the side-channel timing attack project by reproducing the inherited Rust password checker baseline in `side-channel-attacks/timing_attack_rust2`. The checker reads guesses from stdin, rejects guesses with the wrong length, compares the guess byte-by-byte against `Pa55word123`, exits on the first mismatch, and sleeps for 9 ms after each matching byte. This is an intentional amplification of the timing to prove it works.
+* I installed Rust on my Mac and built the checker in release mode.
+* The main vulnerable source path is:
+
+```rust
+if attempt.len() != SECRET.len() {
+    return false;
+}
+
+for i in 0..attempt.len() {
+    if attempt_bytes[i] != secret_bytes[i] {
+        return false;
+    }
+    thread::sleep(Duration::from_millis(9));
+}
+```
+
+* I also inspected the assembly given by `cargo rustc --release -- --emit=asm`. The assembly first checks length 11, then compares each byte against constants for `P`, `a`, `5`, `5`, `w`, etc. Each correct byte comparison branches to a call to `std::thread::sleep`; each mismatch branches to the same failure path.
+
+```asm
+cmp     x25, #11
+b.ne    LBB5_68
+ldrb    w8, [x26]
+cmp     w8, #80          ; 'P'
+b.ne    LBB5_68
+bl      std::thread::sleep
+ldrb    w8, [x26, #1]
+cmp     w8, #97          ; 'a'
+b.ne    LBB5_68
+bl      std::thread::sleep
+...
+ldrb    w8, [x26, #10]
+cmp     w8, #51          ; '5'
+b.ne    LBB5_68
+bl      std::thread::sleep
+```
+
+* This means a longer matching prefix causes more sleep calls before the checker returns. Because the sleep is 9 ms per matched byte, this baseline is easy to attack but it's not very realistic.
+
+### Entry 2
+
+* I modified the inherited Python harness to record more evidence. The updated harness logs each measurement row with run number, password position, candidate, sample number, phase, elapsed nanoseconds, response, and submitted guess. It also verifies the final recovered guess by sending it back to the checker and requiring an `OK` response.
+* I used a smaller bounded reproduction than the previously done 50-sample call: 10 measured samples plus 3 warmups per candidate, three independent runs, and a 15-minute limit per run. The command was:
+
+```bash
+python3 harness.py --runs 3 --samples 10 --warmup 3 --max-seconds 900 --output-dir results/2026-09-23-amplified-baseline
+```
+
+* All three attempts recovered and verified the secret:
+
+| Run | Recovered | Verify response | Success | Elapsed seconds | Requests |
+| --- | --- | --- | --- | ---: | ---: |
+| 1 | `Pa55word123` | `OK` | true | 482.596 | 8867 |
+| 2 | `Pa55word123` | `OK` | true | 484.868 | 8867 |
+| 3 | `Pa55word123` | `OK` | true | 486.479 | 8867 |
+
+* The inherited demo works because every matching byte adds a millisecond-scale delay. The next step is to reduce and remove that amplification, then compare the vulnerable checker with a constant-time implementation.
