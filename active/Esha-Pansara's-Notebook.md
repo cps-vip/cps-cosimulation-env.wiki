@@ -116,7 +116,9 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * Then, I ran the same Python timing attack harness using the 1ms version. 
 ![alt](https://github.com/user-attachments/assets/4f884a4a-cb51-4986-acd7-8d2e4006f687)
 * Observation: Reducing the artificial delay made the timing signal smaller, but th attack was still able to recover the password because the checker still exits early when a character does not match. 
+* Median runtime increased from 1.27 ms for the first recovered character to 14.08 ms after recovering the full password. This shows that a smaller timing signal still existed and was enough for the attack to recover the password.
 * Therefore, reducing the delay does not eliminate the vulnerability in the program.
+
 ## Week Five
 
 ### Entry 1
