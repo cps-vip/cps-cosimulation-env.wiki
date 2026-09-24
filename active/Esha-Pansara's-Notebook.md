@@ -100,6 +100,12 @@
 * First, I inspected `src/main.rs` and identified the `vulnerable_check_password()` function. 
 ![Screenshot](https://github.com/user-attachments/assets/ffaac0cc-855a-4eb8-9a8d-f066fe889dd5)
 * The function compares the password byte-by-byte and returns immediately when a character does not match. 
+* For every correctly matched character, the program adds a 9ms artificial delay using `thread::sleep()`. So, this program creates a timing difference based on how many characters of a guess match the beginning of the secret. 
+* I built and ran the Rust program locally and verified that an incorrect guess returns NO and the test password "Pa55word123" returns OK. 
+* I then tested several guesses with different correct prefixes to see the timing difference: 
+![alt](https://github.com/user-attachments/assets/334ccfb1-0f69-41ac-bed2-d1d3b62bc5f9)
+* Observed that guesses with more correctly matched characters take longer to process because of the 9ms delay addition, which confirms the expected timing side-channel behavior. 
+
 
 ### Entry 2
 
