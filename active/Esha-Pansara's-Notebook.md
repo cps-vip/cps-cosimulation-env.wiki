@@ -96,6 +96,7 @@
 
 ### Entry 1
 * Goal: Reproduce the existing timing attack baseline and verify that the vulnerable password checker leaks information through response time. 
+* I went through [Bash Pipeline documentation](https://www.gnu.org/savannah-checkouts/gnu/bash/manual/bash.html) to understand the bash commands used in the timing attacks. 
 * I cloned the https://github.com/cps-vip/side-channel-attacks repository and worked in the `timing_attack_rust2` directory. 
 * First, I inspected `src/main.rs` and identified the `vulnerable_check_password()` function. 
 
