@@ -7,6 +7,40 @@
 - Decided on doing disk encryption again. Once I get a Raspberry Pi, I think a good goal for this semester is to set up disk encryption that is unlocked via SSH. Goal for this week is to do research on how to do that.
 ## Week 3
 ### Entry 1
+- Worked on the Kickoff Presentation slides for disk encryption, wrote slides and recorded voiceovers
+## Week 4
+### Entry 1
+- I picked up the Raspberry Pi this week but I don't have an ethernet cable. So, I took the time to really understand the process written out in this tutorial: https://pidiylab.com/full-disk-encryption-raspberry-pi-headless-unlock/. The headings are taken from the tutorial steps, and then I wrote out my notes and things I looked up as I read through it
+
+1. Prepare the Pi and Install Packages
+I plan on connecting to the Pi via ssh (since there's nothing I need to do that requires visual aid) to install the packages. The packages being installed as cryptsetup, cryptsetup-initramfs, and dropbear-initramfs. initramfs is the temporary filesystem image used to help mount the Linux filesystem.cryptsetup will be used to manage the disk encryption itself and uses LUKS and dm-crypt.
+
+2. Identify Partitions and Back Up Data
+- I don't need to back up data since there isn't anything on the Raspberry Pi image to lose (we can just re-flash it haha)
+- Identify the layout of the disk-- should look for something like /dev/mmcblk0p1 (boot, FAT32) and /dev/mmcblk0p2 (root, ext4)
+- FAT32: the boot partition, contains firmware, config, and kernel parameters for boot. The permanent hardcoded bootloader in the RP cannot natively read a complex filesystem like ext4
+- ext4: the Linux file system
+
+3. Shrink the Root Partition
+- The tutorial wants me to shrink the root partition to make space for the LUKS header, but you cannot resize a mounted root partition. I'm going to have to figure out how to address this.
+
+4. Encrypt the Root Partition with LUKS2
+- I'll try follow the process for this based on the process I wrote out last semester. I also want to consider what cipher to use. The default is aes-xts-plain64, which is the industry standard for full disk encryption because it combines the specialized sector-level security of XTS (used by Windows BitLocker, macOS FileVault) with a modern 64-bit sector counter that safely supports large modern drives
+
+5. Configure crypttab and cmdline.txt
+- Not sure if I need to do this since I am not going to shrink the root partition while I'm mounted on it.
+
+6. Configure Dropbear for Headless Unlock
+- Dropbear runs as an SSH server inside initramfs. It is needed to initialize the network card to accept an SSH connection before the main hard drive is decrypted(/unlocked) since we haven't yet.
+
+7. Rebuild initramfs and Test
+- Hopefully at this point I will just be able to enter in my password to the initramfs and the RPI will just unlock!
+
+I just asked Hayden for an ethernet cable, but I will try to acquire one on my own as well
+
+## Week 5
+### Entry 1
+- Carrying out the steps outlined above!
 
 # Spring 2026
 ## Week 15 - 04/16/2026
