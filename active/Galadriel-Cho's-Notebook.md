@@ -41,7 +41,15 @@ I just asked Hayden for an ethernet cable, but I will try to acquire one on my o
 ## Week 5
 ### Entry 1
 - Carrying out the steps outlined above!
-- I need to figure out how to encrypt the root directory, but this is impossible to do while it is mounted. After some research, I think I want to try 1) putting a temporary Linux OS on another sd card / usb stick 2) changing the boot order of the raspberry pi to prefer this temporary os 3) booting the raspberry pi from the temporary Linux OS, then using LUKS2 (cryptsetup) to encrypt the SD card root partition 3) configure initramfs / dropbear for encrypted boot/unlock 4) shutdown, remove the temporary sd card/usb stick 5) reboot pi with the original SD card and hopefully unlock it 
+- I need to figure out how to encrypt the root directory, but this is impossible to do while it is mounted. After some research, I think I want to try:
+
+1) putting a temporary Linux OS on another sd card / usb stick
+2) changing the boot order of the raspberry pi to prefer this temporary os 3) booting the raspberry pi from the temporary Linux OS, then using LUKS2 (cryptsetup) to encrypt the SD card root partition 
+3) configuring initramfs / dropbear for encrypted boot/unlock
+4) shutdown, remove the temporary sd card/usb stick
+5) reboot pi with the original SD card and hopefully unlock it 
+
+A blocker is that I do not have an ethernet cable/usb stick. I'll try to get one on my own but if possible I do hope to get one from the team!
 
 # Spring 2026
 ## Week 15 - 04/16/2026
