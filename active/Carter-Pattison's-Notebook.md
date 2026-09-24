@@ -36,6 +36,7 @@
 
 * Read evaluation paper
 <img width="813" height="673" alt="image" src="https://github.com/user-attachments/assets/e15ceba6-fe7d-40b9-a15a-adb3abba551c" />
+
 * Plan for next week - get familiar with Ghidra and MCP so, when we get the hardware, we can start work
 
 
