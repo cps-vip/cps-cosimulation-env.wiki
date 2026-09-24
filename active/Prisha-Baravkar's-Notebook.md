@@ -66,6 +66,16 @@ Potential Challenges:
 
 This week we had our Kickoff presentations, and I met Estelle who I will be working with on the PUFs. The presentation went very well overall, and I feel that we covered all the necessary content in an organized and efficient manner. To improve, one of the pieces of feedback we received was to make our slides less dense in terms of information. For the rest of the week, I plan to research more about RO-PUFs (since those are the type we will be using) and also read up on what the team has accomplished so far. 
 
+Our long-term goals are: 
+- Implement PUF-Based Device Authentication. Use SRAM PUF responses to uniquely identify grid devices and provide a hardware-rooted trust anchor.
+- Develop Secure PUF Key Generation Mechanisms. Generate cryptographic keys from PUF outputs using helper data and error correction, without storing keys externally.
+- Evaluate PUF Reliability and Security Against Physical Attacks. Test stability under environmental variation and assess vulnerability to side-channel and fault-injection attacks.
+
+And our current short-term goals are: 
+- Build working knowledge of SRAM PUFs. — the reliability metrics, the fuzzy extractor construction, and BCH parameters as a design tool.
+- Reproduce the existing analysis pipeline — recover their stability, error-rate and BCH results from the archived data and scripts.
+- Independently validate the findings — rederive the metrics from scratch, check parser correctness and statistical assumptions
+
 The Kickoff slides for the Device Security subteam are attached here: 
 
 [Copy of Device Security Kickoff Presentation.pptx.pdf](https://github.com/user-attachments/files/32620887/Copy.of.Device.Security.Kickoff.Presentation.pptx.pdf)
