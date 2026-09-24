@@ -109,7 +109,14 @@
 ![alt](https://github.com/user-attachments/assets/01398c21-12a4-40f1-bcaa-7ec392a00419)
 
 ### Entry 2
-
+Goal: To observe how reducing the timing delay would affect the timing side-channel attack.
+* In `src/main.rs`, I changed the artificial delay from 9ms to 1 ms while keeping the rest of the password checking logic unchanged. 
+![alt](https://github.com/user-attachments/assets/837d0571-f64f-41fe-8ce3-0037db29e74f)
+* I also rebuilt the Rust program with `cargo build --release` and repeated the timing tests using guesses with different correct prefixes. 
+* Then, I ran the same Python timing attack harness using the 1ms version. 
+![alt](https://github.com/user-attachments/assets/4f884a4a-cb51-4986-acd7-8d2e4006f687)
+* Observation: Reducing the artificial delay made the timing signal smaller, but th attack was still able to recover the password because the checker still exits early when a character does not match. 
+* Therefore, reducing the delay does not eliminate the vulnerability in the program.
 ## Week Five
 
 ### Entry 1
