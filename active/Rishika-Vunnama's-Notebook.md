@@ -38,5 +38,25 @@ I decided to focus on PCB design in this sub team which involves designing, buil
 
 <img width="1026" height="547" alt="Screenshot 2026-09-17 at 4 12 00 AM" src="https://github.com/user-attachments/assets/b495e0fd-f78c-4d3e-a4b3-edbce9e0f3f4" />
 
+## Week 4
+
+### Entry 4
+
+This week, the ROS/HELICS team finished the kick-off presentation. We were supposed to have a meeting the next day, but due to scheduling conflicts, we decided to give offline updates instead. 
+
+During class after the kick-off presentations, I was reminded of the fact that the robot might switch from an SM32 Microcontroller to an FPGA. To better grasp what this means, I researched the differences along with looking at the current design. This is some of what I did:
+- Understood the largest difference between SM32 microcontrollers and FPGAs, the contrast between software-based sequential processing and hardware-based parallel processing
+- Tried to identify which functions implemented by the SM32 could be implemented with the FPGA, these include encoder processing, sensor interfaces, and fault detection
+- Looked at the current electronic stack to see how the current design fits an SM32 and to try to start thinking about how the design could be adapted for an FPGA
+
+This is some of the current electronic stack:
+
+<img width="869" height="581" alt="Screenshot 2026-09-24 at 6 15 24 AM" src="https://github.com/user-attachments/assets/ba0f65dd-6862-47ee-8a04-a54f8969a7ad" />
+
+Outside of PCB design, I also decided to start learning Verilog due to the FPGA. I am currently learning using HDLBits.
+
+https://hdlbits.01xz.net/wiki/Main_Page
+
+
 
 
