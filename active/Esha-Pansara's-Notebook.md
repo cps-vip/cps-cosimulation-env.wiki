@@ -122,8 +122,7 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * Median runtime increased from 1.27 ms for the first recovered character to 14.08 ms after recovering the full password. This shows that a smaller timing signal still existed and was enough for the attack to recover the password.
 * Therefore, reducing the delay does not eliminate the vulnerability in the program.
 
-### Entry 3
-#### Task Progress
+#### **Task Progress**
 * Task 1: Build on the previous team's implementation, inspect its compiled behavior, and establish a working baseline for timing measurements.
 * **Completed✅**
 
