@@ -230,3 +230,18 @@ Had a 15-minute team meeting discussing what changes we should make for the Kick
 
 ### Entry 2
 Worked on the Kickoff presentation. Made the general ordering of the slides as well as the GNC slides and Fault Integration slides. I'm from a aerospace background when it comes to robotics, so I refer to the autonomy algorithms like path planning and navigation as Guidance Navigation & Control (GNC).
+
+## Week 4
+
+### Entry 1
+Finished setting up the Simulation and got it to run together:
+<img width="1127" height="551" alt="image" src="https://github.com/user-attachments/assets/ee242861-6f4c-4fda-b1f5-28c220d0eba5" />
+
+I noticed that the project only works if you use Elliot's version of the Cosim-fault-integration repository on a specific branch and he made a PR into the cps-vip/cosim-fault-integration repository. I reviewed the PR and verified that there were no major diffs between his version. The changes he made focused on moving from nix based container setup to nix container setup. I cannot merge the PR myself, so I will bring it up with Hayden so that he can merge it for us.
+
+### Entry 2
+Began working on a script to help run the entire simulation in one script instead of having to create 4 terminals manually and remembering the commands to run each of them each time. There was also an issue with how I was running the 4th terminal where a second instance of Gazebo and RViz would start up and cause conflicts with the existing versions of Rviz, so my script will also hopefully change/circumvent those issues.
+Scope of changes
+ - Remove the RViz and Gazebo initializations from the GridLabD startup procedures
+ - String the 4 scripts (launch_sim.launch.py, navigation_launch.py, waypoint_publisher.py, cc_run_example.sh) into one script to run to startup anything related to the simulation.
+
