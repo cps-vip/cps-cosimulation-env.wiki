@@ -26,6 +26,14 @@
 * Joined side-channels sub-sub-team
 * <img width="55" height="53" alt="image" src="https://github.com/user-attachments/assets/6e542c17-ef61-47dc-945e-dbcc00bc0e37" />
 
+## 09/21/2026
+### Entry 1
+* Decided on a time for the full group to meet outside of class
+* Had a discussion with the team about what we want to get started on next
+
+### Entry 2
+* Working on picking up from where last semester's team left off
+* No image or tool for this week as we were gearing up for getting started this week and really syncing up. We will start in earnest next week
 
 # 04/23/2026
 * Prepared for the final presentation.
