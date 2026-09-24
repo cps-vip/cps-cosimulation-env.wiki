@@ -36,7 +36,7 @@ I plan on connecting to the Pi via ssh (since there's nothing I need to do that 
 7. Rebuild initramfs and Test
 - Hopefully at this point I will just be able to enter in my password to the initramfs and the RPI will just unlock!
 
-I just asked Hayden for an ethernet cable, but I will try to acquire one on my own as well
+I just asked Hayden for an ethernet cable, but I will try to acquire one on my own as well. I also need to consider the issue of how to encrypt the root partition while it is currently being mounted.
 
 ## Week 5
 ### Entry 1
