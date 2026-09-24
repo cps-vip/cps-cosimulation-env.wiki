@@ -48,7 +48,7 @@ Diagram from the tutorial I want to loosely follow:
 - I need to figure out how to encrypt the root directory, but this is impossible to do while it is mounted. After some research, I think I want to try:
 
 1) putting a temporary Linux OS on another sd card / usb stick
-2) changing the boot order of the raspberry pi to prefer this temporary os 3) booting the raspberry pi from the temporary Linux OS, then using LUKS2 (cryptsetup) to encrypt the SD card root partition 
+2) changing the boot order of the raspberry pi to prefer this temporary os 3) booting the raspberry pi from the temporary Linux OS, then using LUKS2 (cryptsetup) to encrypt the SD card root partition [Some documentation to change boot order](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#usb-boot-modes)
 3) configuring initramfs / dropbear for encrypted boot/unlock
 4) shutdown, remove the temporary sd card/usb stick
 5) reboot pi with the original SD card and hopefully unlock it 
