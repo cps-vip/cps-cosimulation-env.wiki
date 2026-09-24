@@ -181,30 +181,53 @@ make all-install
 ## Week 4
 
 ### Entry 8
-* Kickoff presentation.
-* [What you presented.]
-* [Feedback/questions that came up.]
-* ROS/HELICS team focus moving forward:
-  * [Priority 1.]
-  * [Priority 2.]
-  * [Priority 3.]
-* Mission 2:
-  * [What part you are continuing.]
-  * [What was already completed.]
-  * [What is still missing.]
-* [Your individual responsibility or task.]
+* Gave our ROS/HELICS kickoff presentation and finalized the direction for the semester.
+* Main semester goal: move the existing work from simulation onto a physical inspection robot that can navigate around the classroom.
+* Split the team into two main subtasks:
+  * Robot Design: Txaber, Rishika, and me.
+  * Navigation and Fault Detection Integration: Favour and Ryo.
+* Our Robot Design group is responsible for designing, building, and testing the physical substation inspection robot.
+* Main parts of our work:
+  * Robot chassis and electronics.
+  * Custom PCB.
+  * Raspberry Pi and STM32 communication.
+  * Integrating the hardware needed for physical navigation.
+* The current robot design is a ground traversal robot:
+  * Wheeled platform that can move around a substation environment.
+  * Intended to allow remote inspection of faults.
+  * Eventually should be automatically deployed after a fault is detected.
 
 ### Entry 9
-* Started working on [your assigned Mission 2 task].
-* [Relevant component]&#58;   * [What it does.]
-  * [How it connects to the rest of the robot.]
-  * [Why it matters.]
-* Work completed:
-  * [Thing you did.]
-  * [Thing you tested.]
-  * [Thing you researched.]
-* Issues:
-  * [Problem/error.]
-  * [Likely cause.]
-  * [Debugging attempt.]
-* Status: [where you left off].
+* Went through the current PCB design and what still needs to be completed.
+* Progress from the previous semester:
+  * First design review was completed.
+  * Encoders were added for measuring wheel motion.
+  * Motor drivers were added to control the motors.
+  * Buck converters were added for power regulation.
+  * Switches and LEDs were added for basic control/status indication.
+* Remaining PCB work:
+  * Finish assigning footprints.
+  * Start the PCB layout.
+  * Add expansion headers for additional hardware.
+* One important goal is making the board flexible enough to connect the sensors and other components that will be needed later in the semester.
+
+### Entry 10
+* Looked more closely at how the Raspberry Pi and STM32 will communicate.
+* Planned control flow:
+  * NAV2 outputs the robot's desired forward and rotational velocity.
+  * The Raspberry Pi receives those velocity commands.
+  * The commands have to be converted into individual wheel velocities.
+  * Those wheel commands are then sent to the STM32 through serial communication.
+  * The STM32 handles the lower-level motor control.
+* This creates a bridge between ROS2/NAV2 on the Raspberry Pi and the physical motors controlled by the STM32.
+* Also reviewed the localization side of the system:
+  * Kalman filtering combines noisy sensor measurements with a model/prediction of the robot's state.
+  * ROS2's `robot_localization` package will handle the filtering.
+  * Sensor data has to be provided in the correct ROS2 message format.
+  * The filter updates TF transforms that NAV2 uses for localization and navigation.
+* Remaining localization/control work:
+  * Tune the Extended Kalman Filter measurement and process covariances.
+  * Fuse wheel odometry with IMU data.
+  * Tune SLAM to generate a more stable classroom map.
+  * Tune the PID control loop used for wheel velocity.
+* Main challenge for this semester is translating everything that already works in simulation into reliable behavior on the physical robot.
