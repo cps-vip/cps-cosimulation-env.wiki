@@ -38,6 +38,10 @@ I plan on connecting to the Pi via ssh (since there's nothing I need to do that 
 
 I just asked Hayden for an ethernet cable, but I will try to acquire one on my own as well. I also need to consider the issue of how to encrypt the root partition while it is currently being mounted.
 
+Diagram from the tutorial I want to loosely follow
+<img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/47aeabe0-b939-44d7-9b35-7796291c4f09" />
+
+
 ## Week 5
 ### Entry 1
 - Carrying out the steps outlined above!
