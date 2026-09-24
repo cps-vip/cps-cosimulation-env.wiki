@@ -178,3 +178,33 @@ make all-install
   * Manually relinked against the correct SDK path.
   * Got further, but UUID still isn't showing up.
 * Status: unresolved for now, parking it since it's not our team's branch.
+## Week 4
+
+### Entry 8
+* Kickoff presentation.
+* [What you presented.]
+* [Feedback/questions that came up.]
+* ROS/HELICS team focus moving forward:
+  * [Priority 1.]
+  * [Priority 2.]
+  * [Priority 3.]
+* Mission 2:
+  * [What part you are continuing.]
+  * [What was already completed.]
+  * [What is still missing.]
+* [Your individual responsibility or task.]
+
+### Entry 9
+* Started working on [your assigned Mission 2 task].
+* [Relevant component]&#58;   * [What it does.]
+  * [How it connects to the rest of the robot.]
+  * [Why it matters.]
+* Work completed:
+  * [Thing you did.]
+  * [Thing you tested.]
+  * [Thing you researched.]
+* Issues:
+  * [Problem/error.]
+  * [Likely cause.]
+  * [Debugging attempt.]
+* Status: [where you left off].
