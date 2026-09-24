@@ -105,7 +105,8 @@
 * I then tested several guesses with different correct prefixes to see the timing difference: 
 ![alt](https://github.com/user-attachments/assets/334ccfb1-0f69-41ac-bed2-d1d3b62bc5f9)
 * Observed that guesses with more correctly matched characters take longer to process because of the 9ms delay addition, which confirms the expected timing side-channel behavior. 
-
+* I then ran the Python timing attack harness to automate the process of testing characters based on their response times. The attack recover the test password: "Pa55word123" sucessfully, which shows us that the timing difference can be exploited to recover the secret. 
+![alt](https://github.com/user-attachments/assets/01398c21-12a4-40f1-bcaa-7ec392a00419)
 
 ### Entry 2
 
