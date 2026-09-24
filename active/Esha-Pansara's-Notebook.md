@@ -95,6 +95,12 @@
 ## Week Four
 
 ### Entry 1
+* Goal: Reproduce the existing timing attack baseline and verify that the vulnerable password checker leaks information through response time. 
+* I cloned the https://github.com/cps-vip/side-channel-attacks repository and worked in the `timing_attack_rust2` directory. 
+* First, I inspected `src/main.rs` and identified the `vulnerable_check_password()` function. 
+![Screenshot](https://github.com/user-attachments/assets/ffaac0cc-855a-4eb8-9a8d-f066fe889dd5)
+* The function compares the password byte-by-byte and returns immediately when a character does not match. 
+
 ### Entry 2
 
 ## Week Five
