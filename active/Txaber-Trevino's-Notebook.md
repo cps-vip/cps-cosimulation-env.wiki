@@ -29,3 +29,50 @@ We did not hold a group meeting but we established times for the upcoming weeks 
 ### Entry 1
 
 After the weekly meeting, we decided on reusing the presentation from last year while changing our focus on mainly mission 2. We split the Kickoff presentation and polished so everything is up to date to this new point of view. My main focus was the mission 2 slides including the Robot Design part as I will be working with Aditi and Rishika on the CAD models and PCB design. Decided that the robot needs an electronics unit and that a better cad model needs to be done. I checked out the model made on onshape last year and looked up some inpiration for future models.
+
+2× QEI quadrature decode, 2× dual-channel PWM H-bridge, UART @115200, and ideally enough headroom for a PID loop + eventual ROS2/HELICS interfacing
+
+
+## Week 4
+
+### Entry 1
+I finished going through the notebooks, mainly Elliots Notebook (https://github.com/cps-vip/cps-cosimulation-env/wiki/Elliot-Kantor%27s-Notebook) and Sabina's (https://github.com/cps-vip/cps-cosimulation-env/wiki/Sabina-Sokol%27s-Notebook) as it looks like they were the main.
+
+Learned about on-shape as I only used solidworks. Maybe this is helpful for newcomers I found this linked in an old entry from Elliot. (https://www.youtube.com/watch?v=l_3k1qMq9AI&list=PLzMIhOgu1Y5dY8DD5vnOPJ0a3d8F2TWHe)
+
+Elliots Idea interesting was to do To-Do list in notebooks
+
+"- I really would love to make a PCB but that takes a lot of time. If we can find open-source PCB designs online to order from somewhere, that would be best, and maybe we could slap together a bunch of OTS components (though it will be less clean, sub-optimal, and harder to reproduce in the future)"
+
+### Entry 2
+
+My main takes from the notebook read are the following:
+
+The idea is making a Gannt Chart from this
+
+**Chassis Revamp**
+We need a larger TPU tires as there was only one prototype done so we need another iteration for the wrap to be thinner onto the old cores
+
+We need to confirm that the McMaster caster wheels were purchased and mounted.
+
+Check if the 6mm shafts were shortened (if not shorten them)
+
+Print motor bearing mounts and assemble
+
+We need to cut a hole in the robot base
+
+We need to validate power once we assemble
+
+**PCB Design**
+I think Elliot was most of the way done but we need to reevaluate if we want a printed pcb or a pre designed one as we change to FPGA
+
+**FPGA Transition**
+For the FPGA we need to set the requirements, after what I've seen from our STM32 we would probably need 4 timers w/ 2 channels each minimum.
+
+I found this popping up from the STM32 end so maybe try to avoid reproducing the same edge-sampling approach on the FPGA
+'encoder counts were jumping erratically (0→4000 in one 10ms tick, then 6000→30000), traced partly to a fried logic-level shifter from wiring A/B backward (5V/3.3V direction confusion) and a QEI implementation issue'
+
+I looked into FPGAs and the ones that seem to fit best are the firmware requirements I outlined:
+2× QEI quadrature decode, 2× dual-channel PWM H-bridge, UART @115200, and ideally enough headroom for a PID loop + eventual ROS2/HELICS interfacing
+
+I think the one that fits the best is the Lattice iCE40UP5K as it has plenty of I/O and is fully opensource so it would be a good starting point to implement lean verilog motor controllers
