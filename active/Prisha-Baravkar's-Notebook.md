@@ -60,5 +60,12 @@ Potential Challenges:
 * Noise – PUF responses can be affected by environmental factors (temperature, aging, etc) so the same challenge can only guarantee a response which is 95% identical (unusable as a key). Needs error-correction. 
 * Limited control – fully ‘random’ PUF responses may be subject to systemic bias or little variation, which can produce correlated responses across chips. 
 
+## Week 4
 
+### Entry 1
 
+This week we had our Kickoff presentations, and I met Estelle who I will be working with on the PUFs. The presentation went very well overall, and I feel that we covered all the necessary content in an organized and efficient manner. To improve, one of the pieces of feedback we received was to make our slides less dense in terms of information. For the rest of the week, I plan to research more about RO-PUFs (since those are the type we will be using) and also read up on what the team has accomplished so far. 
+
+The Kickoff slides for the Device Security subteam are attached here: 
+
+[Copy of Device Security Kickoff Presentation.pptx.pdf](https://github.com/user-attachments/files/32620887/Copy.of.Device.Security.Kickoff.Presentation.pptx.pdf)
