@@ -98,6 +98,7 @@
 * Goal: Reproduce the existing timing attack baseline and verify that the vulnerable password checker leaks information through response time. 
 * I cloned the https://github.com/cps-vip/side-channel-attacks repository and worked in the `timing_attack_rust2` directory. 
 * First, I inspected `src/main.rs` and identified the `vulnerable_check_password()` function. 
+
 ![Screenshot](https://github.com/user-attachments/assets/ffaac0cc-855a-4eb8-9a8d-f066fe889dd5)
 * The function compares the password byte-by-byte and returns immediately when a character does not match. 
 * For every correctly matched character, the program adds a 9ms artificial delay using `thread::sleep()`. So, this program creates a timing difference based on how many characters of a guess match the beginning of the secret. 
@@ -106,6 +107,7 @@
 ![alt](https://github.com/user-attachments/assets/334ccfb1-0f69-41ac-bed2-d1d3b62bc5f9)
 * Observed that guesses with more correctly matched characters take longer to process because of the 9ms delay addition, which confirms the expected timing side-channel behavior. 
 * I then ran the Python timing attack harness to automate the process of testing characters based on their response times. The attack recover the test password: "Pa55word123" sucessfully, which shows us that the timing difference can be exploited to recover the secret. 
+
 ![alt](https://github.com/user-attachments/assets/01398c21-12a4-40f1-bcaa-7ec392a00419)
 
 ### Entry 2
@@ -114,6 +116,7 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 ![alt](https://github.com/user-attachments/assets/837d0571-f64f-41fe-8ce3-0037db29e74f)
 * I also rebuilt the Rust program with `cargo build --release` and repeated the timing tests using guesses with different correct prefixes. 
 * Then, I ran the same Python timing attack harness using the 1ms version. 
+
 ![alt](https://github.com/user-attachments/assets/4f884a4a-cb51-4986-acd7-8d2e4006f687)
 * Observation: Reducing the artificial delay made the timing signal smaller, but th attack was still able to recover the password because the checker still exits early when a character does not match. 
 * Median runtime increased from 1.27 ms for the first recovered character to 14.08 ms after recovering the full password. This shows that a smaller timing signal still existed and was enough for the attack to recover the password.
