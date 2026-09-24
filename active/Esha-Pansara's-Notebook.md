@@ -128,8 +128,8 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 
 * Task 2: Collect repeated response-time measurements to recover the password. Measure attack success as artificial timing amplification is reduced and removed. 
 * **In Progress**
-* Reduced the artificial timing delay from 9ms to 1 ms and successfully recovered the password. 
-* Next goal: Test the attack using natural timing without artificial delay.
+   * Reduced the artificial timing delay from 9ms to 1 ms and successfully recovered the password. 
+   * Next goal: Test the attack using natural timing without artificial delay.
 ## Week Five
 
 ### Entry 1
