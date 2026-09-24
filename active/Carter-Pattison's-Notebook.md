@@ -19,6 +19,25 @@
 * Recorded my slides for the presentation.
 * Scheduled meeting time with Zeus.
 
+## Week 4
+### Entry 1
+
+* Finalized slides
+* Scheduled meeting with Zeus
+
+##Week 5
+### Entry 1
+
+* Met with Zeus - discussed semester plan, division of work, literature review, and hardware limitations
+* We need a PLC, preferably a 5380.
+* We will talk with Hayden about plan.
+
+### Entry 2
+
+* Read evaluation paper
+<img width="813" height="673" alt="image" src="https://github.com/user-attachments/assets/e15ceba6-fe7d-40b9-a15a-adb3abba551c" />
+* Plan for next week - get familiar with Ghidra and MCP so, when we get the hardware, we can start work
+
 
 # Spring 2026
 # Week 1
