@@ -121,3 +121,18 @@ python3 harness.py --runs 3 --samples 10 --warmup 3 --max-seconds 900 --output-d
 | 3 | `Pa55word123` | `OK` | true | 486.479 | 8867 |
 
 * The inherited demo works because every matching byte adds a millisecond-scale delay. The next step is to reduce and remove that amplification, then compare the vulnerable checker with a constant-time implementation.
+
+## Week 5
+
+### Entry 1
+
+* The goal for this week was to decide the next direction after the amplified timing-attack baseline and identify ARM/macOS tools that could help measure whether an natural timing signal still exists.
+* I met with my subteam and discussed the next steps. Since we already replicated the attack with artificial timing amplification, we agreed that the next natural step is to remove that amplification and see whether the secret can still be recovered from smaller timing or CPU-level differences.
+* Because I am using an Apple Silicon Mac, I will focus on ARM/macOS tooling. Another teammate focus x86/Windows options, since he has a Windows machine.
+* The first tool that I found is Apple Instruments, especially CPU Counters, CPU Profiler, and Processor Trace. These tools are relevant because Apple documents Processor Trace as showing instruction and cycle information on supported Apple Silicon machines: [Apple Processor Trace documentation](https://developer.apple.com/documentation/xcode/analyzing-cpu-usage-with-processor-trace).
+
+### Entry 2
+
+* Now I also needed to search for a second tool option for collecting timing or clock cycles data.
+* Another option I looked into is `xctrace`, which is Apple's command line interface for recording and exporting Instruments traces. This is useful for not using a visual application and just use the command line.
+* The main thing to check next is whether my exact Mac model supports the newer Processor Trace workflow, or whether I should rely on CPU Counters/CPU Profiler instead. Here's the [`xctrace` manual page](https://keith.github.io/xcode-man-pages/xctrace.1.html).
