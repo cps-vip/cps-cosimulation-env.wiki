@@ -245,3 +245,22 @@ Scope of changes
  - Remove the RViz and Gazebo initializations from the GridLabD startup procedures
  - String the 4 scripts (launch_sim.launch.py, navigation_launch.py, waypoint_publisher.py, cc_run_example.sh) into one script to run to startup anything related to the simulation.
 
+## Week 5
+
+### Entry 1
+During the meeting we talked about switching from the STM32 board to a zynq700 board instead for onboard robot computation tasks. We found a Hardware Abstraction Layer (HAL) for embedded rust that was already being worked on and open sourced: https://github.com/ustgt-irs/zynq7000-rs/tree/main
+
+I made a new branch for the robot_pid_controller repo called zynq700halswap. Most of the changes were pretty one to one from the STM32-embassy library we were already using, the biggest change was moving from a Cortex-M processor to a Cortex-A9 processor. . The code was verified using rust check to make sure it was capable of compiling, but next step is to actually bring it onto hardware and ensure that work remains viable. Only thing that needs to be added is to replace the AXI placeholder addresses with actual addresses as we define them on the board later via Vivado. Created a TODO comment as a reminder when the time comes.
+<img width="787" height="233" alt="image" src="https://github.com/user-attachments/assets/4246c62c-cd75-424a-8818-cea110f92af6" />
+
+Tried to push the code to its own branch, but I don't believe I have access to the repository: 
+
+<img width="829" height="55" alt="image" src="https://github.com/user-attachments/assets/2d72e1a6-6756-4a60-8042-da16f6c6dd98" />
+
+### Entry 2
+I spent some time looking through the codebase for the cosim-fault-injection to understand how to implement physical mapping for fault injections. Need to deliberate on exact approaches for what we want to accomplish and whether or not the injection should be something controlled by the Control Center or the robot or a mixture of both in the end. For now, we could create a rough estimate of the sizing of the room (which I will verify this Thursday), choose where simulated components exist in real world, and then we can cross check the waypoints using the "Publish Point" tool in RViz. These coordinates can be updated for the `SUBSTATION_MAP` in `CC_simulator.py` or `waypoint_publisher.py`. Coordinates are consumed by navigation algorithms so it would be up to tunning our PID to have the proper rate conversion we require from digital logic to physical motion that will solidify our coordinate mapping.
+
+
+
+
+
