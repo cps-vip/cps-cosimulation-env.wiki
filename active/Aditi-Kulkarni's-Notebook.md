@@ -231,3 +231,39 @@ make all-install
   * Tune SLAM to generate a more stable classroom map.
   * Tune the PID control loop used for wheel velocity.
 * Main challenge for this semester is translating everything that already works in simulation into reliable behavior on the physical robot.
+## Week 5
+
+### Entry 11
+* Continued work on the Robot Design side with Txaber and Rishika.
+* Focus this week: working out how NAV2's velocity commands actually turn into motor commands on the STM32.
+* Differential drive kinematics:
+  * NAV2 publishes on `/cmd_vel` as a `geometry_msgs/Twist` message.
+  * Only two fields matter for a ground robot: `linear.x` (forward velocity, m/s) and `angular.z` (rotation rate, rad/s).
+  * Need to convert these into individual left/right wheel velocities.
+  * Equations:
+    * v_left = v - (ω · L / 2)
+    * v_right = v + (ω · L / 2)
+    * L = track width (distance between the two wheels).
+  * To get wheel angular velocity (what the motors care about): divide by wheel radius r.
+  * Robot parameters we still need to measure on the physical chassis: track width and wheel radius.
+* Serial protocol planning (Pi → STM32):
+  * Pi runs a ROS2 node that subscribes to `/cmd_vel`, does the conversion, and sends wheel speeds over UART.
+  * Need to define a packet format both sides agree on.
+  * Ideas discussed:
+    * Start byte so the STM32 can find the beginning of a packet.
+    * Left and right wheel speeds as fixed-size values.
+    * Checksum at the end to catch corrupted packets.
+  * Also need a timeout on the STM32 side: if no command arrives within a set window, stop the motors.
+    * Safety measure so the robot doesn't keep driving if the Pi crashes or the cable disconnects.
+* Feedback path (STM32 → Pi):
+  * STM32 reads the quadrature encoders and sends wheel ticks/velocities back to the Pi.
+  * Pi converts these into a `nav_msgs/Odometry` message.
+  * This odometry is what feeds into `robot_localization`'s EKF along with the IMU.
+* PCB progress:
+  * [what got done on footprints / layout this week]
+  * [any decisions made about expansion headers]
+* Next steps:
+  * Measure track width and wheel radius on the chassis.
+  * Finalize the serial packet format with the team.
+  * Write and test the `/cmd_vel` subscriber node on the Pi.
+  * [PCB next step]
