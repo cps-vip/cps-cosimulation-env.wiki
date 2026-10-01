@@ -1,6 +1,6 @@
 # Fall 2026 
 
-## Week One
+## Week 1
 
 ### Entry 1
 * Attended the first class meeting, where Hayden presented the syllabus and explained the goals of our VIP and the different teams available. 
@@ -21,7 +21,7 @@
 * Fault injection: Intentionally adding faults to see how systems behave when stressed. Fuzzing is a type of fault injection. Reference: [Link](https://en.wikipedia.org/wiki/Fault_injection)
 * I will review the previous members' notebooks and final presentation to better understand the different projects before deciding which Device Security sub team I would like to join.
 
-## Week Two
+## Week 2
 
 ### Entry 1
 * During class, I expressed that I was not sure which subteam to join, but after further research, I have decided to move forward with side-channel attacks.
@@ -50,7 +50,7 @@
 ![Linux Tutorial](https://github.com/user-attachments/assets/6fd7a922-ccbb-4cf7-a2b9-fd2d43beb459)
 * Found resources for learning Rust next week: https://rust-cli.github.io/book/index.html, https://www.w3schools.com/rust/
 
-## Week Three
+## Week 3
 
 ### Entry 1
 * Started learning Rust from https://rust-lang.org/learn/
@@ -92,7 +92,7 @@
 * Eventually, it calculates the gap between the best and the 2nd best candidates to evaluate the strength of the result. 
 
 
-## Week Four
+## Week 4
 
 ### Entry 1
 * Goal: Reproduce the existing timing attack baseline and verify that the vulnerable password checker leaks information through response time. 
@@ -131,7 +131,8 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * **In Progress**
    * Reduced the artificial timing delay from 9ms to 1 ms and successfully recovered the password. 
    * Next goal: Test the attack using natural timing without artificial delay.
-## Week Five
+
+## Week 5
 
 ### Entry 1
 #### Natural Timing Experiment
