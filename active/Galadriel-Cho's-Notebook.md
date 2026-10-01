@@ -64,6 +64,14 @@ Reflashing...
 
 - Before I do anything, I also want to make a note of what OS the Raspberry Pi uses (`cat /etc/os-release`) so that I know what to reflash the SD card to if anything goes wrong
 
+Other commands I also want to run:
+
+`uname -m`:  Double check the cpu architecture is the one I flashed for
+
+`lsblk -f`: See the format of the SD card, determining which partition is boot (FAT32) vs root (ext4)
+
+`findmnt`: Just to confirm which filesystems are mounted where
+
 ## Week 6
 ### Entry 1
 - After I finally have my hardware, I am itching to try the plan haha
