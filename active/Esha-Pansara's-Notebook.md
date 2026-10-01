@@ -136,13 +136,16 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 ### Entry 1
 #### Natural Timing Experiment
 * This week I continued testing the timing attack by removing the artificial timing amplification from the Rust password checker. I copied `timing_attack_refined_rust/password_checker.rs` into my own `timing_attack_natural_rust/` directory. 
-
 * The refined version used a `do_per_char_work()` function that performed 500 iterations of CPU work after every correctly matched character. This was an artificial way of making the timing difference easier to observe. 
-* So, I removed the `do_per_char_work()` function call and the function itself so that the checker only performs byte-by-byte comparision and exists early when it finds a wrong character.
-* Using the macOS `time` command, I collected repeated measurements. 
+* I removed the `do_per_char_work()` function call and the function itself so that the checker only performs byte-by-byte comparison and exits early when it finds a wrong character.
+* Using the macOS `time` command, I collected repeated measurements. References for the command: 
+  * https://unix.stackexchange.com/questions/377979/how-to-make-a-for-loop-in-command-line
+  * https://stackoverflow.com/questions/67082265/why-is-for-i-in-1-10-different-from-for-i-1-i-10-i 
 ![alt](https://github.com/user-attachments/assets/49b6023c-3cc6-4946-bf8f-5740944bb5d4)
 ![alt](https://github.com/user-attachments/assets/eb959f06-b600-4da7-ada8-e5abcc84c932)
 
+* The results showed overlap between the two groups. When there were 0 correct characters, the range was 4-14 ms in the repeated tests, while when there was 1 correct character, the range was roughly 4-10 ms. So, millisecond level timing is too noisy to clearly distinguish the small timing difference from 1 correct character.
+* The next step is to find a higher fidelity timing method for Mac that can measure the smaller differences more precisely. 
 
 ### Entry 2
 
