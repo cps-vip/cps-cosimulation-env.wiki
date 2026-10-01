@@ -134,6 +134,12 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 ## Week Five
 
 ### Entry 1
+#### Natural Timing Experiment
+* This week I continued testing the timing attack by removing the artificial timing amplification from the Rust password checker. I copied `timing_attack_refined_rust/password_checker.rs` into my own `timing_attack_natural_rust/` directory. 
+
+* The refined version used a `do_per_char_work()` function that performed 500 iterations of CPU work after every correctly matched character. This was an artificial way of making the timing difference easier to observe. 
+* So, I removed the `do_per_char_work()` function call and the function itself so that the checker only performs byte-by-byte comparision and exists early when it finds a wrong character.
+* Using the macOS `time` command, I collected repeated measurements. 
 ### Entry 2
 
 ## Week Six
@@ -738,7 +744,7 @@ Following commands resolved the issue:
 ## Week Fourteen
 ### 11/17/2025 - Personal Time
 * Modified the conditional logic in the CC code to send a signal to ROS2 nodes whenever the current magnitude exceeds the predefined threshold.
-* Referenced to https://python.helics.org/api/capi-py/?utm_source=chatgpt.com and https://github.com/user-attachments/assets/833f4425-f428-43a7-ac9f-b2a81ffb9255 for writing the conditional logic code. 
+* Referenced to https://github.com/user-attachments/assets/833f4425-f428-43a7-ac9f-b2a81ffb9255 for writing the conditional logic code. 
 * Observed that the fault signal is not propagating to ROS2, indicating further debugging and testing are required.
 
 ### 11/19/2025 - Team Meeting
