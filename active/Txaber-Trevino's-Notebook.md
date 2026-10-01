@@ -76,3 +76,10 @@ I looked into FPGAs and the ones that seem to fit best are the firmware requirem
 2× QEI quadrature decode, 2× dual-channel PWM H-bridge, UART @115200, and ideally enough headroom for a PID loop + eventual ROS2/HELICS interfacing
 
 I think the one that fits the best is the Lattice iCE40UP5K as it has plenty of I/O and is fully opensource so it would be a good starting point to implement lean verilog motor controllers
+
+
+## Week 5
+
+### Entry 1
+
+This week we did not have the physical pieces/equipment yet, so I basically created a copy of the onshape and made the wheels thinner to fit the tires. I tried to print it but the AE makerspace said the file was off so the print ended up being messed up. I will retest it and send the prints to be done with them by fall break. We are supposed to receive the physical robot today so hopefully I'll be able to check if anything else is missing. Other than that I've been reading about the new FPGA board, we have to choose a header for the PI so I'll show the options to the team.
