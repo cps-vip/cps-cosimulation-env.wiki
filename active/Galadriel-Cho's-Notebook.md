@@ -61,8 +61,7 @@ A blocker is that I do not have an ethernet cable/usb stick. I'll try to get one
 
 ## Week 6
 ### Entry 1
-- Hoping to get 
-
+- After I finally have my hardware, I am itching to try the plan haha
 
 ## Week 7
 ### Entry 1
