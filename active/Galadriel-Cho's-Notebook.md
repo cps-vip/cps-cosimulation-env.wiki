@@ -60,7 +60,7 @@ A blocker is that I do not have an ethernet cable/usb stick. I'll try to get one
 - The generic Ubuntu is configured to start up with traditional BIOS/UEFI. But a Raspberry Pi strictly requires a FAT32 partition with all the firmware files (bootcode and device tree stuff and others). Also, Raspberry Pi uses a ARM64 processor, and my Ubuntu image is for x86_64 processors.
 
 Reflashing...
-<img width="848" height="597" alt="image" src="https://github.com/user-attachments/assets/d6f4067f-6afd-4c44-aa34-5099f7555264" />
+<img width="851" height="705" alt="image" src="https://github.com/user-attachments/assets/8fd6c2aa-fbc4-4ce4-b891-248ca398d026" />
 
 - Before I do anything, I also want to make a note of what OS the Raspberry Pi uses (`cat /etc/os-release`) so that I know what to reflash the SD card to if anything goes wrong
 
