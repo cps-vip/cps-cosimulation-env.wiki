@@ -61,3 +61,8 @@ Other important matters for the robots are robot hardware for ground traversal, 
 - meeting was held offline. Discussed what each team members has worked on, what we're going to work on and any concerns. 
 - Went over NAV2 repository (https://github.com/cps-vip/NAV2). I read the instructions on getting the software started and learnt important directory strcutrues in NAV2 folder. The src folder is the one developers modify their source code, the build folder has the pre-installed tools in it to process the source code, install is the the folder that contains useful output of the source code, and log is the the output of the build process. I used ROS2 Jazzy platform. 
 - First day downloading was rough, as I got persistent connection error, but on second day, I finally got the robot simulation setup and ready to work on actual tasks for the semester. The key was to launch new terminal in the same Docker environment rather than WSL on my computer. 
+
+## Week 5
+
+### Entry 1
+- 
