@@ -48,13 +48,42 @@ Diagram from the tutorial I want to loosely follow:
 - I need to figure out how to encrypt the root directory, but this is impossible to do while it is mounted. After some research, I think I want to try:
 
 1) putting a temporary Linux OS on another sd card / usb stick
-2) changing the boot order of the raspberry pi to prefer this temporary os 3) booting the raspberry pi from the temporary Linux OS, then using LUKS2 (cryptsetup) to encrypt the SD card root partition [Some documentation to change boot order](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#usb-boot-modes)
+2) changing the boot order of the raspberry pi to prefer this temporary os) booting the raspberry pi from the temporary Linux OS, then using LUKS2 (cryptsetup) to encrypt the SD card root partition [Some documentation to change boot order](https://www.raspberrypi.com/documentation/computers/raspberry-pi.html#usb-boot-modes)
 3) configuring initramfs / dropbear for encrypted boot/unlock
 4) shutdown, remove the temporary sd card/usb stick
 5) reboot pi with the original SD card and hopefully unlock it 
 
 A blocker is that I do not have an ethernet cable/usb stick. I'll try to get one on my own but if possible I do hope to get one from the team!
 
+### Entry 2
+- I found a USB stick where I previously flashed Ubuntu 24.04.4 LTS. I'm going to use as my temporary Linux OS to encrypt the Raspberry Pi's disk because it's a stable, modern kernel with LUKS2 features and the cryptsetup reencrypt binary out of the box
+- 
+
+## Week 6
+### Entry 1
+- Hoping to get 
+
+
+## Week 7
+### Entry 1
+
+## Week 8
+### Entry 1
+
+## Week 9
+### Entry 1
+
+## Week 10
+### Entry 1
+
+## Week 11
+### Entry 1
+
+## Week 12
+### Entry 1
+
+## Week 13
+### Entry 1
 # Spring 2026
 ## Week 15 - 04/16/2026
 - Hayden reflashed the SD card of my Raspberry Pi-- there had been a bug in the network setup causing the RPI to not have an IP address.
