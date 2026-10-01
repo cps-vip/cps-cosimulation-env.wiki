@@ -79,3 +79,12 @@ And our current short-term goals are:
 The Kickoff slides for the Device Security subteam are attached here: 
 
 [Copy of Device Security Kickoff Presentation.pptx.pdf](https://github.com/user-attachments/files/32620887/Copy.of.Device.Security.Kickoff.Presentation.pptx.pdf)
+
+## Week 5
+
+### Entry 1
+
+This week, I focused on short-term goal 1: building a working knowledge of SRAM PUFs, and also connecting with Estelle to find a suitable time for us to experiment with the physical devices. For my research, I focused on understanding the foundational concepts of PUFs and fuzzy extractors first and then tried to explore RO-PUFs. Mainly, I was looking into why we switched to RO-PUFs, and what the potential benefits of that could be. Following is the document I made containing my research. 
+
+[SRAM_PUFs_Reliability_Fuzzy_Extractors_BCH.pdf](https://github.com/user-attachments/files/32928304/SRAM_PUFs_Reliability_Fuzzy_Extractors_BCH.pdf)
+
