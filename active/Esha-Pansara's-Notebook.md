@@ -152,8 +152,10 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * Hayden suggested checking the number of CPU clock cycles to get more accurate timing information. Since I am using an Apple M1 mac, I searched for ways to access CPU cycle counters. 
 * Also, in the sub team meeting we decided to do an implementation for Macs.
 * I used this[article](https://lemire.me/blog/2021/03/24/counting-cycles-and-instructions-on-the-apple-m1-processor/) to understand hardware performance counters on Apple Silicon. 
-* I also investigated `mperf`, which is a command-line tool for accessing hardware performance counters on macOS. I downloaded and compiled it on my mac and found that the tool supports measurements including CPU cycles, instructions, branches and branch misses. Resources: https://lambdafoo.com/posts/2026-03-25-mperf-hardware-counters-macos.html, 
-https://github.com/lemire/Code-used-on-Daniel-Lemire-s-blog/tree/master/2021/03/24
+* I also investigated `mperf`, which is a command-line tool for accessing hardware performance counters on macOS. I downloaded and compiled it on my mac and found that the tool supports measurements including CPU cycles, instructions, branches and branch misses. 
+  * Resources: 
+       * https://lambdafoo.com/posts/2026-03-25-mperf-hardware-counters-macos.html
+       * https://github.com/lemire/Code-used-on-Daniel-Lemire-s-blog/tree/master/2021/03/24
 
 * I verified that `mperf` could access CPU cycle measurements on my laptop and measured my natural password checker. The screenshots below show a comparison between guesses with 0 and 1 correct characters, as well as repeated measurements to see the variation between runs. 
 ![alt](https://github.com/user-attachments/assets/70742373-4d5c-4bdf-aaf1-627eb2f3c486)
