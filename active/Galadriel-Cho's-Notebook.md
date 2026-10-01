@@ -59,6 +59,11 @@ A blocker is that I do not have an ethernet cable/usb stick. I'll try to get one
 - I was going to use a USB stick where I previously flashed Ubuntu 24.04.4 LTS, but upon further research, I found out that a generic Ubuntu will not boot on a Raspberry Pi. (I'm going with an Ubuntu LTS version because it's a stable, modern kernel with LUKS2 features and the cryptsetup reencrypt binary out of the box).
 - The generic Ubuntu is configured to start up with traditional BIOS/UEFI. But a Raspberry Pi strictly requires a FAT32 partition with all the firmware files (bootcode and device tree stuff and others). Also, Raspberry Pi uses a ARM64 processor, and my Ubuntu image is for x86_64 processors.
 
+Reflashing...
+<img width="848" height="597" alt="image" src="https://github.com/user-attachments/assets/d6f4067f-6afd-4c44-aa34-5099f7555264" />
+
+- Before I do anything, I also want to make a note of what OS the Raspberry Pi uses (`cat /etc/os-release`) so that I know what to reflash the SD card to if anything goes wrong
+
 ## Week 6
 ### Entry 1
 - After I finally have my hardware, I am itching to try the plan haha
