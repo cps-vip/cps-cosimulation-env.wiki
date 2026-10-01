@@ -40,6 +40,44 @@
 
 ## Week 5
 ### Entry 1
-  - Created this Diagram giving a high level architecture for the experimental design. It will be updated as findings from literature merit changes to this.
+- Created a diagram showing the working architecture for the experimental design. I will update it as findings from the literature suggest architectural changes might benefit the efficiency or accuracy of our results.
+- **Architectural Design Elements**
+  - **Research Inputs:** Firmware images and revisions, protocol specifications, traffic captures, target configurations, and lab observations.
+  - **Workflow:** Research inputs -> analysis agents -> candidate findings -> evidence coordinator -> verifier -> reproduction package -> manual human verification -> Evidence.
+  - **Agents**
+    - **Overseer / Runner:** Plans campaigns, schedules work, manages harness construction and test setup, and handles hangs, timeouts, and retries.
+    - **Component Identification:** Identifies embedded components and versions.
+    - **Delta Review:** Examines security-relevant changes between builds.
+    - **Protocol Analysis:** Interprets traffic and maps services to handlers.
+    - **Reachability Analysis:** Traces external inputs to candidate functions.
+    - **Code Analysis:** Identifies defects and trigger conditions.
+    - **Cryptography and Authentication:** Examines trust checks and credential handling.
+    - **Failure Triage:** Investigates failures in the target or harness.
+    - **Evidence Coordinator:** Correlates findings across agents by linking network traffic analysis (NTA), payloads, candidate findings, firmware components, and the code that handles the input, then checks for gaps, combines duplicates, and prioritizes verification.
+    - **Verifier:** Recreates the reported crash or effect and records the setup, test steps, logs, and results in a reproduction package.
+  - **Evidence**
+    - Findings are added only after the verifier confirms the result and a human manually verifies the reproduction package.
+    - Each record includes the verified finding, linked traffic and payloads, firmware and code locations, hashes, tool outputs, configurations, and verification results.
+    - Candidate findings remain separate from Evidence while they are being investigated.
+  - **Training**
+    - Analysis knowledge includes protocol specifications, vendor documentation, vulnerability classes, decompiler patterns, and reviewed findings.
+    - Each agent has instructions for its role, tools, inputs, and outputs.
+    - Training grows as reviewed findings are added, and each run records the version and material it used.
+- **Design Decisions**
+  - **[APIOT, Reviewed in Week 2](https://arxiv.org/pdf/2605.02346)**
+    - Influenced the overseer's handling of repeated actions and stalled execution, along with the use of tool results to check reported outcomes.
+    - I expanded the overseer's role to include campaign planning and harness construction.
+  - **[Happe and Cito, Reviewed in Week 3](https://arxiv.org/pdf/2504.10112v2)**
+    - Influenced the plan to record model and tool settings, record results at each step, repeat tests, and include a tools-only baseline.
+- **Open Questions**
+  - How should the system be orchestrated?
+  - How should the overseer assign work and track dependencies?
+  - How should agents exchange candidate findings and supporting records?
+  - How should the coordinator establish links between traffic, payloads, firmware, and input-handling code?
+  - Which tasks can run in parallel?
+  - How should failed or incomplete tasks return for more work?
+  - Where should we store candidate findings and failed verification attempts?
+  - Which evaluation metrics should we use?
+- **Supporting Materials**
 
 <img width="2722" height="1197" alt="PLC_Vuln_Research" src="https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf" />
