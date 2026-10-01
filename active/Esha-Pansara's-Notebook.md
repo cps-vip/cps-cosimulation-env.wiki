@@ -140,6 +140,10 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * The refined version used a `do_per_char_work()` function that performed 500 iterations of CPU work after every correctly matched character. This was an artificial way of making the timing difference easier to observe. 
 * So, I removed the `do_per_char_work()` function call and the function itself so that the checker only performs byte-by-byte comparision and exists early when it finds a wrong character.
 * Using the macOS `time` command, I collected repeated measurements. 
+![alt](https://github.com/user-attachments/assets/49b6023c-3cc6-4946-bf8f-5740944bb5d4)
+![alt](https://github.com/user-attachments/assets/eb959f06-b600-4da7-ada8-e5abcc84c932)
+
+
 ### Entry 2
 
 ## Week Six
