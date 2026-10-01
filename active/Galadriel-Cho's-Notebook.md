@@ -56,8 +56,8 @@ Diagram from the tutorial I want to loosely follow:
 A blocker is that I do not have an ethernet cable/usb stick. I'll try to get one on my own but if possible I do hope to get one from the team!
 
 ### Entry 2
-- I found a USB stick where I previously flashed Ubuntu 24.04.4 LTS. I'm going to use as my temporary Linux OS to encrypt the Raspberry Pi's disk because it's a stable, modern kernel with LUKS2 features and the cryptsetup reencrypt binary out of the box
-- 
+- I was going to use a USB stick where I previously flashed Ubuntu 24.04.4 LTS, but upon further research, I found out that a generic Ubuntu will not boot on a Raspberry Pi. (I'm going with an Ubuntu LTS version because it's a stable, modern kernel with LUKS2 features and the cryptsetup reencrypt binary out of the box).
+- The generic Ubuntu is configured to start up with traditional BIOS/UEFI. But a Raspberry Pi strictly requires a FAT32 partition with all the firmware files (bootcode and device tree stuff and others). Also, Raspberry Pi uses a ARM64 processor, and my Ubuntu image is for x86_64 processors.
 
 ## Week 6
 ### Entry 1
