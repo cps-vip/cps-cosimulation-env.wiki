@@ -68,3 +68,6 @@ Other important matters for the robots are robot hardware for ground traversal, 
 - Integrated ROS2 Nav2 with HELICS by using a waypoint publisher to receive power-grid fault coordinates and send them to the Nav2 navigate_to_pose action server. [GitHub](https://github.com/cps-vip/NAV2)
 - Built and configured the autonomous robot simulation using ROS2, Gazebo, RViz, SLAM, LiDAR, and the Nav2 planner/controller stack for path planning and navigation. [GitHub](https://github.com/cps-vip/NAV2)
 - Implemented the end-to-end fault-response workflow, connecting GridLAB-D fault detection → HELICS communication → ROS2/Nav2 → autonomous robot navigation to the detected fault location.
+
+<img width="1907" height="937" alt="image" src="https://github.com/user-attachments/assets/1d222f99-a49e-4a95-9853-758f43105b9a" />
+
