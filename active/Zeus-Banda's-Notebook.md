@@ -34,3 +34,12 @@
     - The reviewed environments focused primarily on Linux, Windows, web applications, and CTF challenges versus PLC firmware.
     - Some reported counts were inconsistent. Table 3 listed 26 tasks for the NYU CTF dataset, while the text listed 200.
 
+## Week 4
+### Entry 1
+  - No Entry Family Emergency
+
+## Week 5
+### Entry 1
+  - Created this Diagram giving a high level architecture for the experimental design. It will be updated as findings from literature merit changes to this.
+
+<img width="2722" height="1197" alt="PLC_Vuln_Research" src="https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf" />
