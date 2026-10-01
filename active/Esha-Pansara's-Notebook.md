@@ -151,7 +151,7 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * I investigated higher fidelity timing methods today.
 * Hayden suggested checking the number of CPU clock cycles to get more accurate timing information. Since I am using an Apple M1 mac, I searched for ways to access CPU cycle counters. 
 * Also, in the sub team meeting we decided to do an implementation for Macs.
-* I used this[article](https://lemire.me/blog/2021/03/24/counting-cycles-and-instructions-on-the-apple-m1-processor/) to understand hardware performance counters on Apple Silicon. 
+* I used this [article](https://lemire.me/blog/2021/03/24/counting-cycles-and-instructions-on-the-apple-m1-processor/) to understand hardware performance counters on Apple Silicon. 
 * I also investigated `mperf`, which is a command-line tool for accessing hardware performance counters on macOS. I downloaded and compiled it on my mac and found that the tool supports measurements including CPU cycles, instructions, branches and branch misses. 
   * Resources: 
        * https://lambdafoo.com/posts/2026-03-25-mperf-hardware-counters-macos.html
