@@ -148,6 +148,20 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * The next step is to find a higher fidelity timing method for Mac that can measure the smaller differences more precisely. 
 
 ### Entry 2
+* I investigated higher fidelity timing methods today.
+* Hayden suggested checking the number of CPU clock cycles to get more accurate timing information. Since I am using an Apple M1 mac, I searched for ways to access CPU cycle counters. 
+* Also, in the sub team meeting we decided to do an implementation for Macs.
+* I used this[article](https://lemire.me/blog/2021/03/24/counting-cycles-and-instructions-on-the-apple-m1-processor/) to understand hardware performance counters on Apple Silicon. 
+* I also investigated `mperf`, which is a command-line tool for accessing hardware performance counters on macOS. I downloaded and compiled it on my mac and found that the tool supports measurements including CPU cycles, instructions, branches and branch misses. Resources: https://lambdafoo.com/posts/2026-03-25-mperf-hardware-counters-macos.html, 
+https://github.com/lemire/Code-used-on-Daniel-Lemire-s-blog/tree/master/2021/03/24
+
+* I verified that `mperf` could access CPU cycle measurements on my laptop and measured my natural password checker. The screenshots below show a comparison between guesses with 0 and 1 correct characters, as well as repeated measurements to see the variation between runs. 
+![alt](https://github.com/user-attachments/assets/70742373-4d5c-4bdf-aaf1-627eb2f3c486)
+![alt](https://github.com/user-attachments/assets/02d69099-179e-49d2-91cd-6b7407973b7e)
+* The CPU cycle measurements still had a significant variations between runs. 
+* I also investigated Apple's `xctrace` and installed Xcode. I was able to confirm that `xctrace` was working and had the following templates: CPU counters, CPU Profiler and Processor trace. 
+* I found that the CPU Counters template on `xctrace` focuses on CPU bottlenecks and does not show raw cycle counts like `mperf` does. 
+* Next step: Find a way to measure the password checker itself.
 
 ## Week Six
 
