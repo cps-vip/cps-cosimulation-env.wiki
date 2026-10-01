@@ -79,23 +79,7 @@ Other commands I also want to run:
 ## Week 7
 ### Entry 1
 
-## Week 8
-### Entry 1
 
-## Week 9
-### Entry 1
-
-## Week 10
-### Entry 1
-
-## Week 11
-### Entry 1
-
-## Week 12
-### Entry 1
-
-## Week 13
-### Entry 1
 # Spring 2026
 ## Week 15 - 04/16/2026
 - Hayden reflashed the SD card of my Raspberry Pi-- there had been a bug in the network setup causing the RPI to not have an IP address.
