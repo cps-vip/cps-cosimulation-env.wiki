@@ -267,3 +267,12 @@ or in the Trigger condition of `CC_simulator.py`.
 <img width="467" height="265" alt="image" src="https://github.com/user-attachments/assets/492adefe-ba9d-4f36-aaea-db8ded6915fb" />
 
 Either coordinate is consumed by navigation algorithms so it would be up to tunning our PID to have the proper rate conversion we require from digital logic to physical motion that will solidify our coordinate mapping. the `slam_toolbox` used by the robot assumes that wherever the robot starts is the origin (0,0), so if our mapping is static, we would have to start the robot at the same location each time or change the SLAM usage and give the robot a map already provided and have it focus on localization within the map.
+
+## Week 6
+
+### Entry 1
+Went back to finish up the simplified script to run the simulation in the loop with the NAV2, Gridlab-D, and Gazebo. It has helped to circumvent the issues that occured with the set up tutorial given for the 4-terminal approach from before. Here is the script running in the terminal:
+
+<img width="551" height="362" alt="image" src="https://github.com/user-attachments/assets/af0e77ed-58d3-4bef-9909-4a81a23aca50" />
+
+The actual results are identical to what was captured in Week 4. All code is saved on a branch in the `cosim-integration-fault` repository called `simplified_example_run_script`. I also took the moment to add my changes to the robot pid repository to it's own branch on the Github as well since I was able to request push permissions.
