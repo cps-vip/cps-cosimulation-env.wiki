@@ -258,9 +258,11 @@ Tried to push the code to its own branch, but I don't believe I have access to t
 <img width="829" height="55" alt="image" src="https://github.com/user-attachments/assets/2d72e1a6-6756-4a60-8042-da16f6c6dd98" />
 
 ### Entry 2
-I spent some time looking through the codebase for the cosim-fault-injection to understand how to implement physical mapping for fault injections. Need to deliberate on exact approaches for what we want to accomplish and whether or not the injection should be something controlled by the Control Center or the robot or a mixture of both in the end. For now, we could create a rough estimate of the sizing of the room (which I will verify this Thursday), choose where simulated components exist in real world. These coordinates can be updated for the `SUBSTATION_MAP` in `waypoint_publisher.py` or in the Trigger condition of `CC_simulator.py`.
+I spent some time looking through the codebase for the cosim-fault-injection to understand how to implement physical mapping for fault injections. Need to deliberate on exact approaches for what we want to accomplish and whether or not the injection should be something controlled by the Control Center or the robot or a mixture of both in the end. For now, we could create a rough estimate of the sizing of the room (which I will verify this Thursday), choose where simulated components exist in real world. These coordinates can be updated for the `SUBSTATION_MAP` in `waypoint_publisher.py`
 
 <img width="224" height="83" alt="image" src="https://github.com/user-attachments/assets/72ba35a8-8ac7-410f-a7c8-2daffd11dec8" />
+
+or in the Trigger condition of `CC_simulator.py`.
 
 <img width="467" height="265" alt="image" src="https://github.com/user-attachments/assets/492adefe-ba9d-4f36-aaea-db8ded6915fb" />
 
