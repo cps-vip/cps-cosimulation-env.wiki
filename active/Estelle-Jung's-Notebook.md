@@ -222,3 +222,21 @@ They then built the fuzzy extractor:
 
 They built and tested this pipeline in Python and it worked, partially: with their chosen settings, one board correctly regenerated the key 22 out of 40 times, the other 32 out of 40. Not reliable enough , the failure rate they predicted mathematically beforehand matched what they actually measured, which is why they're confident the underlying approach is sound and just needs better tuning (correcting more errors, or throwing out the least reliable bits before generating the key).
 
+## Week 5
+### Entry 1
+I cloned the repo [cps-vip/pufs/tree/main](https://github.com/cps-vip/pufs/tree/main/puf_memory_analyzer) and ran it myself. I wanted to check what I wrote last week against the actual results, not just their notes.
+
+Correction 1: Last week I described their pipeline but hadn't confirmed it actually worked. I ran it end to end: parse the raw SRAM dumps into bits, calculate bit stability, find BCH parameters, test the key recovery. Everything matched their numbers exactly. Board 1724 got 4.00% average bit instability and 22/40 keys recovered. Board 5223 got 4.12% instability and 32/40 keys recovered. The pipeline works as described.
+
+Correction 2: Last week I assumed nobody checked if the two boards were actually unique from each other. That was wrong. Their code already does this comparison, I just missed it. I ran it: 50.35% of bits differ between board 1724 and board 5223's majority patterns. That's close to the ideal 50%, which is a good sign the boards really are unique. It just wasn't shown on any slide.
+
+One caveat: this only compares the two boards' averaged patterns, not every individual reading against every other. A more thorough check would compare all 40 readings from board 1724 against all 40 from board 5223. I haven't done that yet.
+
+New issue I found: the way they test the 22/40 and 32/40 result is biased in its own favor. They build the reference pattern from all 40 readings (majority vote), then test that same reference against those same 40 readings. That's testing on the data used to build the answer key. A fairer test would build the reference from some trials and test only on trials it hasn't seen. I expect the real success rate is lower than 22/40 and 32/40 once this is fixed.
+
+Sanity check: I counted zeros vs. ones in one reading and got 49.7% ones. Close to 50/50, which means the SRAM region isn't contaminated by leftover program data.
+
+Next steps
+Run the proper comparison: every board 1724 reading against every board 5223 reading.
+Rebuild the key recovery test with a held-out set, so the reference and the test data don't overlap.
+Use the per-bit stability scores they already calculated to drop the least stable bits before building keys.
