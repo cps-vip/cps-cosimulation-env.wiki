@@ -260,10 +260,5 @@ make all-install
   * Pi converts these into a `nav_msgs/Odometry` message.
   * This odometry is what feeds into `robot_localization`'s EKF along with the IMU.
 * PCB progress:
-  * [what got done on footprints / layout this week]
-  * [any decisions made about expansion headers]
-* Next steps:
-  * Measure track width and wheel radius on the chassis.
-  * Finalize the serial packet format with the team.
-  * Write and test the `/cmd_vel` subscriber node on the Pi.
-  * [PCB next step]
+  * Working on getting a ready made PCB.
+  * Hardware side of things going to add header and see if any new parts need to be printed to accommodate for out new PCB.
