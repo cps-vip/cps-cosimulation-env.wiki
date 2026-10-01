@@ -80,4 +80,4 @@
   - Which evaluation metrics should we use?
 - **Supporting Materials**
 
-<img width="2722" height="1197" alt="PLC_Vuln_Research" src="https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf" />
+<img alt="PLC_Vuln_Research" src="https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf" width="100%"/>
