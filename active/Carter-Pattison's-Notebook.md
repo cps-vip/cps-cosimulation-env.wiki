@@ -43,6 +43,21 @@
 * Ship board to Zeus or hook to ResearchNet?
 * Could we use it while hooked to a server?
 
+## Week 6
+
+### Entry 1
+
+* Looked into MCP for Ghidra
+* As well as an eval harness for this
+
+### Entry 2
+
+* 
+<img width="951" height="846" alt="image" src="https://github.com/user-attachments/assets/412fd463-c312-47be-812c-d7f7a1fcd929" />)
+* https://github.com/clearbluejar/pyghidra-mcp
+* Seems good for LLMs; headless, containerized, and relatively simple.
+* Mainly just waiting for physical 5380.
+
 
 # Spring 2026
 # Week 1
