@@ -262,3 +262,10 @@ make all-install
 * PCB progress:
   * Working on getting a ready made PCB.
   * Hardware side of things going to add header and see if any new parts need to be printed to accommodate for out new PCB.
+### Entry 11
+* Working on drafting a PCB design based on last year's PCB and current specifications.
+* Do research on making an STM32 blank and keeping it inactive until the module is further developed.
+* Use Sabina's notebook for PCB reference. See reference images below.
+<img width="1002" height="1042" alt="image" src="https://github.com/user-attachments/assets/78c9f14f-e166-438b-8a58-22dfc12afcac" />
+
+<img width="932" height="896" alt="image" src="https://github.com/user-attachments/assets/74007c1f-0c5b-4ac5-82a3-f26fbc2a60c3" />
