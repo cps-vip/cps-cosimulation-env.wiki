@@ -75,7 +75,9 @@ Other important matters for the robots are robot hardware for ground traversal, 
 ## Week 6
 
 ### Entry 1
-- spent some time mapping how software side interact with the hardware as I couldn't follow the meeting discussion. I drew flow diagram to understand the different components of the robot. 
+- spent some time mapping how software side interact with the hardware as I couldn't follow the meeting discussion. I drew flow diagram to understand the different components of the robot. We discussed in the meeting that STM32 microprocessor is replaced by Zynq 7000 or FPGA. 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/be8c3f88-847c-4ee2-8466-f2c7b5ed4fd5" />
+- traced through the software found [GitHub](https://github.com/cps-vip/cosim-fault-injection) and found two limitation. The current only gets received from phase A, but not phase B or C. The coordinate is right now fixed to (-5,3) so it would need to be changed to reflect actual robot location.
+- I cloned the (https://github.com/cps-vip/cosim-fault-injection) with added changes from Favour onto Docker with unified code to run the terminal, so I don't have to keep running 4 terminals every time. 
 
 
