@@ -76,6 +76,6 @@ Other important matters for the robots are robot hardware for ground traversal, 
 
 ### Entry 1
 - spent some time mapping how software side interact with the hardware as I couldn't follow the meeting discussion. I drew flow diagram to understand the different components of the robot. 
-<img width="997" height="792" alt="image" src="https://github.com/user-attachments/assets/be8c3f88-847c-4ee2-8466-f2c7b5ed4fd5" />
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/be8c3f88-847c-4ee2-8466-f2c7b5ed4fd5" />
 
 
