@@ -72,3 +72,10 @@ Other important matters for the robots are robot hardware for ground traversal, 
 
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/1d222f99-a49e-4a95-9853-758f43105b9a" />
 
+## Week 6
+
+### Entry 1
+- spent some time mapping how software side interact with the hardware as I couldn't follow the meeting discussion. I drew flow diagram to understand the different components of the robot. 
+<img width="997" height="792" alt="image" src="https://github.com/user-attachments/assets/be8c3f88-847c-4ee2-8466-f2c7b5ed4fd5" />
+
+
