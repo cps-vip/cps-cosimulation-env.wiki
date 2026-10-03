@@ -6,6 +6,7 @@
 
 ## Week 2
 ### Entry 1
+**GOAL:** Borrow design elements from the current state of AI vulnerability research in general and as applied to PLCs. This goal is considered done when an architecture is created from the chosen design elements.
 * Gave Carter and the greater team a list of articles that I have been collecting to understand the state of the art in finding vulnerabilities in PLCs using AI/ML.
 * Reviewed the article here: https://arxiv.org/pdf/2605.02346 (APIOT)
   - APIOT automates vulnerability discovery, exploitation, mitigation, and verification in OT environments through a purple team framework.
