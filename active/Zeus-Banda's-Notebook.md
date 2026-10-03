@@ -40,6 +40,7 @@
 
 ## Week 5
 ### Entry 1
+- **GOAL:** Design an analysis system architecture for this project that maximizes verifiability and handles redundant and timed-out tool calls. This goal is considered done when open questions I-IV, VI, and VII are answered.
 - Created a diagram showing the working architecture for the experimental design. I will update it as findings from the literature suggest architectural changes might benefit the efficiency or accuracy of our results.
 - **Architectural Design Elements**
   - **Research Inputs:** Firmware images and revisions, protocol specifications, traffic captures, target configurations, and lab observations.
@@ -70,14 +71,17 @@
   - **[Happe and Cito, Reviewed in Week 3](https://arxiv.org/pdf/2504.10112v2)**
     - Influenced the plan to record model and tool settings, record results at each step, repeat tests, and include a tools-only baseline.
 - **Open Questions**
-  - How should the system be orchestrated?
-  - How should the overseer assign work and track dependencies?
-  - How should agents exchange candidate findings and supporting records?
-  - How should the coordinator establish links between traffic, payloads, firmware, and input-handling code?
-  - Which tasks can run in parallel?
-  - How should failed or incomplete tasks return for more work?
-  - Where should we store candidate findings and failed verification attempts?
-  - Which evaluation metrics should we use?
+  1. How should the system be orchestrated?
+  2. How should the overseer assign work and track dependencies?
+  3. How should agents exchange candidate findings and supporting records?
+  4. How should the coordinator establish links between traffic, payloads, firmware, and input-handling code?
+  5. Which tasks can run in parallel?
+  6. How should failed or incomplete tasks return for more work?
+  7. Where should we store candidate findings and failed verification attempts?
+  8. Which evaluation metrics should we use?
 - **Supporting Materials**
 
 <img alt="PLC_Vuln_Research" src="https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf" width="100%"/>
+
+## Week 6
+### Entry 1
