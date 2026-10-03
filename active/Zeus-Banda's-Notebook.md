@@ -29,7 +29,7 @@
   - Progress should be measured by what the agent accomplished.
   - Using vulnerabilities disclosed after a model’s training cutoff does not rule out contamination, since related research or exploit information may have been available earlier. Something I suspect also is that organizations tend to have best practices and individuals have their own preferences when coding this means that if a vulnerable segment of code exists, it is likely to appear elsewhere.
   - This supports building a tools-only baseline for our project before measuring whether AI improves the results.
-- Gaps observed
+  - Gaps observed
     - This focused on how offensive security tools are evaluated rather than directly testing whether AI improves vulnerability discovery.
     - The reviewed environments focused primarily on Linux, Windows, web applications, and CTF challenges versus PLC firmware.
     - Some reported counts were inconsistent. Table 3 listed 26 tasks for the NYU CTF dataset, while the text listed 200.
