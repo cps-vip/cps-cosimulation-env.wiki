@@ -57,6 +57,27 @@ Outside of PCB design, I also decided to start learning Verilog due to the FPGA.
 
 https://hdlbits.01xz.net/wiki/Main_Page
 
+## Week 5
+
+### Entry 5
+
+This week, the ROS/HELICS team began to iron down the tasks needed to be completed to make progress on the robot. We began to meet with our specific sub teams to understand what we needed to do to get started. 
+
+During class, I was made aware that not too many changes are necessary to make to the design in regards to the switch from the STM32 to the FPGA because of a dev board that will be placed on the robot. However, the PCB team also realized that before we could make any significant changes to the robot design, we would have to look at the physical robot. We made plans to see this robot during the next class. 
+
+The changes that need to made to the robot according to the previous team and some analysis are:
+- Shaft cut to prevent overflow
+- Reprint of the back wheels
+- Shaft mount for the right motor
+- Rewiring
+
+Since I do not have any experience with CAD modeling, I made sure to watch tutorials for different designs to practice and hone my skills before the actual design changes are made after viewing the robot. I used Too Tall Toby's tutorials which were also recommended to Sabina previously. I began with the initial beginner design given in the first practice tutorial, before moving on to more advanced designs. Right now, I am currently practicing with a sheet metal design pictured below.
+
+<img width="1469" height="822" alt="Screenshot 2026-10-06 at 1 12 47 AM" src="https://github.com/user-attachments/assets/4caee91f-841f-4f42-af24-a7277f8fac06" />
+
+
+
+
 
 
 
