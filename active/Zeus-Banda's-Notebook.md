@@ -23,6 +23,7 @@
 
 ## Week 3
 ### Entry 1
+**GOAL:** Borrow design elements from the current state of AI vulnerability research in general and as applied to PLCs. This goal is considered done when an architecture is created from the chosen design elements.
 * Reviewed the article here: https://arxiv.org/pdf/2504.10112v2
   - Happe and Cito reviewed 19 articles covering 18 offensive security prototypes and their testing environments.
     - All 18 measured whether a task succeeded, but only six tracked progress through individual steps and only one included a human baseline.
@@ -86,3 +87,25 @@
 
 ## Week 6
 ### Entry 1
+- **GOAL:** Choose 5069-L320ER firmware revisions for comparison and find out how to download them. This goal is considered done when the revisions, notices, and access blocker are documented.
+- Used Rockwell's [Product Compatibility and Download Center (PCDC)](https://compatibility.rockwellautomation.com/Pages/MultiProductFindDownloads.aspx?crumb=112&refSoft=1&versions=65839,66365,65674,63829,66358,65555,63026,66351,65395,61839) to look for firmware for the 5069-L320ER, Series A, a CompactLogix 5380 controller.
+- Created a Rockwell account with my Georgia Tech address. The Engineer role was approved, but downloads remain blocked because the account is not linked to an approved location. I selected ten revisions but have not downloaded the files yet.
+- **Firmware Selection**
+  - Selected ten revisions: 38.011, 37.013, 37.012, 37.011, 36.014, 36.013, 36.011, 35.017, 35.016, and 35.011.
+  - This gives me revisions across four major lines and four adjacent comparisons within a line: 37.011/37.012, 37.012/37.013, 36.013/36.014, and 35.016/35.017.
+  - The green checks in the PCDC grid show compatibility with Studio 5000 Logix Designer. They do not show whether my account can download the firmware.
+- **Important Notice**
+  - Seven selected revisions showed an Important Notice. I opened all seven and found the same notice each time, pointing to Rockwell's [PN1494 VxWorks advisory](https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1494.html) about the URGENT/11 CVE group.
+  - Rockwell's advisory identifies the CompactLogix 5380 family as using the VxWorks real-time operating system (RTOS), so I know the RTOS before opening a firmware image. I plan to look for the VxWorks network stack components in the firmware images and compare them across revisions.
+  - PN1494 lists 30.015, 31.013, or 32.013 and later as the upgrade path for CompactLogix 5380 (5069-L3). Every selected revision is above those levels. The notice still appears beside 38.011, so its presence alone does not mean that revision is affected.
+  - Rockwell's affected-products table marks eight CVEs for the 5069-L3 family: CVE-2019-12256, -12258, -12260, -12261, -12262, -12263, -12264, and -12265. None of the selected revisions gives me a known affected version for this advisory.
+- **Acquisition Blocker**
+  - I asked Hayden on Discord on October 6 for the BPID needed to link my account to the correct location.
+  - Some retired revisions show Available downloads instead of Download firmware now. I do not yet know whether that link will provide the image once my account is linked.
+- **Open Questions**
+  - Can I download the retired revisions through Available downloads?
+  - Why do some newer revisions in the 35, 36, and 37 lines lack the notice while earlier revisions display it?
+- **Next Step**
+  - Resolve the account-location issue. For each acquired file, keep the vendor filename and record the catalog number, revision, download date, source link, file size, and SHA-256 hash before analysis.
+- **Supporting Materials**
+  - [Rockwell PN1494 advisory](https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1494.html)
