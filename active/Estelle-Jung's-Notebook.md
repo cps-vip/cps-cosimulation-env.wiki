@@ -282,7 +282,7 @@ In digital there are two types of elements, combinational and sequential. Of cou
 ###Entry 3
 > Verilog Learning part 2
 
-Always blocks as implied by the name always execute and it should have a delay associated with it also known as **Sensitive list** - tells the always block when to execute the code. THe @ symbol is reserved for this block and will be triggered at the condition in the following parathesis. the <= operator is sequential and  = is combinational. Where = updates immediately and <= reads the value before the edge condition and updates the left variables in parallel.
+**Always blocks** as implied by the name always execute and it should have a delay associated with it also known as **Sensitive list** - tells the always block when to execute the code. THe @ symbol is reserved for this block and will be triggered at the condition in the following parathesis. the <= operator is sequential and  = is combinational. Where = updates immediately and <= reads the value before the edge condition and updates the left variables in parallel.
 e.g \
 `always @(posedge clk) begin \
   q1 <= d; \
@@ -292,13 +292,13 @@ end \`
 
 All three end up equal to value of the previous variable before the clock edge.
 
-<img width="629" height="271" alt="image" src="https://github.com/user-attachments/assets/6af20194-413e-4aa0-b666-bcea789b97f5" />
+<img width="430" height="180" alt="image" src="https://github.com/user-attachments/assets/6af20194-413e-4aa0-b666-bcea789b97f5" />
 
 
-An assign statement is used for modeling only combinational logic and it is executed continuously.
+An **assign statement** is used for modeling only combinational logic and it is executed continuously.
 
 
-Low impedance - the output actively pushes the wire to 0 or 1. Current can flow easily, so it controls the wire.
-High impedance - huge resistance, so almost no current flows. The output has no influence on the wire, as if you cut it off with a switch.
+**Low impedance** - the output actively pushes the wire to 0 or 1. Current can flow easily, so it controls the wire.
+**High impedance** - huge resistance, so almost no current flows. The output has no influence on the wire, as if you cut it off with a switch.
 
-Functions and tasks are equivalent to functions in other programming languages. They both have the same syntax, but tasks can have delays whereas functions are used for combinational logic. Additionally functions can return a value while tasks can not.
+**Functions and tasks** are equivalent to functions in other programming languages. They both have the same syntax, but tasks can have delays whereas functions are used for combinational logic. Additionally functions can return a value while tasks can not.
