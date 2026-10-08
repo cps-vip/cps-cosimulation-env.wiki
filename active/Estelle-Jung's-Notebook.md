@@ -281,6 +281,7 @@ In digital there are two types of elements, combinational and sequential. Of cou
 
 ###Entry 3
 > Verilog Learning part 2
+
 Always blocks as implied by the name always execute and it should have a delay associated with it also known as **Sensitive list** - tells the always block when to execute the code. THe @ symbol is reserved for this block and will be triggered at the condition in the following parathesis. the <= operator is sequential and  = is combinational. Where = updates immediately and <= reads the value before the edge condition and updates the left variables in parallel.
 e.g\
 `always @(posedge clk) begin\
