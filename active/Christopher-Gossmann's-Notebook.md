@@ -136,3 +136,17 @@ python3 harness.py --runs 3 --samples 10 --warmup 3 --max-seconds 900 --output-d
 * Now I also needed to search for a second tool option for collecting timing or clock cycles data.
 * Another option I looked into is `xctrace`, which is Apple's command line interface for recording and exporting Instruments traces. This is useful for not using a visual application and just use the command line.
 * The main thing to check next is whether my exact Mac model supports the newer Processor Trace workflow, or whether I should rely on CPU Counters/CPU Profiler instead. Here's the [`xctrace` manual page](https://keith.github.io/xcode-man-pages/xctrace.1.html).
+
+## Week 6
+
+### Entry 1
+
+* This week I had a shoulder surgery for a Bankart repair and Hill Sachs repair, which limited how much technical work I could do, so I focused on a smaller research task.
+* I reviewed `dudect`, a tool and methodology for detecting timing leakage by comparing timing distributions for different classes of inputs. This looks useful because it can help detect if there's still timing-leakage with unamplified timing.
+* The main thing this could be useful for is to help us test whether the vulnerable comparison leaks timing information before trying to turn that leakage into full password recovery. Supporting artifact: [dudect GitHub repository](https://github.com/oreparaz/dudect).
+
+### Entry 2
+
+* I also looked at the Rust `subtle` as a potential tool.
+* The `subtle::ConstantTimeEq` trait is relevant because our project eventually needs to compare the vulnerable early-exit password checker against a protected version. By using this we make the compiler avoid optimizations in the assembly that could cause timing leakage of information.
+* One important limitation is that `ConstantTimeEq` breaks when slice lengths are different, so in the future we should always keep the password inputs fixed-length when evaluating timing behavior. Supporting artifact: [`subtle::ConstantTimeEq` documentation](https://docs.rs/subtle/latest/subtle/trait.ConstantTimeEq.html).
