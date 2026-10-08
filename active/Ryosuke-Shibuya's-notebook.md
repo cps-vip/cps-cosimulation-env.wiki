@@ -85,8 +85,16 @@ Other important matters for the robots are robot hardware for ground traversal, 
 ## Week 7
 
 ### Entry 1
-- worked on software workflow from Grid-LabD detecting a fault, Helics sending the coordinate of the fault, waypoint_publisher.py sending a goal, NAV2 plans a route, and Gazebo robot drives to the fault. I found that the simulation was running properly, but the robot wasn't navigating to the fault location. So, I edited the waypoint_publisher.py. 
+- worked on software workflow from Grid-LabD detecting a fault, Helics sending the coordinate of the fault, waypoint_publisher.py sending a goal, NAV2 plans a route, and Gazebo robot drives to the fault. I found that the simulation was running properly, but the robot wasn't navigating to the fault location. So, I edited the waypoint_publisher.py and added a call-back function.
 ```log
 ~/ros2_ws/src/NAV2/src/vipnav/node/waypoint_publisher.py
 ```
-
+Specifically I changed from 
+```python
+self.nav_to_pose_client.send_goal_async(goal_msg)
+```
+to
+```python 
+future = self.nav_to_pose_client.send_goal_async(goal_msg)
+future.add_done_callback(self.goal_response_callback)
+```
