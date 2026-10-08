@@ -35,6 +35,37 @@
 * Working on picking up from where last semester's team left off
 * No image or tool for this week as we were gearing up for getting started this week and really syncing up. We will start in earnest next week
 
+## 10/05/2026
+
+### Entry 1
+* Reviewed Hayden’s suggestions about collecting repeated timing measurements, investigating variation, and accounting for CPU core selection and context switching
+* Created a deliberately vulnerable password checker that returns when it encounters an incorrect character
+* Used the synthetic password `cabd` and alphabet `abcd` for a controlled experiment
+<img width="1500" height="920" alt="image" src="https://github.com/user-attachments/assets/11f52318-8842-4596-b761-b52142d6cd3b" />
+
+### Entry 2
+* Implemented a native C measurement backend for Windows, with Python handling the experiment and saving results
+* Recorded TSC ticks, Windows thread cycle counts, and elapsed nanoseconds as separate measurements
+* Pinned the experiment to logical CPU 0 to reduce migration and recorded endpoint migration indicators
+* Learned that TSC ticks are not necessarily actual CPU execution cycles
+<img width="1500" height="920" alt="image" src="https://github.com/user-attachments/assets/f39d17f9-2798-4b2c-8b0b-d284d1fe9f92" />
+
+### Entry 3
+* Implemented an attack that tests each possible character and selects the one with the highest median timing
+* Collected 400 batches per candidate, with 1,000 checker calls per batch
+* Successfully recovered `cabd` without artificial timing amplification
+* Measured `ca` at 16.334 median TSC ticks per call, compared with approximately 12.01 for `cb`, `cc`, and `cd`
+<img width="1500" height="920" alt="image" src="https://github.com/user-attachments/assets/904fa7d1-afa6-45a1-a8d5-73c6308e1048" />
+
+
+### Entry 4
+* Tested a fixed-work comparison checker that examines every character instead of returning at the first mismatch
+* The comparison attack guessed `adcc`, which failed verification; both correctness tests passed
+* Compared timing distributions and saved the raw measurements for further analysis
+* Planned repeated experiments with different passwords and sessions before investigating a machine-learning model
+* Mac support and explicit context-switch measurement remain future work
+<img width="1500" height="920" alt="image" src="https://github.com/user-attachments/assets/6b49fda8-6591-44ee-a565-52e271359c2e" />
+
 # 04/23/2026
 * Prepared for the final presentation.
 * Made the slides. Practiced the slides.
