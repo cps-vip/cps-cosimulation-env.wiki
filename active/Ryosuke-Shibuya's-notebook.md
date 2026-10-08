@@ -85,7 +85,7 @@ Other important matters for the robots are robot hardware for ground traversal, 
 ## Week 7
 
 ### Entry 1
-- worked on software workflow from Grid-LabD detecting a fault, Helics sending the coordinate of the fault, waypoint_publisher.py sending a goal, NAV2 plans a route, and Gazebo robot drives to the fault. I found that the simulation was running properly, but the robot wasn't navigating to the fault location. So, I edited the waypoint_publisher.py and added a call-back function.
+- worked on software workflow from Grid-LabD detecting a fault, Helics sending the coordinate of the fault, waypoint_publisher.py sending a goal, NAV2 plans a route, and Gazebo robot drives to the fault. I found that the simulation was running properly, but the robot wasn't navigating to the fault location. So, I edited the waypoint_publisher.py and added a call-back function to report whether Nav2 accepts or rejects navigation goals.
 ```log
 ~/ros2_ws/src/NAV2/src/vipnav/node/waypoint_publisher.py
 ```
@@ -98,3 +98,29 @@ to
 future = self.nav_to_pose_client.send_goal_async(goal_msg)
 future.add_done_callback(self.goal_response_callback)
 ```
+Results:
+- Nav2 initially accepted a goal at (1.5, 0.5).
+- Later goals were rejected because the navigation action server was inactive.
+- The logs also showed missing coordinate transforms.
+
+This confirmed that the HELICS was sending to ROS2 properly, but Nav2 wasn't fully ready.
+
+- Discovered missing Gazebo-to-ROS2 connections. /odom and /clock had no publisher and /tf was missing /odom -> base_link transform. Gazebo was producing odometry, yet ROS2 wasn't receiving it. Manual temporary bridges worked and confirmed that each connection worked.
+```log
+~/ros2_ws/src/NAV2/src/vipnav/launch/launch_sim.launch.py
+```
+Specifically I changed from 
+```python
+arguments=[
+    "--ros-args",
+    "-p",
+    f"config_file:={bridge_params}",
+],
+```
+to
+```python 
+parameters=[{"config_file": bridge_params}],
+```
+The required bridge topics were now being published after launch. We still need to verify whether the four TF publishers include any conflicting transforms. 
+- other updates: NAV2 is active, the robot was being commanded to remain stationary at that instant, the odom → base_link transform is available, but the map frame is missing in the logs we inspected. SLAM Toolbox normally provides map → odom, so that is what we need to investigate next.
+
