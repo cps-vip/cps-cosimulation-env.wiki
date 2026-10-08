@@ -239,3 +239,25 @@ Next steps
 Run the proper comparison: every board 1724 reading against every board 5223 reading.
 Rebuild the key recovery test with a held-out set, so the reference and the test data don't overlap.
 Use the per-bit stability scores they already calculated to drop the least stable bits before building keys.
+
+## Week 6
+### Entry 1
+We are shifting from SRAM pufs to FPGA (AMD PYNQ-Z2) based puff. FGPA's are high versatile and high performance kind of integrated circuit compared to your CPU or GPU's which are application specific integrated circuits. This reconfigurable versatility is achieved through an array of fixed programmable logic blocks (PLBs) and flexible interconnects that can be configured to perform either complex operations or to serve as simple logic gates. Source: [fgpas](https://www.ibm.com/think/topics/field-programmable-gate-arrays)
+
+### Entry 2
+Verilog is a Hardware description language (HDL) used for designing integrated circuits. Without it we start from state machines -> truth tables with state transitions -> K-maps -> optimized circuits but with Verilog we can go from state machines -> Verilog -> optimized circuits. 
+**Module** - the equivalent of functions with returns. This is a reserved word in Verilog in which we refer to these "black boxes" as such (things regarding inputs and outputs with its own internal logic working).
+E.g. [Arbiter](https://www.asic-world.com/verilog/verilog_one_day1.html#Introduction)
+<img width="319" height="153" alt="image" src="https://github.com/user-attachments/assets/63d8d99b-6b82-43d2-b71d-10fdceeab5c8" />
+`<html>
+<body>
+<!--StartFragment-->
+1 module arbiter (   2 // Two slashes make a comment line.   3 clock      , // clock   4 reset      , // Active high, syn reset   5 req_0      , // Request 0   6 req_1      , // Request 1   7 gnt_0      , // Grant 0   8 gnt_1        // Grant 1   9 );  10 //-------------Input Ports-----------------------------  11 // Note : all commands are semicolon-delimited  12 input           clock               ;  13 input           reset               ;  14 input           req_0               ;  15 input           req_1               ;  16 //-------------Output Ports----------------------------  17 output        gnt_0                 ;  18 output        gnt_1                 ;
+--
+
+
+<!--EndFragment-->
+</body>
+</html>`
+
+
