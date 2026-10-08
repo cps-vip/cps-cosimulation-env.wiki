@@ -83,6 +83,11 @@ This week, the ROS/HELICs team began to start completing the tasks that were iro
 
 Specifically, the PCB team worked on scheduling a good time for a visit to the makerspace and more discussion. Due to the disturbance of fall break, there was a slight hindrance and therefore we were not able to meet before the VIP class this week. However, we have plans to meet Friday in order to start the 3d-printing. 
 
+These are the changes that we will mainly focus on at the makerspaces:
+- Shaft cut to prevent overflow
+- Reprint of the back wheels
+- Shaft mount for the right motor
+
 This week I mainly continued to personally work on CAD modeling. I worked on furthering my skills. I started with beginner tutorials like I described last time, and am now moving on to more specific models. Currently, I am workin on a sheet model design. This is the work for it midway below. I spent quite a lot of time on this but I am having a few issues with it which required a lot of reconstructing on my end.
 
 <img width="1469" height="822" alt="Screenshot 2026-10-06 at 1 12 47 AM" src="https://github.com/user-attachments/assets/4caee91f-841f-4f42-af24-a7277f8fac06" />
