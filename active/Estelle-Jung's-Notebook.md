@@ -302,3 +302,10 @@ An **assign statement** is used for modeling only combinational logic and it is 
 **High impedance** - huge resistance, so almost no current flows. The output has no influence on the wire, as if you cut it off with a switch.
 
 **Functions and tasks** are equivalent to functions in other programming languages. They both have the same syntax, but tasks can have delays whereas functions are used for combinational logic. Additionally functions can return a value while tasks can not.
+
+**Test Benches**
+testing the code. '$finish' terminates and '$monitor' monitors the changes in the signal list and print s them in format we want.
+
+## Week 6
+### Entry 1
+Our goal is to ? get an oscillator running and read the output? I need to read more on the paper provided
