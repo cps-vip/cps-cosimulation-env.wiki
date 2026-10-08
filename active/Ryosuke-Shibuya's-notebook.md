@@ -82,4 +82,11 @@ Other important matters for the robots are robot hardware for ground traversal, 
 
 - I cloned the (https://github.com/cps-vip/cosim-fault-injection) with added changes from Favour onto Docker with unified code to run the terminal, so I don't have to keep running 4 terminals every time. 
 
+## Week 7
+
+### Entry 1
+- worked on software workflow from Grid-LabD detecting a fault, Helics sending the coordinate of the fault, waypoint_publisher.py sending a goal, NAV2 plans a route, and Gazebo robot drives to the fault. I found that the simulation was running properly, but the robot wasn't navigating to the fault location. So, I edited the waypoint_publisher.py. 
+```log
+~/ros2_ws/src/NAV2/src/vipnav/node/waypoint_publisher.py
+```
 
