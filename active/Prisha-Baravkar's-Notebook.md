@@ -88,3 +88,56 @@ This week, I focused on short-term goal 1: building a working knowledge of SRAM 
 
 [SRAM_PUFs_Reliability_Fuzzy_Extractors_BCH.pdf](https://github.com/user-attachments/files/32928304/SRAM_PUFs_Reliability_Fuzzy_Extractors_BCH.pdf)
 
+## Week 6 
+
+### Entry 1 
+
+This week, I read through one of the research papers sent by our instructor (Hayden) and looked further into PUFs in general, specifically RO PUFs. Following are the notes I made based on my readings: 
+
+Problem
+* Chips need secret keys, which are usually stored in fuses or EEPROM.
+* A stored key is always sitting there, so an attacker can physically read it.
+* Protecting it needs expensive tamper-sensing hardware.
+
+Idea
+* PUF (Physical Unclonable Function): get the key from random manufacturing differences in the chip instead of storing it.
+* Every chip is slightly different, so its PUF output is unique, unpredictable and uncloneable.
+* The key only exists while the chip is on. There’s nothing stored to steal.
+
+Ring Oscillator (RO) PUF
+* Build many identical ring oscillators. Each one runs at a slightly different speed due to manufacturing.
+* To make a bit, compare two oscillators: A faster than B gives 1, otherwise 0.
+* It’s easy to build on an FPGA, with no careful layout needed.
+* Use each oscillator once to keep bits independent (256 oscillators → 128 bits).
+
+Reliability fix: masking
+* Heat or voltage changes can make close-speed pairs swap order, which flips the bit.
+* Fix: out of every 8 pairs, keep only the one with the biggest speed gap.
+* Save which pairs you picked (public info).
+
+Key generation
+Problem: PUF output is slightly noisy, but a crypto key must match exactly every time.
+
+Setup (once): read the PUF and save an error-correcting syndrome (a hint for fixing flipped bits). It’s public, so it can be stored anywhere.
+Every use: read the PUF, fix the flipped bits with the syndrome, then hash the result into a key.
+For AES, use the hash directly as the key.
+For RSA, use it as the seed for key generation.
+
+Leakage: the syndrome leaks some bits, so generate extra.
+
+BCH(127,64,21): 127 bits read, 64 bits stay secret.
+It corrects up to 10 errors.
+
+Results (15 FPGAs)
+* Different chips: 46% of bits differ (ideal is 50%).
+* Same chip at worst-case temperature and voltage: 0.48% of bits differ.
+* Key regeneration fails less than 5×10⁻¹¹ of the time.
+
+BOTTOM LINE: Random chip flaws give a fingerprint. Error correction makes it stable, and hashing turns it into a key that’s never stored.
+
+My next planned step is to try and build a simple RO PUF in Verilog on an FPGA: 
+1. Make 2 ring oscillators, then add counters and a comparator to get 1 bit.
+2. Use (* keep *) / DONT_TOUCH so the tools don’t optimize the oscillator loops away.
+3. Scale to about 16 pairs and read the bits over UART or LEDs.
+4. Measure how stable the bits are on one board, and how different they are across two boards.
+5. Stretch goal: add masking, simple error correction and a hash to get a stable key.
