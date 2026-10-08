@@ -71,11 +71,21 @@ The changes that need to made to the robot according to the previous team and so
 - Shaft mount for the right motor
 - Rewiring
 
-Since I do not have any experience with CAD modeling, I made sure to watch tutorials for different designs to practice and hone my skills before the actual design changes are made after viewing the robot. I used Too Tall Toby's tutorials which were also recommended to Sabina previously. I began with the initial beginner design given in the first practice tutorial, before moving on to more advanced designs. Right now, I am currently practicing with a sheet metal design pictured below.
+Since I do not have any experience with CAD modeling, I made sure to watch tutorials for different designs to practice and hone my skills before the actual design changes are made after viewing the robot. I used Too Tall Toby's tutorials which were also recommended to Sabina previously. I began with the initial beginner design given in the first practice tutorial, before moving on to more advanced designs. 
+
+<img width="1470" height="819" alt="Screenshot 2026-10-08 at 3 12 36 PM" src="https://github.com/user-attachments/assets/c9d56301-40bf-4a59-9586-1f9c8a24b64e" />
+
+## Week 6
+
+### Entry 6
+
+This week, the ROS/HELICs team began to start completing the tasks that were ironed out. 
+
+Specifically, the PCB team worked on scheduling a good time for a visit to the makerspace and more discussion. Due to the disturbance of fall break, there was a slight hindrance and therefore we were not able to meet before the VIP class this week. However, we have plans to meet Friday in order to start the 3d-printing. 
+
+This week I mainly continued to personally work on CAD modeling. I worked on furthering my skills. I started with beginner tutorials like I described last time, and am now moving on to more specific models. Currently, I am workin on a sheet model design. This is the work for it midway below. I spent quite a lot of time on this but I am having a few issues with it which required a lot of reconstructing on my end.
 
 <img width="1469" height="822" alt="Screenshot 2026-10-06 at 1 12 47 AM" src="https://github.com/user-attachments/assets/4caee91f-841f-4f42-af24-a7277f8fac06" />
-
-
 
 
 
