@@ -249,15 +249,24 @@ Verilog is a Hardware description language (HDL) used for designing integrated c
 **Module** - the equivalent of functions with returns. This is a reserved word in Verilog in which we refer to these "black boxes" as such (things regarding inputs and outputs with its own internal logic working).
 E.g. [Arbiter](https://www.asic-world.com/verilog/verilog_one_day1.html#Introduction)
 <img width="319" height="153" alt="image" src="https://github.com/user-attachments/assets/63d8d99b-6b82-43d2-b71d-10fdceeab5c8" />
-`<html>
-<body>
-<!--StartFragment-->
-1 module arbiter (   2 // Two slashes make a comment line.   3 clock      , // clock   4 reset      , // Active high, syn reset   5 req_0      , // Request 0   6 req_1      , // Request 1   7 gnt_0      , // Grant 0   8 gnt_1        // Grant 1   9 );  10 //-------------Input Ports-----------------------------  11 // Note : all commands are semicolon-delimited  12 input           clock               ;  13 input           reset               ;  14 input           req_0               ;  15 input           req_1               ;  16 //-------------Output Ports----------------------------  17 output        gnt_0                 ;  18 output        gnt_1                 ;
---
+<img width="434" height="355" alt="image" src="https://github.com/user-attachments/assets/3ec2d7f3-4153-4914-a318-a0d233175661" />
+_Direction of port can be denoted alongside ports in Verilog 2001._
 
+Another important port type not shown is bidirectional ports. Labeled as: inout [endianness] "name of port".
 
-<!--EndFragment-->
-</body>
-</html>`
+**Driver** - is a datatype which can either store a value (register) or one that can transition electrons through (wire).
+
+Operators are the same as C. While control statements follow the same logic as C too (if, else, repeat, while, for, case) it is important to be careful that the logic itself is feasible or outputs properly in hardware. 
+
+If-else statements can result in a latch (a memory element) when we want to have combinational logic. Therefore it is important for the output to be defined for every possible input so that the output does not depend solely on current inputs.
+e.g.
+> always @(*) begin
+>   if (enable == 1'b1) begin
+>     data = 10;
+>   end
+>   // no else!
+> end
+_data is not defined when enable is 0_
+
 
 
