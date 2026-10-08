@@ -58,6 +58,13 @@
 * Seems good for LLMs; headless, containerized, and relatively simple.
 * Mainly just waiting for physical 5380.
 
+## Week 7
+
+### Entry 1
+
+* Researched vulnerabilities for Rockwell Automation 5370s
+
+
 
 # Spring 2026
 # Week 1
