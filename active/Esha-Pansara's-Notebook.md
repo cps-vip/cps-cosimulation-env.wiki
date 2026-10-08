@@ -170,19 +170,24 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 
 ### Entry 1
 * I continued investigating why the CPU cycle measurements from `mperf` varied between runs.
-* After collecting 100 measurements for 0 correct and 100 measurements for 1 correct character, I saw that there was a significant variation between runs, including some high outliers. 
+* After collecting 100 measurements for 0 correct characters and 100 measurements for 1 correct character, I saw that there was a significant variation between runs, including some high outliers. 
 ![alt](https://github.com/user-attachments/assets/e72af24c-00b0-42b5-85d0-d108b7ca8f03)
+* I noticed that the measurements were not always consistent even when I used the same password guess. 
+* This suggested that factors outside the password checker itself could be affecting the measurements.
+* I decided to investigate whether the CPU cores and system activity could be contributing to variation. 
+* Since it was fall break, I could not do much work.
+
+### Entry 2
+
 * Since I am using an Apple M1, I first checked how the CPU cores are optimized, I found that M1 has 2 types of CPU cores: 4 performance (P) cores and 4 efficiency (E) cores. Reference: https://developer.apple.com/news/?id=vk3m204o
-* I investigated whether `mperf` has an option to run the password checker on a specific type of core. 
-* Reviewed this mperf github repo: https://github.com/tmcgilchrist/mperf and it shows no option to select P-core or E-core.
+* I researched whether `mperf` has an option to run the password checker on only one type of core. 
+* I reviewed this mperf github repo: https://github.com/tmcgilchrist/mperf and found that it shows no options to select P-core or E-core.
 ![alt](https://github.com/user-attachments/assets/ebed94a6-da89-48c4-b02b-357e4dd815ce)
-* Also looked into macOS `taskpolicy` to see if it has a way to directly assign a process to P-cores or E-cores, but I could not find a direct P-core/E-core option in `taskpolicy` options. 
+* I also looked into macOS `taskpolicy` to see if it could force the password checker to use only P-cores or only E-cores, but I could not find an option for this. 
 * I used `powermetrics` to observe CPU activity and was able to confirm that both the P-core and E-core clusters were active while the system was running.
 ![alt](https://github.com/user-attachments/assets/05f2f02d-60cc-4ddc-8f9a-92299f8d8713)
 * The system was also running other processes in the background, which could contribute to variations in the measurements.
-* Based on this, I don't think directly pinning password checker to only P-core or E-core would not be straightforward using the standard macOS tools I tested. 
-
-### Entry 2
+* Based on this, I could not find a straightforward way to force the password checker to run on only P-cores or only E-cores using the standard macOS tools I tested. 
 
 ## Week Seven
 
