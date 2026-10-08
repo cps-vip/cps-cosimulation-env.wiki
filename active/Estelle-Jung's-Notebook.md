@@ -258,8 +258,8 @@ Another important port type not shown is bidirectional ports. Labeled as: inout 
 
 Operators are the same as C. While control statements follow the same logic as C too (if, else, repeat, while, for, case) it is important to be careful that the logic itself is feasible or outputs properly in hardware. 
 
-If-else statements can result in a latch (a memory element) when we want to have combinational logic. Therefore it is important for the output to be defined for every possible input so that the output does not depend solely on current inputs.
-e.g.
+If-else statements can result in a latch (a memory element) when we want to have combinational logic. Therefore it is important for the output to be defined for every possible input so that the output does not depend solely on current inputs. Same for Case statements.
+e.g.\
 ` always @(*) begin`\
    `if (enable == 1'b1) begin`\
      `data = 10;`\
@@ -267,6 +267,18 @@ e.g.
    `// no else!`\
  `end`\
 _data is not defined when enable is 0_
+
+"
+In digital there are two types of elements, combinational and sequential. Of course we know this. But the question is "How do we model this in Verilog ?". Well Verilog provides two ways to model the combinational logic and only one way to model sequential logic.
+  
+  * Combinational elements can be modeled using assign and always statements.
+  * Sequential elements can be modeled using only always statement.
+  * There is a third block, which is used in test benches only: it is called Initial statement.
+
+" Source:[Variable assignment](https://www.asic-world.com/verilog/verilog_one_day2.html)
+
+**Initial Blocks** - executed once at start of simulation. Used in writing test benches, if there are multiple of these blocks all are executed parallelly at the beginning.
+
 
 
 
