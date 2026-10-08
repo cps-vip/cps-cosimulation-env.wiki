@@ -260,12 +260,12 @@ Operators are the same as C. While control statements follow the same logic as C
 
 If-else statements can result in a latch (a memory element) when we want to have combinational logic. Therefore it is important for the output to be defined for every possible input so that the output does not depend solely on current inputs.
 e.g.
- always @(*) begin
-   if (enable == 1'b1) begin
-     data = 10;
-   end
-   // no else!
- end
+` always @(*) begin`\\
+   `if (enable == 1'b1) begin`
+     `data = 10;`
+   `end`
+   `// no else!`
+ `end`
 _data is not defined when enable is 0_
 
 
