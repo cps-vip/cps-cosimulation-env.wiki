@@ -2,7 +2,7 @@
 
 We have a server for our VIP class that can be used to run tools and access hardware. This also provides common development environment for simulation tools and software side channel experiments.
 
-The Linux server must be accessed through GT's VPN. It's IP address is 130.207.202.4. Email me to request an account. Include your GT username
+The Linux server must be accessed through GT's VPN. It's IP address is 130.207.202.21. Email me to request an account. Include your GT username
 
 Currently, it can only be accessed via SSH. The tutorials below will help you setup SSH and XForwarding. Tool specific tutorials will also be linked to help you run tools like Vivado.
 
@@ -22,7 +22,7 @@ These tutorials will help you get tools up and running on the class Linux server
 SSH (**S**ecure **Sh**ell) allows you to securely access a remote terminal over a network. The command should be available by default on all up-to-date Windows and MacOS compuaters. The most straightforward way to SSH into the VIP server is to run the following command in the system terminal.
 
 ```bash
-ssh <username>@130.207.202.4
+ssh <username>@130.207.202.21
 ```
 
 The command will prompt for your password, and, if entered correctly, you will be logged in to a remote bash terminal on the VIP server.
@@ -33,9 +33,9 @@ If you don't want to type out your username/IP address each time, you can create
 
 ```ssh-config
 Host vip
-   HostName 130.207.202.4
+   HostName 130.207.202.21
    User <username>
-   ForwardX11 yes
+   ForwardX11Trusted yes
 ```
 
 You can then login with
@@ -55,7 +55,7 @@ ssh-keygen
 Then keep pressing enter to select all the default options. To copy your public key to the VIP server, you'll have to run
 
 ```bash
-ssh-copy-id <username>@130.207.202.4
+ssh-copy-id <username>@130.207.202.21
 ```
 
 or if you setup your ssh config
@@ -70,15 +70,15 @@ ssh-copy-id vip
 
 X-Forwarding will allow you to open up graphical user interface (GUI) programs on the server.
 
-To enable X-Forwarding over SSH, you have to add the `-X` flag
+To enable X-Forwarding over SSH, you have to add the `-Y` flag
 
 First we have to add a flag:
 
 ```bash
-ssh -X <username>@130.207.202.4
+ssh -Y <username>@130.207.202.21
 ```
 
-or if you have the `ForwardX11 yes` included in your SSH config file, you can just do 
+or if you have the `ForwardX11Trusted yes` included in your SSH config file, you can just do 
 
 ```bash
 ssh vip
@@ -115,7 +115,7 @@ Mac uses XQuartz as it's the previously-official (but now community supported) X
 Now that you have the an X11-server up and running you can test it by SSHing into the server.
 
 ```bash
-ssh -X <username>@130.207.202.4
+ssh -Y <username>@130.207.202.21
 ```
 
 and running
@@ -142,16 +142,16 @@ X11 sends graphics commands over the network. If your internet connection is slo
 
 Enable compression by adding the -C flag to your SSH command:
 
-ssh -XC username@server.university.edu
+ssh -YC <username>@130.207.202.21
 
 
 Alternatively, ask your professor or TA if your server supports VS Code Remote - SSH or Jupyter Notebooks, which are usually much faster over remote connections than X11.
 
 3. "Permission denied" or Security Errors
 
-Try using -Y instead of -X:
+Try using -X instead of -Y:
 
-ssh -Y username@server.university.edu
+ssh -X <username>@130.207.202.21
 
 
 (The -Y flag enables "Trusted X11 Forwarding", which bypasses security controls that sometimes block X11 applications on modern OS versions).
