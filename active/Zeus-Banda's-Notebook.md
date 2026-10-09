@@ -109,3 +109,33 @@
   - Resolve the account-location issue. For each acquired file, keep the vendor filename and record the catalog number, revision, download date, source link, file size, and SHA-256 hash before analysis.
 - **Supporting Materials**
   - [Rockwell PN1494 advisory](https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1494.html)
+
+### Entry 2
+- **GOAL:** Review OSS-CRS for design elements we can use in our PLC research system. This goal is considered done when the design elements, results, and gaps are documented.
+- Reviewed the article here: [OSS-CRS: Liberating AIxCC Cyber Reasoning Systems for Real-World Open-Source Security](https://www.usenix.org/conference/woot26/presentation/chin).
+  - OSS-CRS is a framework for running and combining cyber reasoning system (CRS) components locally, outside the infrastructure used during DARPA's AI Cyber Challenge (AIxCC).
+  - The framework integrates components from all seven finalist teams. Table 1 shows that none of the original systems provided interfaces for combining their components with those of other systems.
+  - Work moves through three phases: prepare reusable container images -> build the target -> run the selected components.
+  - Components exchange seeds, crash-triggering inputs, patches, and candidate findings through shared files. A separate exchange service handles synchronization and deduplication using content hashes.
+  - An LLM proxy routes model requests and enforces API budgets. I want to track our AI API usage and cost.
+  - Running ATLANTIS through OSS-CRS found seven previously unknown bugs across six of eight tested projects. The authors rated one high severity, two medium, and four low. Crashes in the other two projects were not verified as security bugs.
+  - Each campaign had a 24-hour timeout, 16 CPU cores, 64 GB of RAM, and a $50 LLM budget cap. The paper does not report actual LLM spending.
+  - Our proposed system fits the CRS approach. We will start with discovery and verification, with code fixes and remediation controls in a later phase. Patching a PLC is not always possible, feasible, or economically sensible.
+  - The artifact exchange approach matches the direction of the architecture I drew in Week 5. I want our analysis scripts to produce the supporting evidence and retain them across runs, with hashes and run identifiers so we can count how often each finding appears across runs.
+  - I will rename the analysis material labeled Training in Week 5 to Knowledge Base. Findings will be added after the verifier confirms them and a human manually verifies the reproduction package. Each agent will still have instructions for its role.
+  - I am considering runs with an empty knowledge base, past CVEs, our discoveries only, and past CVEs plus our discoveries. I have not decided whether to include the discoveries-only condition.
+  - For our project, I am planning three levels: preparation covers acquisition and setup, a campaign groups repeated runs, and a run is one execution. I am starting with an arbitrary range of 50 to 100 runs per campaign and will adjust it based on diminishing returns in new verified findings. For diffing, preparation needs to cover the revisions being compared, which may involve pairs or several revisions.
+  - Our targets are closed-source PLC firmware. I plan to investigate decompilation and recompilation for analysis and testing.
+- **Gaps Observed**
+  - OSS-CRS expects a standardized build script, a containerized environment, a supported language, and at least one fuzz harness. Our PLC firmware images do not come with source code, a build script, a containerized test environment, or a harness, so we cannot use that workflow directly.
+  - The authors evaluated ATLANTIS against open-source projects. We still need to test whether the approach works on PLC firmware. The paper also leaves the benefit of combining components unmeasured.
+  - Different inputs can trigger the same defect. Recording that defect as several findings would inflate the unique-finding count and split its recurrence across separate records. I am still working out how to handle this. My current approach is to keep the full record and hash a chosen subset of fields, but I have not decided which fields to use or how to check that they identify the same defect.
+- **Open Questions**
+  - How should we determine whether different crashes have the same root cause?
+  - How can we check whether decompiled and recompiled code behaves the same as the original firmware for the tests we run?
+  - Should firmware diffing be a separate experimental condition, and how should we handle comparisons across several revisions?
+  - Which verified findings should enter the knowledge base, and when should they become available to later runs?
+  - How should test inputs be delivered to the target? We have not chosen between calling a lifted function directly, injecting packets at an emulated network interface, or sending packets to a live controller. Each would require a different setup and implementation.
+- **Supporting Materials**
+  - [Week 5 architecture diagram](https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf).
+  - [OSS-CRS paper](https://www.usenix.org/conference/woot26/presentation/chin).
