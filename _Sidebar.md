@@ -69,3 +69,10 @@
   - [[Xinyan(Rose) Jiang's Notebook|Xinyan(Rose)-Jiang's-Notebook]]
   - [[Zaeem Ahmad Notebook|Zaeem-Ahmad-Notebook]]
 </details>
+
+<details>
+<summary><b>Tutorials</b></summary>
+
+  - [[Linux Server Tutorial|Linux-Server-Tutorial]]
+  - [[Vivado Tutorial|Vivado-Tutorial]]
+</details>

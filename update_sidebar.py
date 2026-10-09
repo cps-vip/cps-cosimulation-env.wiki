@@ -52,6 +52,7 @@ def generate_sidebar():
     # Add specific directory sections
     add_directory_section("active", "Active Notebooks", expanded=True)
     add_directory_section("archive", "Archive", expanded=False)
+    add_directory_section("tutorials", "Tutorials", expanded=False)
 
     # Write to _Sidebar.md
     with open(sidebar_path, "w") as f:
