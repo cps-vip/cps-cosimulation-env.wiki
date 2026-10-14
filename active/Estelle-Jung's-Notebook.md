@@ -309,8 +309,13 @@ testing the code. '$finish' terminates and '$monitor' monitors the changes in th
 ## Week 6
 ### Entry 1
 Our goal is to ? get an oscillator running and read the output? I need to read more on the paper provided.
-I got to ssh into the server on my linux VM to work by following the [guide](https://github.com/cps-vip/cps-cosimulation-env/wiki/Linux-Server-Tutorial). > I ran into the issue of the Display not being set up. This is because the VIP server is a headless server so setting up GUI was  not possible. X11 is a > client/server system in which Vivado is the X client and sends requests to draw on the server screen. To fix this we need to add the flag -X or -Y in 
+I got to ssh into the server on my linux VM to work by following the [guide](https://github.com/cps-vip/cps-cosimulation-env/wiki/Linux-Server-Tutorial).
+
+> I ran into the issue of the Display not being set up. This is because the VIP server is a headless server so setting up GUI was  not possible. X11 is a > client/server system in which Vivado is the X client and sends requests to draw on the server screen. To fix this we need to add the flag -X or -Y in 
 > front of the server. Where -X is untrusted forwarding and -Y is trusted forwarding. This flag tells the client to connect to a small fake server on the > host machine.
-I am now testing Vivado by following this provided [guide](https://digilent.com/reference/vivado/getting_started/start).
+
+I am now testing Vivado by following this provided [guide](https://digilent.com/reference/vivado/getting_started/start). On pause until I figure out what board I can access in the server
+
+### ENtry3
 
 
