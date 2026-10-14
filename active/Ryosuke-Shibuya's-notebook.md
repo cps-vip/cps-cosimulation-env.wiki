@@ -146,4 +146,7 @@ while h.helicsFederateGetState(fed) == h.HELICS_STATE_EXECUTION:
                 "Duplicate fault location - skipping goal"
             )
 ```
-
+- modified the SLAM Toolbox parameter for the minimum_travel_distance from 0.5 to 0.05 m to allow it to process smaller robot movements when updating the map. 
+```log
+ros2 param set /slam_toolbox minimum_travel_distance 0.05
+```
