@@ -124,3 +124,26 @@ parameters=[{"config_file": bridge_params}],
 The required bridge topics were now being published after launch. We still need to verify whether the four TF publishers include any conflicting transforms. 
 - other updates: NAV2 is active, the robot was being commanded to remain stationary at that instant, the odom → base_link transform is available, but the map frame is missing in the logs we inspected. SLAM Toolbox normally provides map → odom, so that is what we need to investigate next.
 
+## Week 8
+
+### Entry 1
+- prevented repeated fault-locations messages from triggering duplicate navigation requests. It will now send the navigation goal when the goal is different from last submitted one. 
+```python 
+last_goal = None
+
+while h.helicsFederateGetState(fed) == h.HELICS_STATE_EXECUTION:
+    if h.helicsInputIsUpdated(sub):
+        fault_name = h.helicsInputGetString(sub)
+        x, y = fault_name.split(',')
+
+        goal = (float(x), float(y))
+
+        if goal != last_goal:
+            node.send_goal(x, y)
+            last_goal = goal
+        else:
+            node.get_logger().info(
+                "Duplicate fault location - skipping goal"
+            )
+```
+
