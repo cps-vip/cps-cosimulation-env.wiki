@@ -144,7 +144,7 @@ My next planned step is to try and build a simple RO PUF in Verilog on an FPGA:
 
 ## Week 7 
 
-# Entry 1 
+### Entry 1
 
 This week, Estelle and I will be meeting up after our VIP meeting to test out RO PUF implementation. The main idea is to build a ring-oscillator PUF on FPGA (Artix-7, Vivado) producing a unique, repeatable per-board response. Following is our implementation plan. 
 
