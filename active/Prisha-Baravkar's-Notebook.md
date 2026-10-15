@@ -153,7 +153,7 @@ N ROs → 2 muxes (challenge selects pair) → 2 counters → comparator → 1 r
 Repeat over non-overlapping pairs → multi-bit response → UART to PC.
 
 Steps:
-1. **Single RO**: 1 AND (enable) + 4 inverters; keep loop from being optimized out.
+1. **Single RO**: 1 NAND + 4 inverters; keep loop from being optimized out.
 2. **Counter**: count RO edges over fixed window (e.g. 10k sys-clk cycles @100 MHz).
 3. **Array**: instantiate 32 ROs via `generate`.
 4. **Select + compare**: muxes pick RO i/j; `resp = (cntA > cntB)`.
