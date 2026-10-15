@@ -287,3 +287,20 @@ Looked into the error and found out that when the simulation starts, `slam_toolb
 <img width="455" height="158" alt="image" src="https://github.com/user-attachments/assets/6ad01dfe-fbf1-4c20-aec1-9b4c92a46794" />
 
 When [5.0, -3.0] was sent (which was around 5.8 meters away), the point was outside the current boundaries of the SLAM map grid. Nav2's global planner errored to avoid calculating a path through unmapped area. This could be circumvented by mapping the class area beforehand either through a preloaded map or by giving the robot a roaming/exploration state that will just check the area around until a fault location is given. Alternatively, we could bound the waypoints of the robot to redirect any out of map waypoints to be mapped to the closest explored area by the robot. This is less intuitive and better handled by a more logical guidance algorithm, but with respect to the end goal of the robot, I believe it would make more sense to introduce a wandering stage for the robot to explore its surroundings, so that if it got a fault occurrence it would understand where that fault is exactly and it wouldn't be sent somewhere else in attempts to get there. Additionally, we could do things like loading a map onto the robot beforehand and having SLAM function as a means to edit that map in real time in case the environment changes or the substation gets additions over time. For immediate testing, a roaming approach seems most logical.
+
+## Week 7
+
+### Entry 1
+Looked into the mapping issue for the robot from last week. Figured out a method of performing pre-mapping, so instead of remapping the empty room every time the simulation boots, we can just preload a map. This requires driving the robot around whether manually or autonomously beforehand and then saving the map using `ros2 run nav2_map_server map_saver_cli -f ~/software/ros2_ws/src/NAV2/src/vipnav/maps/substation_map` and then load the map into Nav2 on startup which is already performed via the `substation_map.yaml` logic. Decided not to go through with code for the pre-exploration since it is likely to be scrapped and not used for future iterations of the project and overall, not useful. The better option is to do a manual drive of the robot to create a map when we get it physically built out and then we can save that map for future iterations.
+
+The map meta data is saved as `mapSave.yaml` in NAV2:
+
+<img width="226" height="119" alt="image" src="https://github.com/user-attachments/assets/3a303fce-86e7-4a28-8e5a-61f71bf73294" />
+
+The actual map is saved under `mapSave.pgm` in NAV2 and can be updated if we save the map after running the robot.
+
+
+### Entry 2
+Couldn't put as much effort technically this week since I needed to fill out the rest of the new VIP capstone proposal from: https://sites.gatech.edu/csvipevaluation/cs-vip-capstone-proposal/#submit
+
+Worked on the Introduction section and began working on the Research, Roadmap, and Approach which has allowed me to look back at other notebooks for the ROS/HELICS team to get a stronger understanding of the project.
