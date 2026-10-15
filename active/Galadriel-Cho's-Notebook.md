@@ -90,6 +90,7 @@ Troubleshooting network setup:
 - Ran `ip -4 addr`and the ethernet connection section had the line `inet 192.168.2.1/24 brd 192.168.2.255 scope global noprefixroute enp6s0f4u1`. So the IP address is correctly configured
 - Trying to reach the Pi through pinging/checking the neighbor status
 <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/2e654710-bd13-49e2-9500-795c4ae7f33b" />
+- Then I noticed that my Pi's light is solid and not flashing--  I might try reflashing it
 
 ## Week 7
 ### Entry 1
