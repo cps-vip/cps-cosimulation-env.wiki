@@ -150,3 +150,22 @@ python3 harness.py --runs 3 --samples 10 --warmup 3 --max-seconds 900 --output-d
 * I also looked at the Rust `subtle` as a potential tool.
 * The `subtle::ConstantTimeEq` trait is relevant because our project eventually needs to compare the vulnerable early-exit password checker against a protected version. By using this we make the compiler avoid optimizations in the assembly that could cause timing leakage of information.
 * One important limitation is that `ConstantTimeEq` breaks when slice lengths are different, so in the future we should always keep the password inputs fixed-length when evaluating timing behavior. Supporting artifact: [`subtle::ConstantTimeEq` documentation](https://docs.rs/subtle/latest/subtle/trait.ConstantTimeEq.html).
+
+## Week 7
+
+### Entry 1
+
+* My goal this week was to write my initial CS VIP Capstone Proposal and define how my side-channel project could develop over the three semesters.
+* I organized the proposal around the contributions I want to do: working on the target programs, inspecting their compiled behavior, implementing countermeasures, and comparing experimental results.
+* For Fall 2026, I plan to move from the amplified password-checker baseline to unamplified measurements on Linux with the new server, then evaluate a constant-time comparison. For Spring 2027, I plan to extend the experiments to AES, followed by hardware power analysis in Fall 2027 if equipment is available.
+* Writing the evaluation plan helped me distinguish between an attack failing and a defense actually preventing measurable leakage. I plan to compare recovery success, requests required, attack duration, timing distributions, and performance overhead while keeping the vulnerable program as a control.
+* I also identified uncertainties that I could find in the future, including measurement noise, and hardware availability. The proposal includes a software-based fallback so progress does not depend entirely on receiving hardware.
+* Supporting resource: [My CS VIP Capstone Proposal](https://docs.google.com/document/d/1KDOm_dym0-Hi74GxugKJtjtavSm_eYPtAm9PIq0bjrE/edit?usp=sharing).
+
+### Entry 2
+
+* I also reviewed the [Linux Server Tutorial](https://github.com/cps-vip/cps-cosimulation-env/wiki/Linux-Server-Tutorial). The server will let us have a shared environment for simulation tools and software side-channel experiments.
+* I learned how an SSH configuration can save the server address and username so future connections only require `ssh vip`. The tutorial also explains setting up SSH keys for authentication.
+* Since I use a Mac, I focused on the XQuartz instructions. XQuartz allows graphical applications running on the server to display on my computer through X11 forwarding. The tutorial uses `xeyes` to check that this works.
+* I also reviewed the VS Code Remote - SSH workflow, which would let me edit files on the server from my laptop.
+* For our timing project, this could provide a shared environment for testing the password checker that's the same for everyone.
