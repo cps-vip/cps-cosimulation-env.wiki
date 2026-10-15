@@ -92,6 +92,36 @@ This week I mainly continued to personally work on CAD modeling. I worked on fur
 
 <img width="1469" height="822" alt="Screenshot 2026-10-06 at 1 12 47 AM" src="https://github.com/user-attachments/assets/4caee91f-841f-4f42-af24-a7277f8fac06" />
 
+## Week 7
+
+### Entry 7
+
+This week, the PCB sub team was supposed to meet at a makerspace to complete the tasks ironed out previously. However, due to Txaber having a sickness we were unable to complete this. The PCB team specifically continued to work on scheduling a good time to meet and decided for either after the VIP meeting today or tomorrow. We hope to complete this as soon as possible because the hindrances are causing too much of a delay. 
+
+The ROS/HELICs team in general completed the Midterm presentation slides. There was not too much work in this area due to a solid base from the Kick-off presentation slides. We just made sure to highlight which areas we are in progress of completing in accordance to our goals. 
+
+Due to the fact that the PCB team could not properly meet this week, I decided to focus on learning Verilog through HDLBits. I also continued to focus on CAD modeling, but also felt that I had a solid understanding of OnShape by this point. Currently I am going through different activities in HDLBits. Due to my experience working with VHDL, this did not prove too difficult for me, there was just a manner of small syntax differences. 
+
+This is some code I wrote early on in practice:
+
+`default_nettype none
+module top_module(
+    input a,
+    input b,
+    input c,
+    input d,
+    output out,
+    output out_n   ); 
+	wire a_b;
+    wire c_d;
+    wire a_b_c_d;
+    assign a_b = (a & b);
+    assign c_d = (c & d);
+    assign a_b_c_d = (a_b | c_d);
+    assign out = a_b_c_d;
+    assign out_n = !(a_b_c_d);
+endmodule
+
 
 
 
