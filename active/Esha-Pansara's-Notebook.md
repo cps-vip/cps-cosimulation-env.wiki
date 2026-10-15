@@ -192,6 +192,20 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 ## Week Seven
 
 ### Entry 1
+* I continued investigating variation in CPU-cycle measurements from the natural-timing Rust password checker. 
+* Collected 100 measurements using `mperf` and calculated the mean, median, standard deviation and number of outliers for each group. 
+* I used the IQR method to identify outliers. Each group had 2 flagged outliers. I created a box plot to compare the distributions and visualize the outliers (Reference for IQR method: https://www.itl.nist.gov/div898/handbook/eda/section3/boxplot.htm)
+* The median was approximately 6.02 million cycles for 0 correct characters and 6.30 million cycles for 1 correct character.
+![alt](https://github.com/user-attachments/assets/79f67a24-6c15-4ab7-8f4d-e2a6cbe4d42c)
+* After removing the outliers, I found that it had little effect on the medians as the difference remained approximately 278,000 cycles. 
+* These results suggest that the guess with one correct character took more CPU cycles at the median, although the 2 distributions still overlapped. 
+* I successfully connected to the VIP Linux Server, and checked whether Rust, Cargo and `perf` were available. 
+* I could not begin testing because Rust and Cargo were not installed and my account did not have `sudo` permissions to install system packages.
+![alt](https://github.com/user-attachments/assets/1ab597b4-e2f0-4800-abf1-dca61eb7ae1a)
+* I tried using Linux `perf` to measure CPU cycles, but the measurements were unsupported because access to performance counters was restricted by the server. 
+![alt](https://github.com/user-attachments/assets/f68bd390-5b9c-47f1-887d-75929cc8fcb0)
+* My next step is to ask Hayden whether I can install Rust in my home directory and whether CPU performance-counter access can be enabled on the server. I will then repeat the measurements to see whether the timing difference is consistent. 
+
 ### Entry 2
 
 ## Week Eight
