@@ -83,3 +83,15 @@ I think the one that fits the best is the Lattice iCE40UP5K as it has plenty of 
 ### Entry 1
 
 This week we did not have the physical pieces/equipment yet, so I basically created a copy of the onshape and made the wheels thinner to fit the tires. I tried to print it but the AE makerspace said the file was off so the print ended up being messed up. I will retest it and send the prints to be done with them by fall break. We are supposed to receive the physical robot today so hopefully I'll be able to check if anything else is missing. Other than that I've been reading about the new FPGA board, we have to choose a header for the PI so I'll show the options to the team.
+
+## Week 6
+
+### Entry 1
+
+This was the week after fall break, sadly I got sick during the break and caught Covid so I wasn't able to attend the meeting, I coordinated a meeting for the week after so we can go to the makerspace and finish up the robot.
+
+## Week 7
+
+### Entry 1
+
+The first half of this week I've been sick, I was able to attend the meeting tho and we had our meeting right after in order to work on the robot. I sent the shaft mount to print so we can have it, we saw that the wheels did not need a reprint. we will drill holes and cut the shaft today. As well as add the McMaster wheels.
