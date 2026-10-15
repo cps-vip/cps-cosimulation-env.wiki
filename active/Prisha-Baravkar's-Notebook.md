@@ -141,3 +141,60 @@ My next planned step is to try and build a simple RO PUF in Verilog on an FPGA:
 3. Scale to about 16 pairs and read the bits over UART or LEDs.
 4. Measure how stable the bits are on one board, and how different they are across two boards.
 5. Stretch goal: add masking, simple error correction and a hash to get a stable key.
+
+## Week 7 
+
+# Entry 1 
+
+This week, Estelle and I will be meeting up after our VIP meeting to test out RO PUF implementation. The main idea is to build a ring-oscillator PUF on FPGA (Artix-7, Vivado) producing a unique, repeatable per-board response. Following is our implementation plan. 
+
+Architecture:
+N ROs → 2 muxes (challenge selects pair) → 2 counters → comparator → 1 response bit.
+Repeat over non-overlapping pairs → multi-bit response → UART to PC.
+
+Steps:
+1. **Single RO**: 1 AND (enable) + 4 inverters; keep loop from being optimized out.
+2. **Counter**: count RO edges over fixed window (e.g. 10k sys-clk cycles @100 MHz).
+3. **Array**: instantiate 32 ROs via `generate`.
+4. **Select + compare**: muxes pick RO i/j; `resp = (cntA > cntB)`.
+5. **Placement**: identical layout per RO via LOC/Pblock constraints.
+6. **Readout**: UART to PC; log responses.
+7. **Evaluation**: reliability (same board, 100+ runs), uniqueness (~50% inter-board HD), uniformity (~50% ones).
+
+Code:
+
+```verilog
+module ro(input en, output out);
+  (* DONT_TOUCH="true" *) wire [4:0] w;
+  assign w[0] = en & w[4];
+  assign w[1] = ~w[0];
+  assign w[2] = ~w[1];
+  assign w[3] = ~w[2];
+  assign w[4] = ~w[3];
+  assign out  = w[4];
+endmodule
+
+module ro_counter(input ro_clk, input rst, input en, output reg [31:0] cnt);
+  always @(posedge ro_clk or posedge rst)
+    if (rst) cnt <= 0;
+    else if (en) cnt <= cnt + 1;
+endmodule
+```
+
+```tcl
+# constraints (.xdc)
+set_property ALLOW_COMBINATORIAL_LOOPS TRUE [get_nets -hier *w*]
+```
+
+Milestones
+- [ ] M1: read count from a single RO
+- [ ] M2: 32-RO array + challenge/response working
+- [ ] M3: placement constrained, UART logging
+- [ ] M4: reliability/uniqueness/uniformity results
+
+Risks:
+- Synthesis removes loop → DONT_TOUCH + ALLOW_COMBINATORIAL_LOOPS
+- Unstable bits (near-equal ROs) → majority vote / discard close pairs
+- Temperature drift → test later
+- Placement bias → constrain RO placement
+
