@@ -75,6 +75,22 @@ Other commands I also want to run:
 ## Week 6
 ### Entry 1
 - Been pretty caught up with work...
+- I was able to obtain an ethernet cable/ethernet-to-c adapter/usb so I tested connecting to the pi
+- Following the network setup instructions from the wiki, I opened up a terminal and went along with the provided steps
+
+1. `nmcli connection show`: Had no issues identifying my ethernet connection as I only had the Pi plugged in
+2. Had no issues exporting the variable with the connection name, modifying the connection to be saved, and deactivating the connection
+3. Could not activate the connection, had to run `journalctl -xe NM_CONNECTION={connection} + NM_DEVICE={device}` to check the logs
+- Error was `ip:shared4: could not start dnsmasq: Could not find "dnsmasq" binary`
+- I use Arch Linux so I just went ahead and installed the dnsmasq package with `sudo pacman -S dnsmasq`
+4. After that, activation was successful. But when I attempted to run `ssh pi@192.168.2.2 "ping google.com"` I got the error `ssh: connect to host 192.168.2.2 port 22: No route to host` :(
+
+Troubleshooting network setup:
+- I ran `nmcli connection show --active` and the ethernet connection was in fact active
+- Ran `ip -4 addr`and the ethernet connection section had the line `inet 192.168.2.1/24 brd 192.168.2.255 scope global noprefixroute enp6s0f4u1`. So the IP address is correctly configured
+- Trying to reach the Pi through pinging/checking the neighbor status
+<img width="897" height="573" alt="image" src="https://github.com/user-attachments/assets/2e654710-bd13-49e2-9500-795c4ae7f33b" />
+
 ## Week 7
 ### Entry 1
 
