@@ -74,13 +74,16 @@ Other commands I also want to run:
 
 ## Week 6
 ### Entry 1
-- After I finally have my hardware, I am itching to try the plan
-
+- Been pretty caught up with work...
 ## Week 7
 ### Entry 1
 
 ## Week 8
 ### Entry 1
+
+## Week 9
+### Entry 1
+
 
 # Spring 2026
 ## Week 15 - 04/16/2026
