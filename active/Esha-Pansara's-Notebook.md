@@ -207,6 +207,13 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * My next step is to ask Hayden whether I can install Rust in my home directory and whether CPU performance-counter access can be enabled on the server. I will then repeat the measurements to see whether the timing difference is consistent. 
 
 ### Entry 2
+* I collected 1100 measurements using the natural Rust password checker with 100 trials for each group(0 to 10 correct characters). 
+* I checked that each group had 100 measurements and that there were no invalid cycle values.  
+* Plotted the median CPU cycles and created a box plot to visualize the timing distributions: 
+![alt](https://github.com/user-attachments/assets/9040133a-dbe7-4d1b-a3a4-304e51613777)
+![alt](https://github.com/user-attachments/assets/a1b68101-22e3-4021-9761-fe2a7297a8c0)
+* The timing did not consistently increase as the number of characters matched. Some of the groups took 6 million cycles while others took 13-14 million cycles.
+* There is a lot of variations in the measurements, so I need to search why the timing is inconsistent.
 
 ## Week Eight
 
