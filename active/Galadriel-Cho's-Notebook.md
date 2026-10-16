@@ -95,10 +95,17 @@ Troubleshooting network setup:
 
 ## Week 7
 ### Entry 1
-
+- Tried reflashing it, my laptop didn't register it in disk management when I inserted it into the slot
 ## Week 8
 ### Entry 1
+- Running `lsblk` does not reveal the SD card while it's plugged in to either my laptop's SD card slot or to the SD card readers I borrowed from the library
+- Ran `sudo dmesg -w` to view kernel ring buffer to diagnose issues:
+<img width="1023" height="345" alt="image" src="https://github.com/user-attachments/assets/74af3fdb-1c7e-4eb7-8754-965afaeac81e" />
+- "Media removed, stopped polling" message.. something is not right
+- When I start up my RPI without the microSD card inserted, the board remains cool to touch, but when I plug in the card, the SD card slot immediately gets burning hot.
+- I think my SD card is not functional...
 
+I tried reflashing it but inserting it into either my laptop's native SD card reader or borrowed SD card readers from the school library but the SD card still doesn't show up in my laptop's disk management.
 ## Week 9
 ### Entry 1
 
