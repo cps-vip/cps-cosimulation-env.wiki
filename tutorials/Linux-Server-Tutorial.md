@@ -4,22 +4,95 @@ We have a server for our VIP class that can be used to run tools and access hard
 
 The Linux server must be accessed through GT's VPN. It's IP address is 130.207.202.21. Email me to request an account. Include your GT username
 
-Currently, it can only be accessed via SSH. The tutorials below will help you setup SSH and XForwarding. Tool specific tutorials will also be linked to help you run tools like Vivado.
+Currently, it can be accessed via the Remote Desktop Protocol (RDP) or SSH. Tutorials for both are included below. Tool specific tutorials will also be linked to help you run tools like Vivado.
 
 If you are new to the Linux command line, I recommend going through this tutorial: [https://ryanstutorials.net/linuxtutorial/]
 
-**Note:** Currently, we are borrowing a server from another VIP class. We will hopefully have our own server soon. Until then, we are limited in software versions and attaching hardware.
 
-## Tool Tutorials
+**Disclaimer** AI was used to write most of the Remote Desktop setup guide. If you spot anything that's wrong, feel free to edit this page and correct it.
+
+
+## Table of Contents
+
+1. [Tool Tutorials](#tool-tutorials)
+2. [Remote Desktop Setup](#remote-desktop-setup)
+   - [Guacamole (Web Browser - All OS's)](#guacamole-web-browser---all-oss)
+   - [Windows (RDP)](#windows-rdp)
+   - [Mac (RDP)](#mac-rdp)
+   - [Linux (RDP)](#linux-rdp)
+3. [SSH Tutorial (Advanced)](#ssh-tutorial-advanced)
+   - [SSH Configs](#ssh-configs)
+   - [SSH Keys](#ssh-keys)
+   - [X-Forwarding](#x-forwarding)
+     - [Installing an X11 Server](#installing-an-x11-server)
+       - [Windows](#windows)
+       - [Mac](#mac)
+     - [X-Forwarding Test](#x-forwarding-test)
+     - [X-Forwarding Troubleshooting/Tips](#x-forwarding-troubleshootingtips)
+   - [Development over SSH](#development-over-ssh)
+     - [Setting Up SSH on VS Code](#setting-up-ssh-on-vs-code)
+
+
+
+# Tool Tutorials
 
 These tutorials will help you get tools up and running on the class Linux server.
 
 1. [Vivado](Vivado-Tutorial.md)
 
+# Remote Desktop Setup
 
-## SSH Tutorial
+Once you are connected to the GT VPN, you can access the classroom server's desktop to use text editors, run code, and interact with GUI programs. You can use either a web browser via Guacamole or your operating system's native RDP client.
 
-SSH (**S**ecure **Sh**ell) allows you to securely access a remote terminal over a network. The command should be available by default on all up-to-date Windows and MacOS compuaters. The most straightforward way to SSH into the VIP server is to run the following command in the system terminal.
+## Guacamole (Web Browser - All OS's)
+
+Guacamole lets you access the desktop directly inside your web browser without installing any extra software. This is the easiest method if you do not want to configure a local RDP client.
+
+1. Make sure you are connected to the GT VPN, then go to [https://130.207.202.21/](https://130.207.202.21/)
+2. The server uses a self-signed certificate, which your browser will flag as a security risk. 
+    1. In Chrome or Edge, click "Advanced" and then click "Proceed to 130.207.202.21 (unsafe)".
+    2. In Firefox, click "Advanced", click "Accept the Risk and Continue".
+    3. In Safari, click "Show Details" and click "visit this website".
+3. Log into Guacamole using the shared classroom credentials:
+    1. Username: `student`
+    2. Password: `cpsvip42`
+4. Click on the desktop connection tile to launch the session.
+5. When the XRDP login window appears, enter your personal Linux username and password.
+
+
+## Windows (RDP)
+
+This guide assumes you are using Windows 11 with the built-in Remote Desktop client.
+
+1. Open the start menu and search for "Remote Desktop Connection".
+2. In the computer field, enter `130.207.202.21`.
+3. Click "Connect". If a certificate warning pops up warning you about an untrusted or unverified certificate, click "Yes" or "Continue" to proceed.
+4. A login window will appear asking for your credentials. Enter your personal Linux username and password, then click OK.
+
+
+## Mac (RDP)
+
+1. Install the official Microsoft "Windows App" (formerly Microsoft Remote Desktop) from the Mac App Store.
+2. Open the app and click "+" to add a new PC.
+3. In the PC name field, enter `130.207.202.21`.
+4. Save the connection and double-click the tile to launch it.
+5. Accept any certificate verification warnings that appear.
+6. When the XRDP prompt opens, enter your personal Linux username and password.
+
+## Linux (RDP)
+
+1. Open your preferred RDP client (Remmina is pre-installed on many distros, or you can install it via your package manager).
+2. Create a new connection, set the protocol to **RDP**, and enter `130.207.202.21` as the server address.
+3. Click connect. Accept the certificate warning when prompted.
+4. Enter your personal Linux username and password in the XRDP login prompt.
+
+**Notes:**
+- Ensure your client is set to ignore or accept self-signed certificates if it blocks the connection outright.
+
+
+# SSH Tutorial (Advanced)
+
+SSH (**S**ecure **Sh**ell) allows you to securely access a remote terminal over a network. The command should be available by default on all up-to-date Windows and MacOS computers. The most straightforward way to SSH into the VIP server is to run the following command in the system terminal.
 
 ```bash
 ssh <username>@130.207.202.21
@@ -27,7 +100,7 @@ ssh <username>@130.207.202.21
 
 The command will prompt for your password, and, if entered correctly, you will be logged in to a remote bash terminal on the VIP server.
 
-### SSH Configs
+## SSH Configs
 
 If you don't want to type out your username/IP address each time, you can create a bash config. To do so, first create a file at <Home Directory>/.ssh/config. Then add the following entry and save the file.
 
@@ -44,7 +117,7 @@ You can then login with
 ssh vip
 ```
 
-### SSH keys
+## SSH keys
 
 To avoid typing in your password everytime you SSH, you can generate a SSH key. This can be done with
 
