@@ -104,8 +104,10 @@ Troubleshooting network setup:
 - "Media removed, stopped polling" message.. something is not right
 - When I start up my RPI without the microSD card inserted, the board remains cool to touch, but when I plug in the card, the SD card slot immediately gets burning hot.
 - I think my SD card is not functional...
+### Entry 2
+- I got a new SD card/Raspberry Pi from Hayden (thank you again if you are reading this!!) and re-flashed with the provided image [here](https://gtri.app.box.com/v/cps-pi-img-zip)
+<img width="852" height="596" alt="image" src="https://github.com/user-attachments/assets/f14f500a-6400-4e40-ae74-f1109f490670" />
 
-I tried reflashing it but inserting it into either my laptop's native SD card reader or borrowed SD card readers from the school library but the SD card still doesn't show up in my laptop's disk management.
 ## Week 9
 ### Entry 1
 
