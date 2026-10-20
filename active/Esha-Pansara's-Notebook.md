@@ -218,6 +218,16 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 ## Week Eight
 
 ### Entry 1
+* I continued testing the natural timing Rust password checker on the VIP linux server using `perf` to measure CPU cycles. 
+* I collected 100 measurements for each group with 0,1,2 and 3 correct characters. Some measurements returned <not counted> which means `perf` did not record a usable cycle count. 
+
+Valid readings | Correct characters
+-- | -- | -- 
+94 | 0
+88 | 1
+95 | 2
+89 | 3
+     
 ### Entry 2
 
 ## Week Nine
