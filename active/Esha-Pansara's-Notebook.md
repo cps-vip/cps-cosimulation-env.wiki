@@ -219,15 +219,25 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 
 ### Entry 1
 * I continued testing the natural timing Rust password checker on the VIP linux server using `perf` to measure CPU cycles. 
+* I checked that Rust, Cargo and `perf` were available on the server anc compiled the natural Rust password checker using `rustc -0`.
+* Learnt about Intel CPUs concisting of P-cores and E-cores. IN linux perf, cpu_core refers to P-core performance unit and cpu_atom refers to E-core performance unit. Reference: https://stackoverflow.com/questions/79502765/cpu-core-vs-cpu-atom-in-perf
 * I collected 100 measurements for each group with 0,1,2 and 3 correct characters. Some measurements returned <not counted> which means `perf` did not record a usable cycle count. 
+* Some successful measurements also showed that the performance counter was active for only part of the measurements. 
+* It also suggested using NMI watchdog. 
+![alt](https://github.com/user-attachments/assets/b1b4fa67-8088-46ca-9e90-2b127f944a54)
+* Initial experiment gave the following valid readings: 
+Correct characters | Attempts | Valid readings | Failed readings
+-- | -- | -- | --
+0 | 100 | 89 | 11
+1 | 100 | 93 | 7
+2 | 100 | 96 | 4
+3 | 100 | 98 | 2
+* I calculated the average and median CPU cycles for each group to compare the timing results but the measurements did not show a consistent increase in cycles as more number of characters matched. 
+* Next, I tried removing the outlier using IQR and recalculated the averages and medians but that also did not reveal any timing pattern.
+* I also tried collecting the valid-reading counts again but still did not produce any usable measurements fro every attempt. 
+* Therefore, the timing resultts did not show a clear and consistent increase in CPU cycles as more characters matched. Based on the failed counter readings, partial event runs and possible measurement overheads it is difficult to conclude whether a small timing difference exists. 
 
-Valid readings | Correct characters
--- | -- | -- 
-94 | 0
-88 | 1
-95 | 2
-89 | 3
-     
+
 ### Entry 2
 
 ## Week Nine
