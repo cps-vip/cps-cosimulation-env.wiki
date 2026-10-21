@@ -304,3 +304,16 @@ The actual map is saved under `mapSave.pgm` in NAV2 and can be updated if we sav
 Couldn't put as much effort technically this week since I needed to fill out the rest of the new VIP capstone proposal from: https://sites.gatech.edu/csvipevaluation/cs-vip-capstone-proposal/#submit
 
 Worked on the Introduction section and began working on the Research, Roadmap, and Approach which has allowed me to look back at other notebooks for the ROS/HELICS team to get a stronger understanding of the project.
+
+## Week 8
+
+### Entry 1 
+Worked on Midterm Presentation slides. Filled out slide for the new integration from a STM32 board to an AMD PYNQ-Z2. I will be presenting this slide along with some of the overview slides for the entire ROS/HELICs team.
+<img width="684" height="388" alt="image" src="https://github.com/user-attachments/assets/096f664b-2f00-40f6-853b-875729fb81fc" />
+
+
+### Entry 2
+Looked into the Hardware Abstraction Layer (HAL) [Library for the zynq7000](https://github.com/ustgt-irs/zynq7000-rs/tree/main/firmware/zynq7000-hal) projects and getting projects compiled and tested. I will need to get Vivado up and running and develop the Programmable Logic for the FPGA to begin defining IP blocks for Dual Quadrature Encoder Interface (QEI) and Multi-Channel Motor PWM. I could then test these with functional simulations for the FPGA connected to the server for our VIP. Afterwards, we can get the Rust code that has been translated to the new HAL library that I did earlier this semester and I should be able to compile and run the rust program to perform closed loop verifications to make sure the timing is consistent for the PID. If an FPGA has not been acquired for the Robot at this point I can do simulations to test and verify the PID controller works as intended and then the final work would be tuning the control loop for the physical robot drivetrain interactions and finalizing work for the communication layer between the new board and the Raspberry PI running our NAV2 algorithms.
+
+<img width="822" height="207" alt="image" src="https://github.com/user-attachments/assets/a0904ca9-afea-465c-9654-91c2521ef7e6" />
+
