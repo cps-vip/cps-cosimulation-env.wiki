@@ -225,13 +225,13 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * Some successful measurements also showed that the performance counter was active for only part of the measurements. 
 * It also suggested using NMI watchdog. 
 ![alt](https://github.com/user-attachments/assets/b1b4fa67-8088-46ca-9e90-2b127f944a54)
-* Initial experiment gave the following valid readings: 
-| Correct characters | Attempts | Valid readings | Failed readings |
-|--------------------|----------|----------------|-----------------|
-| 0                  | 100      | 89             | 11              |
-| 1                  | 100      | 93             | 7               |
-| 2                  | 100      | 96             | 4               |
-| 3                  | 100      | 98             | 2               |
+* Initial experiment gave the following valid readings:
+  | Correct characters | Attempts | Valid readings | Failed readings |
+  | --- | --- | --- | --- |
+  | 0 | 100 | 89 | 11 |
+  | 1 | 100 | 93 | 7 |
+  | 2 | 100 | 96 | 4 |
+  | 3 | 100 | 98 | 2 |
 * I calculated the average and median CPU cycles for each group to compare the timing results but the measurements did not show a consistent increase in cycles as more number of characters matched. 
 * Next, I tried removing the outlier using IQR and recalculated the averages and medians but that also did not reveal any timing pattern.
 * I also tried collecting the valid-reading counts again but still did not produce any usable measurements fro every attempt. 
