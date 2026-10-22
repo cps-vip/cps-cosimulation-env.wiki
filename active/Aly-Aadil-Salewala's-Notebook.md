@@ -66,6 +66,57 @@
 * Mac support and explicit context-switch measurement remain future work
 <img width="1500" height="920" alt="image" src="https://github.com/user-attachments/assets/6b49fda8-6591-44ee-a565-52e271359c2e" />
 
+## 10/12/2026
+
+### Entry 1
+* Expanded the experiment to support synthetic passwords containing lowercase letters and digits, with lengths of 4–16 characters
+* Built a collection pipeline that records repeated native timing measurements and saves raw data with experiment settings
+* Collected 7,488,000 candidate timing batches across 260 unique synthetic passwords and two collection rounds
+* Split passwords into 182 training, 39 validation, and 39 test passwords
+* Kept all positions and repeated measurements of each password in the same split to prevent data leakage
+<img width="1800" height="1125" alt="image" src="https://github.com/user-attachments/assets/da2342c7-3491-4333-add2-20af424ce4cb" />
+
+
+### Entry 2
+* Implemented the v1 machine-learning model to rank candidate characters using timing measurements
+* Used 18 features derived from timing percentiles for TSC ticks, elapsed time, and Windows thread cycle accounting
+* Compared regularization settings using validation data while leaving test measurements untouched
+* Achieved approximately 97.8% validation character accuracy, compared with 97.2% for median timing ranking
+* Ran collection and training locally on the CPU without requiring a GPU or Colab
+<img width="1800" height="1125" alt="image" src="https://github.com/user-attachments/assets/174b4a65-a556-4df8-9984-400e86ba13bf" />
+
+### Entry 3
+* Evaluated v1 on 39 held-out passwords using fresh timing measurements
+* The learned model recovered 31/39 complete passwords, or 79.5%, compared with 28/39, or 71.8%, for median ranking
+* Neither method recovered a complete password against the fixed-work control
+* Investigated unsuccessful attempts and found that five of the model’s eight failures differed only in the final character
+* Distinguished character accuracy with a correct prefix supplied from complete-password recovery, where an earlier mistake can affect later guesses
+* Documented that the attack assumes a known password length and alphabet
+<img width="1800" height="1125" alt="image" src="https://github.com/user-attachments/assets/25853a62-5c84-422f-bf61-1a2ea6beabc1" />
+
+## 10/19/2026
+
+### Entry 1
+* Preserved the original naive checker and v1 implementation in separate folders and developed v2 as an independent experiment
+* Expanded the timing model from 18 to 42 features, including timing variability, measurements centered within collection rounds, and candidate consistency
+* Implemented adaptive sampling, beam search with bounded backtracking, and a detector trained using deliberately incorrect prefixes
+* Added final-character verification to both model and median methods, with separately recorded verification calls and equal query limits
+* Added experimental library-comparison, trie, and staged SHA-256 component-verification checker modes
+* Retained the original naive checker as the main benchmark and excluded previously used passwords from new datasets
+* Added tests for query-budget enforcement, backtracking, prefix detection, and keeping test features out of training
+<img width="1800" height="1125" alt="image" src="https://github.com/user-attachments/assets/ed90e4c6-17b4-4a6f-b5c2-3c09a1fe2fa7" />
+
+### Entry 2
+* Evaluated v2 on 39 held-out passwords using the naive checker and fixed-work control
+* The adaptive learned model, including final-character verification, recovered 32/39 passwords, or 82.1%, compared with 24/39, or 61.5%, for adaptive median ranking
+* Adaptive model recovery averaged approximately 3.95 million checker calls per password, about 56% fewer than fixed sampling
+* On the same recorded calibration groups, the 42-feature model achieved 92.4% character accuracy, compared with 81.5% for the 18-feature model
+* Found that beam search exhausted its budget on every test password; the combined configuration recovered only 1/39
+* Measured weak wrong-prefix detection: it identified 13.6% of incorrect prefixes while rejecting 2.8% of valid prefixes
+* Neither ranking method recovered a complete password against the fixed-work control in any configuration
+* Identified adaptive sampling as the strongest configuration in this run, with budget allocation and prefix detection remaining priorities for improvement
+<img width="1800" height="1200" alt="image" src="https://github.com/user-attachments/assets/51e7ec18-d796-467c-a6ef-d0669aa870bf" />
+
 # 04/23/2026
 * Prepared for the final presentation.
 * Made the slides. Practiced the slides.
