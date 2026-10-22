@@ -132,6 +132,7 @@ Now, I'm going to reorder the boot order for the Pi such that it'll boot through
 
 But since then, my RPI has not been booting, even though I can see that the USB lights are flashing. The activity light for the raspberry pi is a solid green.
 
+- Tried reflashing the USB stick and plugging in my USB stick to the black USB 2.0 ports instead of the blue USB 3.0 ports. Still getting a solid green activity light.
 
 ## Week 10
 ### Entry 1
