@@ -123,6 +123,14 @@ module top_module(
 endmodule`
 
 
+## Week 8
 
+### Entry 8
+
+This week, the PCB team visited the HIVE makerspace. At the HIVE makerspace, we identified that cutting the shaft was not really necessary and instead decided to move the placement of it on the robot. We decided to move it closer to the other one at the same distance from the edge to maintain symmetry and consistency. This did come with one slight problem though. Due to this change there was not as much space for the wires in between both pieces. We are considering designing better parts on the robot in order to hold the wiring better. This is a much more effective design for the robot in general as well.
+
+Past that, we are on route to printing more parts of the robot and are considering more design directives. We have started and will start printing more of these parts in order to include them on the robot.
+
+The ROS/HELICs team in general has worked on the Midterm Presentation for a considerable amount of time. We changed it to include the new progress made recently with the robot. The team has really kick-started its progress since we have been able to work with the physical robot.
 
 
