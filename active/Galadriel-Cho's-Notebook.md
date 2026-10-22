@@ -136,6 +136,13 @@ But since then, my RPI has not been booting, even though I can see that the USB 
 
 ## Week 10
 ### Entry 1
+- Ran `lsblk -o NAME,SIZE,FSTYPE,LABEL` while being ssh'd into the RPI (booted from the SD card). Checked that bootfs and rootfs was listed under sda (the usb stick storage device)
+- Ran 'sudo rpi-eeprom-config' to verify the boot order, got the following output:
+
+[all]
+BOOT_UART=1
+BOOT_ORDER=0xf146    <--- 4 comes before 6, which is good because 4 represents checking for USB and 6 is for SD card
+NET_INSTALL_AT_POWER_ON=1
 
 # Spring 2026
 ## Week 15 - 04/16/2026
