@@ -120,7 +120,7 @@ module top_module(
     assign a_b_c_d = (a_b | c_d);
     assign out = a_b_c_d;
     assign out_n = !(a_b_c_d);
-endmodule
+endmodule`
 
 
 
