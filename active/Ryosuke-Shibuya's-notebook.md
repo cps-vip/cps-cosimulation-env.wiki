@@ -152,3 +152,7 @@ ros2 param set /slam_toolbox minimum_travel_distance 0.05
 ```
 - The path planning failed initially, but after refreshing the simulation and initializing the map, robot started to navigate correctly. The robot attempted to move to fault location (1.5, 0.5) and eventually reached (1.274, 0.591) before confirming NAV2 returned "status : 4", indicating successful navigation. Although, it should reach more closely towards an actual fault location.
 
+## Week 9
+
+### Entry 1
+- preparing slides for the upcoming midterm presentation.
