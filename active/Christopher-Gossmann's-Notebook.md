@@ -169,3 +169,31 @@ python3 harness.py --runs 3 --samples 10 --warmup 3 --max-seconds 900 --output-d
 * Since I use a Mac, I focused on the XQuartz instructions. XQuartz allows graphical applications running on the server to display on my computer through X11 forwarding. The tutorial uses `xeyes` to check that this works.
 * I also reviewed the VS Code Remote - SSH workflow, which would let me edit files on the server from my laptop.
 * For our timing project, this could provide a shared environment for testing the password checker that's the same for everyone.
+
+## Week 8
+
+### Entry 1
+
+* Esha pushed some improvements to the repo and it compiles fine with plain `rustc`. The actual blocker was that the folder has no `Cargo.toml`, so `cargo build`/`cargo run`, which are the normal workflow for everything else in this repo, fails here.
+* Fix:
+```toml
+[package]
+name = "timing_attack_natural_rust"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "timing_attack_natural_rust"
+path = "password_checker.rs"
+```
+* Also found that `timing_attack_rust2/harness.py` hardcoded some paths to my local paths when writing run metadata, which would break the moment it's run on the Linux server, so I swapped both calls to resolve `rustc`/`cargo` from `PATH` instead.
+* Connecting to the server and running it there is still the next concrete step before any no-delay timing measurement can run.
+
+### Entry 2
+
+* I reviewed the previous semester’s slides and planned how to adapt them to our current work.
+* I organized our section around the password timing-attack mechanism, our reproduced baseline, natural timing experiments, preliminary countermeasure results, and next steps.
+* For my contribution, I summarized the three successful password recoveries using the Rust checker’s artificial 9 ms delay, the Python harness improvements, and my release-assembly inspection.
+* I also incorporated Esha’s investigation of noisy natural timing measurements on macOS and Linux, along with Aly’s initial unamplified Windows recovery.
+* I included a diagram that explains how early-exit comparisons reveal matching password prefixes and how repeated measurements can help recover the secret.
+* The presentation that we're going to be using is: [presentation slides](https://docs.google.com/presentation/d/1QMVp0N6lDnHo5wuVa8L6xdoi7EvzJMOn/edit?usp=sharing&rtpof=true&sd=true).
