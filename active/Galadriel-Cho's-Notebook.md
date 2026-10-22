@@ -60,7 +60,7 @@ A blocker is that I do not have an ethernet cable/usb stick. I'll try to get one
 - The generic Ubuntu is configured to start up with traditional BIOS/UEFI. But a Raspberry Pi strictly requires a FAT32 partition with all the firmware files (bootcode and device tree stuff and others). Also, Raspberry Pi uses a ARM64 processor, and my Ubuntu image is for x86_64 processors.
 
 Reflashing...
-<img width="851" height="705" alt="image" src="https://github.com/user-attachments/assets/8fd6c2aa-fbc4-4ce4-b891-248ca398d026" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/8fd6c2aa-fbc4-4ce4-b891-248ca398d026" />
 
 - Before I do anything, I also want to make a note of what OS the Raspberry Pi uses (`cat /etc/os-release`) so that I know what to reflash the SD card to if anything goes wrong
 
@@ -113,9 +113,24 @@ Troubleshooting network setup:
 ## Week 9
 ### Entry 1
 - When attempting to do the network set up again, I found that I could ping the Raspberry Pi from my computer but could not ping google from the Pi. Although it says it's a failure in DNS, I still was having trouble when trying to ping 8.8.8.8 directly
-<img width="825" height="613" alt="image" src="https://github.com/user-attachments/assets/b7ea2d3d-3aa6-492a-8df7-b2d2e1a06530" />
 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/b7ea2d3d-3aa6-492a-8df7-b2d2e1a06530" />
 
+- I'll just ignore this issue for now and directly ssh into the Pi
+
+Now, I'm going to reorder the boot order for the Pi such that it'll boot through the USB stick I flashed with Ubuntu instead of the SD card
+
+1. First, I checked that the usb stick where I flashed the Ubuntu is detected by the Raspberry Pi
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f4ec8b86-9522-41fc-a9b0-4352e2606b24" />
+
+2. Ran the rapsberry pi configuration tool with the command `sudo raspi-config`
+3. I selected Advanced Options, then Boot Order.
+4. I selected the option for NVMe/USB Boot
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/9601657e-38f4-46fe-9e44-73a7c4fe2625" />
+
+5. Then, I hit Finish and rebooted the Raspberry Pi
+
+But since then, my RPI has not been booting, even though I can see that the USB lights are flashing. The activity light for the raspberry pi is a solid green.
 
 
 ## Week 10
@@ -309,7 +324,7 @@ Since I'm starting out with knowing nothing about disk encryption, I started by 
 - Downloaded the [Docker container](https://hub.docker.com/r/tiryoh/ros2-desktop-vnc) and setup the environment in accordance to the [ROS2 Docs](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html)
 
 Ran into some issues with mismatched sources (ROS vs ROS2) when trying to run sudo apt upgrade (or update).
-<img width="1798" height="119" alt="image" src="https://github.com/user-attachments/assets/9f1ce1ea-148f-4459-837c-2de91fa078b1" />
+<img width="50% alt="image" src="https://github.com/user-attachments/assets/9f1ce1ea-148f-4459-837c-2de91fa078b1" />
 I changed "ros" to "ros2" in ```sudo vim /etc/apt/sources.list.d/ros2.list```, which fixed the issue and allowed me to upgrade my ROS2 packages.
 
 - Worked through the talker-listener demo listed in the docs
