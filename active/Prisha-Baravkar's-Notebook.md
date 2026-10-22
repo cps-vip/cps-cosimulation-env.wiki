@@ -198,3 +198,36 @@ Risks:
 - Temperature drift → test later
 - Placement bias → constrain RO placement
 
+## Week 8
+
+### Entry 1
+
+This week, we had midterm presentations where Estelle and I updated the rest of the team on our progress so far this semester, as well as our estimated timeline for the next few weeks. 
+
+Progress on Kickoff Targets 
+- #1 – Build working knowledge of PUFs
+Status: Complete
+Description: Learned RO PUF operation and the key metrics (reliability, uniqueness, uniformity). Defined scope → a working PUF on 1 board.
+- #2 – Design an RO PUF for hardware-based device authentication
+Status: In Progress
+Description: Designed a 32-RO, 16-bit-response PUF in Verilog. Each RO uses an AND gate + 3 inverters.
+Verified in simulation: ~54% uniqueness, 100% reliability (modeled variation only).
+- #3 – Set up the implementation and analysis environment
+Status: In Progress
+Description: Vivado server access is set up. The design is retargeted to the PYNQ-Z1. A Python analysis script for reliability and uniqueness is ready for real board data.
+
+Estimated Timeline
+- Weeks 1–2 (Oct 21 – Nov 3): Vivado implementation
+Run synthesis, implementation and bitstream generation
+Verify the ROs are preserved and placement is symmetric
+Add the processor-side interface to read responses via PYNQ/Python
+- Week 3 (Nov 4 – 10): First hardware run
+Load the design onto the PYNQ-Z1 and collect the first real fingerprints
+Debug
+- Weeks 4–5 (Nov 11 – 24): Reliability testing
+Repeated reads on the same board, bit error rate
+Identify unstable bits (majority voting / discarding marginal pairs)
+- Week 6 (Nov 25 – Dec 1): Stretch goals
+Basic error correction for stable key generation
+Optional 2-board comparison if a second board is available
+- Week 7 (Dec 2 – 8): Final report and demo
