@@ -206,13 +206,16 @@ This week, we had midterm presentations where Estelle and I updated the rest of 
 
 Progress on Kickoff Targets 
 - #1 – Build working knowledge of PUFs
+
 Status: Complete
 Description: Learned RO PUF operation and the key metrics (reliability, uniqueness, uniformity). Defined scope → a working PUF on 1 board.
 - #2 – Design an RO PUF for hardware-based device authentication
+
 Status: In Progress
 Description: Designed a 32-RO, 16-bit-response PUF in Verilog. Each RO uses an AND gate + 3 inverters.
 Verified in simulation: ~54% uniqueness, 100% reliability (modeled variation only).
 - #3 – Set up the implementation and analysis environment
+
 Status: In Progress
 Description: Vivado server access is set up. The design is retargeted to the PYNQ-Z1. A Python analysis script for reliability and uniqueness is ready for real board data.
 
