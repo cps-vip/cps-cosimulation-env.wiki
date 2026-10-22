@@ -238,7 +238,7 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * Therefore, the results did not show a clear and consistent increase in CPU cycles as more characters matched. Because of the missing counter readings, partial event runs and possible measurement overheads it is difficult to conclude whether a small timing difference exists. 
 
 ### Entry 2
-* I created and pushed the natural Rust password checker, without the artificial per-character work to my GitHub branch natural-timing-checkerin the ![Side Channel Attacks repository](https://github.com/cps-vip/side-channel-attacks.git).
+* I created and pushed the natural Rust password checker, without the artificial per-character work to my GitHub branch natural-timing-checkerin the [Side Channel Attacks repository](https://github.com/cps-vip/side-channel-attacks.git).
 * I edited the [Midterm Presentation](https://docs.google.com/presentation/d/1QMVp0N6lDnHo5wuVa8L6xdoi7EvzJMOn/edit?slide=id.h130dfbe24314794c_0_81#slide=id.h130dfbe24314794c_0_81), also added a slide for Task 1 explaining the original checker, the changes I made, and why I preserved the early-exit behavior. 
 * I ran Linux timing experiments and analyzed the measurements, including averages, medians and outlier, to check whether outliers were affecting the results. 
 * I shared the measurement issues I encountered with the subteam during our call so they could be included into the challenges slide. 
