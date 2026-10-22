@@ -316,6 +316,10 @@ I got to ssh into the server on my linux VM to work by following the [guide](htt
 
 I am now testing Vivado by following this provided [guide](https://digilent.com/reference/vivado/getting_started/start). On pause until I figure out what board I can access in the server
 
-### ENtry3
+## Week 7
+### Entry 1
+Me and Prisha met up and are using one of the boards. We attempted to create a project but with extreme lag when accessing the Vivado server we decided to postpone the project.
+### Entry 2
+Worked on slide for midterm report and will be presenting it. Read a bit more into the paper [FGPA_PUF]( https://ece-research.unm.edu/jimp/HOST/papers/Devadas_DAC07_PUF.pdf)
 
 
