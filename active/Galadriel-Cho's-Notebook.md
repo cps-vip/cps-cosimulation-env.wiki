@@ -96,6 +96,7 @@ Troubleshooting network setup:
 ## Week 7
 ### Entry 1
 - Tried reflashing it, my laptop didn't register it in disk management when I inserted it into the slot
+
 ## Week 8
 ### Entry 1
 - Running `lsblk` does not reveal the SD card while it's plugged in to either my laptop's SD card slot or to the SD card readers I borrowed from the library
@@ -104,13 +105,21 @@ Troubleshooting network setup:
 - "Media removed, stopped polling" message.. something is not right
 - When I start up my RPI without the microSD card inserted, the board remains cool to touch, but when I plug in the card, the SD card slot immediately gets burning hot.
 - I think my SD card is not functional...
+
 ### Entry 2
 - I got a new SD card/Raspberry Pi from Hayden (thank you again if you are reading this!!) and re-flashed with the provided image [here](https://gtri.app.box.com/v/cps-pi-img-zip)
 <img width="852" height="596" alt="image" src="https://github.com/user-attachments/assets/f14f500a-6400-4e40-ae74-f1109f490670" />
 
 ## Week 9
 ### Entry 1
+- When attempting to do the network set up again, I found that I could ping the Raspberry Pi from my computer but could not ping google from the Pi. Although it says it's a failure in DNS, I still was having trouble when trying to ping 8.8.8.8 directly
+<img width="825" height="613" alt="image" src="https://github.com/user-attachments/assets/b7ea2d3d-3aa6-492a-8df7-b2d2e1a06530" />
 
+
+
+
+## Week 10
+### Entry 1
 
 # Spring 2026
 ## Week 15 - 04/16/2026
