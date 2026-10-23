@@ -166,7 +166,7 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * I found that the CPU Counters template on `xctrace` focuses on CPU bottlenecks and does not show raw cycle counts like `mperf` does. 
 * Next step: Find a way to measure the password checker itself.
 
-## Week Six
+## Week 6
 
 ### Entry 1
 * I continued investigating why the CPU cycle measurements from `mperf` varied between runs.
@@ -189,7 +189,7 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * The system was also running other processes in the background, which could contribute to variations in the measurements.
 * Based on this, I could not find a straightforward way to force the password checker to run on only P-cores or only E-cores using the standard macOS tools I tested. 
 
-## Week Seven
+## Week 7
 
 ### Entry 1
 * I continued investigating variation in CPU-cycle measurements from the natural-timing Rust password checker. 
@@ -215,7 +215,7 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * The timing did not consistently increase as the number of characters matched. Some of the groups took 6 million cycles while others took 13-14 million cycles.
 * There is a lot of variations in the measurements, so I need to search why the timing is inconsistent.
 
-## Week Eight
+## Week 8
 
 ### Entry 1
 * I continued testing the natural timing Rust password checker on the VIP linux server using `perf` to measure CPU cycles. 
@@ -245,42 +245,42 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * I had limited time to continue experimenting because of midterms, so I was not able to make as much progress on the experiments I had planned. 
 * My next step is to ask Hayden about the Linux `perf` counter issues, including the <not counted> readings, partial event measurements, and the NMI watcgdog warning, to understand how to get more reliable CPU cycle measurements.
 
-## Week Nine
+## Week 9
 
 ### Entry 1
 ### Entry 2
 
-## Week Ten
+## Week 10
 
 ### Entry 1
 ### Entry 2
 
-## Week Eleven 
+## Week 11 
 
 ### Entry 1
 ### Entry 2
 
-## Week Twelve
+## Week 12
 
 ### Entry 1
 ### Entry 2
 
-## Week Thirteen
+## Week 13
 
 ### Entry 1
 ### Entry 2
 
-## Week Fourteen 
+## Week 14 
 
 ### Entry 1
 ### Entry 2
 
-## Week Fifteen
+## Week 15
 
 ### Entry 1
 ### Entry 2
 
-## Week Sixteen
+## Week 16
 
 ### Entry 1
 ### Entry 2

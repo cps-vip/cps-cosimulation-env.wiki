@@ -1,12 +1,12 @@
 # Fall 2026
 
-## 08/31/2026
+## Week 1
 ### Entry 1
 * Completed the welcome quiz and sub-team selection quiz
 * Attended class
 * Met teammates and worked on setting a meeting outside of class
 
-## 09/07/2026
+## Week 2
 ### Entry 1
 * Spoke with Hayden and Sam about getting more info about the hardware that was procured for the side-channels sub-team of the device security team
 * Coordinated a time for meeting outside of class
@@ -19,14 +19,14 @@
 * Accidentally emailed the William Stuckey by mistake about the prior topic
 * Completed and submitted the Notebook Self-Evaluation
 
-## 09/14/2026
+## Week 3
 ### Entry 1
 * Worked on Slides for Kickoff Presentation
 * Recorded audio for Kickoff Presentation
 * Joined side-channels sub-sub-team
 * <img width="55" height="53" alt="image" src="https://github.com/user-attachments/assets/6e542c17-ef61-47dc-945e-dbcc00bc0e37" />
 
-## 09/21/2026
+## Week 4
 ### Entry 1
 * Decided on a time for the full group to meet outside of class
 * Had a discussion with the team about what we want to get started on next
@@ -35,7 +35,7 @@
 * Working on picking up from where last semester's team left off
 * No image or tool for this week as we were gearing up for getting started this week and really syncing up. We will start in earnest next week
 
-## 10/05/2026
+## Week 5
 
 ### Entry 1
 * Reviewed Hayden’s suggestions about collecting repeated timing measurements, investigating variation, and accounting for CPU core selection and context switching
@@ -66,7 +66,7 @@
 * Mac support and explicit context-switch measurement remain future work
 <img width="1500" height="920" alt="image" src="https://github.com/user-attachments/assets/6b49fda8-6591-44ee-a565-52e271359c2e" />
 
-## 10/12/2026
+## Week 6
 
 ### Entry 1
 * Expanded the experiment to support synthetic passwords containing lowercase letters and digits, with lengths of 4–16 characters
@@ -94,7 +94,7 @@
 * Documented that the attack assumes a known password length and alphabet
 <img width="1800" height="1125" alt="image" src="https://github.com/user-attachments/assets/25853a62-5c84-422f-bf61-1a2ea6beabc1" />
 
-## 10/19/2026
+## Week 7
 
 ### Entry 1
 * Preserved the original naive checker and v1 implementation in separate folders and developed v2 as an independent experiment

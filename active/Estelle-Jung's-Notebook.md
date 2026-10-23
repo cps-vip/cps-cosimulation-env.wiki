@@ -306,7 +306,7 @@ An **assign statement** is used for modeling only combinational logic and it is 
 **Test Benches**
 testing the code. '$finish' terminates and '$monitor' monitors the changes in the signal list and print s them in format we want.
 
-## Week 6
+## Week 7
 ### Entry 1
 Our goal is to ? get an oscillator running and read the output? I need to read more on the paper provided.
 I got to ssh into the server on my linux VM to work by following the [guide](https://github.com/cps-vip/cps-cosimulation-env/wiki/Linux-Server-Tutorial).
@@ -316,7 +316,7 @@ I got to ssh into the server on my linux VM to work by following the [guide](htt
 
 I am now testing Vivado by following this provided [guide](https://digilent.com/reference/vivado/getting_started/start). On pause until I figure out what board I can access in the server
 
-## Week 7
+## Week 8
 ### Entry 1
 Me and Prisha met up and are using one of the boards. We attempted to create a project but with extreme lag when accessing the Vivado server we decided to postpone the project.
 ### Entry 2

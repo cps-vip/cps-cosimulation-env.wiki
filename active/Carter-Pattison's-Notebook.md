@@ -25,7 +25,7 @@
 * Finalized slides
 * Scheduled meeting with Zeus
 
-##Week 5
+## Week 5
 ### Entry 1
 
 * Met with Zeus - discussed semester plan, division of work, literature review, and hardware limitations
