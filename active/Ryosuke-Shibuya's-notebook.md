@@ -156,7 +156,7 @@ ros2 param set /slam_toolbox minimum_travel_distance 0.05
 
 ### Entry 1
 - prepared slides for the upcoming midterm presentation.
-- changed the fault injection such that it triggers fault when I manually create a particular file rather than detecting low current.
+- changed the fault injection such that it triggers fault when I manually create a particular file rather than detecting low current. It was modified in Relay Simulator under ~/software/cosim-fault-injection-new/simple_gridlabd_example/ 
 ```python
 import os
 if os.path.exists("/tmp/trip_relay"):
@@ -184,7 +184,7 @@ if relay_status == "TRIPPED":
     # Publish fault coordinates to HELICS
 ``` 
 The system can now represent multiple fault events with different robot destinations, rather than always sending the same location.
-- The second coordinate location (1.5, 0.5) wasn't been communicated to robot properly, but after the simulated time steps changed from step 3 to step 300, it works. 
+- The second coordinate location (1.5, 0.5) wasn't been communicated to robot properly, but after the simulated time steps changed from step 3 to step 300, it works. It was modified in waypoint_publisher file. 
 ```python
 current_time = h.helicsFederateRequestTime(
     fed,
