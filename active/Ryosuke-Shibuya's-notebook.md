@@ -155,4 +155,39 @@ ros2 param set /slam_toolbox minimum_travel_distance 0.05
 ## Week 9
 
 ### Entry 1
-- preparing slides for the upcoming midterm presentation.
+- prepared slides for the upcoming midterm presentation.
+- changed the fault injection such that it triggers fault when I manually create a particular file rather than detecting low current.
+```python
+import os
+if os.path.exists("/tmp/trip_relay"):
+    os.remove("/tmp/trip_relay")
+
+    # Publish relay trip through HELICS
+    h.helicsPublicationPublishString(pub, "TRIPPED")
+``` 
+you can inject fault by executing touch /tmp/trip_relay on terminal. 
+Steps are 
+1. The command creates the file /tmp/trip_relay.
+2. The relay checks whether that file exists.
+3. When it detects the file, it removes it.
+4. The relay publishes TRIPPED through HELICS.
+- Dynamic fault coordinate location is achieved through the code below. It was incorporated in CC/CC_simulator.py. 
+```python
+if relay_status == "TRIPPED":
+    fault_count += 1
+
+    if fault_count % 2 == 1:
+        x, y = 1.0, 0.5
+    else:
+        x, y = 1.5, 0.5
+
+    # Publish fault coordinates to HELICS
+``` 
+The system can now represent multiple fault events with different robot destinations, rather than always sending the same location.
+- The second coordinate location (1.5, 0.5) wasn't been communicated to robot properly, but after the simulated time steps changed from step 3 to step 300, it works. 
+```python
+current_time = h.helicsFederateRequestTime(
+    fed,
+    current_time + 300
+)
+```
