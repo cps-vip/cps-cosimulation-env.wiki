@@ -139,3 +139,79 @@
 - **Supporting Materials**
   - [Week 5 architecture diagram](https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf).
   - [OSS-CRS paper](https://www.usenix.org/conference/woot26/presentation/chin).
+
+## Week 7
+
+### Entry 1
+
+- **Under Construction**
+
+## Week 8
+
+### Entry 1
+
+- **Under Construction**
+
+### Entry 2
+
+- **Under Construction**
+
+## Week 9
+
+### Entry 1
+
+- **GOAL:** Set up local model inference and measure performance across the models selected for firmware analysis. This goal is considered done when the local endpoint responds and both benchmark prompts run across all nine models.
+
+```bash
+xcode-select --install
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+curl -LsSf https://astral.sh/uv/install.sh | sh
+brew install --cask ollama
+sudo sysctl iogpu.wired_limit_mb=122880
+```
+
+- Set up the local environment with Xcode command-line tools, Homebrew, uv, and Ollama.
+  - Host: `Mac17,6`, 128 GB unified memory.
+  - Ollama version: `0.40.9`.
+  - Homebrew installed under `/opt/homebrew`; uv installed through its standalone installer.
+  - Set `iogpu.wired_limit_mb` to `122880`, approximately 120 GB. This setting resets after a reboot.
+
+```bash
+curl -s http://localhost:11434/v1/chat/completions \
+  -H 'Content-Type: application/json' \
+  -d '{"model":"qwen3:8b","messages":[{"role":"user","content":"ping"}]}' | jq .
+```
+
+- Checked the local OpenAI-compatible endpoint with `qwen3:8b`. It returned a `chat.completion` object.
+
+- Downloaded nine chat models and `nomic-embed-text`. Their displayed sizes total approximately 262 GB.
+  - The two 120B models occupy 65 GB and 79 GB, so they cannot remain loaded together under the configured memory limit.
+  - Ran all prompts for one model before unloading it with `ollama stop`.
+  - Used a 15-second delay between models and a 300-second delay after the 120B models.
+  - Set the keep-alive duration to `10m` so each model remained loaded between its prompts.
+  - Used `/api/generate` for the benchmark because piped CLI output included terminal escape codes.
+
+- Ran the `cip` and `parse` performance prompts across all nine models. These are results from one run:
+
+| Model | Model ID | Size | `cip` load (s) | `cip` tokens/s | `parse` tokens/s |
+|---|---|---|---:|---:|---:|
+| qwen3:8b | `500a1f067a9f` | 5.2 GB | 1.79 | 92.9 | 77.0 |
+| devstral-small-2:24b | `24277f07f62d` | 15 GB | 6.09 | 34.2 | 32.8 |
+| huihui_ai/Qwen3.8-abliterated:latest | `bdc5e13cd164` | 17 GB | 5.34 | 43.5 | 55.9 |
+| qwen3-coder:30b | `06c1097efce0` | 18 GB | 5.33 | 143.9 | 143.9 |
+| qwen3.8:27b | `47951e4a6661` | 18 GB | 2.13 | 61.1 | 68.6 |
+| ornith-1.5:35b | `9f3b89b25219` | 22 GB | 5.59 | 125.7 | 122.0 |
+| qwen3.6:35b | `599a7133f2e3` | 23 GB | 2.43 | 134.0 | 147.5 |
+| gpt-oss:120b | `714d86958b6e` | 65 GB | 17.17 | 83.6 | 82.9 |
+| nemotron-3.5-super:120b | `53725741abe9` | 79 GB | 11.83 | 56.9 | 64.3 |
+
+- Calculated generation throughput as `eval_count / (eval_duration / 1e9)`, using the counts and nanosecond durations in the API responses.
+  - Model size did not predict throughput. `qwen3-coder:30b` and `qwen3.6:35b` were faster than `qwen3:8b` on both prompts, while `nemotron-3.5-super:120b` was slower.
+  - The second prompt's load duration ranged from approximately 0.314 to 0.648 milliseconds. These values rounded to zero seconds in the summary.
+  - Prompt token counts differed across models. Devstral reported 592 tokens for `cip` and 610 for `parse`, compared with ranges of 44–99 and 62–120 for the other models.
+
+- **Gaps Observed:**
+  - These are individual measurements for two prompts. Repeated runs are needed to measure variation.
+  - Generation throughput includes thinking tokens when the model emits them. It does not measure how quickly a usable answer appears.
+
+### Entry 2
