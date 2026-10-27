@@ -160,7 +160,7 @@
 
 ### Entry 1
 
-- **GOAL:** Set up local model inference and measure performance across the models selected for firmware analysis. This goal is considered done when the local endpoint responds and both benchmark prompts run across all nine models.
+**GOAL:** Set up local model inference and measure performance across the models selected for firmware analysis. This goal is considered done when the local endpoint responds and both benchmark prompts run across all nine models.
 
 ```bash
 xcode-select --install
@@ -171,9 +171,8 @@ sudo sysctl iogpu.wired_limit_mb=122880
 ```
 
 - Set up the local environment with Xcode command-line tools, Homebrew, uv, and Ollama.
-  - Host: `Mac17,6`, 128 GB unified memory.
+  - Host: `MacBook Pro M5 Max `, 128 GB unified memory.
   - Ollama version: `0.40.9`.
-  - Homebrew installed under `/opt/homebrew`; uv installed through its standalone installer.
   - Set `iogpu.wired_limit_mb` to `122880`, approximately 120 GB. This setting resets after a reboot.
 
 ```bash
@@ -191,7 +190,15 @@ curl -s http://localhost:11434/v1/chat/completions \
   - Set the keep-alive duration to `10m` so each model remained loaded between its prompts.
   - Used `/api/generate` for the benchmark because piped CLI output included terminal escape codes.
 
-- Ran the `cip` and `parse` performance prompts across all nine models. These are results from one run:
+- Ran the `cip` and `parse` performance prompts across all nine models using [LLLM_Benchmark.sh](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/main/scripts/LLLM_Benchmark.sh). 
+
+- Used the following prompts:
+
+  - **`cip`:** In exactly three sentences, explain what a CIP explicit message is and why unauthenticated CIP on TCP/44818 is a common attack surface on industrial controllers.
+
+  - **`parse`:** Write a Python function that parses a CIP explicit message response from a bytes object and returns a dict with service code, whether it is a response, general status, and the data payload. Include the struct format strings and handle the additional status words. Output only code.
+
+These are results from one run:
 
 | Model | Model ID | Size | `cip` load (s) | `cip` tokens/s | `parse` tokens/s |
 |---|---|---|---:|---:|---:|
@@ -207,7 +214,6 @@ curl -s http://localhost:11434/v1/chat/completions \
 
 - Calculated generation throughput as `eval_count / (eval_duration / 1e9)`, using the counts and nanosecond durations in the API responses.
   - Model size did not predict throughput. `qwen3-coder:30b` and `qwen3.6:35b` were faster than `qwen3:8b` on both prompts, while `nemotron-3.5-super:120b` was slower.
-  - The second prompt's load duration ranged from approximately 0.314 to 0.648 milliseconds. These values rounded to zero seconds in the summary.
   - Prompt token counts differed across models. Devstral reported 592 tokens for `cip` and 610 for `parse`, compared with ranges of 44–99 and 62–120 for the other models.
 
 - **Gaps Observed:**
