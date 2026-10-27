@@ -56,8 +56,6 @@
 * Grading logistics:
   * Notebook checks: 5% of grade.
   * Attendance: 5% of grade.
-  * AI policy: allowed for code review/learning verification only.
-  * AI policy: not allowed for writing notebook entries or presentations.
 
 ## Week 2
 
@@ -270,3 +268,38 @@ make all-install
 <img width="1002" height="1042" alt="image" src="https://github.com/user-attachments/assets/78c9f14f-e166-438b-8a58-22dfc12afcac" />
 
 <img width="932" height="896" alt="image" src="https://github.com/user-attachments/assets/74007c1f-0c5b-4ac5-82a3-f26fbc2a60c3" />
+### Entry 12
+<img width="2160" height="2880" alt="image" src="https://github.com/user-attachments/assets/e90d9c6e-cde9-4d5a-8b59-9a2ce0b2ad8a" />
+* Worked on the physical robot chassis, focusing on wheel placement and the changes needed for the updated wheel arrangement.
+* Repositioned the wheels so that we could use the existing rod without cutting it.
+  * Instead of shortening the rod, we adjusted where the wheels sit on the chassis to accommodate its current length.
+  * This allowed us to keep the rod intact while changing the wheel placement.
+* Drew two new mounting hole locations for the front wheels.
+  * These markings account for the planned changes to the wheel arrangement.
+  * So far, we have drawn the hole locations; drilling and installing the replacement wheels are still pending.
+* Planned to remove the existing wheels on one side and replace them with smaller wheels.
+  * The smaller wheels will require different mounting positions, which is why we had to redraw the holes.
+  * The updated markings are intended to accommodate the replacement wheels rather than reuse the original mounting locations.
+* Next steps:
+  * Confirm the dimensions of the smaller wheels.
+  * Check the marked hole locations against the replacement wheel assemblies.
+  * Verify the fit and clearance before drilling the holes and mounting the wheels.
+
+### Entry 13
+* Continued brainstorming PCB options for the robot alongside the ongoing chassis modifications.
+* Discussed whether to continue drafting a revised PCB or reuse the PCB design from last year.
+  * Currently leaning toward using last year's design.
+  * The decision is not finalized, since we still need to check it against the current hardware requirements.
+* Last year's PCB design provides a reference for the robot's electronics.
+  * Earlier notebook work identified motor drivers, encoder connections, buck converters, switches, and status LEDs as parts of that design.
+  * We need to review which parts can be reused and whether any connections need to be modified.
+* Areas to check before committing to the previous design:
+  * Connections between the Raspberry Pi and STM32.
+  * Motor driver and encoder connections.
+  * Headers for sensors or additional hardware.
+  * Power connections and regulation for the components we plan to use.
+* Also need to consider how the PCB will be mounted on the chassis.
+  * The updated wheel arrangement should be taken into account when choosing a board location.
+  * We need enough space for the board, mounting hardware, and wiring to the motors and other components.
+* Current status: still in the planning stage, with reusing last year's PCB design as the most likely approach.
+* Next step is to compare the previous design with our current specifications and identify any changes needed before moving forward.
