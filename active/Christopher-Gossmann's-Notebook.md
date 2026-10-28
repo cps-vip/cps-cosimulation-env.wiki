@@ -197,3 +197,37 @@ path = "password_checker.rs"
 * I also incorporated Esha’s investigation of noisy natural timing measurements on macOS and Linux, along with Aly’s initial unamplified Windows recovery.
 * I included a diagram that explains how early-exit comparisons reveal matching password prefixes and how repeated measurements can help recover the secret.
 * The presentation that we're going to be using is: [presentation slides](https://docs.google.com/presentation/d/1QMVp0N6lDnHo5wuVa8L6xdoi7EvzJMOn/edit?usp=sharing&rtpof=true&sd=true).
+
+## Week 9
+
+### Entry 1
+
+* I worked through the Linux port of my teammate’s `timing-with-ML` experiment. The original native measurement backend used Windows APIs, while the Linux version records TSC reference ticks, elapsed nanoseconds, and thread CPU nanoseconds. I learned that these measure different quantities, so thread CPU time should not simply be labeled as CPU cycles.
+* I ran two known-prefix diagnostics on the server’s Intel i7-14700, pinned to CPU 0. Each used 100 randomized rounds and batches of 1,000 unchanged comparisons. There were no sleeps, busy loops, or extra per-character work in the checker.
+* The diagnostic compared equal-length guesses against the early-exit checker, a fixed-work control, and an empty-call baseline. One of the commands was:
+
+```bash
+python3 diagnose_linux.py --output "diagnostics/$TIMING_RUN-a" \
+  --rounds 100 --batch 1000 --cpu "$TIMING_CPU" --seed 20261027
+```
+
+* The early-exit checker generally took longer as more characters matched. In the first run, median timing increased from 3.287 TSC ticks per call with no matching prefix to approximately 8.897 with the complete match. The control stayed comparatively flat, around 8.8–8.9 ticks per call.
+* These measurements are batch averages from local calls in the same process. They do not show that individual network requests would expose the same signal. The final-byte mismatch and full match were also nearly tied in the first run, which helped explain why recovering the last character can be difficult.
+* The [Linux runbook](https://github.com/cps-vip/side-channel-attacks/blob/linux-timing-ml/timing_attack_with_ML/pswd-checker-v2/LINUX_RUNBOOK.md) documents the setup and reproduction commands.
+
+### Entry 2 — Testing ML against median timing
+
+* I collected measurements for 18 synthetic passwords of lengths 4–6 using lowercase letters and digits. Collection completed all 36 shards across two sessions. The passwords were divided into 12 training, 3 validation, and 3 test passwords, keeping every measurement of one password in the same split.
+* I trained the model for 10 epochs. The model is a small linear ranker that combines timing statistics, rather than a neural network or a model of likely passwords. Its inputs exclude secret bytes and candidate character identities.
+* I evaluated fixed sampling only: 12 measured rounds and one warmup per candidate, with 1,000 comparisons per batch. ML and median ranking received the same per-password query budget and one final acceptance check. Adaptive sampling, beam search, and final-character enumeration were disabled.
+
+| Checker | ML recovered | Median recovered |
+| --- | ---: | ---: |
+| Early-exit checker | 3/3 | 2/3 |
+| Fixed-work control | 0/3 | 0/3 |
+
+* The median method recovered the four- and five-character secrets. For the six-character secret, it recovered the first five characters correctly but chose the wrong final character.
+* The audited experiment accounted for 152,352,000 collection calls and 28,080,012 evaluation calls, including warmups and verification. The new secrets were distinct from the earlier validation pilot.
+* These three held-out passwords show that the Linux pipeline works, but they are too few to establish a reliable recovery rate or prove that ML is generally better. Failed attacks against the control also do not prove that it is universally secure.
+* My next step is a larger study with fresh held-out passwords and independent measurement sessions, choosing the settings before inspecting test outcomes and continuing without artificial workload.
+* Here are the [saved report and plots](https://github.com/cps-vip/side-channel-attacks/blob/linux-timing-ml/timing_attack_with_ML/docs/results/linux-pilot-2026-10-28/README.md).
