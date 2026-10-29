@@ -322,4 +322,9 @@ Me and Prisha met up and are using one of the boards. We attempted to create a p
 ### Entry 2
 Worked on slide for midterm report and will be presenting it. Read a bit more into the paper [FGPA_PUF]( https://ece-research.unm.edu/jimp/HOST/papers/Devadas_DAC07_PUF.pdf)
 
-
+## Week 9
+### Entry 1
+Wrote a mini introduction to FGPA Pufs to consolidate my learning. 
+![alt](
+<img width="2880" height="8502" alt="index" src="https://github.com/user-attachments/assets/ff4da6cb-d3e4-41a3-9df7-2e0db13ecb9a" />
+)
