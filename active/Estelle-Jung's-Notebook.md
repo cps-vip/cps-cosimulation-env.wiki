@@ -325,6 +325,4 @@ Worked on slide for midterm report and will be presenting it. Read a bit more in
 ## Week 9
 ### Entry 1
 Wrote a mini introduction to FGPA Pufs to consolidate my learning. 
-![alt](
-<img width="2880" height="8502" alt="index" src="https://github.com/user-attachments/assets/ff4da6cb-d3e4-41a3-9df7-2e0db13ecb9a" />
-)
+<img width="2880" height="8502" alt="index" src="https://github.com/user-attachments/assets/0aadb815-7eed-45af-ab83-6c4660ec4ec8" />
