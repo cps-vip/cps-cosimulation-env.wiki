@@ -248,6 +248,18 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 ## Week 9
 
 ### Entry 1
+* We decided to use Aly Aadil's Windows implmentation as the basis for the Linux implementation. 
+* I worked on the timing attack by setting up the Linux ML implementattion on the VIP server. Created my `linux-repoduction` branch based on Christopher's `linux-ml` branch. 
+* I first built the native Linux library and ran the automated tests. All 21 tests passed with one test skipped. 
+* I researched Linux CPU affinity and learnt that restricting a process to a particular CPU may help in reducing timing variation which is caused by moving between CPUs. I used `os.sched_getaffinity(0)` to identify an allowed CPU and ran the diagnostic experiments on CPU 0. Reference: https://man7.org/linux/man-pages/man1/taskset.1.html
+* I ran two timing diagnostic experiements with CPU 0, with 100 rounds and a batch size of 1000 runs for each run. 
+* I tested 2 types of password checkers: early-exit checker and fixed-work control. The early-exit checker stops comparing characters as soon as it finds a mismatch, while the fixed-work control is designed to perform the same amount of comparision work regardless of where the mismatch occurs. 
+* The purpose of comparing these 2 implementations was to check whether the number of matching initial characters affected the measured execution time and if the fixed-work control showed a different timing pattern.
+* These results showed that the median timing generally increased as more initial characters matched the secret from the early-exit checker. 
+* The fixed-work control showed relatively stable timing accross the different matching prefix lengths, unlike the early-exit checker. 
+* I visualized the timing results in the following graph: ![alt](https://github.com/user-attachments/assets/e76a67bd-384d-41ce-bcb6-6bc54418b33a)
+* Both runs completed succesfully, passed the functional checks, and saved the reports and measurements for further analysis. 
+
 ### Entry 2
 
 ## Week 10
