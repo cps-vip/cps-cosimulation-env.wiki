@@ -261,6 +261,17 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * Both runs completed succesfully, passed the functional checks, and saved the reports and measurements for further analysis. 
 
 ### Entry 2
+* I moved on to repoducing the ML experiment using the Linux implementation. 
+* I collected a dataset containing 18 passwords accross 36 data shards. The passwords were split into 12 for training, 3 for validation and 3 for testing.
+* I researched why datasets are divided into training, validation and test sets. The training set is used to train the model, the validation set helps compare model settings and the test set is used to evaluate performance on data that was not used for training. Reference:  https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets, https://scikit-learn.org/stable/modules/cross_validation.html
+* I trained the ML model for 10 epochs and compared the validation results for different settings. The best reported validation rank accuracy was 93.3%. 
+* After training, I evaluated the model using the held-out passwords and compared the performance with the median-based method to see how well each method recovered the passwords using timing measurements. Both methods used the same evaluation setup so their results could be compared fairly. 
+* For the early exit checker, both the ML model and the median method recovered 2 out of the 3 test passwords. 
+* For fixed work control, niether method recovered any of the 3 test passwords.
+![alt](https://github.com/user-attachments/assets/50b442b3-1d0a-4761-8f2c-4a80337362e8)
+* I compared my results with Christopher's previous Linux experiment. His ML model recovered 3 out of 3 passwords while his median method recovered 2 out of 3. Both experiments obtained 0 out of 3 for both methods on the fixed-work control. 
+* I created a graph to compare the recovery results from the ML and median methods and saved the experiment report and notes. 
+* Since the evaluation used only 3 test passwords, the results are initial and more testing is needed to see how consistenly the methods perform. 
 
 ## Week 10
 
