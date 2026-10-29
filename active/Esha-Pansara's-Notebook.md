@@ -273,6 +273,17 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 * I created a graph to compare the recovery results from the ML and median methods and saved the experiment report and notes. 
 * Since the evaluation used only 3 test passwords, the results are initial and more testing is needed to see how consistenly the methods perform. 
 
+### Entry 3
+* I decided to run an additional experiment because the originalk evaluation used only 3 passwords which was too small to conclude anything substantial. 
+* I collected a larger dataset containing 36 passwords accross 108 data shards, with 24 passwords for training, 6 for validation and 6 for testing. I used 3 measurement sessions and kept the batch size at 1000. 
+* I trained the new ML model for 10 epochs. Best reported validation rank accuracy was 98.9%. 
+* I evaluated the new model ad compared it with the median based method using the 6 held out test passwords. 
+* For the early-exit checker, the ML model recovered 5 out of 6 passwords while the median method recovered 3 out of 6. 
+* For the fixed work control, niether method recovered any of the 6 test passwords. 
+* The graph comparing the original experiment with the larger experiment. 
+![alt](https://github.com/user-attachments/assets/195a2df4-1671-4a16-ad43-58117e72d3e8)
+* The results are still initial because the 2 experiments used different test sets and the larger experiment used only 6 test passwords. The higher ML recovery rate does not prove that the model improved. So, more testing is needed.
+
 ## Week 10
 
 ### Entry 1
