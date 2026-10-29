@@ -95,3 +95,15 @@ This was the week after fall break, sadly I got sick during the break and caught
 ### Entry 1
 
 The first half of this week I've been sick, I was able to attend the meeting tho and we had our meeting right after in order to work on the robot. I sent the shaft mount to print so we can have it, we saw that the wheels did not need a reprint. we will drill holes and cut the shaft today. As well as add the McMaster wheels.
+
+## Week 8
+
+### Entry 1
+
+This week was mainly focused on getting the midterm presentation done and making sure everything was good and on track. I mainly did the physical part slides and partitioned them for the sub team members. I went early to take some picture of robot progress and have everything setup. We also agreed this week that next 2 weeks are gonna be the last ones on working on physical parts and then we will all transition mostly to HDL and more algorithmic side of things to make sure it all runs smoothly.
+
+## Week 9
+
+### Entry 1
+
+Getting work done this week was rough as I had all of my midterms and was really busy all the way through. Hopefully this halloween I am able to make all the final changes needed to the robot. I did the holes with pencil on the bottom of the robot. I wasn't able to attend this weeks meeting so I used my unexcused absence as I had an exam at 6pm on that same day.
