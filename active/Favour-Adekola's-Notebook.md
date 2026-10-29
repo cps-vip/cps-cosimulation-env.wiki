@@ -317,3 +317,20 @@ Looked into the Hardware Abstraction Layer (HAL) [Library for the zynq7000](http
 
 <img width="822" height="207" alt="image" src="https://github.com/user-attachments/assets/a0904ca9-afea-465c-9654-91c2521ef7e6" />
 
+## Week 9
+
+### Entry 1
+I realized I never pushed my changes corresponding with the HAL changes for the Zynq7000, so I performed a git push to my dev branch for the changes. I spent some time looking into the Quadrature Encoder Interface (QEI) and why its needed on the robot since I wasn't really familiar with the term and it would require design code to create an IP block for the structure on the FPGA. First, a Quadrature Encoder(QE) is essentially just a sensor to count wheel turns by tracking points that are offset 90 degrees from each other to make up the entire revolution of a circle. With this we can find out if the wheel is going backwards or forwards, a little bit on how far backwards and forwards it has gone, and the overall velocity of the wheel. In order to use a QE a hardware device needs an interface to access the device encoder information. For this, the QEI should take in the information of the two channels of the QE as raw signals, ideally the FPGA would handle making sure that this information is noise free (signal debouncing), providing a state machine for the state the wheel is in, and a register to store the count information for the HAL to access. A Memory Mapped Interconnect would make the register accessible via memory calls (which is how rust/embassy chooses to access registers). 
+
+Rishika and Aditi mentioned that they were interested in working with the electrical and FPGA side of work and would be interested handling that side of work for me, so I sent them a message about what the QEI would need and to send me wherever the register is saved in memory by the end. Also mentioned the additional hardware code we needed to make sure that our wheel speed commands were translated into the proper PWM commands for the wheels to be driven forward and backwards independently.
+
+<img width="350" height="225" alt="image" src="https://github.com/user-attachments/assets/04ee2010-2667-4a3c-9f34-0a69ca2dc5cd" />
+
+
+### Entry 2
+
+I checked over my implementation of the HAL transfer from the STM32 to the ZYNQ-7000 HAL. I verified that the only information really missing is the register to memory location that is defined by the FPGA. Outside of that I noticed a possible clock timing mismatch for the board and what the code defines, so I did some research to make sure I got the proper clock timing. Master clock frequency for the board is 100 MHz and the clock frequency for the PS is 50 MHz.
+
+https://github.com/cps-vip/robot_pid_controller/tree/zynq700halswap
+
+
