@@ -145,7 +145,7 @@ BOOT_ORDER=0xf146    <--- 4 comes before 6, which is good because 4 represents c
 NET_INSTALL_AT_POWER_ON=1
 - But it's still booting from the SD card instead of the USB, even when I don't put the sd card in
 
-# Entry 2
+### Entry 2
 - Plugged my USB stick back into my computer to repair any filesystem corruption. The filesystem was modified to correct any issues, but doing this still didn't fix the Pi not booting from the USB
 <img width="30%" alt="image" src="https://github.com/user-attachments/assets/d56e86a9-845b-48b1-8fd2-8d3e3d3aea3d" />
 
