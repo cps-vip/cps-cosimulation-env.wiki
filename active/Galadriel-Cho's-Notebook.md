@@ -144,6 +144,9 @@ BOOT_UART=1
 BOOT_ORDER=0xf146    <--- 4 comes before 6, which is good because 4 represents checking for USB and 6 is for SD card
 NET_INSTALL_AT_POWER_ON=1
 
+## Week 11
+
+## Week 12
 # Spring 2026
 ## Week 15 - 04/16/2026
 - Hayden reflashed the SD card of my Raspberry Pi-- there had been a bug in the network setup causing the RPI to not have an IP address.
