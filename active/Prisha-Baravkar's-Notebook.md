@@ -234,3 +234,14 @@ Identify unstable bits (majority voting / discarding marginal pairs)
 Basic error correction for stable key generation
 Optional 2-board comparison if a second board is available
 - Week 7 (Dec 2 – 8): Final report and demo
+
+## Week 9
+
+### Entry 1
+
+This week, we were focusing on conducting more research and reading papers about RO PUFs. Further in the week, we will be testing out the new server (we had paused temporarily, due to technical issues with Vivado), and seeing how our simulated RO PUF works when implemented on Vivado. 
+
+During my research, I read the following papers: 
+- Mao, Z., Li, B., Peng, L., & Li, Y. (2024). Design and implementation of IDELAY-RO PUF in Xilinx ZYNQ PSoCs. IEICE Electronics Express, 21(6), 20240013. https://doi.org/10.1587/elex.21.20240013
+- Ha, D. (2015). Improvement and implementation of configurable RO PUF. Jisuanji Gongcheng Yu Sheji. http://en.cnki.com.cn/Article_en/CJFDTotal-SJSJ201510016.htm
+
