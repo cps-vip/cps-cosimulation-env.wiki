@@ -191,3 +191,9 @@ current_time = h.helicsFederateRequestTime(
     current_time + 300
 )
 ```
+## Week 10
+
+### Entry 1
+- decided to work on the PCB side of the project along with the software side. The main PCB components are buck converters, encoders, and motor drivers. 
+- I drew flow diagram to understand the connections and what to lay out for circuit for the PCBs. The next task is to identify what components should be used for the PCB. 
+<img width="1440" height="1920" alt="image" src="https://github.com/user-attachments/assets/e99e4539-63a9-4193-bd08-6185f17a1b2e" />
