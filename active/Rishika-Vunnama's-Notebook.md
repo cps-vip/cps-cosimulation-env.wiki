@@ -104,7 +104,8 @@ Due to the fact that the PCB team could not properly meet this week, I decided t
 
 This is some code I wrote early on in practice:
 
-`default_nettype none
+```
+default_nettype none
 module top_module(
     input a,
     input b,
@@ -120,7 +121,8 @@ module top_module(
     assign a_b_c_d = (a_b | c_d);
     assign out = a_b_c_d;
     assign out_n = !(a_b_c_d);
-endmodule`
+endmodule
+```
 
 
 ## Week 8
