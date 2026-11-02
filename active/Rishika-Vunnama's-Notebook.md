@@ -133,4 +133,34 @@ Past that, we are on route to printing more parts of the robot and are consideri
 
 The ROS/HELICs team in general has worked on the Midterm Presentation for a considerable amount of time. We changed it to include the new progress made recently with the robot. The team has really kick-started its progress since we have been able to work with the physical robot.
 
+## Week 9
+
+### Entry 9
+
+This week, I was very sick and was unable to start a lot of work on time. However, after getting better I completed a good amount of draft work for the System Verilog for the FPGA. This is supposed to work well together with what the other sub team is currently working on for the robot so I hope to edit my current drafts to be a better fit with what is occurring in their code. I specifically have to build FPGA logic to build an interface for the Quadrature Encoder and something for outputting information from the wheels. I began to slightly work on building the interface for the Quadrature Encoder, but I will continue to work on it to make it the best it can be. This is a snippet of my code below:
+
+`module encoders_top (
+    input  logic        clk,
+    input  logic        rst_n,
+    input  logic        enc0_a, enc0_b,
+    input  logic        enc1_a, enc1_b,
+ 
+    input  logic [4:0]  bus_addr,   // byte address within block
+    input  logic        bus_wr,
+    input  logic [31:0] bus_wdata,
+    output logic [31:0] bus_rdata
+);
+    logic [31:0] rdata0, rdata1;
+    wire sel1 = bus_addr[4];
+ 
+    encoder_if u_enc0 (.clk, .rst_n, .enc_a(enc0_a), .enc_b(enc0_b),
+        .reg_addr(bus_addr[3:2]), .reg_wr(bus_wr && !sel1),
+        .reg_wdata(bus_wdata), .reg_rdata(rdata0));
+ 
+    encoder_if u_enc1 (.clk, .rst_n, .enc_a(enc1_a), .enc_b(enc1_b),
+        .reg_addr(bus_addr[3:2]), .reg_wr(bus_wr && sel1),
+        .reg_wdata(bus_wdata), .reg_rdata(rdata1));
+ 
+    assign bus_rdata = sel1 ? rdata1 : rdata0;
+endmodule`
 
