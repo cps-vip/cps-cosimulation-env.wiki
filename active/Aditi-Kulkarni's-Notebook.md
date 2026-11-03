@@ -150,6 +150,8 @@
 * Built the "where we left off" slides using the Entry 5 research.
 * Reviewed the grading rubric on Canvas ahead of next class.
 
+## Week 4
+
 ### Entry 7
 * Spent some time on the device modeling team's repo (`cps-cosimulation-env`).
 * This is outside our team's scope, but wanted to see the build through.
@@ -177,7 +179,8 @@ make all-install
   * Manually relinked against the correct SDK path.
   * Got further, but UUID still isn't showing up.
 * Status: unresolved for now, parking it since it's not our team's branch.
-## Week 4
+
+## Week 5
 
 ### Entry 8
 * Gave our ROS/HELICS kickoff presentation and finalized the direction for the semester.
@@ -210,6 +213,8 @@ make all-install
   * Add expansion headers for additional hardware.
 * One important goal is making the board flexible enough to connect the sensors and other components that will be needed later in the semester.
 
+## Week 6
+
 ### Entry 10
 * Looked more closely at how the Raspberry Pi and STM32 will communicate.
 * Planned control flow:
@@ -230,7 +235,8 @@ make all-install
   * Tune SLAM to generate a more stable classroom map.
   * Tune the PID control loop used for wheel velocity.
 * Main challenge for this semester is translating everything that already works in simulation into reliable behavior on the physical robot.
-## Week 5
+
+## Week 7
 
 ### Entry 11
 * Continued work on the Robot Design side with Txaber and Rishika.
@@ -261,15 +267,21 @@ make all-install
 * PCB progress:
   * Working on getting a ready made PCB.
   * Hardware side of things going to add header and see if any new parts need to be printed to accommodate for out new PCB.
-### Entry 11
+
+## Week 8
+
+### Entry 12
 * Working on drafting a PCB design based on last year's PCB and current specifications.
 * Do research on making an STM32 blank and keeping it inactive until the module is further developed.
 * Use Sabina's notebook for PCB reference. See reference images below.
+
 <img width="1002" height="1042" alt="image" src="https://github.com/user-attachments/assets/78c9f14f-e166-438b-8a58-22dfc12afcac" />
 
 <img width="932" height="896" alt="image" src="https://github.com/user-attachments/assets/74007c1f-0c5b-4ac5-82a3-f26fbc2a60c3" />
-### Entry 12
+
+### Entry 13
 <img width="2160" height="2880" alt="image" src="https://github.com/user-attachments/assets/e90d9c6e-cde9-4d5a-8b59-9a2ce0b2ad8a" />
+
 * Worked on the physical robot chassis, focusing on wheel placement and the changes needed for the updated wheel arrangement.
 * Repositioned the wheels so that we could use the existing rod without cutting it.
   * Instead of shortening the rod, we adjusted where the wheels sit on the chassis to accommodate its current length.
@@ -285,7 +297,9 @@ make all-install
   * Check the marked hole locations against the replacement wheel assemblies.
   * Verify the fit and clearance before drilling the holes and mounting the wheels.
 
-### Entry 13
+## Week 9
+
+### Entry 14
 * Continued brainstorming PCB options for the robot alongside the ongoing chassis modifications.
 * Discussed whether to continue drafting a revised PCB or reuse the PCB design from last year.
   * Currently leaning toward using last year's design.
