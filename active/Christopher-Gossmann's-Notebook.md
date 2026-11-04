@@ -231,3 +231,23 @@ python3 diagnose_linux.py --output "diagnostics/$TIMING_RUN-a" \
 * These three held-out passwords show that the Linux pipeline works, but they are too few to establish a reliable recovery rate or prove that ML is generally better. Failed attacks against the control also do not prove that it is universally secure.
 * My next step is a larger study with fresh held-out passwords and independent measurement sessions, choosing the settings before inspecting test outcomes and continuing without artificial workload.
 * Here are the [saved report and plots](https://github.com/cps-vip/side-channel-attacks/blob/linux-timing-ml/timing_attack_with_ML/docs/results/linux-pilot-2026-10-28/README.md).
+
+## Week 10
+
+### Entry 1 — Understanding the project workflow
+
+* My area of focus for this week was the documentation and make the codebase easier to follow.
+* I traced the workflow from collecting timing measurements to training a model, choosing password characters, and checking the final guess. Python manages the experiment and ML, while the native C code runs the checker and measures its timing.
+* I also reviewed why the Windows and Linux implementations differ. Windows and Linux provide different timer and build tools. Windows records thread cycle accounting, while Linux records thread CPU time in nanoseconds, so those measurements need separate ways to be used and to train the ML models.
+* I organized the explanation around a file table and workflow diagram. The detailed commands remain in the runbook.
+
+![Timing experiment workflow](https://raw.githubusercontent.com/cps-vip/side-channel-attacks/linux-timing-ml/timing_attack_with_ML/docs/workflow.png)
+
+* The [updated guide](https://github.com/cps-vip/side-channel-attacks/blob/linux-timing-ml/timing_attack_with_ML/ARCHITECTURE_GUIDE.md) explains how everything works.
+
+### Entry 2 — Understanding what ML contributes
+
+* After that I focused on explaining how the model and training works.
+* The main model is a linear ranker. It learns weights for timing features and uses them to score each candidate character. This lets it combine several clues, such as typical timing, variation, and consistency across rounds.
+* Training uses known synthetic passwords to label examples. All measurements of one password stay in the same training, validation, or test split.
+* The next step is a larger comparison with fresh passwords and independent measurement sessions. The [saved results](https://github.com/cps-vip/side-channel-attacks/blob/linux-timing-ml/timing_attack_with_ML/docs/results/linux-pilot-2026-10-28/README.md) show the results that we've achieved so far.
