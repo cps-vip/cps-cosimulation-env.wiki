@@ -329,7 +329,7 @@ Wrote a mini introduction to FGPA Pufs to consolidate my learning.
 
 ## Week 10
 ### Entry 1
-Met up with Prisha to work on our puf implementation
+Met up with Prisha to work on our puf implementation. We generated our RO simulation which does all of what are goals are to do, simply as a test run and a mock case. We plan to work from scratch with limited AI usage for a real implementation\
 `RO PUF – Vivado Setup Guide (PYNQ-Z1)
 Oct 15, 2026 · @Apple
 Overview
@@ -429,3 +429,5 @@ A .bit file coming out means the design fully builds for the Zynq-7020. This tes
 2. Output: ro_puf_hw/ro_puf_hw.runs/impl_1/puf_sweep.bit.
 3. Expect warnings about unplaced I/O (NSTD-1, UCIO-1) and the combinational loop (LUTLP-1). ro_only.xdc turns these into warnings on purpose so the test build finishes.
 4. Save a copy of the .bit and the reports as proof the build works.`
+
+###Entry 2
