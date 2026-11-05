@@ -64,6 +64,36 @@
 
 * Researched vulnerabilities for Rockwell Automation 5370s
 
+## Week 8
+
+### Entry 1
+
+* Worked on presentation, updating on Zeus and my progress. Was very busy with exams, so didn't do a ton of work; coordinated with Zeus generally.
+
+### Entry 2
+
+* Continued working on the presentation. Researched CVEs to give to the LLM, using CISA database. Looked into model architecture designs and AIxCC, and how that can apply to our work.
+
+## Week 9
+
+### Entry 1
+
+* Researched architecture open questions with the design. We need to decide what we are using for a toolchain. For a decomp stack, VxWorks  for loading looks promising, but needs more research, with Ghidra as the disassembler.
+
+### Entry 2
+
+* Researched Siemens for firmware as a Rockwell alternative, given that the Rockwell leagl agreement prohibits security research without prior permission. Siemens seems decent, though adding into our architecture could be difficult.
+
+## Week 10
+
+### Entry 1
+
+* Looked into Siemens CVEs, researched building an MCP with security tools. We can use dnspython for passive recon, and NVD has a public API for CVE lookup. This could be compared to an agent with no prior knowledge.
+
+### Entry 2
+
+* Looked further into some architecture specifics. To get from .dmk to pure image, it looks like we can use unblob primarily and binwalk to confirm. For VxWorks we can use vxhunter to find load address. We can use a headless Ghidra driven by PyGhidra.
+
 
 
 # Spring 2026
