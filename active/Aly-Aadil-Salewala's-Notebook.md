@@ -572,6 +572,31 @@ Selected reports are stored separately under `docs/results` for review. A fresh 
 [v1-report]: https://github.com/cps-vip/side-channel-attacks/blob/timing-with-ML/timing_attack_with_ML/docs/results/pswd-checker-v1-cmd-run-01/REPORT.md
 [v2-report]: https://github.com/cps-vip/side-channel-attacks/blob/timing-with-ML/timing_attack_with_ML/docs/results/pswd-checker-v2-v2-run-01/REPORT.md
 
+## Week 10
+### Entry 1
+* The naive checker works by checking the length of the string and then if the length matches, then it compares character by character and when a character does not match, it returns False without waiting so it becomes possible to see if the password checker is exiting earlier or later and use that to determine whether or not the password guess is more or less accurate and then proceed to crack the password based on that
+* The inputs are the actual password, the guessed password and work which is set to zero by default in order to amplify the time in case that is a desired for testing purposes
+<img width="732" height="287" alt="image" src="https://github.com/user-attachments/assets/02c8042b-e017-46cf-bce5-3b5c7e98a7c4" />
+
+### Entry 2
+* The following code is used to run the password checker from the command line
+* if name == main is used so that it runs when executed from command line and this section won't run when called by an outside call. (Everything under this line, not the whole code portion)
+* It adds the arguments to the command line using argparse
+* It prints whether the password was successfully guessed or not
+<img width="877" height="192" alt="image" src="https://github.com/user-attachments/assets/34bae846-1275-4bad-a8a9-86bc2c75ae79" />
+
+### Entry 3
+* The actual guessing and algorithmic portion is found in timing_lab.py
+* There is a make_oracle function that is used to tell the attacking code if it managed to guess the password or if it failed
+* It validates the lab password, selects the type of checker, usually set to the default non-extra vulnerable checker, and then returns the output of whether the passwords match to the attacker code
+* The attacker code measures how long it takes the oracle to return a value
+<img width="707" height="135" alt="image" src="https://github.com/user-attachments/assets/45accf68-0f8c-4a00-b22e-88f23610fc5f" />
+
+* The measure function uses wall_time and thread_cpu_time to determine how long the password checker ran for
+* It sets the time before it starts, runs the checker/oracle and then subtracts the original time from the times that it saves after it comes out of the checker to determine total elapsed time
+* The average wall time and cpu time are then returned to the caller
+<img width="512" height="207" alt="image" src="https://github.com/user-attachments/assets/35b685b7-ba17-4d83-97bc-fdd11812b337" />
+
 # 04/23/2026
 * Prepared for the final presentation.
 * Made the slides. Practiced the slides.
