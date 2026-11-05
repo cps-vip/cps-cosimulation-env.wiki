@@ -287,18 +287,36 @@ Goal: To observe how reducing the timing delay would affect the timing side-chan
 ## Week 10
 
 ### Entry 1
-* I started reviewing `native_atatcker.py` for V1 to understand how Python communicates with the C implementation and how the timing attack works. 
-Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
+* I started reviewing `native_attack.py` for V1 to understand how Python communicates with the C implementation and how the timing attack works. 
+Reference: `timing_attack_with_ML/pswd-checker-v1/native_attack.py`
 * The Measurement class stores 3 timing measurements:
-  * real time taken (`wall_ns`)
-  * readings from the CPU's hardware timer (`tsc_ticks`)
-  * CPU cycles used by the thread (`thread_cycles`)
+  * `wall_ns`: real time taken 
+  * `tsc_ticks`: readings from the CPU's hardware timer 
+  * `thread_cycles`: CPU cycles attributed to the thread 
 * NativeLab connects python to the compiled C DLL where `measure()` collects timing measurements, `check()` checks whether a password guess is correct. 
-* `recover()` tries different characters at each password position, measures their timings, calculates median and selects the character with the highest median timing. It repeats this until it builds a complete password guess. 
+* `recover()` tries different characters at each password position, measures their timings, calculates the median and selects the character with the highest median timing. It repeats this until it builds a complete password guess. 
 * `main()` runs password recovery, verifies final guess and saves result
-* So basically, Python controls the experiment while C performs the password checks ad timing measurements. 
+* Python controls the experiment, while C performs the password checks ad timing measurements. 
 * The timing measurements help identify whihc guessed characters are more likely to be correct. 
-* This file does not directly use the ML model, it uses median timing to rank guesses. 
+* This file does not directly use the ML model. Instead, it uses median timing to rank guesses. 
+* **Conclusion:** `native_attack.py` controls timing attack by connecting python to compiled C program, sending password guesses and collecting timing measurements. It uses median timing to rank possible characters and gradually recover the password. 
+
+**`native_windows.c`**
+Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
+* The `vulnerable()` function stops checking as soon as it finds an incorrect charcater. 
+* The `fixed_work()` function checks every character before deciding whether the password is correct. 
+![alt](https://github.com/user-attachments/assets/6a7885fc-dec6-44d9-8a6e-21b0828986fc)
+* Amplification adds extra work after each matching characyer so that small timiing differences are easier to measure. 
+* The program uses 3 timing measurements: 
+   * wall_ns: Real time taken by the operation
+   * tsc_ticks: CPU hardward timer readings
+   * thread_cycles: CPU cycles attributed to the thread
+* Researched what tsc_ticks is using [Wikipedia Time stamp counter article](https://en.wikipedia.org/wiki/Time_Stamp_Counter), [Microsoft documentation for _rdtscp](https://learn.microsoft.com/en-us/cpp/intrinsics/rdtscp?view=msvc-170). The Time stamp counter is a hardware counter that can be used to measure time intervals.  
+* Thread affinity keeps the program on a selected CPU core to reduce measurement noise. 
+* `lab_measure()` runs multiple password checks in a batch and records the timing results. 
+* `empty_check()` provides a baseline to understand the time spent on function calls and measurement overhead. 
+* The main vulnerability is the early return inside `vulnerable()`. The fixed work version checks all characters instead of stopping at the first mismatch, reducing timing leak. 
+* However, the fixed work version still reveals information about password length. 
 
 ### Entry 2
 
