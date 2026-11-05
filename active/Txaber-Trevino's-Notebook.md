@@ -107,3 +107,9 @@ This week was mainly focused on getting the midterm presentation done and making
 ### Entry 1
 
 Getting work done this week was rough as I had all of my midterms and was really busy all the way through. Hopefully this halloween I am able to make all the final changes needed to the robot. I did the holes with pencil on the bottom of the robot. I wasn't able to attend this weeks meeting so I used my unexcused absence as I had an exam at 6pm on that same day.
+
+## Week 10
+
+### Entry 1
+
+This week has been packed, I added the wheels and made sure the motor connections were changed. I also made new models and made sure we finish the robot by next week.
