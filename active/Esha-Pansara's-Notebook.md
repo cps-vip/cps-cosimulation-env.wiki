@@ -334,7 +334,7 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 
 **3. How does ML help and what is the methodology? **
 * V1 uses median timing to rank possible password characters. V2 uses multiple timing features such as median timing, variation and consistency instead of relying on only 1 measurement. 
-* The modeel learns weights from the training data and uses them to score and rank candidates during password recovery. 
+* The model learns weights from the training data and uses them to score and rank candidates during password recovery. 
 * V2 has 2 main phases: training the ML model and recovering passwords. 
 * During training, the model generates synthetic passwords, collects timing measurements and labels the correct candidates. The model learns patterns from these measurements. 
 * During password recovery, the program tries different characters, measures their timings and uses either the trained ML model or median timing to select the next character. It selects the highest-ranked candidate and repeats the process to build the password.
