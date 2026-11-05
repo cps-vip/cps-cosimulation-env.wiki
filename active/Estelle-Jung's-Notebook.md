@@ -326,3 +326,106 @@ Worked on slide for midterm report and will be presenting it. Read a bit more in
 ### Entry 1
 Wrote a mini introduction to FGPA Pufs to consolidate my learning. 
 <img width="2880" height="8502" alt="index" src="https://github.com/user-attachments/assets/0aadb815-7eed-45af-ab83-6c4660ec4ec8" />
+
+## Week 10
+### Entry 1
+Met up with Prisha to work on our puf implementation
+`RO PUF – Vivado Setup Guide (PYNQ-Z1)
+Oct 15, 2026 · @Apple
+Overview
+Today's goal: run the RO PUF simulation in Vivado and, if time allows, build it (synthesis → implementation → bitstream) for the PYNQ-Z1's Zynq-7020 chip. No board is needed for any of this.
+• Board: PYNQ-Z1, chip Zynq-7020, Vivado part number xc7z020clg400-1.
+• RO design: 1 AND + 3 inverters = 4 LUTs = one slice, so every RO has identical routing.
+• Ready now: the PUF core (ro.v, ro_counter.v, puf_core.v, puf_sweep.v), the testbenches, the placement script, and ro_only.xdc for a board-free build test.
+• Not ready yet: a PYNQ-Z1 top level (pins, LEDs, reading results through the ARM processor). top_basys3.v, uart_tx.v and puf.xdc are for a different board — don't use them for PYNQ builds.
+Part 1 — Get the files
+1. Send the latest ro_puf.zip to whoever runs Vivado (your partner, or upload it to the server once you have an account).
+2. Unzip it into a folder with no spaces in the path, e.g. C:\fpga\ro_puf (Windows) or ~/fpga/ro_puf (Linux server). Vivado can break on paths with spaces.
+3. Delete or rename any older ro_puf folder so nobody builds the old version.
+4. Check the folder contains:
+    ◦ rtl/ — the circuit (ro.v, ro_counter.v, puf_core.v, puf_sweep.v, plus Basys 3 files you won't use yet)
+    ◦ sim/ — tb_puf.v, tb_top.v
+    ◦ constraints/ — ro_only.xdc, ro_placement.tcl (and puf.xdc, Basys 3 only)
+    ◦ scripts/puf_analyze.py, run_sim.sh, README.md
+Part 2 — Install Vivado (skip if using the server)
+On the instructor's server Vivado is already installed — skip to Part 3. On a personal Windows/Linux PC, budget 1–2 hours. Vivado does not run natively on Macs.
+1. Create a free AMD account at amd.com.
+2. On AMD's downloads page, open Vivado → latest version → download the Self Extracting Web Installer for Windows or Linux.
+3. Run it and sign in with the AMD account.
+4. Choose:
+    ◦ Product: Vivado
+    ◦ Edition: Vivado ML Standard (free; covers the Zynq-7020)
+    ◦ Devices: tick SoCs → Zynq-7000 only; untick everything else to save tens of GB
+    ◦ Install folder: keep the default
+5. Finish the install and open Vivado. No license is needed for the Zynq-7020 in the Standard edition.
+Menu names below can differ slightly between Vivado versions.
+Part 3 — Create the Vivado project
+1. Vivado → Create Project → Next.
+2. Name ro_puf_hw; location any folder without spaces → Next.
+3. Type: RTL Project → Next.
+4. Add Sources → Add Files → select these four from rtl/:
+    ◦ ro.v, ro_counter.v, puf_core.v, puf_sweep.v
+    ◦ Do not add top_basys3.v or uart_tx.v (Basys 3 only), and nothing from sim/ here.
+    ◦ Leave "Copy sources into project" unticked so edits to the original files are picked up.
+5. Add Constraints → add constraints/ro_only.xdc only. Not puf.xdc, not the .tcl.
+6. Default Part → search xc7z020clg400-1 → select it → Next → Finish.
+7. In the Sources panel, right-click puf_sweep → Set as Top (it shows in bold).
+8. Hook up the placement script: Settings (gear, left panel) → Implementation → Place Design → tcl.pre → "…" → pick constraints/ro_placement.tcl → OK.
+Part 4 — Behavioral simulation (today)
+This repeats the Mac simulation inside Vivado, plus waveforms. Expected result: board=1 … response=e3e7, same as on the Mac.
+Setup (once)
+1. Add Sources → "Add or create simulation sources" → add sim/tb_puf.v.
+2. Sources panel → Simulation Sources → right-click tb_puf → Set as Top.
+3. Settings → Simulation → Compilation tab → xsim.compile.xvlog.more_options → type -d SIM. This switches on the fake-chip RO model; without it the counts stay at 0 or X.
+4. Same window → Simulation tab → xsim.simulate.runtime → all → OK.
+Run
+1. Left panel → Run Simulation → Run Behavioral Simulation.
+2. Read the Tcl Console at the bottom: 10 lines of board=1 run=N response=e3e7.
+3. If it stopped early, type run all in the Tcl Console.
+Waveforms
+1. Scope panel → expand tb_puf → dut → u_core.
+2. Drag into the wave window: state, pair_en, ch, response; then expand g_ro[0] and g_ro[1] and add u_ro/out and u_cnt/count.
+3. Click Restart (⏮), then type run all so the new signals are recorded.
+4. Zoom in during a race: two RO outputs toggling, two counts climbing at slightly different speeds.
+5. Zoom out: state cycling clear → run → settle → done, response updating.
+Other fake boards
+1. Settings → Simulation → Simulation tab → xsim.simulate.xsim.more_options → -testplusarg board=2.
+2. Close and relaunch the simulation.
+board
+expected response
+1
+e3e7
+2
+a797
+3
+9e5c
+Optional: set tb_top as top to see the UART characters decoded. It needs top_basys3.v and uart_tx.v added as sources, and takes about 3 ms of simulated time.
+Part 5 — Synthesis and checking the ROs survived
+Synthesis turns the Verilog into real FPGA parts. The biggest risk is Vivado optimizing the RO loops away, so check the schematic.
+1. Make sure puf_sweep is the top under Design Sources (Part 3 step 7).
+2. Left panel → Run Synthesis → OK. A few minutes.
+3. When done → Open Synthesized Design.
+4. Left panel → Schematic. Expand u_core → g_ro[0] → u_ro.
+    ◦ Good: 4 LUTs in a loop — u_and (LUT2) and u_inv1, u_inv2, u_inv3 (LUT1).
+    ◦ Bad: the loop is missing or merged into one LUT → stop and send the screenshot and messages.
+5. Spot-check a few more, e.g. g_ro[15] and g_ro[31].
+6. Messages tab: screenshot anything red (error) or orange (critical warning).
+Part 6 — Implementation and the placement check
+Implementation decides where everything sits on the chip. ro_placement.tcl locks each RO into one slice, LUTs in the same A/B/C/D order every time.
+1. Left panel → Run Implementation → OK.
+2. In the Tcl Console (or the place_design log), look for the script's lines:
+    ◦ Want: ro_placement.tcl: placed 32 ROs, slice type = SLICEL (or SLICEM — either is fine if it's the same for all).
+    ◦ Problem: any ERROR: could not find exactly one cell… (the script didn't match the RO names) or WARNING: RO n … is SLICEM but RO 0 is SLICEL (change X0 or XSTEP in the script).
+3. Open Implemented Design → Device view.
+    ◦ Want: 32 small, evenly spaced blocks in a grid of 4 columns × 8 rows, each RO filling one slice.
+    ◦ Zoom into one RO to see its 4 LUTs together in one slice.
+4. Reports:
+    ◦ Report Utilization → small, a few percent of the chip.
+    ◦ Report Timing Summary → sys_clk paths should pass. Warnings about RO "clocks" are expected.
+    ◦ Report DRC → screenshot anything that isn't the loop or unplaced-pin warnings.
+Part 7 — Generate the bitstream
+A .bit file coming out means the design fully builds for the Zynq-7020. This test version has no pins assigned, so it is not for loading onto a real board — that needs the PYNQ-Z1 top level.
+1. Left panel → Generate Bitstream → OK.
+2. Output: ro_puf_hw/ro_puf_hw.runs/impl_1/puf_sweep.bit.
+3. Expect warnings about unplaced I/O (NSTD-1, UCIO-1) and the combinational loop (LUTLP-1). ro_only.xdc turns these into warnings on purpose so the test build finishes.
+4. Save a copy of the .bit and the reports as proof the build works.`
