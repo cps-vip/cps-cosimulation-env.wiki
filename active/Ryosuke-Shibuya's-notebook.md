@@ -199,3 +199,6 @@ current_time = h.helicsFederateRequestTime(
 <img width="582" height="497" alt="image" src="https://github.com/user-attachments/assets/45959e8b-713b-4e94-9672-dd841f0180e4" />
 
 - I realized I haven't transferred changes in software to the github, so I did that here. NAV2 changes: (https://github.com/cps-vip/NAV2/pull/3), and cosim changes: (https://github.com/cps-vip/cosim-fault-injection/pull/2)
+
+- I opened up KICAD and put down buck converter from the knowledge i gained from power course last semester. 
+<img width="582" height="497" alt="image" src="https://github.com/user-attachments/assets/54e7c80a-3bdd-4201-894c-6ba5ef121eca" />
