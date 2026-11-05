@@ -430,4 +430,8 @@ A .bit file coming out means the design fully builds for the Zynq-7020. This tes
 3. Expect warnings about unplaced I/O (NSTD-1, UCIO-1) and the combinational loop (LUTLP-1). ro_only.xdc turns these into warnings on purpose so the test build finishes.
 4. Save a copy of the .bit and the reports as proof the build works.`
 
-###Entry 2
+### Entry 2
+We got to step 4 but we were unable to fully run it on time. A possible paper to simulate is
+[Improved Ring Oscillator PUF: An FPGA-friendly Secure Primitive](https://doi.org/10.1007/s00145-010-9088-4)
+It analyzes RO PUFs on FPGAs and it also covers how systematic process variation hurts uniqueness, and how to reduce noise in the responses. Those are the reliability and uniqueness points your simulation checks. The full [text](https://link.springer.com/content/pdf/10.1007/s00145-010-9088-4.pdf
+).
