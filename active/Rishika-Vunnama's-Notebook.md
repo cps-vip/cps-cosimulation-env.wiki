@@ -168,3 +168,46 @@ module encoders_top (
 endmodule
 ```
 
+## Week 10
+
+### Entry 10
+
+This week, I continued to work on a draft for the System Verilog for the FPGA. I am currently trying to make my own version of everything that needs to be done so then when I compare it with Aditi's we can optimize together. Since I worked on the interface for the Quad Encoder earlier this week, I decided to continue by workin on the Quad filter. This is a snippet of my code below:
+
+```
+module quad_filter #(
+    parameter CNT_W = 8
+) (
+    input  logic             clk,
+    input  logic             rst_n,
+    input  logic [CNT_W-1:0] threshold, 
+    input  logic             din, 
+    output logic             dout
+);
+    logic sync_ff1, sync_ff2;
+    logic [CNT_W-1:0] cnt;
+
+    always_ff @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            sync_ff1 <= 1'b0;
+            sync_ff2 <= 1'b0;
+            cnt      <= '0;
+            dout     <= 1'b0;
+        end else begin
+            sync_ff1 <= din;
+            sync_ff2 <= sync_ff1;
+
+            if (sync_ff2 == dout) begin
+                cnt <= '0; 
+            end else if (cnt >= threshold) begin
+                dout <= sync_ff2;
+                cnt  <= '0;
+            end else begin
+                cnt <= cnt + 1'b1;
+            end
+        end
+    end
+endmodule
+```
+
+The PCB team is also going to try to finish working on the physical aspect of the robot this week. We will be meeting during class and going to the makerspace to make the final changes. I also hope to work on the PCB soon as well.
