@@ -129,7 +129,9 @@ endmodule
 
 ### Entry 8
 
-This week, the PCB team visited the HIVE makerspace. At the HIVE makerspace, we identified that cutting the shaft was not really necessary and instead decided to move the placement of it on the robot. We decided to move it closer to the other one at the same distance from the edge to maintain symmetry and consistency. This did come with one slight problem though. Due to this change there was not as much space for the wires in between both pieces. We are considering designing better parts on the robot in order to hold the wiring better. This is a much more effective design for the robot in general as well.
+This week, the PCB team visited the HIVE makerspace. At the HIVE makerspace, we identified that cutting the shaft was not really necessary and instead decided to move the placement of it on the robot. We decided to move it closer to the other one at the same distance from the edge to maintain symmetry and consistency. This did come with one slight problem though. Due to this change there was not as much space for the wires in between both pieces. We are considering designing better parts on the robot in order to hold the wiring better. This is a much more effective design for the robot in general as well. This is a picture of the changed robot:
+
+<img width="539" height="645" alt="image" src="https://github.com/user-attachments/assets/d076c376-00d2-4336-987d-63673a04469d" />
 
 Past that, we are on route to printing more parts of the robot and are considering more design directives. We have started and will start printing more of these parts in order to include them on the robot.
 
