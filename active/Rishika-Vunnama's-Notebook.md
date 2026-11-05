@@ -19,8 +19,11 @@ To inform myself about the sub-team, I also looked at the Spring 2026 Final Pres
 
 I also worked on the Linux/Bash tutorial shown in the announcements this week to develop fundamental skills in this area. This is a screenshot of me using pwd, ls, and cmd:
 
-<img width="1443" height="747" alt="Screenshot 2026-09-10 at 4 14 40 AM" src="https://github.com/user-attachments/assets/ce8cd85f-20c2-45bb-b3e2-556aebac1e49" />
-
+```
+cd ~/Documents
+pwd
+ls -la
+```
 ## Week 3
 
 ### Entry 3
