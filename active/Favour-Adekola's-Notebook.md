@@ -333,4 +333,27 @@ I checked over my implementation of the HAL transfer from the STM32 to the ZYNQ-
 
 https://github.com/cps-vip/robot_pid_controller/tree/zynq700halswap
 
+## Week 10
 
+### Entry 1
+
+I recieved the PYNQ-Z2 last week and first created a test program that would work on the processor of the board by itself without having the FPGA registeres addressed to memory yet. I spent time replacing some of those values with mock values so that I could simulate the rest of the board logic working first.
+
+<img width="627" height="153" alt="image" src="https://github.com/user-attachments/assets/33e980cc-db98-4712-9aa0-9044898656c3" />
+
+<img width="491" height="200" alt="image" src="https://github.com/user-attachments/assets/f6e3d8ef-c942-4429-b3d9-972061289a5a" />
+
+I didn't have the chance to test it yet since I haven't installed Vivado on my computer yet. My computer doesn't have much space to it so I couldn't install the entire Vivado design suite. Instead, I got the Vitus Lab Edition which is a more compact version with many of the flashing tools I need to finish up the beginning test as well as making sure that my computer recognizes the new device. I installed the lab edition of Vivado/Vitus here: https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vitis.html
+
+### Entry 2
+
+With Vivado and Vitus installed, I plugged in the FPGA to my computer. At first my computer was not recognizing the board, but I realized that I forgot to use the power switch on the PYNQ-Z2, after switching it on my computer began recognizing the board. You can also tell the board is on by a red LED turning on.
+
+<img width="1536" height="1153" alt="image" src="https://github.com/user-attachments/assets/4ffae102-546a-4b58-a8d2-81b11da62150" />
+
+Unlike an STM32, the Zynq-7000 is RAM-based, and memory.x:5-13 currently links the firmware into DDR and assumes the PS PLLs are already initialized. To load and run the Executable and Linkable Format (ELF) on the PYNQ-Z2, you need the following:
+- Set the PYNQ-Z2 boot jumper JP1 to JTAG and plug in the PROG - UART USB cable.
+- You need a ps7_init.tcl script to initialize the 50 MHz -> 650 MHz PLLs and DDR controller before downloading the ELF.
+ - The script I use is exported from any Vivado Zynq PS preset for the PYNQ-Z2.
+
+Afterwards I compiled the rust code and flashed it onto the processor for the board and analyzed its output on the serial. I couldn't get a successful run, but I was debugging the code we currently had to debug when the assembly would provide panics and then the agent would be able to trace back the panics to changes that need to be made to the rust code.
