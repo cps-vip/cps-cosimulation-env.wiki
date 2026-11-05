@@ -306,11 +306,11 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 * The `vulnerable()` function stops checking as soon as it finds an incorrect charcater. 
 * The `fixed_work()` function checks every character before deciding whether the password is correct. 
 ![alt](https://github.com/user-attachments/assets/85db45ab-ee59-4eb7-9305-e7c78baa38c9)
-* Amplification adds extra work after each matching character so that small timiing differences are easier to measure. 
+* Amplification adds extra work after each matching character so that small timing differences are easier to measure. 
 * The program uses 3 timing measurements: 
-   * wall_ns: Real time taken by the operation
-   * tsc_ticks: CPU hardward timer readings
-   * thread_cycles: CPU cycles attributed to the thread
+   * `wall_ns`: Real time taken by the operation
+   * `tsc_ticks`: CPU hardware timer readings
+   * `thread_cycles`: CPU cycles attributed to the thread
 * Researched what tsc_ticks is using [Wikipedia Time stamp counter article](https://en.wikipedia.org/wiki/Time_Stamp_Counter), [Microsoft documentation for _rdtscp](https://learn.microsoft.com/en-us/cpp/intrinsics/rdtscp?view=msvc-170). The Time stamp counter is a hardware counter that can be used to measure time intervals.  
 * Thread affinity keeps the program on a selected CPU core to reduce measurement noise. 
 * `lab_measure()` runs multiple password checks in a batch and records the timing results. 
