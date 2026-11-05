@@ -319,6 +319,29 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 * However, the fixed work version still reveals information about password length. 
 
 ### Entry 2
+* I reviewed Christopher's high level explanation to understand how the timing attack and ML experiment work. 
+
+**1. What ML model does it use? **
+* It builds and trains its own ML models rather than using an existing pre-trained model. 
+* It uses a linear ranking model to score and rank possible password characters based on timing features. 
+* It also uses a logistic prefix detector to identify whether the current password prefix is likely to be correct or incorrect. 
+
+**2. What training data does it use?** 
+* It generates its own synthetic passwords for training and testing. 
+* It runs repeated password-checking experiments to collect timing measurements for different candidate characters. 
+* The measurements are converted into features and labeled based on which candidate is correct. 
+* The dataset is separated into training, validation and test sets.
+
+3. How does ML help and what is the methodology? 
+* V1 uses median timing to rank possible password characters. V2 uses multiple timing features such as median timing, variation and consistency instead of relying on only 1 measurement. 
+* The modeel learns weights from the training data and uses them to score and rank candidates during password recovery. 
+* V2 has 2 main phases: training the ML model and recovering passwords. 
+* During training, the model generates synthetic passwords, collects timing measurements and labels the correct candidates. The model learns patterns from these measurements. 
+* During password recovery, the program tries different characters, measures their timings and uses either the trained ML model or median timing to select the next character. It selects the highest-ranked candidate and repeats the process to build the password.
+* V2 also tests the attack against a fixed word checker to compare results and understand whether the timing difference comes from early-exit behavior of vulnerable checker. 
+* The goal of V2 is to decide whether using multiple timing patterns through ML can improve password recovery commpared to simply using median timing. 
+* Basically, V2 build upon V1 by adding ML to analyze timing measurements and rank password guesses. It first trains the model using synthetic passwords and then tests whether the learned timing patterns can help recover password it has not seen before. 
+![alt](https://github.com/user-attachments/assets/cec40bc2-d11d-4a8c-adbf-64c8652649ff)
 
 ## Week 11 
 
