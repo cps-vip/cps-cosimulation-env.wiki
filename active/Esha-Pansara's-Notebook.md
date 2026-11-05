@@ -305,7 +305,7 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_attack.py`
 Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 * The `vulnerable()` function stops checking as soon as it finds an incorrect charcater. 
 * The `fixed_work()` function checks every character before deciding whether the password is correct. 
-![alt](https://github.com/user-attachments/assets/6a7885fc-dec6-44d9-8a6e-21b0828986fc)
+![alt](https://github.com/user-attachments/assets/85db45ab-ee59-4eb7-9305-e7c78baa38c9)
 * Amplification adds extra work after each matching characyer so that small timiing differences are easier to measure. 
 * The program uses 3 timing measurements: 
    * wall_ns: Real time taken by the operation
