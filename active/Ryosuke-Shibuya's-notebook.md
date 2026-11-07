@@ -202,3 +202,8 @@ current_time = h.helicsFederateRequestTime(
 
 - I opened up KICAD and put down buck converter from the knowledge i gained from power course last semester. 
 <img width="582" height="497" alt="image" src="https://github.com/user-attachments/assets/54e7c80a-3bdd-4201-894c-6ba5ef121eca" />
+
+## Week 11
+
+### Entry 1
+- During this week's meeting, I and Favour were able to push the changes to the NAV2 and Cosim fault injection repository in the Github.
