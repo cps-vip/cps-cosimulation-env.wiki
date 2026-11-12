@@ -113,3 +113,8 @@ Getting work done this week was rough as I had all of my midterms and was really
 ### Entry 1
 
 This week has been packed, I added the wheels and made sure the motor connections were changed. I also made new models and made sure we finish the robot by next week.
+
+
+## Week 11
+
+This week we plan to meet more time during the afternoon on Thursday after our usual vip period
