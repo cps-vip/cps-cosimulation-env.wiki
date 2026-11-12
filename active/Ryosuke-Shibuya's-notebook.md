@@ -207,7 +207,7 @@ current_time = h.helicsFederateRequestTime(
 
 ### Entry 1
 - During this week's meeting, I and Favour were able to push the changes to the NAV2 and Cosim fault injection repository in the Github.
-- Designing buck-converter, and during the schematic connections, I thought it would be better if I have regulator to make the circuitry simpler. Figuring out the connections is the next step of the process. 
+- Designing buck-converter, and during the schematic connections, I thought it would be better if I have regulator to make the circuitry simpler. Figuring out the connections is the next step of the process as well as designing schematics for encoders and motor drivers. 
 <img width="582" height="497" alt="image" src="https://github.com/user-attachments/assets/477efb42-6faf-454e-9325-25b78ae56273" />
 
 
