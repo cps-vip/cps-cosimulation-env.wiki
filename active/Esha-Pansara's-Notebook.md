@@ -406,7 +406,7 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 * Compiled checker.c and perf_cycles.c into a shared library called [libchecker.so](http://libchecker.so/) using: 
 gcc -O2 -fPIC -shared checker.c perf_cycles.c -o libchecker.so
 
-* I used Python’s `ctypes` library to load the C library and call its functions. 
+* I used Python’s `ctypes` library to load the C library and call its functions. Reference: https://docs.python.org/3/library/ctypes.html
 * Tested whether python could load [libchecker.s](http://libchecker.so/)o, which worked
 * Next, tested `open_cycle_counter()` which uses Linux `perf_event_open()` syscall to request access to CPU hardware performance counters. 
 * Tested the `measure_batch()` function, which selects a password checker, enables performance counter, executes a batch of password checks, disables counter and reads measurements.  
@@ -417,8 +417,7 @@ gcc -O2 -fPIC -shared checker.c perf_cycles.c -o libchecker.so
 ![alt](https://github.com/user-attachments/assets/2e6e5ff5-4d32-4ba6-96ff-f0556b5ff64b)
 ![alt](https://github.com/user-attachments/assets/adf5e92a-08ef-4fda-bb6f-cdf2052061d2)
 * The enabled time matched the running time, which means the performance counter was active throughout the measurement interval. 
-* The fixed work checker recorded more CPU cycles in this test. However, these were individual measurements so repeated experiments are needed before jumping to any conclusions about the performance. 
-* I still need to run repeated direct Perf experiments for different matching-prefix lengths.
+* The fixed work checker recorded more CPU cycles in this test. However, these were individual measurements, so I cannot conclude that it is generally slower. I need to run repeated Perf experiments and compare for different matching-prefix lengths.
 
 ## Week 12
 
