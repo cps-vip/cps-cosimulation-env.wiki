@@ -403,11 +403,11 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 * His implementation uses Linux’s `perf_event_open()` system call to access hardware performance counters directly from C. Reference: [perf_event_open manual](https://man7.org/linux/man-pages/man2/perf_event_open.2.html)
 * My previous `perf stat` approach measured performance externally while the program executed. Christopher’s approach measured CPU cycles around the password checking loop. 
 * I wanted to try this approach to isolate the password checking measurements and reduce overhead from other parts of the program. 
-* Compiled checker.c and perf_cycles.c into a shared library called [libchecker.so](http://libchecker.so/) using: 
+* Compiled checker.c and perf_cycles.c into a shared library called `libchecker.so` using: 
 gcc -O2 -fPIC -shared checker.c perf_cycles.c -o libchecker.so
 
 * I used Python’s `ctypes` library to load the C library and call its functions. Reference: https://docs.python.org/3/library/ctypes.html
-* Tested whether python could load [libchecker.s](http://libchecker.so/)o, which worked
+* Tested whether python could load `libchecker.so`, which worked
 * Next, tested `open_cycle_counter()` which uses Linux `perf_event_open()` syscall to request access to CPU hardware performance counters. 
 * Tested the `measure_batch()` function, which selects a password checker, enables performance counter, executes a batch of password checks, disables counter and reads measurements.  
 * Initially, measurements returned 0 CPU cycles and 0 running time due to the performance counter not being scheduled to run during the measurements. 
