@@ -216,3 +216,45 @@ endmodule
 ```
 
 The PCB team is also going to try to finish working on the physical aspect of the robot this week. We will be meeting during class and going to the makerspace to make the final changes. I also hope to work on the PCB soon as well.
+
+## Week 11
+
+### Entry 11
+
+This week I continued to work on the Verilog on my own but this time I started to try it on Vivado. Since I do not have much experience working with Vivado, I wanted to get a good understanding of that first. In order to do that, I read through this tutorial given by AMD and tried to implement it myself. This is the link to the [tutorial](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.amd.com/content/dam/amd/en/documents/university/vivado-teaching/hdl-design/2015x/Verilog/docs-pdf/Vivado_tutorial.pdf&ved=2ahUKEwiPkpT4n4OYAxUK4skDHa67LfoQFnoECB4QAQ&usg=AOvVaw2LT-EJOHqES83fwOn3pgD9). I also started some work on the Quad Decoder and a base Verilog version of that is below as well:
+
+```
+input  logic clk,
+    input  logic rst_n,
+    input  logic a,
+    input  logic b,
+    output logic step_up,
+    output logic step_down,
+    output logic err
+);
+    logic [1:0] prev;
+    logic [3:0] code;
+    assign code = {prev, a, b};
+ 
+    always_ff @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            prev      <= 2'b00;
+            step_up   <= 1'b0;
+            step_down <= 1'b0;
+            err       <= 1'b0;
+        end else begin
+            prev      <= {a, b};
+            step_up   <= 1'b0;
+            step_down <= 1'b0;
+            err       <= 1'b0;
+            case (code)
+                4'b0001, 4'b0111, 4'b1110, 4'b1000: step_up   <= 1'b1;
+                4'b0010, 4'b1011, 4'b1101, 4'b0100: step_down <= 1'b1;
+                4'b0011, 4'b0110, 4'b1100, 4'b1001: err       <= 1'b1;
+                default: ;
+            endcase
+        end
+    end
+endmodule
+```
+We are also hoping to meet again this week to continue progress on the robot as well.
