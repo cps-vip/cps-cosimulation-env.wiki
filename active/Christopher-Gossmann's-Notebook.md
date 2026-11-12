@@ -251,3 +251,31 @@ python3 diagnose_linux.py --output "diagnostics/$TIMING_RUN-a" \
 * The main model is a linear ranker. It learns weights for timing features and uses them to score each candidate character. This lets it combine several clues, such as typical timing, variation, and consistency across rounds.
 * Training uses known synthetic passwords to label examples. All measurements of one password stay in the same training, validation, or test split.
 * The next step is a larger comparison with fresh passwords and independent measurement sessions. The [saved results](https://github.com/cps-vip/side-channel-attacks/blob/linux-timing-ml/timing_attack_with_ML/docs/results/linux-pilot-2026-10-28/README.md) show the results that we've achieved so far.
+
+## Week 11
+
+### Entry 1
+
+* The first thing for using perf is to find out whether CPU cycle counts reveal how many bytes matched in the password checker.
+* I added a Linux experiment that measures an early-exit checker and a fixed-work control using `perf`. The early-exit checker stops at the first mismatch. The control checks every byte of an equal-length guess. I ran two diagnostics on the VIP server, each with 100 rounds and 1,000 checks per batch.
+
+```bash
+cd timing_attack_linux_perf
+make
+python3 experiment.py diagnose --output diagnose-a.csv
+python3 experiment.py diagnose --seed 43 --output diagnose-b.csv
+```
+
+* In both runs, going from zero to five matching bytes added about 13,000 cycles per batch for the early-exit checker. The fixed-work counts stayed within a few cycles of their zero-match baseline. That gave me a reason to try ranking guesses by cycle count.
+
+### Entry 2
+
+* Then we changed from using ML to using median cycle counts to recover and verify a lab password.
+* I ranked candidates by median cycle count for the first three characters. For the last character, I tried each possible guess and checked whether it was accepted, since both a match and a mismatch reach that final comparison.
+
+```bash
+cd timing_attack_linux_perf
+python3 experiment.py recover --secret a7b2 --output recover-a.csv
+```
+
+* The early-exit checker recovered and verified `a7b2`. The fixed-work ranking produced `6bh` as its prefix, and every final-character guess was rejected. Each checker received 10,800,036 queries. My next step is to repeat the trial with different lab passwords to see how often the ranking works.
