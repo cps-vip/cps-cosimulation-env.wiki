@@ -152,6 +152,9 @@ NET_INSTALL_AT_POWER_ON=1
 
 ## Week 11
 ### Entry 1
+<img width="432" height="202" alt="image" src="https://github.com/user-attachments/assets/ececf580-1461-42dd-87ba-b11656243946" />
+
+- I hypothesized that booting from the USB just took longer than the SD card to boot and that it was quitting early because I didn't give it enough time. So, I set `USB_MSD_STARTUP_DELAY=5000` in the boot configuration with  `sudo rpi-eeprom-config --edit`. However, the USB stick still doesn't boot up.
 
 ## Week 12
 ### Entry 1
