@@ -399,6 +399,26 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 ![alt](https://github.com/user-attachments/assets/2fda99a1-be96-432b-a57b-877b167ba2ce)
 
 ### Entry 2
+* Reviewed Christopher’s `linux-perf-baseline` branch on GitHub
+* His implementation uses Linux’s `perf_event_open()` system call to access hardware performance counters directly from C. 
+* My previous `perf stat` approach measured performance externally while the program executed. Christopher’s approach measured CPU cycles around the password checking loop. 
+* I wanted to try this approach to isolate the password checking measurements and reduce overhead from other parts of the program. 
+* Compiled checker.c and perf_cycles.c into a shared library called [libchecker.so](http://libchecker.so/) using: 
+gcc -O2 -fPIC -shared checker.c perf_cycles.c -o libchecker.so
+
+* I used Python’s `ctypes` library to load the C library and call its functions. 
+* Tested whether python could load [libchecker.s](http://libchecker.so/)o, which worked
+* Next, tested `open_cycles_counter()` which uses Linux `perf_event_open()` syscall to request access to CPU hardware performance counters. 
+* Tested the `measure_batch()` function, which selects a password checker, enables performance counter, executes a batch of password checks, disables counter and reads measurements.  
+* Initially, measurements returned 0 CPU cycles and 0 running time due to the performance counter not being scheduled to run during the measurements. 
+* So, I used `taskset -c 0` to pin the process to CPU 0, after that, the counter successfully recorded the CPU cycles. 
+* Tested both checkers using 100,000 password checks with the guess x7b2 and secret a7b2
+* The direct CPU cycle measurement results are: 
+![alt](https://github.com/user-attachments/assets/2e6e5ff5-4d32-4ba6-96ff-f0556b5ff64b)
+![alt](https://github.com/user-attachments/assets/adf5e92a-08ef-4fda-bb6f-cdf2052061d2)
+* The enabled time matched the running time, which means the performance counter was active throughout the measurement interval. 
+* The fixed work checker recorded more CPU cycles in this test. However, these were individual measurements so repeated experiments are needed before jumping to any conclusions about the performance. 
+* I still need to run repeated direct Perf experiments for different matching-prefix lengths.
 
 ## Week 12
 
@@ -989,3 +1009,4 @@ Following commands resolved the issue:
 
 ### 11/26/2025 - Personal Time
 * Created a repository and pushed the code. [My GitHub Repo](https://github.com/eshapansara/simple_gridlabd_example.git)
+<img width="252" height="59" alt="Screenshot 2026-11-12 at 2 30 49 PM" src="https://github.com/user-attachments/assets/adf5e92a-08ef-4fda-bb6f-cdf2052061d2" />
