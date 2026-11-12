@@ -156,6 +156,10 @@ NET_INSTALL_AT_POWER_ON=1
 
 - I hypothesized that booting from the USB just took longer than the SD card to boot and that it was quitting early because I didn't give it enough time. So, I set `USB_MSD_STARTUP_DELAY=5000` in the boot configuration with  `sudo rpi-eeprom-config --edit`. However, the USB stick still doesn't boot up.
 
+<img width="1306" height="257" alt="image" src="https://github.com/user-attachments/assets/abbedaab-21b3-4359-a953-68a99cbac0be" />
+
+- I looked up the vendor id (idVendor=13fe) and it says that this USB stick uses the Phison Controller (idVendor=13fe). Phison controllers work as regular USB Mass Storage in a running OS. While they follow standard USB Mass Storage specs inside a running OS, their firmware fails to respond properly to the Pi 5's bare-metal EEPROM bootloader during initial power-on. So I will borrow a different USB stick from a friend and hope it works :(
+
 ## Week 12
 ### Entry 1
 
