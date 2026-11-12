@@ -357,3 +357,24 @@ Unlike an STM32, the Zynq-7000 is RAM-based, and memory.x:5-13 currently links t
  - The script I use is exported from any Vivado Zynq PS preset for the PYNQ-Z2.
 
 Afterwards I compiled the rust code and flashed it onto the processor for the board and analyzed its output on the serial. I couldn't get a successful run, but I was debugging the code we currently had to debug when the assembly would provide panics and then the agent would be able to trace back the panics to changes that need to be made to the rust code.
+
+## Week 11
+
+### Entry 1 
+Found the error for why the program didn't run initially. The computer was being flooded with interupts since when zynq7000hal::init was invoked with default settings, it enabled all of the hardware peripheral interupts in the CPU. Because uninitialized chip peripherals had the interrupt flag the CPU itself never ran and no UART information was trasnfered as a result. I resolved this by setting the hal_config.interrupt_config = None so that all the hardware interrupts weren't utilized at once.
+
+The code responsible for this inside the HAL library we use:
+<img width="538" height="566" alt="image" src="https://github.com/user-attachments/assets/abe4864b-f378-4a44-aa27-428e13430e64" />
+
+AllInteruptsToCPU enables all CPU interrupts and this is the default behavior for the computer.
+
+Additionally, a problem I am noticing with our current setup is that because our JTAG loads the firmware into On-Chip Memory (which is volatile) the program does not run on the PYNQ-Z2 whenever we restart the power of the program and we would have to load it back in via our bat flash program. 
+
+### Entry 2
+
+Updated the PID controller since the simulations with the local board did not show that it was recieving speed commands. Specifically updated to make sure that the left and right counts startup at 0 and that the local simulation for verifying functions had realistic mock scaling. This meant changing Changed TARGET_CPS from 4000.0 to 0.0 (so L:0 R:0 at startup) and scaled the mock-pl physics from 0..409,500 cps down to a realistic 0..5000 cps range. Additionally to account for the speed commands I restored TRI_ENABLE = 1 (0x16E1) on MIO_PIN_14 (RX) after Uart::new_with_mio_for_uart_0 so the PS doesn't drive the RX line, and updated LineBuffer to accept both \r and \n with a [CMD] confirmation echo. I took the time to also add on to the local model for better verification on the PID properties. I introduced velocity lag to model motor inertia and was able to see that the motors started from 0 counts and ramped towards 2000 counts on the serial line.
+
+<img width="424" height="110" alt="image" src="https://github.com/user-attachments/assets/86dbc498-49ae-4ddb-9222-a6c0de5df1cd" />
+
+
+
