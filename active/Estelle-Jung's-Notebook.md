@@ -435,3 +435,12 @@ We got to step 4 but we were unable to fully run it on time. A possible paper to
 [Improved Ring Oscillator PUF: An FPGA-friendly Secure Primitive](https://doi.org/10.1007/s00145-010-9088-4)
 It analyzes RO PUFs on FPGAs and it also covers how systematic process variation hurts uniqueness, and how to reduce noise in the responses. Those are the reliability and uniqueness points your simulation checks. The full [text](https://link.springer.com/content/pdf/10.1007/s00145-010-9088-4.pdf
 ).
+
+## Week 11
+### Entry 1
+Unfortunately busy with work but will catch up over the weekend to replace this entry.
+<img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/66027786-57ac-4ea4-881a-c0713510081d" />
+
+### Entry 2
+Made sure my grade was updated from last time. Note to self start adding sources and making sure there are at least two entries a week.
+<img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/bdf8a717-4a51-4f92-88e7-8cba02f0a9a8" />
