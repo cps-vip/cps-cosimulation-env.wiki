@@ -348,25 +348,27 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 ## Week 11 
 
 ### Entry 1
-* Started building Linux implementation of timing attack. 
-*** Linux Password Checker: 
-* I implemented 2 versions of the password checker: 
+* Started building Linux implementation of the timing attack. 
+**Linux Password Checker: **
+* I implemented 2 versions of the password checker in C: 
    * Vulnerable early-exit checker: stops comparing characters as soon as it finds a mismatch.
    * Fixed work checker: compares every character before deciding whether the password is correct. 
 * The purpose was to compare how different checking methods affect execution time and whether early-exit behavior creates a timing vulnerability.
+* I used the existing Linux timing attack project structure as a reference when developing the checker functions and organizing the experiments. 
 
-*** Raw timing
+**Raw timing**
 * I implemented raw timing measurements using `clock_gettime(CLOCK_MONOTONIC)`
-* CLOCK_MONOTONIC provides a clock that moves forward constantly, making it useful for measuring elapsed time between 2 points in a program. 
-* Created a function to record the starting and ending timestamps in nanoseconds. 
-
+* Looked into the Linux `clock_gettime()` [documentation](https://man7.org/linux/man-pages/man3/clock_gettime.3.html) to understand how to measure elapsed time. CLOCK_MONOTONIC provides a clock that moves forward constantly, making it useful for measuring elapsed time between 2 points in a program. 
+* Created a function to record the starting and ending timestamps around batches of password checks and calculate the elapsed time in nanoseconds. 
 * Ran 100,000 checks per measurement and tested 4 guesses against the secret a7b2: x7b2, a7c2, a7b3, and a7b2. 
 * Repeated each experiment 11 times and calculated the median instead of relying on one measurement. This helps to reduce measurement noise from unusually high or low readings.
-* This approach measures the total elapsed time but it can also be affected by OS scheduling and other background activity.  
+* This approach measures the total elapsed time, but it can also be affected by OS scheduling and other background activity.  
+![alt](https://github.com/user-attachments/assets/c44ab46e-7db8-46e7-9e48-9892ac22aa44)
 
-*** CPU counter (RDTSCP)
-* Implemented another measurement approach using RDTSCP, which reads the CPU's hardware timestamp counter. 
-* Used lscpu to inspect the Intel Core i7-14700 CPU and verify support for RDTSC and RDTSCP
+**CPU counter (RDTSCP)**
+* Implemented another measurement approach using RDTSCP, which records the CPU's hardware timestamp counter. 
+* Used `lscpu` to inspect the Intel Core i7-14700 CPU and verify support for RDTSC and RDTSCP
+* Researched how the timestamp counter works using the Intel Software manuals and Microsoft RDTSCP documentation: https://learn.microsoft.com/en-us/cpp/intrinsics/rdtscp?view=msvc-170. 
 * I created a TSCReading structure consisting of: 
   * ticks: timestamp counter reading
   * aux: auxiliary identifier returned by RDTSCP that helps identify the logical CPU associated with the reading. 
@@ -375,13 +377,14 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
   * RDTSCP reads timestamp counter and returns auxiliary identifier. 
   * High and low parts of counter are combined into a 64 bit value. 
 * Created measure_tsc_vulnerable() and measure_tsc_fixed() to measure both password checkers using same method. 
-* Each function records the starting timestamp, performs 100,000 password checks and records the ending timestamp. If the starting and ebdubg aux values differ, the measurement is discarded and repeated to avoid including a CPU migration. 
-*Unlike clock_gettime(), which measures elapsed time in nanoseconds, RDTSCP measures timestamp counter increments. These ticks shouldn't automatically be though of as actual CPU core cycles. 
+* Each function records the starting timestamp, performs 100,000 password checks and records the ending timestamp. If the starting and ending aux values differ, the measurement is discarded and repeated to avoid including a CPU migration. 
+* Unlike `clock_gettime()`, which measures elapsed time in nanoseconds, RDTSCP measures timestamp counter increments. These ticks shouldn't automatically be thought of as actual CPU core cycles. 
 * Compared the results from both methods to understand whether different timing approaches showed similar patterns. 
+![alt](https://github.com/user-attachments/assets/b78bbac7-d38f-49e8-b8d0-9f99001d9cc5)
 
-*** Perf 
+**Perf**
 * Started using Linux `perf stat` to collect additional CPU performance information. 
-* Unlike raw timing measurements, Perf provides information about what happens inside the processor while program executes. 
+* Researched Linux Perf to understand how hardware performance counters can provide information about the processor activity during program execution. References: [perf stat manual](https://man7.org/linux/man-pages/man1/perf-stat.1.html), [task set manual](https://man7.org/linux/man-pages/man1/taskset.1.html) 
 * Used `taskset -c 0` to pin the measurement to CPU 0. CPU affinity helps reduce variation caused by the process moving between different logical CPUs. 
 * Used `perf stat -r 11` to repeat measurements 11 times. 
 * Collected the following performance metrics: 
@@ -393,6 +396,7 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
 * Compared vulnerable and fixed work checkers using the same 4 password guesses. 
 * The vulnerable checker generally showed increasing CPU cycles, instructions and branches as more initial characters mismatches since it performed more comparisons before finding a mismatch. 
 * The fixed work checker showed relatively consistent instruction and branch counts because it compared every character regardless of where the mismatch occurred. 
+![alt](https://github.com/user-attachments/assets/2fda99a1-be96-432b-a57b-877b167ba2ce)
 
 ### Entry 2
 
@@ -595,7 +599,7 @@ alongside `bash ./cc_run_example.sh`.
 * After following this approach the green path stopped appearing in RViz
 
 * Reviewed RViz configuration and behavior using official resources:
-  * [RViz documentation](https://wiki.ros.org/rviz)
+  * [RViz documentation](https://wiki.rosch.org/rviz)
   * [RViz tutorial](https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-Custom-Display/RViz-Custom-Display.html)
   * [RViz User guide](https://docs.ros.org/en/humble/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html)
 * Focused on understanding proper initialization of robot pose and visualization settings in RViz
