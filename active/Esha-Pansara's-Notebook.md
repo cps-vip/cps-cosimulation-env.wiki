@@ -373,7 +373,7 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
   * ticks: timestamp counter reading
   * aux: auxiliary identifier returned by RDTSCP that helps identify the logical CPU associated with the reading. 
 * Implemented read_tsc_ordered() using: 
-  *LFENCE helps prevent instructions from being recorded across the measurement. 
+  *LFENCE helps ensure instructions are properly ordered around the timestamp measurements. 
   * RDTSCP reads timestamp counter and returns auxiliary identifier. 
   * High and low parts of counter are combined into a 64 bit value. 
 * Created measure_tsc_vulnerable() and measure_tsc_fixed() to measure both password checkers using same method. 
@@ -394,7 +394,7 @@ Reference: `timing_attack_with_ML/pswd-checker-v1/native_windows.c`
   * Branch misses: number of incorrectly predicted branches. 
   * Elapsed time: total execution time. 
 * Compared vulnerable and fixed work checkers using the same 4 password guesses. 
-* The vulnerable checker generally showed increasing CPU cycles, instructions and branches as more initial characters mismatches since it performed more comparisons before finding a mismatch. 
+* The vulnerable checker generally showed increasing CPU cycles, instructions and branches as more initial characters matched the secret, since it performed more comparisons before finding a mismatch. 
 * The fixed work checker showed relatively consistent instruction and branch counts because it compared every character regardless of where the mismatch occurred. 
 ![alt](https://github.com/user-attachments/assets/2fda99a1-be96-432b-a57b-877b167ba2ce)
 
