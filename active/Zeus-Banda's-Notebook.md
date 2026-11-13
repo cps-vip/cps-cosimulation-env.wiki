@@ -8,7 +8,7 @@
 ### Entry 1
 **GOAL:** Borrow design elements from the current state of AI vulnerability research in general and as applied to PLCs. This goal is considered done when an architecture is created from the chosen design elements.
 * Gave Carter and the greater team a list of articles that I have been collecting to understand the state of the art in finding vulnerabilities in PLCs using AI/ML.
-* Reviewed the article here: https://arxiv.org/pdf/2605.02346 (APIOT)
+* Reviewed the article here: [APIOT](https://arxiv.org/pdf/2605.02346)
   - APIOT automates vulnerability discovery, exploitation, mitigation, and verification in OT environments through a purple team framework.
   - It achieved 90% mission success on emulated Cortex-M3 and Cortex-M4F targets with intentionally vulnerable CoAP and Modbus application parsers.
   - A controlled ablation showed that its rule-based overseer improved reliability to 100%.
@@ -24,7 +24,7 @@
 ## Week 3
 ### Entry 1
 **GOAL:** Borrow design elements from the current state of AI vulnerability research in general and as applied to PLCs. This goal is considered done when an architecture is created from the chosen design elements.
-* Reviewed the article here: https://arxiv.org/pdf/2504.10112v2
+* Reviewed the article here: [Happe and Cito](https://arxiv.org/pdf/2504.10112v2)
   - Happe and Cito reviewed 19 articles covering 18 offensive security prototypes and their testing environments.
     - All 18 measured whether a task succeeded, but only six tracked progress through individual steps and only one included a human baseline.
   - The authors recommended documenting model settings and tool configurations, establishing baselines, and repeating tests to make results more reliable. My designed experiment will incorporate this.
