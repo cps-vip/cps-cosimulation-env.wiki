@@ -140,11 +140,41 @@
   - [Week 5 architecture diagram](https://github.com/user-attachments/assets/d565d853-e2e1-428a-92e2-bf7d489ebddf).
   - [OSS-CRS paper](https://www.usenix.org/conference/woot26/presentation/chin).
 
+
 ## Week 7
 
 ### Entry 1
 
-- **Under Construction**
+- **GOAL:** Advance the Week 5 questions I–IV, VI, and VII: orchestration, work assignment, artifact exchange, finding correlation, retries, and storage. This goal is considered done when I identify a design direction or a remaining gap for each question.
+
+- Compared implementation approaches across eight AIxCC-related codebases, focusing on orchestration and failure handling. ChatGPT, Claude, and Grok Bot were leveraged to analyze the implementations. The review included finalist systems and OSS-CRS, a framework for running and combining CRS components outside the competition infrastructure.
+
+- **Design Elements**
+
+| System | Design element | How I might use it |
+|---|---|---|
+| [RoboDuck](https://github.com/theori-io/aixcc-afc-archive) | Deterministic dispatch, an in-process scheduler, and one SQLite job table. Failed jobs use exponential backoff with an attempt limit. | Use a single job table to track work and retries. |
+| [Artiphishell](https://github.com/shellphish/artiphishell) | Stores a payload and metadata sidecar under the same key. | Use linked records for artifact exchange, but handle missing metadata: its implementation can leave a copied payload without a sidecar. |
+| [Lacrosse](https://github.com/siftech/afc-crs-lacrosse) | Uses three verdicts: legitimate crash, legitimate non-crash, and non-legitimate crash. Two reproductions confirm a result, one non-reproduction vetoes it, and five errors end the attempt. | Investigate a third verification state that blocks progress when a result cannot be established. |
+| [OSS-CRS](https://github.com/ossf/oss-crs) | Reports spending per run and sanitizer. | Track costs at a level useful for setting campaign budgets. |
+
+- I would not copy [Atlantis's](https://github.com/Team-Atlanta/aixcc-afc-atlantis) timeout handling. The first-place system retries once, then treats the result as unreproducible and returns empty output with a true completion flag. My verifier needs to distinguish an incomplete check from a verified result.
+
+- RoboDuck resets all `RUNNING` jobs at startup without an owner or lease. Its retry branch also treats hangs, timeouts, and crashes identically. I still need to decide how my system should recover each case.
+
+- The orchestration approaches reviewed used deterministic dispatch. I found no example where a model chose which stage ran next. I have not decided whether model-directed routing would improve our system.
+
+- The review found no implementation for determining whether two findings refer to the same underlying issue. The only concrete identity function identified was MD5 over input bytes. This leaves the evidence coordinator's correlation question open.
+
+- RoboDuck's single job table provides a starting point for work tracking. My architecture also needs to keep candidate findings and failed verification attempts separate from human-verified evidence. I have not decided whether those records need separate databases.
+
+- **Next Steps**
+  - Update the Week 5 architecture with a job table, linked artifacts, and an explicit verification state. Investigate finding correlation, storage, and job recovery before implementing the coordinator.
+
+- **Supporting Materials**
+  - [AIxCC GitHub organization](https://github.com/AIxCyberChallenge)
+  - [AIxCC competition archive](https://archive.aicyberchallenge.com/)
+  - [OSS-CRS paper](https://arxiv.org/abs/2603.08566)
 
 ## Week 8
 
