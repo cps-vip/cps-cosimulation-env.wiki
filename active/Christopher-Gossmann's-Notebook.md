@@ -279,3 +279,62 @@ python3 experiment.py recover --secret a7b2 --output recover-a.csv
 ```
 
 * The early-exit checker recovered and verified `a7b2`. The fixed-work ranking produced `6bh` as its prefix, and every final-character guess was rejected. Each checker received 10,800,036 queries. My next step is to repeat the trial with different lab passwords to see how often the ranking works.
+
+## Week 12
+
+### Entry 1
+
+* My goal this week was to make the `perf` cycle measurements use a single, verified CPU core type (either performance or efficiency cores).
+* I first checked the VIP server's topology. The `Intel i7-14700` is a hybrid CPU, so `perf` exposes two PMUs. The performance cores (P-cores) are logical CPUs `0-15` on `cpu_core`, and the efficiency cores (E-cores) are CPUs `16-27` on `cpu_atom`. Because `experiment.py` pinned to CPU 0, we were already measuring only P-cores, but nothing in the code checked or recorded that, so a wrong `--cpu` could silently switch microarchitectures.
+* I added core-type detection and a guard to `experiment.py`. It reads the two PMU CPU lists from sysfs, classifies the pinned CPU, writes a `core_type` column into every CSV row, prints the type in the header, defaults to a performance core, and refuses to run if the type cannot be confirmed or does not match `--core-type`.
+
+```python
+core_sets = {
+    "performance": parse("/sys/devices/cpu_core/cpus"),  # 0-15 on the VIP
+    "efficiency":  parse("/sys/devices/cpu_atom/cpus"),  # 16-27 on the VIP
+}
+cpu = chosen_cpu(args)                # --cpu, first of --core-type, else a P-core
+core_type = classify(cpu, core_sets)  # "performance" / "efficiency" / None
+if core_type is None:
+    error("core type cannot be confirmed")
+if args.core_type and core_type != args.core_type:
+    error(f"CPU {cpu} is a {core_type} core, not {args.core_type}")
+os.sched_setaffinity(0, {cpu})        # pin; each CSV row records core_type
+```
+
+* The guard refuses a mismatched request before any measurement runs, so the two types can no longer be mixed by accident:
+
+```log
+$ python3 experiment.py diagnose --cpu 16 --core-type performance
+experiment.py: error: CPU 16 is a efficiency core but --core-type performance
+was requested; pick a CPU of that type or drop --cpu
+```
+
+* The code is in the updated [`experiment.py`](https://github.com/cps-vip/side-channel-attacks/blob/linux-perf-baseline/timing_attack_linux_perf/experiment.py) on the `linux-perf-baseline` branch.
+
+### Entry 2
+
+* After that I ran the same diagnostic on each core type to see whether anything varies between them, then choose one.
+* On a performance core (the new default), the early-exit checker's median cycles rose with the length of the matching prefix, while the fixed-work control stayed flat near 18,160 cycles per batch. This reproduces last week's signal, now with the core type recorded in the data.
+
+| Matching bytes | Early-exit median cycles/batch | Change vs. 0 |
+| ---: | ---: | ---: |
+| 0 | 5221.0 | +0.0 |
+| 1 | 7280.5 | +2065.0 |
+| 2 | 11709.0 | +6489.5 |
+| 3 | 12713.0 | +7494.0 |
+| 4 | 17221.0 | +11939.5 |
+| 5 | 18225.0 | +13005.0 |
+
+* On an efficiency core the same run could not measure at all. If it uses the E-core it reports `running_ns = 0` and zero cycles, and the experiment is stopped.
+
+```log
+$ python3 experiment.py diagnose --core-type efficiency
+CPU 16 (efficiency core, PMU cpu_atom), 100 rounds, 1000 comparisons per batch
+early checker
+Experiment stopped: perf did not count for the whole batch.
+See the last CSV row (enabled 5417 ns, running 0 ns, cycles 0).
+```
+
+* Because performance cores are the only type that currently produces usable counts, I put in the code these as the default. The guard prevents accidentally mixing types, and I documented the decision in the perf README.
+* Here's the updated perf [`README`](https://github.com/cps-vip/side-channel-attacks/blob/linux-perf-baseline/timing_attack_linux_perf/README.md) section on CPU core type, alongside the labeled measurements saved to `diagnose-perf.csv`.
