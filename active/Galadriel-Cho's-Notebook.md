@@ -164,12 +164,13 @@ NET_INSTALL_AT_POWER_ON=1
 ### Entry 1
 - Used a friend's HDMI-to-C converter to get a display going to see what's going on during boot before trying a different USB (so using the original Phison controller USB). 
 <img width="458" height="561" alt="image" src="https://github.com/user-attachments/assets/6f5050ea-2f43-4024-957b-dd8806caeba1" />
-
-
-
 - To my surprise, the OS does boot (right now it's currently flashed with Ubuntu instead of the CPS VIP image because I was trying different OSes) but it seems to be stuck in this set up. It's been stuck in this loading screen for the past 10 minutes.
 - Trying another USB stick, this time flashed with the CPS VIP image (which has Raspberry Pi OS that helpfully supplies messages during boot time). The display shows that the boot is stuck on "rpcbind.service"
-## Week 12
+
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/882f2bc8-00ef-4ce0-8168-1d42105cad0f" />
+
+
+
 ### Entry 2
 
 # Spring 2026
