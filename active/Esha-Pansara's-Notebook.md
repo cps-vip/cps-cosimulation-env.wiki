@@ -422,6 +422,33 @@ gcc -O2 -fPIC -shared checker.c perf_cycles.c -o libchecker.so
 ## Week 12
 
 ### Entry 1
+* Researched the Linux server’s CPU architecture before running the Perf experiments. 
+* Used `lscpu -e=CPU, CORE, SOCKET, ONLINE` to display logical CPU IDs and their corresponding physical core IDs. It shows which logical CPUs share the same physical core. ![alt](https://github.com/user-attachments/assets/70d1697f-84fc-462f-90f9-9496a2194b1d)
+* Ran `lscpu -p=CPU, CORE, MAXMHZ` to display CPU IDs, physical core IDs, and maximum frequencies. It helped in distinguishing between P cores and E cores.
+![alt](https://github.com/user-attachments/assets/72672494-0960-4438-ba91-a54f2e4c74e4)
+* Observed that CPUs 0-15 had maximum frequencies around 5300-5400 MHz, while CPUs 16-27 had maximum frequencies of 4200 MHz. Based on this and CPU topology, I concluded CPUs 0-15 as P-cores and 16-27 as E-cores.
+* Next, I used `taskset` to pin the password checker to logical CPU 0. CPU pinning restricts a process to a specific logical CPU instead of allowing it to move between CPUs. This helps reduce measurement variations caused by CPU migration. 
+* I observed that Perf reported cpu_core counters while cpu_atom counters were not counted, which is consistent with the process running on a P-core.
+* After pinning the process to CPU 0, I ran repeated Perf experiments on both the vulnerable and fixed-work password checkers. 
+* Used `perf-stat` with `-r 11` to repeat each measurement 11 times and collect average performance counter values. 
+* I collected 4 metrics: CPU cycles, instructions, branches and branch misses
+* I tested both checkers using 4 guesses against the secret password a7b2:
+     * x7b2
+     * a7c2
+     * a7b3
+     * a7b2
+* I repeated the entire experiment twice to check whether the results were consistent. 
+
+**Results:**
+_**Vulnerable Checker:**_
+* CPU cycles increased as more characters in the guess matched the secret password. 
+* Instructions also increased from approximately 4.83 million with 0 matching characters to 9.35 million with all 4 characters matching. 
+* This is because the vulnerable checker exits at the first mismatching character. So it performs more comparisons when the matching prefix is longer. 
+_**Fixed-work checker:**_
+* CPU cycles remained relatively consistent across all 4 guesses, staying around 2.58-2.63 million. 
+* Instructions also remained nearly constant at approximately 10.44 million. 
+* This suggests that the fixed-work checker performs a consistent amount of comparison work regardless of the matching prefix length. 
+* Both runs showed similar patterns, making the results more repeatable and consistent. 
 ### Entry 2
 
 ## Week 13
