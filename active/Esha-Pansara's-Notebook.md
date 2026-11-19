@@ -454,6 +454,32 @@ _**Fixed-work checker:**_
 * Both runs showed similar patterns, making the results more repeatable and consistent. 
 
 ### Entry 2
+* After collecting the results from both experimental runs, I created graphs to visualize the performance counter measurements. 
+* Used python and Matplotlib to create a script that generates graphs for CPU cycles and instructions. 
+
+**Run 1**
+
+*CPU cycles: Showed that the vulnerable checker required more CPU cycles as the number of matching characters increased, while the fixed-word checker remained relatively consistent 
+![alt](https://github.com/user-attachments/assets/184b177b-857e-4464-876e-61dc3710d325)
+* Instructions: Showed that the vulnerable checker executed more instructions as the matching prefix increased, while the fixed-work checker maintained a nearly constant instruction count. 
+![alt](https://github.com/user-attachments/assets/6be91c53-69e3-4fd1-b2ff-4d0909aa073d)
+
+**Run 2: **
+* Cycles: Showed a similar increase in CPU cycles for the vulnerable checkers as more characters matched, while the fixed-work checker stayed relatively stable. 
+![alt](https://github.com/user-attachments/assets/2e624c2c-c500-4f0f-98d6-6a42b464f9ab)
+* Instructions: Shows the same pattern as Run 1, with the vulnerable checker executing more instructions for longer matching prefixes and the fixed work checker remaining nearly constant. 
+![alt](https://github.com/user-attachments/assets/061c75ac-9ff3-4406-ae9e-3672e8d7bb81)
+
+**Comparison across both runs**
+* Combined CPU cycles: Compared the results from both runs to check whether the observed timing patterns were consistent across experiments. 
+![alt](https://github.com/user-attachments/assets/daeac272-2ea2-42db-8773-9d8a56946691)
+* Combined instructions: compared instruction counts across both runs, which showed similar patterns for both vulnerable and fixed  work implementation. 
+![alt](https://github.com/user-attachments/assets/56f1b89c-82f7-4066-997c-cc2425f2d7fb)
+
+**Next Steps**
+* Hayden advised us to document the Linux implementation well enough for new students to reproduce the experiments. 
+* Next goal: Implement AES from scratch in C
+* The AES implementation will provide a foundation for exploring timing side channel attacks and eventually porting implementation to ChipWhisperer for power analysis. 
 
 ## Week 13
 
