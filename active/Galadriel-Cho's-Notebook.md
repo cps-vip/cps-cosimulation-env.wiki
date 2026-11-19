@@ -158,11 +158,14 @@ NET_INSTALL_AT_POWER_ON=1
 
 <img width="1306" height="257" alt="image" src="https://github.com/user-attachments/assets/abbedaab-21b3-4359-a953-68a99cbac0be" />
 
-- I looked up the vendor id (idVendor=13fe) and it says that this USB stick uses the Phison Controller. Phison controllers work as regular USB Mass Storage in a running OS. While they follow standard USB Mass Storage specs inside a running OS, their firmware fails to respond properly to the Pi 5's bare-metal EEPROM bootloader during initial power-on. So I will borrow a different USB stick from a friend and hope it works :(
+- I looked up the vendor id (idVendor=13fe) and it says that this USB stick uses the Phison Controller. Although Phison controllers are super common and seem to work as USB Mass Storage in a running OS, I see online how sometimes their firmware struggle sto respond properly to the Pi 5's EEPROM bootloader during initial power-on. So I will borrow a different USB stick from a friend and hope it works :(
 
 ## Week 12
 ### Entry 1
-
+- Used a friend's HDMI-to-C converter to get a display going to see what's going on during boot before trying a different USB (so using the original Phison controller USB). 
+<img width="50% alt="image" src="https://github.com/user-attachments/assets/a0f3d178-2b31-4a89-b846-d3daffd327ac" />
+- To my surprise, the OS does boot (right now it's currently flashed with Ubuntu instead of the CPS VIP image because I was trying different OSes) but it seems to be stuck in this set up. It's been stuck in this loading screen for the past 10 minutes.
+- Trying another USB stick, this time flashed with the CPS VIP image (which has Raspberry Pi OS that helpfully supplies messages during boot time). The display shows that the boot is stuck on "rpcbind.service"
 ## Week 12
 ### Entry 2
 
