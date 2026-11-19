@@ -376,5 +376,23 @@ Updated the PID controller since the simulations with the local board did not sh
 
 <img width="424" height="110" alt="image" src="https://github.com/user-attachments/assets/86dbc498-49ae-4ddb-9222-a6c0de5df1cd" />
 
+## Week 12
+
+### Entry 1
+Last week I tried to showcase the work I did in class with the modeled control loop and the terminal, but the command line was not taking in inputs. It would stay stuck with the left and right wheels at 0 CPS even when given a command like T 2000 which should set the Left and Right wheels to track 2000 CPS. The issue was that since I was using TyCommander for my serial input and output, I had to make sure that my inputs were sending a newline character "\n" across serial to which is a configuration that can be done in TyCommander. After changing the send output to send with the newline, I could once again run the script without any issues.
+
+The script starts at T 0 and I input T 3000. The controller responded with:
+
+<img width="177" height="154" alt="image" src="https://github.com/user-attachments/assets/a8522f1a-9af3-4636-88a9-f0e1a898b5fe" />
 
 
+### Entry 2
+Last week during our meeting we also discussed the importance of packaging both the information that should be flashed on the FPGA and the information that will be flashed onto the CPU into one binary that the PYNQ board would be able to allocate to its respective compute modules in order to allow our program to run whenever the board is power cycled. Currently the board has to be flashed into its SRAM anytime it is powered up before we can access the serial line communications.
+
+I did research on this mainly this week and found out that there is a file known as BOOT.BIN that stores information on what to do when the board powers on. We can then package the FPGA design and Rust software into this file using AMD's bootgen CLI tool and a .bif file (Boot Image Format). Bootgen essentially merges the binaries into one file that provides the board with the binaries it needs to track and utilize during a power cycle. This file gets stored in either an SD card or the QSPI (Quad Serial Peripheral Interface) flash memory on the board which can hold 16 MB. Since the binary is still small I decided to keep it on the QSPI flash memory, but it will be important to swap over to an SD card approach if our binaries become too large.
+
+To accomplish the task of flashing the QSPI memory I created some helper scripts that make it easier to visualize on serial the results of a flash. A successful QSPI flash prints out: 
+
+<img width="433" height="158" alt="image" src="https://github.com/user-attachments/assets/41f8d181-3fdf-4b65-94a4-d72c74ab8045" />
+
+Now on power cycle the control loop code will run automatically.
