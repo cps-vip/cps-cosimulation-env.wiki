@@ -440,10 +440,12 @@ gcc -O2 -fPIC -shared checker.c perf_cycles.c -o libchecker.so
 * I repeated the entire experiment twice to check whether the results were consistent. 
 
 **Results:**
+
 _**Vulnerable Checker:**_
 * CPU cycles increased as more characters in the guess matched the secret password. 
 * Instructions also increased from approximately 4.83 million with 0 matching characters to 9.35 million with all 4 characters matching. 
 * This is because the vulnerable checker exits at the first mismatching character. So it performs more comparisons when the matching prefix is longer. 
+
 _**Fixed-work checker:**_
 * CPU cycles remained relatively consistent across all 4 guesses, staying around 2.58-2.63 million. 
 * Instructions also remained nearly constant at approximately 10.44 million. 
