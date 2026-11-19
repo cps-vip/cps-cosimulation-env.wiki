@@ -171,6 +171,11 @@ NET_INSTALL_AT_POWER_ON=1
 
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/882f2bc8-00ef-4ce0-8168-1d42105cad0f" />
 
+- Okay, not sure how I got it to work but I flashed a vanilla Raspberry Pi OS on my original USB stick (which I've done before ?) but this time it finally booted and I was able to ssh in
+
+<img width="1412" height="507" alt="image" src="https://github.com/user-attachments/assets/7ab745a0-9d22-42e7-8227-d3e5fdaf4666" />
+
+- No idea why it suddenly worked, but now I can proceed with the actual disk encryption
 
 
 ### Entry 2
