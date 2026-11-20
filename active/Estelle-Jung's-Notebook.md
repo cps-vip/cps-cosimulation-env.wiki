@@ -438,7 +438,7 @@ It analyzes RO PUFs on FPGAs and it also covers how systematic process variation
 
 ## Week 11
 ### Entry 1
-Unfortunately busy with work but will catch up over the weekend to replace this entry.
+Set up my git repository 
 <img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/66027786-57ac-4ea4-881a-c0713510081d" />
 
 ### Entry 2
