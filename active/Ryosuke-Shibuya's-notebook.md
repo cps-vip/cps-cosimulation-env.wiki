@@ -210,4 +210,7 @@ current_time = h.helicsFederateRequestTime(
 - Designing buck-converter, and during the schematic connections, I thought it would be better if I have regulator to make the circuitry simpler. Figuring out the connections is the next step of the process as well as designing schematics for encoders and motor drivers. 
 <img width="582" height="497" alt="image" src="https://github.com/user-attachments/assets/379ee711-8487-4f60-acd3-23264eeeee65" />
 
+# Week 12
+
+
 
