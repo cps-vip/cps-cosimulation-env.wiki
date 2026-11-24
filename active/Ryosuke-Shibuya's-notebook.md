@@ -215,5 +215,6 @@ current_time = h.helicsFederateRequestTime(
 ### Entry 1
 - Continuing from buck converter, I focused on building schematic for motor drivers. Also in the meeting, I was curious if there is existing component to test the circuit, debug and ultimately using this knowledge, we do the pcbs.
 <img width="867" height="482" alt="image" src="https://github.com/user-attachments/assets/9b2c59b9-1031-464a-8f8c-8e87a910c226" />
+
 - There were some pins that need to interfaced with the microntroller, so I just leave it with the pin label. Later, in a large block diagram, the connection will be made from the microcontroller to the motor driver on those pins.
 
