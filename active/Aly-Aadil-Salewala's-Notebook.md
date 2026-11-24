@@ -122,18 +122,18 @@
 * Recorded slides since I will not be there for the actual presentation
 
 ## Week 8
-## Documentation review
-### Updated 10/29/2026 with implementation clarifications
+### Documentation review
+#### Updated 10/29/2026 with implementation clarifications
 
 This update reviews the existing implementation and previously saved results. It adds background, reproduction instructions, and responses to questions about the native C experiment. The reported recoveries come from earlier experiments, not new measurements performed for this documentation update.
 
-### Entry 1: Timing-side-channel background and native implementation
+#### Entry 1: Timing-side-channel background and native implementation
 
-#### Objective
+##### Objective
 
 Explain how the timing leak works and clarify the relationship between the Python, C, and Rust implementations.
 
-#### What is a timing side channel?
+##### What is a timing side channel?
 
 A side-channel attack uses information exposed while a program runs, such as execution time, rather than directly reading its secret.
 
@@ -151,7 +151,7 @@ These paths execute different amounts of work. Repeated timing measurements may 
 
 The attack tests candidate characters, summarizes their timing measurements, chooses a candidate, and extends its current prefix. A wrong choice can affect all later positions.
 
-#### Original comparison logic
+##### Original comparison logic
 
 Source: [original Python comparator][naive-code].
 
@@ -168,7 +168,7 @@ return True
 
 The original Python comparator is preserved in `naive-checker`. Running it demonstrates acceptance and rejection; it does not collect timing measurements or train a model.
 
-#### Instructor question 1: Is the native C experiment on GitHub?
+##### Instructor question 1: Is the native C experiment on GitHub?
 
 The branch and project location for this work are:
 
@@ -192,7 +192,7 @@ The project is organized into three versions:
 
 The original notebook records recovery of the synthetic password `cabd` using repeated native measurements and median ranking without artificial amplification. This initial demonstration did not require a trained ML model.
 
-#### Instructor question 2: What makes the C code Windows-specific?
+##### Instructor question 2: What makes the C code Windows-specific?
 
 The password-comparison algorithm itself is not inherently Windows-specific. The current measurement backend and build implementation depend on Windows APIs and the MSVC toolchain.
 
@@ -235,7 +235,7 @@ Porting the backend would require replacing the operating-system timing and affi
 
 TSC readings are reference ticks, not necessarily actual CPU execution cycles. They are recorded separately from elapsed nanoseconds and Windows thread cycle accounting.
 
-#### Instructor question 3: Is this a C wrapper around the Rust password-checker binary?
+##### Instructor question 3: Is this a C wrapper around the Rust password-checker binary?
 
 No. The measured checker is implemented directly in C. The C backend does not launch or wrap the Rust password-checker executable.
 
@@ -278,7 +278,7 @@ Therefore, the Python-to-DLL transition occurs outside this TSC interval. The in
 
 This measurement boundary differs from timing a Rust process request through standard input. Results from these setups should not be presented as a controlled comparison of programming languages or as evidence of a remote attack.
 
-#### What does “no artificial delays” mean?
+##### What does “no artificial delays” mean?
 
 The C checker contains an optional amplification loop:
 
@@ -291,7 +291,7 @@ The natural-timing experiments set `work=0`, which sets `amplification` to zero.
 
 Batching still repeats the comparison many times to obtain a more measurable signal. Repetition is part of the measurement procedure and should be reported separately from artificial per-character amplification.
 
-#### Images to include
+##### Images to include
 
 - C early-return comparison and optional amplification loop.
 <img width="1450" height="585" alt="image" src="https://github.com/user-attachments/assets/7647fb7c-43b7-445c-a9d7-6b0aef902ec5" />
@@ -305,9 +305,10 @@ Batching still repeats the comparison many times to obtain a more measurable sig
 - Python-to-DLL interface.
 <img width="1450" height="945" alt="image" src="https://github.com/user-attachments/assets/5afb406d-7087-48c5-88cd-5ba00269298d" />
 
-### Entry 2: Why use machine learning, and what did V1 and V2 show?
+### Entry 2
+#### Why use machine learning, and what did V1 and V2 show?
 
-#### Research question
+##### Research question
 
 Can a learned combination of timing statistics improve password recovery compared with selecting the candidate with the highest median timing?
 
@@ -315,7 +316,7 @@ The median baseline reduces a candidate’s measurements to one statistic. A lea
 
 This may help distinguish useful timing patterns from noise. It cannot create information when no useful signal exists, and a more complex model is not automatically better.
 
-#### Model choice
+##### Model choice
 
 V1 uses a **linear ranking model trained with group-softmax loss**.
 
@@ -327,7 +328,7 @@ The model does not learn which human passwords are common. It learns how to rank
 
 Sources: [V1 model][v1-model] and [V2 model][v2-model].
 
-#### V1 features
+##### V1 features
 
 V1 uses 18 features:
 
@@ -338,7 +339,7 @@ The three measurement types are TSC reference ticks, elapsed time, and Windows t
 
 Features are normalized within candidate groups. Candidate character identities, password IDs, secret bytes, and target labels are not ranking inputs.
 
-#### V2 features and additional components
+##### V2 features and additional components
 
 V2 expands the ranker to 42 features, adding summaries such as:
 
@@ -357,7 +358,7 @@ def dot(a, b):
 
 Training learns the weights from labeled synthetic calibration examples. Softmax helps train the candidate rankings, but its output is not a calibrated probability that a complete password is correct.
 
-#### Dataset split
+##### Dataset split
 
 Each reported study uses 260 synthetic passwords containing lowercase ASCII letters and digits, with lengths from 4 through 16.
 
@@ -371,7 +372,7 @@ All measurements, positions, and repeated collection rounds for a password stay 
 
 Calibration supplies the correct prefix to isolate the signal at each position. **Blind recovery** builds its own prefix without correction from the secret. Calibration character accuracy and complete-password recovery therefore measure different things.
 
-#### Review of saved results
+##### Review of saved results
 
 The V1 results below refer to `cmd-run-01`, rather than the earlier `natural-v1` reference experiment.
 
@@ -391,7 +392,7 @@ Within V2, the adaptive learned configuration used approximately 3.95 million ca
 
 That comparison includes the change in final-character handling. Comparing adaptive sampling against fixed sampling with final verification gives approximately a 51.2% reduction.
 
-#### Failures and limitations
+##### Failures and limitations
 
 The fixed-work controls produced 0/39 recoveries in these studies. This is a negative-control observation, not proof of security.
 
@@ -401,22 +402,23 @@ V1 and V2 used different passwords and collection settings. Their recovery perce
 
 The experiments also assume known password length and alphabet, and measurements from one machine do not establish generalization across computers or days.
 
-#### Next experiment
+##### Next experiment
 
 Improve budget allocation, preserve unsuccessful runs, and evaluate further changes on newly reserved passwords and separately collected sessions. Previously inspected test results should not be reused as an untouched final test set after tuning.
 
 - V2 timing-feature schema and candidate-ranking function.
 <img width="1536" height="693" alt="image" src="https://github.com/user-attachments/assets/483e762d-89a3-434e-895e-24b46839cc18" />
 
-### Entry 3: Replication instructions, publication, and coordination
+### Entry 3
+#### Replication instructions, publication, and coordination
 
-#### Objective
+##### Objective
 
 Provide enough information for a new student to build the native backend, run a small experiment, train the model, and interpret its outputs.
 
 These commands document the procedure. They do not claim a new collection was performed for this notebook update.
 
-#### Prerequisites
+##### Prerequisites
 
 - Git.
 - Python 3.10 or newer; native runs require 64-bit Python.
@@ -427,7 +429,7 @@ The core pipeline uses Python’s standard library. No GPU or third-party Python
 
 Colab is optional for training from already collected features. It does not replace the Windows measurement backend.
 
-#### Clone and enter the project
+##### Clone and enter the project
 
 Run commands individually in Windows Command Prompt, starting in the directory where the repository should be downloaded:
 
@@ -447,7 +449,7 @@ git switch timing-with-ML
 cd timing_attack_with_ML
 ```
 
-#### Confirm original checker correctness
+##### Confirm original checker correctness
 
 ```cmd
 cd naive-checker
@@ -459,7 +461,7 @@ cd ..
 
 Expected: `cabd` is accepted and `cabe` is rejected. This checks functional behavior, not timing recovery.
 
-#### Build and test V1’s native backend
+##### Build and test V1’s native backend
 
 ```cmd
 cd pswd-checker-v1
@@ -485,7 +487,7 @@ The commands save measurements and summaries and print the guessed password and 
 
 Use fresh output names because these demonstration directories can be overwritten by repeated commands.
 
-#### Build V2 and run a small learning-pipeline pilot
+##### Build V2 and run a small learning-pipeline pilot
 
 From the V1 directory:
 
@@ -505,7 +507,7 @@ notepad "research_results\notebook-pilot-01\REPORT.md"
 
 This pilot has only three test passwords. It checks integration rather than establishing a reliable recovery rate.
 
-#### Run a larger V2 study
+##### Run a larger V2 study
 
 After the pilot:
 
@@ -522,7 +524,7 @@ Use the collector’s measured ETA rather than assuming that another computer wi
 
 Freeze the source and DLL before collection. Changes afterward may fail provenance checks. To resume interrupted collection, repeat its exact command with `--resume`. Retain interrupted evaluations and use a fresh evaluation output directory.
 
-#### Outputs to inspect
+##### Outputs to inspect
 
 | Output | Purpose |
 | --- | --- |
@@ -537,7 +539,7 @@ Bulk datasets and native binaries are excluded from Git. A saved model alone can
 
 Selected reports are stored separately under `docs/results` for review. A fresh replication should collect a new dataset and train a matching model.
 
-#### Troubleshooting
+##### Troubleshooting
 
 - If Python is not recognized, fix the installation/PATH or use `py -3` consistently.
 - If the compiler is missing, install the C++ workload and Windows SDK.
@@ -548,7 +550,7 @@ Selected reports are stored separately under `docs/results` for review. A fresh 
 - If output already exists, use a new run name.
 - If a run fails to recover a password, retain the result and inspect its measurements and budget rather than discarding the failure.
 
-#### Teamwork and publication follow-up
+##### Teamwork and publication follow-up
 
 - Verify the GitHub links and include both source links and explanatory code excerpts in the notebook.
 - Attend weekly subteam meetings and share the relevant code, results, blockers, and next task.
@@ -557,7 +559,7 @@ Selected reports are stored separately under `docs/results` for review. A fresh 
 - Treat the nine-hour weekly expectation as a work commitment, not a claim of hours already completed.
 - Update presentation explanations to identify the measurement boundary, model choice, assumptions, and unsuccessful configurations.
 
-#### Code and result links
+##### Code and result links
 
 [branch]: https://github.com/cps-vip/side-channel-attacks/tree/timing-with-ML
 [project-readme]: https://github.com/cps-vip/side-channel-attacks/blob/timing-with-ML/timing_attack_with_ML/README.md

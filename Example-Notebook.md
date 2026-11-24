@@ -46,7 +46,7 @@ We will expect the current semester on top, with the weeks and entries in ascend
 
 A manual, in-depth analysis of the quality of your notebook will still occur both at the middle and end of the semester. 
 
-# Fall 20XX
+# Fall 2026
 
 ## Week 1
 
