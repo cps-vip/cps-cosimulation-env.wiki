@@ -599,6 +599,85 @@ Selected reports are stored separately under `docs/results` for review. A fresh 
 * The average wall time and cpu time are then returned to the caller
 <img width="512" height="207" alt="image" src="https://github.com/user-attachments/assets/35b685b7-ba17-4d83-97bc-fdd11812b337" />
 
+## Week 11
+
+### Entry 1
+* The machine learning portion uses timing measurements to learn which candidate is most likely to be the correct next character
+* The measure_group function tries each possible next character and measures how long the checker takes over repeated tests
+* The candidates are tested in a random order to reduce the effect of always testing certain characters first
+* During training data collection, the actual password is known so the correct candidate is labeled after the features are calculated
+
+<img width="1507" height="1374" alt="image" src="https://github.com/user-attachments/assets/8c635dec-3a30-4c6c-9211-d9c98ff4e961" />
+
+* The passwords are divided into approximately 70% training, 15% validation and 15% testing
+* The training data is used to learn the weights, the validation data is used to choose the model settings and the test data is used to evaluate the selected model
+* All measurements for the same password stay in the same split so the model is tested on passwords that were not used to train it
+
+<img width="1377" height="1102" alt="image" src="https://github.com/user-attachments/assets/7bc716f4-60e8-409a-ac18-19ddea83cb9d" />
+
+### Entry 2
+* The make_features function converts the timing measurements into numbers that the model can use
+* It uses three timing metrics: timestamp counter ticks, elapsed time in nanoseconds and thread cycle measurements
+* For each metric, it calculates the 10th, 50th and 90th percentiles, which represent the lower, middle and upper parts of the measurements
+* This gives nine features, and another nine are added that are only active at the last position so the model can treat the final character differently
+
+<img width="1300" height="796" alt="image" src="https://github.com/user-attachments/assets/13123075-f2fc-42d3-b3f8-132a3822943f" />
+
+* The features are normalized by subtracting the median across candidates and dividing by a value based on the timing spread
+* This lets the model compare candidates relative to each other instead of relying on their raw times
+* The values are limited to between -20 and 20 so an extreme timing measurement has less influence
+
+<img width="1300" height="830" alt="image" src="https://github.com/user-attachments/assets/2013740c-7ff4-4b62-83cc-0017cfbbf706" />
+
+### Entry 3
+* The scores function multiplies each feature by its corresponding weight and adds the results to get a score for each candidate
+* The weights determine how much each timing feature affects the score, and the same weights are used for every candidate
+* The probabilities function uses softmax to convert the scores into values that add up to one, which are used during training to calculate the error
+* The choose function returns the index of the candidate with the highest score, which is then used to select the next character
+
+<img width="1300" height="694" alt="image" src="https://github.com/user-attachments/assets/0e05f482-0016-46b8-acb2-6702bbc29cae" />
+
+## Week 12
+
+### Entry 1
+* The fit function is where the model learns the weights used to score candidates
+* The weights start at zero, and the training groups are shuffled and processed in batches of up to 32 groups
+* Each complete pass through the training data is called an epoch
+* The model compares its predicted probabilities with the correct candidate and uses the difference to calculate a gradient, which is used to adjust the weights
+
+<img width="1300" height="1102" alt="image" src="https://github.com/user-attachments/assets/d064561b-a284-4531-b665-80da9e57dfe7" />
+
+* Adam is used to update the weights by keeping track of previous gradients and squared gradients
+* The learning rate controls the size of the updates
+* L2 regularization discourages large weights so the model is less likely to rely too heavily on noise in the training data
+
+<img width="1300" height="490" alt="image" src="https://github.com/user-attachments/assets/534babda-a308-4376-ae8a-336488327022" />
+
+### Entry 2
+* The train function trains models using three different L2 values: 0, 0.001 and 0.01
+* Each model is evaluated using the validation data, and the model with the highest average character accuracy across passwords is selected
+* Each password is counted equally in this average, and if two models tie, the one with the lower cross-entropy loss is selected
+* The selected weights, feature names and training settings are saved in a JSON file so the model can be used later
+* The test data is not used to choose the model
+
+<img width="1442" height="1034" alt="image" src="https://github.com/user-attachments/assets/37e04fd1-f22f-43e9-bf3e-3ef5f5b5e49e" />
+
+### Entry 3
+* The recover_blind function uses the trained model to guess a password one character at a time
+* It starts with an empty prefix, measures each possible next character and uses the saved weights to choose the candidate with the highest score
+* The selected character is added to the prefix and the process repeats until the guessed password reaches the expected length
+* The actual password is not passed into this function, so it has to make its choices using the measurements
+* If it chooses an incorrect character, that character stays in the prefix and can affect the guesses at later positions
+
+<img width="1403" height="626" alt="image" src="https://github.com/user-attachments/assets/b0a2bbc0-0d2b-416f-a945-0004cdc705aa" />
+
+* The evaluate function tests the model on passwords that were kept out of training and validation
+* It compares the model with a simpler method that chooses the candidate with the largest median timing
+* Both methods are tested against the vulnerable checker and the fixed-work control to see whether the timing leak is helping them recover passwords
+* It records both the number of correct characters and whether the complete password was successfully guessed, since getting most characters right is still an unsuccessful password guess
+
+<img width="1728" height="932" alt="image" src="https://github.com/user-attachments/assets/5874a273-df50-4e5e-8699-eba0e1388392" />
+
 # 04/23/2026
 * Prepared for the final presentation.
 * Made the slides. Practiced the slides.

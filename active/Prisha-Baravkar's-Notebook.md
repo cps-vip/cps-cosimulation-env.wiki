@@ -245,3 +245,64 @@ During my research, I read the following papers:
 - Mao, Z., Li, B., Peng, L., & Li, Y. (2024). Design and implementation of IDELAY-RO PUF in Xilinx ZYNQ PSoCs. IEICE Electronics Express, 21(6), 20240013. https://doi.org/10.1587/elex.21.20240013
 - Ha, D. (2015). Improvement and implementation of configurable RO PUF. Jisuanji Gongcheng Yu Sheji. http://en.cnki.com.cn/Article_en/CJFDTotal-SJSJ201510016.htm
 
+## Week 10
+
+### Entry 1
+
+This week, Estelle and I tried to run a simulation of our RO-PUF by connecting to the VIP Linux server, and running Vivado on it. I tried logging in to Vivado and managed to create the project there for the first time. However, even though I ran the simulation for 30+ mins, there was no apparent result except for “Running simulation” (as shown in the screenshot below). Therefore, for the rest of this week, we will be trying to decode our project files for Vivado to check what is going wrong.
+
+![Vivado simulation stuck at 125 ns](images/week8-sim-stuck.png)
+
+**Likely cause (to verify):** our RO is a combinational loop (NAND + inverters) with no delays. In behavioral simulation a zero-delay loop toggles forever within a single time step (infinite delta cycles). The simulator stays busy, but time never moves past the point where `en` goes high.
+
+**Next steps for the rest of the week:**
+- Go through our Vivado project files (testbench, `puf_sweep`, RO module) to confirm where the simulation is getting stuck.
+- Add simulation-only delays to the RO (e.g. `assign #1 w[1] = ~w[0];` or an `` `ifdef SIM `` behavioral RO model). This gives ROs finite, slightly different frequencies.
+- Use `run 10 us` instead of `run all`, so the simulation stops at a fixed time.
+- Re-check the testbench setup so signals show up in the wave window.
+
+
+## Week 11
+
+### Entry 1
+
+### Entry 1
+This week, I reviewed the Verilog code that Estelle and I wrote last time, reading through each module to understand how an RO PUF works end to end. Each ring oscillator is a NAND + inverter loop that oscillates at a frequency set by tiny manufacturing differences in the FPGA's gates and routing. By counting each RO's edges and comparing pairs of ROs, we get response bits that should be unique to each board but repeatable on the same board.
+
+I am still exploring Vivado. I'm working out how to set up and run more tests (testbenches, simulation run times, and reading the waveform output) and what each test tells us about the design. The code files are attached below.
+
+**Instructor feedback:** Try to create a counter with a timer length (to measure frequency), and consider metastability.
+
+**What this means for our design:**
+- **Counter + timer window:** Instead of letting the RO counter run freely, gate it with a fixed timer driven by the system clock (e.g. 10,000 cycles at 100 MHz = 100 µs). The final count gives each RO's frequency: `f_RO = count / window_time`. Comparing these counts for two ROs gives a response bit.
+- **Timer length tradeoff:** A longer window gives larger counts and more resolution between close ROs, but each response takes longer. We should try a few window lengths and see how stable the bits are.
+- **Metastability:** The RO counter runs on the RO's own clock, which is asynchronous to the 100 MHz system clock. Reading or comparing the count directly in the system-clock domain can sample a changing value. Possible fixes:
+  - Stop the RO (deassert `en`) at the end of the window, wait a few cycles, then read the count once it's stable.
+  - Pass the enable/done signals through a 2-flip-flop synchronizer.
+  - Optionally Gray-code the counter, so that only one bit changes per edge.
+
+**Next steps:**
+- Our `puf_core.v` already uses a fixed timer window (`WINDOW`) and a SETTLE state that stops the ROs before reading counts (to avoid metastability). Next: verify this in simulation and confirm counts are stable when read.
+- Try different WINDOW lengths and compare count differences / bit stability.
+- Consider adding a 2-FF synchronizer on the clear signal (it's async into the RO counters).
+
+**Code files:**
+
+*RTL*
+- [ro.v](code/week11/ro.v) – one ring oscillator (AND + 3 inverters); has a sim model (`SIM`) and a LUT-primitive hardware version
+- [ro_counter.v](code/week11/ro_counter.v) – counts rising edges of one RO
+- [puf_core.v](code/week11/puf_core.v) – 32 ROs + counters + FSM (CLEAR → RUN for WINDOW cycles → SETTLE → compare)
+- [puf_sweep.v](code/week11/puf_sweep.v) – runs all 16 challenges → 16-bit response
+- [top_basys3.v](code/week11/top_basys3.v) – button → PUF → LEDs + UART output
+- [uart_tx.v](code/week11/uart_tx.v) – 115200-baud UART transmitter
+
+*Testbenches*
+- [tb_puf.v](code/week11/tb_puf.v) – simulates one "board" for 10 runs (`+board=N`)
+- [tb_top.v](code/week11/tb_top.v) – full-system sim, decodes UART output
+
+*Constraints / scripts*
+- [puf.xdc](code/week11/puf.xdc) – Basys 3 pins + RO settings
+- [ro_only.xdc](code/week11/ro_only.xdc) – board-free build test (PYNQ-Z1 part)
+- [ro_placement.tcl](code/week11/ro_placement.tcl) – locks each RO into one slice with identical layout
+- [puf_analyze.py](code/week11/puf_analyze.py) – computes reliability, uniformity, uniqueness
+
