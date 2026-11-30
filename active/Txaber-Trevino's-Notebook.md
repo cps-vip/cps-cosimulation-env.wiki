@@ -117,4 +117,8 @@ This week has been packed, I added the wheels and made sure the motor connection
 
 ## Week 11
 
-This week we plan to meet more time during the afternoon on Thursday after our usual vip period
+We added a Thursday session after the VIP period to finish the robot. Favour traced the board not running to an interrupt flood and fixed it. Wee moved to vivado. In the 2,5 hr I spent after class with Aditi, we made sure the wheels were working correctly and we sketched out what needed to be done before the presentation. Some of the stuff that needs to be done includes lifting the wheels, taking the other set of wheels apart from the front and refining
+
+## Week 12
+
+I left for thanksgiving break this week but made sure to allocate time before the presentation to be able to finish the work, I plan on coming back on Monday and setting up the robot wheels and taking apart the other pair of motors that we don't use anymore. I will try to meet with Aditi and Rishika but I think its gonna be tuff as its last week before finals.
