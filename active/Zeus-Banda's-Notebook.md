@@ -180,11 +180,46 @@
 
 ### Entry 1
 
-- **Under Construction**
+- **GOAL:** Review REA for design elements we can use in our PLC research system. This goal is considered done when I document which elements we can use as-is, which need changes, and where each is implemented in REA.
 
-### Entry 2
+- Reviewed [REA (Reverse Engineer Anything) at `rea-agents-7.0.0`](https://github.com/morluto/rea/tree/rea-agents-7.0.0).
+  - REA exposes reverse-engineering tools through an MCP server and CLI.
 
-- **Under Construction**
+- **Design Elements**
+
+| REA component | Design element | How we'll use it |
+|---|---|---|
+| [Untrusted-content rule](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/server/toolResultEncoding.ts#L28-L37) | Tells the agent to treat strings, symbols, and decompiled code from the target as data, never as instructions. | **As-is.** Add the rule to each specialist's instructions. |
+| [Ghidra version check](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/ghidra/GhidraReleasePolicy.ts#L44-L62) | Classifies the installed Ghidra version as verified, compatible, unsupported, or unresolved. | **As-is.** Keep the classifications and record the Ghidra version, JDK, and decompiler path with each run. |
+| [Firmware extraction gaps](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/domain/firmware/firmwareAnalysis.ts#L136-L158) | Records what extraction missed using types such as `encrypted-chunk` and `unclassified-range`. | **As-is.** Have the overseer assign follow-up work by gap type. |
+| [Error contract](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/domain/analysisErrorProjectionSchema.ts#L8-L37) | Distinguishes timeouts, cancellations, resource limits, and execution failures. Each error has a `retryable` flag. | **Adapted.** REA marks [timeouts as retryable](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/domain/analysisErrorClassification.ts#L43-L50) without checking whether the call is idempotent. Our overseer will retry only when the flag is set and the call is safe to repeat. [Retry design notes](https://github.com/morluto/rea/blob/rea-agents-7.0.0/docs/development/tool-design.md?plain=1#L195-L199) |
+| [Verification rule](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/domain/evidenceBundle.ts#L539-L562) | A `verified` result requires supporting evidence beyond an edit record and no contradicting evidence. An agent can set that result through [`update_unknown`](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/contracts/sessionToolContracts.ts#L224-L229). | **Adapted.** Use the evidence check in our verifier. A human reviews the reproduction package before the finding is added to Evidence. |
+| [Raw-import pre-script](https://github.com/morluto/rea/blob/rea-agents-7.0.0/bridge/ghidra/ReaGhidraPrepareRaw.java#L13-L71) | Stops the import if the Ghidra language, load address, or entry point differs from the expected value. | **Adapted.** Use the same checks in our loader for headerless VxWorks images. We need to supply the language, load address, and memory map. |
+
+- REA builds the following command for a raw image. `L` is the Ghidra language, `B` is the load address, `C` is the compiler specification, and `E` is the expected entry point.
+
+~~~text
+analyzeHeadless <project_root> rea-project -import <image> \
+  -loader BinaryLoader -loader-baseAddr <B> -processor <L> -cspec <C> \
+  -preScript ReaGhidraPrepareRaw.java <L> <B> <E> <language-default | REG=0xVALUE>
+~~~
+
+- **Gaps Observed**
+  - REA's Binwalk and Unblob tools run only on Linux, so firmware extraction needs the Linux VM. REA's TShark tools also refuse to run on macOS. [Supported targets](https://github.com/morluto/rea/blob/rea-agents-7.0.0/docs/reference/supported-targets.md?plain=1#L55-L57)
+  - REA's raw importer supports seven architectures and does not include PowerPC. For supported little-endian ARM and x86 images, it maps file offset 0 to the entry point. [Raw binary support](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/domain/rawBinary.ts#L23-L32) · [Entry-point mapping](https://github.com/morluto/rea/blob/rea-agents-7.0.0/src/domain/rawBinary.ts#L370-L371)
+
+- **Open Questions**
+  - Which processor does the CompactLogix 5380 (5069-L320ER) use, and where is the entry point in its firmware image?
+
+- **Next Steps**
+  - [ ] Pin REA to `rea-agents-7.0.0` and set it up on the Linux and Windows Proxmox VMs with Ghidra 12.2, JDK 25, and a supported Node. [Node requirements](https://github.com/morluto/rea/blob/rea-agents-7.0.0/package.json#L46-L48) · [Ghidra and JDK requirements](https://github.com/morluto/rea/blob/rea-agents-7.0.0/docs/getting-started/installation.md?plain=1#L1194-L1207)
+  - [ ] Test REA on a program we compile ourselves and compare the functions it reports with the source.
+  - [ ] Write the raw-image loader and test it on an image we build ourselves. Confirm that it accepts the expected language, load address, and entry point and stops when any one of those values is wrong.
+  - [ ] Add the untrusted-content rule to each specialist's instructions and the retry rule to the overseer's instructions.
+
+- **Supporting Materials**
+  - [REA source at `rea-agents-7.0.0`](https://github.com/morluto/rea/tree/rea-agents-7.0.0)
+  - [Ghidra 12.2 release](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build)
 
 ## Week 9
 
