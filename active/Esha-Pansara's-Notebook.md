@@ -494,22 +494,6 @@ _**Fixed-work checker:**_
 ### Entry 1
 ### Entry 2
 
-## Week 14 
-
-### Entry 1
-### Entry 2
-
-## Week 15
-
-### Entry 1
-### Entry 2
-
-## Week 16
-
-### Entry 1
-### Entry 2
-
-
 # Spring 2026
 
 ## Week One
