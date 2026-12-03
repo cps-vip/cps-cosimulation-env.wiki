@@ -290,15 +290,15 @@ This is a small part of my PWM gen code below:
         end else begin
             if (at_end) begin
                 cnt <= '0;
-                if (dead_left != 0) begin                    // still in dead time
+                if (dead_left != 0) begin
                     mag_l     <= '0;
                     dead_left <= dead_left - 1'b1;
                 end else if (new_mag != 0 && have_dir && (new_sign != cur_sign)
-                             && deadtime != 0) begin         // reversal requested
+                             && deadtime != 0) begin
                     mag_l     <= '0;
                     dead_left <= deadtime - 1'b1;
                     cur_sign  <= new_sign;
-                end else begin                               // normal update
+                end else begin
                     mag_l  <= new_mag;
                     sign_l <= new_sign;
                     if (new_mag != 0) begin
