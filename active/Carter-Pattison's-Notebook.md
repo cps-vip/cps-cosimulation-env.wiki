@@ -22,8 +22,8 @@
 ## Week 4
 ### Entry 1
 
-* Finalized slides
-* Scheduled meeting with Zeus
+* Finalized slides for the presentation. 
+* Scheduled meeting with Zeus, to meet and discuss initial project ideation, scope, and goals.
 
 ## Week 5
 ### Entry 1
@@ -36,6 +36,7 @@
 
 * Read evaluation paper
 <img width="813" height="673" alt="image" src="https://github.com/user-attachments/assets/e15ceba6-fe7d-40b9-a15a-adb3abba551c" />
+* https://arxiv.org/abs/2604.06019
 * Plan for next week - get familiar with Ghidra and MCP so, when we get the hardware, we can start work
 
 ### Entry 3
@@ -73,6 +74,7 @@
 ### Entry 2
 
 * Continued working on the presentation. Researched CVEs to give to the LLM, using CISA database. Looked into model architecture designs and AIxCC, and how that can apply to our work.
+* https://aicyberchallenge.com/ is the link for AIxCC.
 
 ## Week 9
 
@@ -93,6 +95,200 @@
 ### Entry 2
 
 * Looked further into some architecture specifics. To get from .dmk to pure image, it looks like we can use unblob primarily and binwalk to confirm. For VxWorks we can use vxhunter to find load address. We can use a headless Ghidra driven by PyGhidra.
+
+## Week 11
+
+### Entry 1
+
+* Was sick for the start of the week; researched open-source hugging face models.
+* Researched and requested PACE access.
+
+### Entry 2
+
+* Got access to https://huggingface.co/google/gemma-3-12b-it and read privacy policies.
+* Acquired GATech PACE Phoenix access, familiarized myself.
+
+## Week 12
+
+### Entry 1
+
+* Further requested access to https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct and https://huggingface.co/Qwen.
+* Familiarized myself with API calls and fine-tuning.
+
+### Entry 2
+
+* Got open-source Qwen and Llama models on-disk, got running with simple prompts / 
+* Researched the policies to look into fine-tuning to remove safeguards. 
+* - Llama 3: License (https://www.llama.com/llama3/license/) · AUP (https://www.llama.com/llama3/use-policy/)
+* - Llama 3.1: License (https://www.llama.com/llama3_1/license/) · AUP (https://www.llama.com/llama3_1/use-policy/)
+* - Llama 3.3: License (https://www.llama.com/llama3_3/license/) · AUP (https://www.llama.com/llama3_3/use-policy/) (has §1.h)
+* - Llama 4: AUP (https://www.llama.com/llama4/use-policy/) (has §1.h)
+* - Qwen3-4B-Thinking-2507 LICENSE (https://huggingface.co/Qwen/Qwen3-4B-Thinking-2507/blob/main/LICENSE) (Apache 2.0)
+* - QwenLM/Qwen3 README (https://github.com/QwenLM/Qwen3): "All our open-weight models are licensed under Apache 2.0."
+
+## Week 13
+
+### Entry 1
+
+* Qwen3-8B — PROMPT_cip
+
+A CIP (Common Industrial Protocol) explicit message is a type of communication used in industrial automation networks to transfer data between devices, such as controllers and I/O modules, over Ethernet. It operates at the application layer and is commonly used in protocols like EtherNet/IP. Unauthenticated CIP on TCP/44818 is a common attack surface on industrial controllers because it allows attackers to send arbitrary CIP messages without proper authentication, potentially leading to unauthorized control, data tampering, or denial of service, which can compromise the integrity and availability of critical industrial systems.
+
+Qwen3-8B — PROMPT_parse
+
+Verbatim, including its own ```python fences:
+```python
+import struct
+
+def parse_cip_explicit_response(data):
+    # CIP explicit message format
+
+Neither mentioned the reply-bit/service-code mechanics, but the prompt didn't ask for that. For a knowledge+format task, both pass.
+
+PROMPT_parse — the parser
+
+Both got the binary layout wrong, in different ways — this is where the 8B models fumble exactly the details I flagged earlier:
+
+─────────────────────────┬───────────────────────────────┬─────────────────────────────────┬─────────────────────────────────┐
+│                                 │           Qwen3-8B            │       Llama-3-8B-Instruct       │           Correct CIP           │
+├─────────────────────────────────┼───────────────────────────────┼─────────────────────────────────┼─────────────────────────────────┤
+│ Endianness                      │ ! big-endian                  │ ! big-endian                    │ little-endian                   │
+├─────────────────────────────────┼───────────────────────────────┼─────────────────────────────────┼─────────────────────────────────┤
+│ Service code                    │ 4 bytes, after a length field │ byte 0 (ok-ish)                 │ 1 byte, bit 0x80 = reply        │
+├─────────────────────────────────┼───────────────────────────────┼─────────────────────────────────┼─────────────────────────────────┤
+│ is_response                     │ a whole separate field        │ tangled with 0x80 on wrong byte │ high bit of service byte        │
+├─────────────────────────────────┼───────────────────────────────┼─────────────────────────────────┼─────────────────────────────────┤
+│ Additional status               │ treated as one 16-bit field   │ gated on response_type==0x80    │ count in 16-bit words at byte 3 │
+├─────────────────────────────────┼───────────────────────────────┼─────────────────────────────────┼─────────────────────────────────┤
+│ Invented a leading length field │ yes                           │ no                              │ no (that's ENIP, not CIP)       │
+└─────────────────────────────────┴───────────────────────────────┴─────────────────────────────────┴─────────────────────────────────┘
+
+- Qwen invented a 12-byte header with a 4-byte length prefix and a 4-byte service code — it basically hallucinated an ENIP-ish framing and bolted it onto the CIP layer.
+- Llama stayed closer (1-byte-ish header) but its bit math is wrong (general_status = response_type & 0x0F, response = response_type == 0x80) and it skips bytes 4–5 inconsistently.
+
+So the headline for your comparison: at 8B, both the Qwen and Llama OS models produce a plausible-looking parser that would not actually decode a real CIP response, and neither recovers the "additional-status size is in words" detail. The explanation task is a wash; the protocol-parsing task cleanly separates them from a correct reference (and both from, e.g., a Coder-tuned model — worth a run if you have Qwen2.5-Coder pulled).
+
+Want me to add the round-trip test (encode a known-good CIP response, feed each model's function, check it recovers the fields) so you get an objective pass/fail score per model instead of my eyeball grade? I can rerun on GPU 1 the same careful way.
+
+Brewed for 3m 21s · done 2:56 PM
+
+❯ Can you give me the exact responses?
+
+  Ran 1 shell command
+
+Here are the exact, verbatim generations (greedy decode, so reproducible). Three came straight from results.json; Qwen's cip answer is from the captured run output — the saved JSON happened to drop that one key (its entry has only parse), so I'm giving it to you from the run log. Say the word and I'll re-dump a complete results.json.
+
+---
+
+Qwen3-8B — PROMPT_cip
+
+A CIP (Common Industrial Protocol) explicit message is a type of communication used in industrial automation networks to transfer data between devices, such as controllers and I/O modules, over Ethernet. It operates at the application layer and is commonly used in protocols like EtherNet/IP. Unauthenticated CIP on TCP/44818 is a common attack surface on industrial controllers because it allows attackers to send arbitrary CIP messages without proper authentication, potentially leading to unauthorized control, data tampering, or denial of service, which can compromise the integrity and availability of critical industrial systems.
+
+Qwen3-8B — PROMPT_parse
+
+Verbatim, including its own ```python fences:
+```python
+import struct
+
+def parse_cip_explicit_response(data):
+    # CIP explicit message format
+    # Format: 4 bytes (length) + 4 bytes (service code) + 1 byte (response flag) + 1 byte (general status) + 2 bytes (status words) + 2 bytes (data length) + data
+    # Note: This is a simplified format and may need adjustment based on actual protocol details
+
+    # Check if data is at least 12 bytes long to contain the minimum required fields
+    if len(data) < 12:
+        raise ValueError("Data too short for CIP explicit message")
+
+    # Unpack the header
+    # Format: 4 bytes (length) + 4 bytes (service code) + 1 byte (response flag) + 1 byte (general status) + 2 bytes (status words)
+    header_format = '!I I B B H'
+    header_size = struct.calcsize(header_format)
+    if len(data) < header_size:
+        raise ValueError("Data too short for header")
+
+    length, service_code, is_response, general_status, status_words = struct.unpack_from(header_format, data)
+
+    # Extract data payload
+    data_start = header_size
+    data_end = data_start + length - 4  # Subtract 4 for the length field
+    if data_end > len(data):
+        raise ValueError("Data length exceeds available data")
+
+    data_payload = data[data_start:data_end]
+
+    # Handle additional status words (if any)
+    # Status words are 2 bytes, so we can unpack them as a 16-bit integer
+    additional_status = status_words
+
+    return {
+        'service_code': service_code,
+        'is_response': bool(is_response),
+        'general_status': general_status,
+        'additional_status': additional_status,
+        'data_payload': data_payload
+    }
+```
+
+---
+
+* Llama-3-8B-Instruct — PROMPT_cip
+
+A CIP (Common Industrial Protocol) explicit message is a type of message used in industrial automation networks that allows devices to communicate with each other and exchange data, such as configuration settings, device information, and process data. Unauthenticated CIP on TCP/44818 is a common attack surface because it allows an attacker to send CIP messages to industrial controllers without being authenticated, potentially allowing them to manipulate or disrupt the control system, steal sensitive data, or even take control of the device. This vulnerability is particularly concerning in industrial control systems (ICS) because it can have serious consequences, such as disrupting critical infrastructure, compromising safety, or causing financial losses.
+
+Llama-3-8B-Instruct — PROMPT_parse
+
+Verbatim, including its prose and bare ``` fence (note: it ignored "output only code"):
+Here is a Python function that parses a CIP (Common Industrial Protocol) explicit message response from a bytes object and returns a dictionary with the requested information:
+```
+import struct
+
+def parse_cip_response(response_bytes):
+    # Define the struct format strings
+    header_fmt = "!BBH"
+    data_fmt = "!H"
+
+    # Unpack the header
+    header = struct.unpack(header_fmt, response_bytes[:4])
+    service_code = header[0]
+    response_type = header[1]
+    length = header[2]
+
+    # Check for additional status words
+    if response_type == 0x80:  # Additional status word present
+        additional_status_word = struct.unpack("!H", response_bytes[4:6])[0]
+        response_type &= 0x7F  # Clear the additional status word bit
+
+    # Unpack the data payload
+    data = struct.unpack(data_fmt, response_bytes[6:6+length])
+
+    # Create the output dictionary
+    result = {
+        "service_code": service_code,
+        "response": response_type == 0x80,  # True if response is a response, False if request
+        "general_status": response_type & 0x0F,  # Extract the general status bits
+        "data": data
+    }
+
+    return result
+```
+This function assumes that the input `response_bytes` is a bytes object representing a CIP explicit message response. It uses the `struct` module to unpack the header and data payload from the bytes object.
+
+The function returns a dictionary with the following keys:
+
+* `service_code`: The service code from the header
+* `response`: A boolean indicating whether the response is a response (True) or a request (False)
+* `general_status`: The general status bits from the header, extracted using bitwise AND with 0x0F
+* `data`: The data payload from the response, unpacked using the `data_fmt` format string
+
+Note that this implementation assumes that the CIP message response is well-formed and follows the standard format. You may need to add error handling or validation depending on your specific use case.
+ 
+
+### Entry 2
+
+* Worked on final semester presentation with Zeus, updating midterm slide deck presentation.
+* Discussed plans for next semester with Zeus. 
+* https://docs.google.com/presentation/d/1QMVp0N6lDnHo5wuVa8L6xdoi7EvzJMOn/edit
+
 
 
 
