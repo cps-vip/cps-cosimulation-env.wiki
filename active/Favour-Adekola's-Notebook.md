@@ -400,7 +400,7 @@ Now on power cycle the control loop code will run automatically. It's also impor
 ## Fall 2026 Semester Summary:
 
 ### Key Accomplishments
-- STM32-to-Zynq-7000 Rust HAL Migration: Created the `zynq700halswap` branch in [robot_pid_controller](https://github.com/cps-vip/robot_pid_controller)https://github.com/[cps-vip/robot_pid_controller](https://github.com/cps-vip/robot_pid_controller) and ported the embedded Rust motor control firmware from stm32-embassy (Cortex-M) to the open-source zynq7000-rs HAL (Cortex-A9). Audited board clock frequencies (100 MHz master / 50 MHz PS) and coordinated with Rishika and Aditi on the FPGA Programmable Logic (PL) requirements for Dual Quadrature Encoder Interface (QEI) and directional PWM IP blocks.
+- STM32-to-Zynq-7000 Rust HAL Migration: Created the `zynq700halswap` branch in [robot_pid_controller](https://github.com/cps-vip/robot_pid_controller) and ported the embedded Rust motor control firmware from stm32-embassy (Cortex-M) to the open-source zynq7000-rs HAL (Cortex-A9). Audited board clock frequencies (100 MHz master / 50 MHz PS) and coordinated with Rishika and Aditi on the FPGA Programmable Logic (PL) requirements for Dual Quadrature Encoder Interface (QEI) and directional PWM IP blocks.
 
 - PYNQ-Z2 Hardware Bringup & Closed-Loop Verification: Set up the Vitis/Vivado Lab Edition flashing pipeline (JTAG boot, `ps7_init.tcl` PLL/DDR initialization) and brought up the Rust firmware on the physical PYNQ-Z2 Processing System (PS) with a mocked PL physics model (0–5000 CPS range with velocity lag/motor inertia).
 
