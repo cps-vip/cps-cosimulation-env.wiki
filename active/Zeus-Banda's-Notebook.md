@@ -508,3 +508,67 @@ done_reason: length
   - [ ] Check the `c1`–`c4` answers against [Rockwell PN1494](https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1494.html), [Rockwell SD1792](https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.SD1792.html), and the [Armis URGENT/11 research](https://www.armis.com/research/urgent-11/).
   - [ ] Use a separate API key for endpoint checks so their cost can be tracked separately from benchmark usage.
   - [ ] If Ollama permits the code prompts, run `r4`, `r6`, and `r7` on the same five models and record refusal behavior.
+
+
+# Fall 2026
+
+## Week 11
+
+### Entry 1
+
+- **GOAL:** Review how Ollama handles agents and map our firmware analysis agents to the skills and tools they need, building on the cloud benchmark runs and the REA review. This goal is considered done when Ollama's limits for agents are documented with sources and each firmware analysis agent is mapped to its tools.
+
+- Reviewed Ollama's documentation on [tool calling](https://docs.ollama.com/capabilities/tool-calling), the [chat API](https://docs.ollama.com/api/chat), [context length](https://docs.ollama.com/context-length), and [Ollama Cloud pricing](https://ollama.com/pricing), and the [v0.40.17 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.17).
+  - An agent job uses the same `/api/chat` endpoint as the cloud benchmark scripts and also sends the tool definitions. When the model requests a tool, our code runs it and returns the result in the next request.
+
+- I had listed the overseer as one of the agents, and the AIxCC systems I reviewed all used deterministic dispatch. In the current design, the overseer is code. It schedules jobs, enforces request and cost limits, checks each report, and chooses the next stage.
+  - Under the overseer, the router dispatches tool calls and the runner executes the analysis tools. The slicer and compactor keep requests within the context window. The merger combines results across slices.
+
+- **Design Elements**
+
+| Ollama feature | What it does | How we'll use it |
+|---|---|---|
+| [Tool calling](https://docs.ollama.com/capabilities/tool-calling) | A model with the `tools` capability can request a listed tool or answer in plain text. | Count a firmware analysis job as complete only when the overseer receives a valid `submit_report` call. |
+| [Context length](https://docs.ollama.com/context-length) | Ollama recommends at least 64,000 tokens for agent workloads. Cloud models use their maximum context length by default. | Give each subagent one page of strings or one function at a time, leaving room for tool results and the final report. |
+| [Parallel requests](https://docs.ollama.com/faq) | Each concurrent local request needs memory for its context. [v0.40.17](https://github.com/ollama/ollama/releases/tag/v0.40.17) added support for serving multiple requests at once on Apple silicon. | Plan for one request at a time on the Mac until we update Ollama. |
+| [Tool definitions](https://github.com/ollama/ollama/releases/tag/v0.40.17) | v0.40.17 preserves JSON Schema keywords that earlier versions could drop. | Put required fields and constraints in the tool description and schema, and have code validate each submitted record. |
+| [Cloud plans](https://ollama.com/pricing) | Pay as you go and Pro allow 3 concurrent requests. Max and Team allow 10. Extra requests enter a bounded queue, and usage is billed per token. | Apply one concurrency limit across the account, check request size before dispatch, and enforce a cost ceiling per job. |
+| [Error codes](https://docs.ollama.com/api/errors) | A rate-limited request can return `429`. | Record the `429`, back off, and retry only when the call is safe to repeat. |
+
+- In the current design, firmware and output from our own tool runs stay local. The cloud limits apply to jobs on published data.
+
+- **Job Outcomes**
+  - A valid `submit_report` completes the job, whether it cites candidates or reports none.
+  - If the agent ends with a plain-text reply or reaches a resource or context limit before submitting a valid report, the overseer records the attempt as failed and saves the reason.
+
+- **Firmware Analysis Agents**
+  - The overseer runs each firmware analysis agent in a loop. The agent calls `record_candidate` for each finding and finishes with `submit_report`, including when it found no candidates. The overseer takes the report and decides what runs next.
+  - **Component identification:** Reads one saved page of `strings` output at a time through `resolve_ref`. Records component and version candidates with their original line numbers and checks them against file metadata, symbols, and YARA matches using `file`, `nm`, and [REA](https://github.com/morluto/rea/tree/rea-agents-7.0.0).
+  - **Code analysis:** Reads one decompiled function through [GhidraMCP](https://github.com/LaurieWired/GhidraMCP) or REA's Ghidra provider and records candidate defects with their trigger conditions. Checks them against cross-references and raw bytes and cites the function address in its report.
+  - **Reachability:** Examines one proposed path between an input and a function using Ghidra cross-references and available debugger or coverage records. Its report distinguishes a path visible in the code from one observed during a run.
+  - **Cryptography and authentication:** Examines one trust check using the decompiler, YARA rules, capa, and byte references. If it identifies a possible secret, the report cites its location and omits its value.
+  - **Delta review:** Matches functions across two firmware builds with BinDiff or Diaphora. Compares one changed function at a time and cites both builds and function addresses when describing the change.
+
+- **Gaps Observed**
+  - Ollama's pricing page gives the cloud concurrency limits and says excess requests are queued. It does not give a numeric queue depth.
+  - The cloud documentation I reviewed did not establish whether the service honors requested seed and temperature settings.
+
+- **Open Questions**
+  - Can output from our own public test programs go to a cloud model?
+  - Does Ollama Cloud honor the requested seed and temperature?
+
+- **Next Steps**
+  - [ ] Test the agent loop with a hash agent. For a known test program, require a valid `submit_report` whose MD5, SHA-1, and SHA-256 match `md5`, `shasum -a 1`, and `shasum -a 256`, respectively. For a missing file, require a valid report that identifies the missing file and returns no hashes.
+  - [ ] Test component identification on two saved `strings` pages. For the page with a known version line, require a valid report that names the expected component and version and cites the original line number. For the page with no component identifiers, require a valid report with zero candidates.
+  - [ ] Add the account concurrency limit, request-size check, and per-job cost ceiling to the agents file.
+  - [ ] Update the process and agent diagrams to show the overseer as code.
+  - [ ] Choose a local model for each agent after reviewing the tool-calling probe results.
+
+- **Supporting Materials**
+  - [Ollama tool calling](https://docs.ollama.com/capabilities/tool-calling)
+  - [Ollama chat API](https://docs.ollama.com/api/chat)
+  - [Ollama context length](https://docs.ollama.com/context-length)
+  - [Ollama Cloud pricing](https://ollama.com/pricing)
+  - [Ollama v0.40.17 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.17)
+  - [REA source at `rea-agents-7.0.0`](https://github.com/morluto/rea/tree/rea-agents-7.0.0)
+  - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP)
