@@ -400,17 +400,17 @@ Now on power cycle the control loop code will run automatically. It's also impor
 ## Fall 2026 Semester Summary:
 
 ### Key Accomplishments
-- STM32-to-Zynq-7000 Rust HAL Migration: Created the zynq700halswap branch in robot_pid_controller and ported the embedded Rust motor control firmware from stm32-embassy (Cortex-M) to the open-source zynq7000-rs HAL (Cortex-A9). Audited board clock frequencies (100 MHz master / 50 MHz PS) and coordinated with Rishika and Aditi on the FPGA Programmable Logic (PL) requirements for Dual Quadrature Encoder Interface (QEI) and directional PWM IP blocks.
+- STM32-to-Zynq-7000 Rust HAL Migration: Created the `zynq700halswap` branch in [robot_pid_controller](https://github.com/cps-vip/robot_pid_controller)https://github.com/[cps-vip/robot_pid_controller](https://github.com/cps-vip/robot_pid_controller) and ported the embedded Rust motor control firmware from stm32-embassy (Cortex-M) to the open-source zynq7000-rs HAL (Cortex-A9). Audited board clock frequencies (100 MHz master / 50 MHz PS) and coordinated with Rishika and Aditi on the FPGA Programmable Logic (PL) requirements for Dual Quadrature Encoder Interface (QEI) and directional PWM IP blocks.
 
-- PYNQ-Z2 Hardware Bringup & Closed-Loop Verification: Set up the Vitis/Vivado Lab Edition flashing pipeline (JTAG boot, ps7_init.tcl PLL/DDR initialization) and brought up the Rust firmware on the physical PYNQ-Z2 Processing System (PS) with a mocked PL physics model (0–5000 CPS range with velocity lag/motor inertia). Resolved a critical HAL interrupt-flooding bug (hal_config.interrupt_config = None), fixed UART RX pin configuration (TRI_ENABLE = 1 on MIO_PIN_14), and verified live serial velocity commands (e.g., T 0 to T 3000) via TyCommander.
+- PYNQ-Z2 Hardware Bringup & Closed-Loop Verification: Set up the Vitis/Vivado Lab Edition flashing pipeline (JTAG boot, `ps7_init.tcl` PLL/DDR initialization) and brought up the Rust firmware on the physical PYNQ-Z2 Processing System (PS) with a mocked PL physics model (0–5000 CPS range with velocity lag/motor inertia).
 
 - Persistent QSPI Flash Booting: Eliminated the need to re-flash over JTAG after every power cycle by packaging the boot image (BOOT.BIN) using AMD bootgen and .bif configurations and storing it in the PYNQ-Z2's 16 MB QSPI flash. Built helper scripts (qspi_flasher.rs and flash_qspi.bat) so the control loop starts automatically on power-up.   
 
 ### Notes for Next Semester:
-- Replace Mock PL Registers with Live FPGA IP: Once the Vivado QEI and PWM IP blocks from the FPGA/electrical sub-team are finalized, swap the placeholder AXI memory-mapped addresses in zynq700halswap with the real hardware register addresses and package the .bit bitstream alongside the Rust ELF into BOOT.BIN.
+- Replace Mock PL Registers with Live FPGA IP: Once the Vivado QEI and PWM IP blocks from the FPGA/electrical sub-team are finalized, swap the placeholder AXI memory-mapped addresses in zynq700halswap with the real hardware register addresses and package the .bit bitstream alongside the Rust ELF into `BOOT.BIN`.
 
 - Monitor Binary Size for Storage: The current firmware fits comfortably in the 16 MB QSPI flash, but if future builds (especially with larger FPGA bitstreams) exceed that limit, transition BOOT.BIN storage to an SD card.
 
-- Check Local Tool Paths: The flash_qspi.bat and qspi_flasher.rs scripts default to local machine paths for bootgen and xsdb; future contributors should update those directory pointers to match their local Vitis/Vivado installation.
+- Check Local Tool Paths: The `flash_qspi.bat` and `qspi_flasher.rs` scripts default to local machine paths for bootgen and xsdb; future contributors should update those directory pointers to match their local Vitis/Vivado installation.
 
-- Physical Drivetrain & ROS 2 Bridge Integration: Tune the closed-loop PID controller against the physical motors and encoders, validate the bidirectional UART serial bridge with the Raspberry Pi running ROS 2/Nav2, and capture a physical classroom map via manual driving to complete Mission 2.
+- Physical Drivetrain & ROS 2 Bridge Integration: Tune the closed-loop PID controller against the physical motors and encoders, validate the bidirectional UART serial bridge with the Raspberry Pi running ROS 2/Nav2, and capture a physical classroom map to help complete Mission 2.
