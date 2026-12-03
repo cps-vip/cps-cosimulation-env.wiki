@@ -258,3 +258,59 @@ input  logic clk,
 endmodule
 ```
 We are also hoping to meet again this week to continue progress on the robot as well.
+
+## Week 12
+
+### Entry 12
+
+This week, I started to work on the PWM side. I worked on four files in order to end on a good spot before next semester. The draft files should work like this:
+- pwm_gen.sv is the core. It takes a signed duty value. A positive duty puts PWM on in1 with in2 low (forward), a negative duty puts PWM on in2 with in1 low (reverse), and zero sets both low (coast).
+- motor_pwm_if.sv adds the registers and a watchdog around the core.
+- motors_top.sv instantiates two channels: motor 0 at bytes 0x00–0x1F and motor 1 at 0x20–0x3F.
+
+This is the register map per motor:
+<img width="770" height="281" alt="image" src="https://github.com/user-attachments/assets/cf29b231-3241-43eb-b667-66dad1c12fe1" />
+
+This is a small part of my PWM gen code below:
+```
+   wire               new_sign = duty[W-1];
+    wire [W:0]         abs_full = new_sign ? (~{duty[W-1], duty} + 1'b1) : {1'b0, duty};
+    wire [W-1:0]       new_mag  = (abs_full > {1'b0, eff_period}) ? eff_period : abs_full[W-1:0];
+
+    wire at_end = (cnt >= eff_period - 1'b1);
+    assign period_tick = enable && at_end;
+
+    always_ff @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            cnt <= '0; mag_l <= '0; sign_l <= 1'b0;
+            cur_sign <= 1'b0; have_dir <= 1'b0; dead_left <= '0;
+        end else if (!enable) begin
+            cnt <= '0; mag_l <= '0; sign_l <= 1'b0;
+            have_dir <= 1'b0; dead_left <= '0;
+        end else begin
+            if (at_end) begin
+                cnt <= '0;
+                if (dead_left != 0) begin                    // still in dead time
+                    mag_l     <= '0;
+                    dead_left <= dead_left - 1'b1;
+                end else if (new_mag != 0 && have_dir && (new_sign != cur_sign)
+                             && deadtime != 0) begin         // reversal requested
+                    mag_l     <= '0;
+                    dead_left <= deadtime - 1'b1;
+                    cur_sign  <= new_sign;
+                end else begin                               // normal update
+                    mag_l  <= new_mag;
+                    sign_l <= new_sign;
+                    if (new_mag != 0) begin
+                        cur_sign <= new_sign;
+                        have_dir <= 1'b1;
+                    end
+                end
+            end else begin
+                cnt <= cnt + 1'b1;
+            end
+        end
+    end
+```
+
+
