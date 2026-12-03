@@ -177,8 +177,11 @@ NET_INSTALL_AT_POWER_ON=1
 
 - No idea why it suddenly worked, but now I can proceed with the actual disk encryption
 
-
-### Entry 2
+## Week 13
+### Entry 1
+- Found out I still had the SD card in when I booted it that time (that's why it worked)
+- Unfortunately I suppose my investigation will conclude here without really knowing why booting with a USB stick never worked :(
+- Worked on final presentation
 
 # Spring 2026
 ## Week 15 - 04/16/2026
