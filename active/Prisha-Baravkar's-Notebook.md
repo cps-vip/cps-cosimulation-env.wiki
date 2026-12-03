@@ -306,3 +306,88 @@ I am still exploring Vivado. I'm working out how to set up and run more tests (t
 - [ro_placement.tcl](code/week11/ro_placement.tcl) – locks each RO into one slice with identical layout
 - [puf_analyze.py](code/week11/puf_analyze.py) – computes reliability, uniformity, uniqueness
 
+## Week 12
+
+### Entry 12
+
+**Plan**
+- Merge my simulated RO PUF work with Estelle's ZC702 hardware build into one final presentation.
+- Explain the Vivado XSim results and check them against the design.
+- Turn the ZC702 readout failure ("Debug hub core was not detected") into a concrete test plan.
+
+**Steps**
+1. Read through the ZC702 deck: 16 ROs (NAND + 4 inverters), 16-to-1 mux, ~5 ms count window at 200 MHz, VIO readout over JTAG. Bitstream builds and loads (startup status HIGH), but the VIO/debug hub is never detected, even in a minimal clock + counter + VIO design.
+2. Checked my XSim output: response `0xE3E7` on 10/10 runs. Simulated time was 358,655 ns, which matches the design:
+   - 1 challenge ≈ 4 (clear) + 200 (run) + 16 (settle) + ~3 (handshake) ≈ 223 cycles
+   - 16 challenges × 223 cycles × 10 ns ≈ 35.7 µs per response
+   - 10 runs ≈ 357 µs ✅
+3. Compared the two designs. Main difference: placement. Theirs is left to Vivado. Mine puts each RO in one slice (AND + 3 inverters = 4 LUTs) and locks all 32 into a 4×8 grid with `ro_placement.tcl`.
+4. Noted that both boards use the Zynq-7020 (ZC702: `xc7z020clg484-1`, PYNQ-Z1: `xc7z020clg400-1`), so the placement-locked core can move to the ZC702 by changing the part.
+5. Wrote two small test designs for the readout problem (below).
+6. Built a 6-slide combined deck in Google Slides: how RO PUFs work, the two implementations, evidence so far, placement, readout debug, next steps.
+
+**Code**
+
+*Test 1: is the board clock alive?* If the LED doesn't blink, the clock input is the problem (and the debug hub can't run without it).
+```verilog
+// clk_blink.v: ZC702 200 MHz differential SYSCLK -> ~0.75 Hz LED blink (untested)
+module clk_blink (
+    input  wire clk_p,   // SYSCLK_P (D18)
+    input  wire clk_n,   // SYSCLK_N (C19)
+    output wire led
+);
+    wire clk;
+    IBUFDS #(.IOSTANDARD("LVDS_25")) u_ibuf (.I(clk_p), .IB(clk_n), .O(clk));
+
+    reg [27:0] cnt = 28'd0;
+    always @(posedge clk) cnt <= cnt + 1'b1;
+
+    assign led = cnt[27];  // toggles every 2^27 cycles = ~0.67 s at 200 MHz
+endmodule
+```
+
+*Test 2: read the response without the debug core.* Show 8 bits at a time on the user LEDs, with a DIP switch picking the byte.
+```verilog
+// led_readout.v: 16-bit PUF response on 8 LEDs (untested)
+module led_readout (
+    input  wire [15:0] resp,
+    input  wire        sel,      // DIP switch: 0 = low byte, 1 = high byte
+    output wire [7:0]  led
+);
+    assign led = sel ? resp[15:8] : resp[7:0];
+endmodule
+```
+
+*Constraints for test 1* (clock pins from the ZC702 deck; LED pin still to look up in the ZC702 master XDC):
+```tcl
+set_property PACKAGE_PIN D18 [get_ports clk_p]
+set_property PACKAGE_PIN C19 [get_ports clk_n]
+set_property IOSTANDARD LVDS_25 [get_ports {clk_p clk_n}]
+create_clock -period 5.000 -name sysclk [get_ports clk_p]
+set_property PACKAGE_PIN <ZC702_LED_PIN> [get_ports led]   ;# TODO
+set_property IOSTANDARD LVCMOS25 [get_ports led]            ;# check the bank voltage
+```
+
+*XSim settings that fixed the earlier simulation hang* (the SIM define switches in the behavioral RO model; without it, the zero-delay LUT loop never lets simulated time advance):
+```tcl
+set_property verilog_define SIM [get_filesets sim_1]
+set_property xsim.simulate.runtime all [get_filesets sim_1]
+```
+
+**Milestones**
+- [x] XSim results checked against the design timing (358.7 µs)
+- [x] Hardware and simulation tracks compared, overlap found (same chip family)
+- [x] Readout debug plan + test RTL written
+- [x] Final presentation deck (6 slides) done
+- [ ] Run test 1 (clock blink) on the ZC702
+- [ ] Run test 2 (LED readout) if the VIO stays broken
+- [ ] Run `ro_placement.tcl` through implementation, check the Device view
+- [ ] Merge: placement-locked core + working readout on the board
+- [ ] Collect 100+ responses, measure bit error rate, mask unstable pairs
+
+**Risks**
+- The cause of the readout failure is still unknown. "Clock not running" or "JTAG link broken" is a hypothesis, not confirmed.
+- The placement script hasn't been run yet. Slice coordinates may need adjusting if the grid hits different slice types or non-logic columns.
+- Simulated reliability and uniqueness use modeled variation (±3% per RO), not real silicon. Real reliability will be lower.
+- Proper uniqueness numbers need 30+ boards, which we don't have.
+
