@@ -218,3 +218,8 @@ current_time = h.helicsFederateRequestTime(
 
 - There were some pins that need to interfaced with the microntroller, so I just leave it with the pin label. Later, in a large block diagram, the connection will be made from the microcontroller to the motor driver on those pins.
 
+## Week 13
+
+### Entry 1
+- Preparing for final presentation on what the team has done this semester. 
+
