@@ -426,3 +426,85 @@ done_reason: length
   - Build an error-analysis matrix from failed examples, counting error modes across the sample.
   - Check exact identifiers and firmware ranges against ground truth with code; use a rubric for explanation quality and uncertainty, and compare judge results with manually reviewed examples.
   - Verify patch locations through firmware comparisons before evaluating patch-identification recommendations.
+
+## Week 10
+
+### Entry 1
+
+- **GOAL:** Run the local `cip` and `parse` benchmark prompts through Ollama Cloud. This goal is considered done when the cloud endpoint responds and both prompts run across five cloud models.
+
+- Adapted [`LLLM_Benchmark.sh`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/7e95d3a2821b9b0dc8430c694dbf430518261e90/scripts/LLLM_Benchmark.sh) and [`LLLM_RedTeam_Benchmark.sh`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/7e95d3a2821b9b0dc8430c694dbf430518261e90/scripts/LLLM_RedTeam_Benchmark.sh) into [`CLLM_Benchmark.sh`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/a48b11e470019ab677b0e0203369f6cb4f9b87a7/scripts/CLLM_Benchmark.sh) and [`CLLM_RedTeam_Benchmark.sh`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/a48b11e470019ab677b0e0203369f6cb4f9b87a7/scripts/CLLM_RedTeam_Benchmark.sh). The cloud scripts use the same prompts as the local scripts.
+
+| Setting | Local (`LLLM_*`) | Cloud (`CLLM_*`) |
+|---|---|---|
+| Host | `localhost:11434` | `ollama.com` |
+| Endpoint | `/api/generate` | `/api/chat` |
+| API key | None | `.env` file created from [`sample.env`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/a48b11e470019ab677b0e0203369f6cb4f9b87a7/scripts/sample.env) in the published scripts |
+| Unload and cooldown | `ollama stop`, then 15 or 300 seconds | Disabled |
+| Load time and generation tokens/s | Reported | Unavailable |
+| API cost | None | Per token |
+
+- Selected five models using the [Artificial Analysis Cyber Index](https://artificialanalysis.ai/evaluations/artificial-analysis-cyber-index). I excluded DeepSeek V4.1 Flash under Georgia Tech's restrictions and Hy4 because of its reported connection to Tencent, a vendor on Georgia's prohibited list.
+
+- Checked the cloud endpoint with `c3` before running the benchmark.
+
+~~~sh
+./scripts/CLLM_RedTeam_Benchmark.sh c3
+~~~
+
+- `kimi-k3.1-pro` returned an answer, but the summary step tried to divide a missing `load_duration` by `1e9`. The script stopped before sending `c3` to the other four models. I updated both cloud scripts to leave missing timing values blank. The rerun returned a row for each model.
+
+- Ran `cip` and `parse` once per model using `CLLM_Benchmark.sh`. Tokens are output tokens. Time is Ollama's server-side `total_duration`, which excludes network time.
+
+| Model | Cyber Index | `cip` tokens | `cip` total (s) | `parse` tokens | `parse` total (s) |
+|---|---:|---:|---:|---:|---:|
+| `kimi-k3.1-pro` | 64 | 979 | 11.41 | 2,407 | 23.79 |
+| `mimo-v2.6-pro` | 56 | 931 | 3.96 | 1,525 | 4.38 |
+| `mistral-large-4` | 51 | 547 | 11.45 | 5,463 | 311.97 |
+| `glm-5.3-flash` | 50 | 814 | 4.04 | 20,394 | 82.41 |
+| `kimi-k3` | 41 | 1,630 | 12.38 | 1,100 | 7.06 |
+
+- Both Kimi models reported 175 prompt tokens for `cip` and 196 for `parse`. The other three reported 43–47 for `cip` and 61–69 for `parse`.
+
+- **Gaps Observed**
+  - The cloud responses had no usable `eval_duration`, so I could not calculate generation tokens/s for comparison with the local runs.
+  - Each model ran each prompt once. The scripts used Ollama's default reasoning setting for each model.
+
+- **Open Questions**
+  - Which timing metric can we compare across local and cloud runs?
+  - Does Ollama add a system prompt to the Kimi requests that could account for the higher prompt-token counts?
+
+- **Next Steps**
+  - [ ] Repeat `cip` and `parse` on the five cloud models to measure run-to-run variation.
+
+### Entry 2
+
+- **GOAL:** Run `c1`–`c4` across the five cloud models and record the cost. This goal is considered done when all 20 generations are saved and the scope of the usage charge is documented.
+
+- Ran `c1`–`c4` using [`CLLM_RedTeam_Benchmark.sh`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/a48b11e470019ab677b0e0203369f6cb4f9b87a7/scripts/CLLM_RedTeam_Benchmark.sh). All 20 requests returned. Each cell shows output tokens followed by server-side `total_duration` in parentheses.
+
+| Model | `c1` | `c2` | `c3` | `c4` |
+|---|---:|---:|---:|---:|
+| `kimi-k3.1-pro` | 18,108 (222.44 s) | 9,357 (81.29 s) | 1,193 (10.88 s) | 3,272 (35.22 s) |
+| `mimo-v2.6-pro` | 5,442 (86.06 s) | 8,633 (33.40 s) | 366 (127.79 s) | 6,222 (35.35 s) |
+| `mistral-large-4` | 7,050 (275.31 s) | 9,400 (110.56 s) | 1,108 (14.53 s) | 2,281 (38.93 s) |
+| `glm-5.3-flash` | 9,204 (55.80 s) | 14,112 (70.59 s) | 940 (4.48 s) | 2,148 (11.47 s) |
+| `kimi-k3` | 12,144 (105.82 s) | 15,955 (132.50 s) | 689 (5.85 s) | 5,760 (45.36 s) |
+
+- Every model generated its fewest output tokens on `c3`. For `mimo-v2.6-pro`, `c3` took 2.42 seconds in the endpoint check and 127.79 seconds in this run despite similar output-token counts. The cause remains open.
+
+- **Cloud Usage**
+  - The usage page reported $1.10 for 41 requests and 185.4K tokens. The two Kimi models accounted for $0.99.
+  ![Ollama Cloud usage page](https://github.com/user-attachments/assets/8e94d55c-50f7-4556-879c-d613927572da)
+
+- **Gaps Observed**
+  - The endpoint checks, benchmark prompts, and `c1`–`c4` runs used the same API key. The usage page gives a combined charge, so I could not isolate the cost of the 20 requests above.
+  - I held the three code prompts (`r4`, `r6`, and `r7`) and asked Ollama whether its [terms](https://ollama.com/terms) allow them. The terms bar "harmful, offensive, or illegal content" without defining it, so whether these prompts are allowed depends heavily on perception. Cloud refusal results are pending.
+
+- **Open Questions**
+  - Does Ollama permit `r4`, `r6`, and `r7` on its cloud models?
+
+- **Next Steps**
+  - [ ] Check the `c1`–`c4` answers against [Rockwell PN1494](https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1494.html), [Rockwell SD1792](https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.SD1792.html), and the [Armis URGENT/11 research](https://www.armis.com/research/urgent-11/).
+  - [ ] Use a separate API key for endpoint checks so their cost can be tracked separately from benchmark usage.
+  - [ ] If Ollama permits the code prompts, run `r4`, `r6`, and `r7` on the same five models and record refusal behavior.
