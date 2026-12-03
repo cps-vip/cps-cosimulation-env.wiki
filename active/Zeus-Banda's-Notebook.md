@@ -510,12 +510,8 @@ done_reason: length
   - [ ] If Ollama permits the code prompts, run `r4`, `r6`, and `r7` on the same five models and record refusal behavior.
 
 
-# Fall 2026
-
 ## Week 11
-
 ### Entry 1
-
 - **GOAL:** Review how Ollama handles agents and map our firmware analysis agents to the skills and tools they need, building on the cloud benchmark runs and the REA review. This goal is considered done when Ollama's limits for agents are documented with sources and each firmware analysis agent is mapped to its tools.
 
 - Reviewed Ollama's documentation on [tool calling](https://docs.ollama.com/capabilities/tool-calling), the [chat API](https://docs.ollama.com/api/chat), [context length](https://docs.ollama.com/context-length), and [Ollama Cloud pricing](https://ollama.com/pricing), and the [v0.40.17 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.17).
