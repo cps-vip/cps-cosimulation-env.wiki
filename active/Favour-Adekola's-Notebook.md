@@ -391,8 +391,11 @@ Last week during our meeting we also discussed the importance of packaging both 
 
 I did research on this mainly this week and found out that there is a file known as BOOT.BIN that stores information on what to do when the board powers on. We can then package the FPGA design and Rust software into this file using AMD's bootgen CLI tool and a .bif file (Boot Image Format). Bootgen essentially merges the binaries into one file that provides the board with the binaries it needs to track and utilize during a power cycle. This file gets stored in either an SD card or the QSPI (Quad Serial Peripheral Interface) flash memory on the board which can hold 16 MB. Since the binary is still small I decided to keep it on the QSPI flash memory, but it will be important to swap over to an SD card approach if our binaries become too large.
 
-To accomplish the task of flashing the QSPI memory I created some helper scripts that make it easier to visualize on serial the results of a flash. A successful QSPI flash prints out: 
+To accomplish the task of flashing the QSPI memory I created some helper scripts (`qspi_flasher.rs` and `flash_qspi.bat`) that make it easier to visualize on serial the results of a flash. A successful QSPI flash prints out: 
 
 <img width="433" height="158" alt="image" src="https://github.com/user-attachments/assets/41f8d181-3fdf-4b65-94a4-d72c74ab8045" />
 
-Now on power cycle the control loop code will run automatically.
+Now on power cycle the control loop code will run automatically. It's also important to note that these scripts were built on my computer, so I defaulted their directories to where they appear on my computer. If the scripts do not work, it is likely because the directories for bootgen, xsdb, and other AMD script dependencies are not properly pointed towards.
+
+## Fall 2026 Semester Summary:
+
