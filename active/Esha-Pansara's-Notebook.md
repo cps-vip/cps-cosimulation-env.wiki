@@ -494,7 +494,11 @@ _**Fixed-work checker:**_
 ### Entry 1
 * Organized the project into separate directories for source code, attack scripts, performance measurements and experimental runs. 
 * Updated python scripts to automate timing measurements and test different password candidates.
+![alt](https://github.com/user-attachments/assets/12e9be01-7d5a-47e5-befd-0445feb41737)
+![alt](https://github.com/user-attachments/assets/b0464d48-d21a-4af5-a8fa-de30d2b8aa43)
+
 * Added a password verification option to check whether candidate guesses were correct.
+![alt](https://github.com/user-attachments/assets/d5ef9a21-3507-4566-b856-1e09278747c9)
 * Tested the implementation and confirmed that the programs and scripts could run from the organized project directory.
 * Created a GitHub branch named `esha-linux-timing-attack` (https://github.com/cps-vip/side-channel-attacks/tree/esha-linux-timing-attack) in the shared CPS repository. 
 * Uploaded the C source files, Python attack scripts, performance measurement scripts, experimental graphs and compiled password checker binary.
@@ -507,12 +511,12 @@ _**Fixed-work checker:**_
 ![alt](https://github.com/user-attachments/assets/375299f8-c535-4525-abc5-4eb32ebf8e2e)
 ![alt](https://github.com/user-attachments/assets/ea9881f9-37f3-467e-b93c-5aef3412fee0)
 ![alt](https://github.com/user-attachments/assets/0a8927b4-7db4-45f4-87e5-c3114613c805)
-* Link to the presentation: https://docs.google.com/presentation/d/1QMVp0N6lDnHo5wuVa8L6xdoi7EvzJMOn/edit?usp=sharing&ouid=111187844568258517782&rtpof=true&sd=true
+* Link to the presentation: [Presentation deck](https://docs.google.com/presentation/d/1QMVp0N6lDnHo5wuVa8L6xdoi7EvzJMOn/edit?usp=sharing&ouid=111187844568258517782&rtpof=true&sd=true)
 
-![alt](url)
+
 # Spring 2026
-t
-## Week Oneion### 01/15/2026
+## Week One
+### 01/15/2026
 * Completed the Welcome Quiz and Sub-team Preference quiz.
 * Chose to continue in the Navigation & Fault Detection Integration team.
 * Scheduled weekly virtual meetings with the team every Friday at 11:00 AM to discuss goals and progress.
