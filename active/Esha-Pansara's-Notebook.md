@@ -495,7 +495,6 @@ _**Fixed-work checker:**_
 * Organized the project into separate directories for source code, attack scripts, performance measurements and experimental runs. 
 * Updated python scripts to automate timing measurements and test different password candidates.
 ![alt](https://github.com/user-attachments/assets/12e9be01-7d5a-47e5-befd-0445feb41737)
-![alt](https://github.com/user-attachments/assets/b0464d48-d21a-4af5-a8fa-de30d2b8aa43)
 
 * Added a password verification option to check whether candidate guesses were correct.
 ![alt](https://github.com/user-attachments/assets/d5ef9a21-3507-4566-b856-1e09278747c9)
