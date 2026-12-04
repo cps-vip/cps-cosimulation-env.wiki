@@ -492,12 +492,27 @@ _**Fixed-work checker:**_
 ## Week 13
 
 ### Entry 1
+* Organized the project into separate directories for source code, attack scripts, performance measurements and experimental runs. 
+* Updated python scripts to automate timing measurements and test different password candidates.
+* Added a password verification option to check whether candidate guesses were correct.
+* Tested the implementation and confirmed that the programs and scripts could run from the organized project directory.
+* Created a GitHub branch named `esha-linux-timing-attack` (https://github.com/cps-vip/side-channel-attacks/tree/esha-linux-timing-attack) in the shared CPS repository. 
+* Uploaded the C source files, Python attack scripts, performance measurement scripts, experimental graphs and compiled password checker binary.
+* Updated the README with project requirements, compilation instructions, execution commands and explanation of the experiments. 
+
 ### Entry 2
+* Updated the slides in the slide deck, added new slides explaining the Linux C implementation and the vulnerable versus fixed-work comparison. 
+* Here are my slides: 
+![alt](https://github.com/user-attachments/assets/62c60fd4-9d65-4eb8-b969-9313ced75e64)
+![alt](https://github.com/user-attachments/assets/375299f8-c535-4525-abc5-4eb32ebf8e2e)
+![alt](https://github.com/user-attachments/assets/ea9881f9-37f3-467e-b93c-5aef3412fee0)
+![alt](https://github.com/user-attachments/assets/0a8927b4-7db4-45f4-87e5-c3114613c805)
+* Link to the presentation: https://docs.google.com/presentation/d/1QMVp0N6lDnHo5wuVa8L6xdoi7EvzJMOn/edit?usp=sharing&ouid=111187844568258517782&rtpof=true&sd=true
 
+![alt](url)
 # Spring 2026
-
-## Week One
-### 01/15/2026
+t
+## Week Oneion### 01/15/2026
 * Completed the Welcome Quiz and Sub-team Preference quiz.
 * Chose to continue in the Navigation & Fault Detection Integration team.
 * Scheduled weekly virtual meetings with the team every Friday at 11:00 AM to discuss goals and progress.
