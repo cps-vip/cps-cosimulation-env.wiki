@@ -568,3 +568,66 @@ done_reason: length
   - [Ollama v0.40.17 release notes](https://github.com/ollama/ollama/releases/tag/v0.40.17)
   - [REA source at `rea-agents-7.0.0`](https://github.com/morluto/rea/tree/rea-agents-7.0.0)
   - [GhidraMCP](https://github.com/LaurieWired/GhidraMCP)
+
+
+## Week 12
+
+### Entry 1
+
+- **GOAL:** Test whether the same agent loop and report checks work across local and cloud models over repeated runs. This goal is considered done when the hash agent passes both test cases on nine local models and five cloud models in three separate runs, with every report checked by code.
+
+- Built a hash agent using the same role format, shared rules, and prompt builder as the firmware analysis agents. The tools compute the hashes. The test measures whether each model can call `hash_file`, report the result, and cite evidence the job actually issued.
+
+- **Agent Loop**
+  - **Prompt:** `core/agents/hash_agent.system.txt` holds the hash agent's instructions. Local and cloud jobs use separate versions of the system prompt.
+  - **Tools:** The model can call `hash_file` and must finish with `submit_report`. The runner executes `md5sum`, `sha1sum`, and `sha256sum` through the pipeline's tool wrapper, which records each tool's path, hash, and version.
+  - **File and evidence references:** `F1` identifies the input file. A successful `hash_file` call returns the three digests with an evidence handle such as `E1`. A failed call returns no evidence handle.
+  - **Router:** Code checks each tool call and report. If the router rejects one, it tells the model what failed and lets it try again in the same conversation. Each job is capped at six turns and eight tool calls.
+  - **Pipeline's check:** Code in `core/hash_agent.py` computes the three hashes independently. For an existing file, the report must match all three and cite the evidence handle returned by `hash_file`. For a missing file, the report must contain an `Unknown` and no hashes. In both cases, the pipeline's check rejects citations to handles the job never issued.
+  - **Records:** Each job saves its report, the result of the pipeline's check, every tool call, and the system prompt fingerprint.
+
+- **Benchmark Script**
+  - `LLM_HashAgent_Benchmark.sh` runs each model on `/bin/ls` and on a path that does not exist. `--local` and `--cloud` select one group. The default, `--all`, runs both. Every job requests temperature `0` and seed `1`.
+  - Local models ran on the Mac through Ollama `0.40.16`. The script used `ollama stop` and a 15-second cooldown between models, or 300 seconds after a 120B model.
+  - Cloud runs required confirmation. For this benchmark, I approved sending the file name, size, and digests to Ollama Cloud. The file contents stayed on the Mac.
+  - The script's check independently compares the reported hashes with `md5` and `shasum` and verifies citations against the job's records. The script also counts local requests in Ollama's server log.
+
+```bash
+./scripts/LLM_HashAgent_Benchmark.sh /bin/ls
+```
+
+- **Fixes Found During Testing**
+  - The shared instructions said every tool result carried an evidence handle. Models followed that rule even when `hash_file` returned an error, citing `E1` on the missing-file case. I corrected the instructions. The router now rejects unissued handles and lists the valid references when it rejects a citation.
+  - The pipeline's check originally rejected `F1`, even though the instructions allowed the model to cite the input file by its label. The pipeline's check and the script's check now accept `F1` as a file reference. A reported digest still needs the evidence handle from `hash_file`.
+  - The system prompt told cloud models they were running locally. It now identifies Ollama Cloud for cloud jobs.
+  - A random command ID changed the job request between runs. I fixed the ID so repeated runs of the same case use the same command ID.
+
+- **Consistency**
+
+The benchmark ran three times, hours apart, using the same code. Each run covered 14 models and two cases per model, for 28 jobs. The recorded fingerprints cover only the system prompts. Both cases shared the local fingerprint (`90e6f8eebed5`) on local jobs and the cloud fingerprint (`63e7591b22f9`) on cloud jobs. Each fingerprint stayed the same across all three runs.
+
+| Run | Passed on first attempt | Passed after one correction | Total passed |
+|---|---:|---:|---:|
+| 1 | 26 | 2 | 28 of 28 |
+| 2 | 25 | 3 | 28 of 28 |
+| 3 | 26 | 2 | 28 of 28 |
+| **Total** | **77** | **7** | **84 of 84** |
+
+- The pipeline's check and the script's check agreed on every job. No report contained an incorrect digest.
+- The corrections involved a missing required list, a tool call that used the file name where `F1` was required, or a citation to an unissued `E1`. The router caught the `E1` error in runs 2 and 3. Each correction cost one extra turn. Jobs that needed a correction took three turns, compared with two for jobs that passed on the first attempt.
+
+- **Gaps Observed**
+  - The benchmark covered one program and one missing path. All 14 models passed both cases in every run, so final pass rate alone does not distinguish them on this task.
+  - The router names the valid references when it rejects a citation. A successful correction shows that the model could use that feedback. The first-attempt count captures how often it completed the job without it.
+
+- **Next Steps**
+  - [ ] Compare first-attempt pass rate and corrections per job for each task and tool before assigning models to roles.
+
+- **Supporting Materials**
+  - [Pipeline repository](https://github.com/cps-vip/PLC_Vulnerability_Research)
+  - [Benchmark script `LLM_HashAgent_Benchmark.sh`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/61d109aa8b796168279a5f2e0a3c2d8b546a2cd9/scripts/LLM_HashAgent_Benchmark.sh)
+  - [Hash agent `core/hash_agent.py`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/61d109aa8b796168279a5f2e0a3c2d8b546a2cd9/core/hash_agent.py)
+  - [System prompt and tool schemas in `core/agents`](https://github.com/cps-vip/PLC_Vulnerability_Research/tree/61d109aa8b796168279a5f2e0a3c2d8b546a2cd9/core/agents)
+  - [Tool wrapper `core/toolwrap.py`](https://github.com/cps-vip/PLC_Vulnerability_Research/blob/61d109aa8b796168279a5f2e0a3c2d8b546a2cd9/core/toolwrap.py)
+  - [Ollama tool calling](https://docs.ollama.com/capabilities/tool-calling)
+  - [Ollama chat API](https://docs.ollama.com/api/chat)
