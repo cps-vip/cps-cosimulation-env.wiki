@@ -445,12 +445,192 @@ Set up my git repository
 Made sure my grade was updated from last time. Note to self start adding sources and making sure there are at least two entries a week.
 <img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/bdf8a717-4a51-4f92-88e7-8cba02f0a9a8" />
 
-## Week 12
+## Week 11
+
 ### Entry 1
-Unfortunately busy with work but will catch up over the weekend to replace this entry.
-<img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/66027786-57ac-4ea4-881a-c0713510081d" />
+
+**Goal:** Get a working ring-oscillator (RO) PUF onto the Zynq ZC702 board and read oscillator counts back, following Suh & Devadas, "Physical Unclonable Functions for Device Authentication and Secret Key Generation," DAC 2007 ([PDF](https://www.csl.cornell.edu/~suh/papers/dac07.pdf)).
+
+**Background.** An RO PUF uses manufacturing variation: identical ring oscillators run at slightly different speeds on each chip. Count each oscillator's cycles in a fixed time window, compare pairs, and the faster one of each pair gives a bit. Comparing pairs (instead of thresholding one oscillator) helps because heat and voltage changes slow both oscillators together, so their ordering is far more stable than either absolute speed. The paper reports about 46% inter-chip and 0.48% intra-chip variation on Virtex-4 FPGAs. Those are the paper's results, not ours.
+
+**Setup.**
+- Board: Zynq-7000 ZC702 (`xc7z020clg484-1`), on a remote server I reach over SSH. I do not have physical access to it.
+- Tool: Vivado 2025.2 on that server.
+  ```bash
+  source /tools/Xilinx/2025.2/Vivado/settings64.sh
+  ```
+- Work folder: `~/ropuf` with `ro.v`, `ro_puf.v`, `top.v`, `pins.xdc`, `build.tcl`.
+
+**Design (simplified from the paper's Figure 2).**
+- 16 ring oscillators, each = 1 NAND (enable) + 4 inverters, built from LUT primitives.
+- A 16-to-1 mux picks one oscillator. A stopwatch on the 200 MHz board clock opens a window of about 5 ms. A counter, clocked by the selected oscillator divided by 8, counts cycles. Faster oscillator = bigger count.
+- Readout is through a VIO (Virtual Input/Output) debug core, so no ARM software is needed. Bits are compared offline.
+- Simplifications: 16 oscillators instead of 1024, and placement was left to Vivado (not locked, see Week 12).
+
+`ro.v`:
+```verilog
+module ro (input en, output out);
+    (* DONT_TOUCH = "TRUE", ALLOW_COMBINATORIAL_LOOPS = "TRUE" *) wire [4:0] n;
+    (* DONT_TOUCH = "TRUE" *) LUT2 #(.INIT(4'h7))  u0 (.O(n[0]), .I0(en),   .I1(n[4])); // NAND
+    (* DONT_TOUCH = "TRUE" *) LUT1 #(.INIT(2'b01)) u1 (.O(n[1]), .I0(n[0]));            // inverter
+    (* DONT_TOUCH = "TRUE" *) LUT1 #(.INIT(2'b01)) u2 (.O(n[2]), .I0(n[1]));
+    (* DONT_TOUCH = "TRUE" *) LUT1 #(.INIT(2'b01)) u3 (.O(n[3]), .I0(n[2]));
+    (* DONT_TOUCH = "TRUE" *) LUT1 #(.INIT(2'b01)) u4 (.O(n[4]), .I0(n[3]));
+    assign out = n[4];
+endmodule
+```
+`DONT_TOUCH` stops Vivado from deleting the loop as "useless logic."
+
+`top.v`:
+```verilog
+module top (input sysclk_p, input sysclk_n);
+    wire clk;
+    IBUFDS ibuf (.I(sysclk_p), .IB(sysclk_n), .O(clk));
+    wire [6:0]  ctrl;
+    wire [31:0] status;
+    vio_0 v (.clk(clk), .probe_in0(status), .probe_out0(ctrl));
+    ro_puf #(.NUM_RO(16)) p (.clk(clk), .ctrl(ctrl), .status(status));
+endmodule
+```
+
+`ro_puf.v` interface: `ctrl[0]` = start, `ctrl[5:1]` = which oscillator, `ctrl[6]` = oscillators on. `status[31]` = done, `status[23:0]` = count. The module holds the 16 `ro` instances, the 16-to-1 mux, the window timer on `clk`, and the divide-by-8 counter on the selected oscillator. Its full source is in `~/ropuf/ro_puf.v` `[confirm: copy this file into the repo and link it here]`. This module has never been verified on hardware.
+
+`pins.xdc` (clock pins checked against the official board file, see Entry 2):
+```tcl
+set_property -dict {PACKAGE_PIN D18 IOSTANDARD LVDS_25} [get_ports sysclk_p]
+set_property -dict {PACKAGE_PIN C19 IOSTANDARD LVDS_25} [get_ports sysclk_n]
+create_clock -period 5.000 [get_ports sysclk_p]
+set_property SEVERITY {Warning} [get_drc_checks LUTLP-1]
+```
+The last line downgrades Vivado's "combinational loop" error to a warning. Without it, the build refuses to finish, because ring oscillators are exactly what that check forbids.
+
+**Build.** One batch script makes the VIO core, synthesizes, places, routes and writes the bitstream:
+```bash
+cd ~/ropuf
+mkdir -p ip        # create_ip fails if this folder doesn't exist (my first error)
+vivado -mode batch -source build.tcl -log build.log -journal build.jou
+```
+Key steps in `build.tcl`: `create_ip` (VIO, 1 input probe of 32 bits, 1 output probe of 7 bits) → `synth_design -top top` → `opt_design` → `place_design` → `route_design` → `write_bitstream top.bit` → `write_debug_probes top.ltx`. The `.ltx` file is needed so the Hardware Manager knows the probe names.
+
+**Results (supporting evidence).**
+
+| Check | Result |
+|---|---|
+| Slice LUTs after synthesis | 303 of 53,200 (0.57%) |
+| LUT1 / LUT2 | 70 / 22 (expected: 16×4 = 64 inverters and 16 NANDs, plus control logic) |
+| Loops after routing | `LUTLP-2 ... Combinatorial Loop Allowed: 16` in `drc.rpt` |
+| Bitstream load | "End of startup status: HIGH" |
+
+```bash
+grep -i "LUT1\|LUT2\|Slice LUTs" util_synth.rpt
+grep -i "LUTLP" drc.rpt | head -5
+```
+Interpretation: the `LUTLP-2` count of 16 matches the 16 oscillators (the `grep -c` count of 17 also counts the table header line). So the loops survived synthesis and routing, and the design loaded onto the real board. No oscillator frequency has been measured yet.
+
+**Meeting/notes:** [fill in any in-class or out-of-class meeting notes for this week, or delete this line].
+
+**Next:** Read the counters through the VIO (Entry 2).
 
 ### Entry 2
-Made sure my grade was updated from last time. Note to self start adding sources and making sure there are at least two entries a week.
-<img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/bdf8a717-4a51-4f92-88e7-8cba02f0a9a8" />
 
+**Goal:** Read oscillator counts from the programmed board through the VIO.
+
+**Procedure.** In `vivado -mode tcl`:
+```tcl
+open_hw_manager
+connect_hw_server
+open_hw_target
+set dev [get_hw_devices xc7z020_1]
+current_hw_device $dev
+set_property PROGRAM.FILE top.bit $dev
+set_property PROBES.FILE top.ltx $dev
+set_property FULL_PROBES.FILE top.ltx $dev
+program_hw_devices $dev
+refresh_hw_device $dev
+get_hw_vios
+```
+The plan was to write `ctrl` (hex `40` = oscillators on, `41` = start oscillator 0, `42`/`43` = oscillator 1, and so on), wait, then read `status` and take the low 24 bits as the count.
+
+**Problem.** Programming succeeds ("End of startup status: HIGH"), but:
+```
+INFO: [Labtools 27-1434] Device xc7z020 ... is programmed with a design that has no supported soft debug core(s) in it.
+WARNING: [Labtools 27-3361] The debug hub core was not detected.
+WARNING: [Labtoolstcl 44-169] No matching hw_vios were found.
+```
+`get_hw_probes` lists `status` and `ctrl` (from the `.ltx` file), but the device does not respond. The build log confirms a debug hub was generated (`Generating Script for core instance : dbg_hub`).
+
+**What I tried, in order.**
+
+| Test | Result |
+|---|---|
+| Clock pins vs the official board file | Match (see below) |
+| All four `BSCAN_SWITCH_USER_MASK` settings (0001, 0010, 0100, 1000) | VIOs found: 0 each time |
+| Slower JTAG clock (`PARAMETERS.FREQUENCY 3000000`), reprogram, refresh | Still 0 |
+| Explicit debug-hub settings added to `build.tcl` after `opt_design` | Added `[confirm: whether the rebuilt bitstream was tested]` |
+| **Minimal design:** only clock + free-running counter + VIO (no oscillators) | **Same failure** |
+
+Clock-pin check against the board file:
+```bash
+find /tools/Xilinx/2025.2 -ipath "*zc702*" -name part0_pins.xml
+grep -i -B2 -A6 "sys_clk" /tools/Xilinx/2025.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc702/1.4/part0_pins.xml
+```
+Output: `sys_clk_n  LVDS_25  C19` and `sys_clk_p  LVDS_25  D18`, which matches `pins.xdc`.
+
+Scan-chain loop used:
+```tcl
+foreach m {0001 0010 0100 1000} {
+    set_property BSCAN_SWITCH_USER_MASK $m [current_hw_device]
+    set_property PROBES.FILE top.ltx [current_hw_device]
+    set_property FULL_PROBES.FILE top.ltx [current_hw_device]
+    refresh_hw_device [current_hw_device]
+    puts "mask $m -> VIOs found: [llength [get_hw_vios]]"
+}
+```
+
+**Conclusion.** The minimal design fails the same way, so the fault is not in the PUF logic. The cause is not yet found. Untested hypotheses: the debug hub's clock isn't running, or the JTAG/debug link or board setup is at fault (for example boot-mode switches or the FMC VADJ voltage the LVDS clock bank depends on).
+
+**To pick this up:**
+1. Ask the server admin to run a known-good Xilinx VIO/ILA example on this exact board. If it fails too, the problem is the board or server setup, not our code.
+2. Ask whether the boot-mode switches are set for JTAG and whether another user or session holds the hardware server.
+3. Test whether the clock is alive without the debug core (needs someone at the board, since I can't see its LEDs, or a design that reports through the ARM debug port).
+4. Once a VIO is detected, run the counter reads and then the repeat-read loop.
+
+**Meeting/notes:** [fill in, e.g. any message to the server admin and their answer].
+
+## Week 12
+
+### Entry 1
+
+**Goal:** Turn the work so far into a presentation that is honest about what works and what doesn't.
+
+**Slide outline (final deck, 6 content slides):**
+1. *How a Ring-Oscillator PUF Works*: process variation, racing two identical rings, why comparing pairs is stable (Suh & Devadas, DAC 2007).
+2. *Two Implementations*: hardware build on the ZC702 (16 × NAND + 4 inverters, 16-to-1 mux, about 5 ms window on the 200 MHz clock, VIO readout, placement left to Vivado) vs. the placement-locked design (32 × AND + 3 inverters, 16 fixed pairs compared on chip, 10,000 cycles at 100 MHz, locked 4×8 grid), which exists only in simulation so far.
+3. *Results*: the hardware evidence (16 loops kept through routing, 0.6% of LUTs, 70/22 LUTs, startup status HIGH) and the Vivado XSim output.
+4. *Locking Placement*: why unequal wiring could decide the fingerprint instead of chip variation, and the fix (one ring = 4 LUTs = one slice, same LUT order, pinned by a Tcl script).
+5. *Readout Debug: What We Know*: the error, the table of tests, and three planned tests.
+6. *Next Steps*: find the fault, build a fallback readout, merge the two designs, then measure.
+
+**Rule for every slide:** separate what was *measured on hardware*, what was *simulated*, and what is *planned*. Stated on the slides: simulated chip differences are modeled (±3% per ring), not measured; the placement script is written but not yet run through implementation; the debug-core cause is a hypothesis, not tested.
+
+**Evidence collected for the slides:**
+```bash
+cd ~/ropuf
+grep -i "LUT1\|LUT2\|Slice LUTs" util_synth.rpt
+grep -c "LUTLP" drc.rpt
+grep -i "LUTLP" drc.rpt | head -5
+```
+Simulation results quoted on the slides: the same response, 0xE3E7, on 10 of 10 runs; three emulated chips gave e3e7, a797 and 9e5c. The slides cite the XSim log from the testbench `tb_puf.v` `[confirm: path/commit of the testbench and the placement Tcl script, and link them here]`.
+
+**Meeting/notes:** [fill in].
+
+### Entry 2
+
+**Review checklist I ran against the drafts:**
+- Each hardware claim traces to a command output above. ✔
+- Anything not run on hardware is labeled as simulated or planned. ✔
+- Problems found and fixes needed before presenting:
+
+| Issue | Fix |
+|---|---|
+| "358.7 µs simulated, matching 16 races × 10 runs" doesn't match a 100 µs window (even 10 runs would be at least 1 ms; 16
