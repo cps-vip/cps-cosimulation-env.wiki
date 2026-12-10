@@ -391,3 +391,8 @@ set_property xsim.simulate.runtime all [get_filesets sim_1]
 - Simulated reliability and uniqueness use modeled variation (±3% per RO), not real silicon. Real reliability will be lower.
 - Proper uniqueness numbers need 30+ boards, which we don't have.
 
+Diagram of Ring Oscillator: 
+![Ring oscillator: AND + 3 inverters](images/ro_bw.png)
+
+*Figure: Ring oscillator with an AND enable gate and 3 inverters.*
+
