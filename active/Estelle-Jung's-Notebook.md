@@ -624,4 +624,6 @@ Simulation results quoted on the slides: the same response, 0xE3E7, on 10 of 10 
 
 | Issue | Fix |
 |---|---|
-| "358.7 µs simulated, matching 16 races × 10 runs" doesn't match a 100 µs window (even 10 runs would be at least 1 ms; 16
+| "358.7 µs simulated, matching 16 races × 10 runs" doesn't match a 100 µs window (even 10 runs would be at least 1 ms; 16 :| 
+<img width="492" height="357" alt="image" src="https://github.com/user-attachments/assets/ba029751-3d29-4ffe-b7b7-e110609cae65" />
+
