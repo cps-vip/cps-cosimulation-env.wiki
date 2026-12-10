@@ -436,14 +436,6 @@ We got to step 4 but we were unable to fully run it on time. A possible paper to
 It analyzes RO PUFs on FPGAs and it also covers how systematic process variation hurts uniqueness, and how to reduce noise in the responses. Those are the reliability and uniqueness points your simulation checks. The full [text](https://link.springer.com/content/pdf/10.1007/s00145-010-9088-4.pdf
 ).
 
-## Week 11
-### Entry 1
-Set up my git repository 
-<img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/66027786-57ac-4ea4-881a-c0713510081d" />
-
-### Entry 2
-Made sure my grade was updated from last time. Note to self start adding sources and making sure there are at least two entries a week.
-<img width="437" height="277" alt="image" src="https://github.com/user-attachments/assets/bdf8a717-4a51-4f92-88e7-8cba02f0a9a8" />
 
 ## Week 11
 
@@ -601,9 +593,9 @@ foreach m {0001 0010 0100 1000} {
 
 ### Entry 1
 
-**Goal:** Turn the work so far into a presentation that is honest about what works and what doesn't.
+Wrote presentation on work done over past semester + goals + results
 
-**Slide outline (final deck, 6 content slides):**
+Slides:
 1. *How a Ring-Oscillator PUF Works*: process variation, racing two identical rings, why comparing pairs is stable (Suh & Devadas, DAC 2007).
 2. *Two Implementations*: hardware build on the ZC702 (16 × NAND + 4 inverters, 16-to-1 mux, about 5 ms window on the 200 MHz clock, VIO readout, placement left to Vivado) vs. the placement-locked design (32 × AND + 3 inverters, 16 fixed pairs compared on chip, 10,000 cycles at 100 MHz, locked 4×8 grid), which exists only in simulation so far.
 3. *Results*: the hardware evidence (16 loops kept through routing, 0.6% of LUTs, 70/22 LUTs, startup status HIGH) and the Vivado XSim output.
@@ -622,13 +614,12 @@ grep -i "LUTLP" drc.rpt | head -5
 ```
 Simulation results quoted on the slides: the same response, 0xE3E7, on 10 of 10 runs; three emulated chips gave e3e7, a797 and 9e5c. The slides cite the XSim log from the testbench `tb_puf.v` `[confirm: path/commit of the testbench and the placement Tcl script, and link them here]`.
 
-**Meeting/notes:** [fill in].
 
 ### Entry 2
 
 **Review checklist I ran against the drafts:**
-- Each hardware claim traces to a command output above. ✔
-- Anything not run on hardware is labeled as simulated or planned. ✔
+- Each hardware claim traces to a command output above. 
+- Anything not run on hardware is labeled as simulated or planned. 
 - Problems found and fixes needed before presenting:
 
 | Issue | Fix |
