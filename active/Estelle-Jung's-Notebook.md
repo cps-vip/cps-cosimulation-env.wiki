@@ -169,297 +169,299 @@ Presentation is on Thursday, presented the results and limitations of Piper's im
 Our next goals is to do tutorials and be able to implement attacks and defenses using devices like the ChipWhisperer.
 
 # Fall 2026
-
+ 
+**Project:** PUF (Physical Unclonable Function) subteam, cyber-physical power grid security.
+**Arc of the semester:** learned what PUFs are (Weeks 2-3) → reviewed and re-ran the previous team's SRAM PUF work (Weeks 4-5) → switched to FPGA ring-oscillator (RO) PUFs and learned Verilog (Weeks 6-9) → simulated an RO PUF (Week 10) → built it on a real ZC702 board and hit a readout problem (Weeks 11-12).
+ 
+---
+ 
 ## Week 1
-### Entry 1
-Was absent due to not signing up for class. But introduction slides contain same information from pervious semester, describing high level power grid a cyber physical simulation.
-
+ 
+### Entry 1: Course introduction
+ 
+I was absent this week because I had not yet signed up for the class. I went through the introduction slides afterward. They repeat the previous semester's material and describe the high-level picture: a power grid used as a cyber-physical simulation.
+ 
+---
+ 
 ## Week 2
-### Entry 1
-Described the sub teams. As I am interested in the security side, I am deciding between PUFs, Side channels, FPGA, Disk Encryption, and Side channel attacks.
-* PUFs (Physically Unclonable Functions)
-Hardware-based "fingerprints" — tiny manufacturing variations in a chip that are unique to that specific piece of hardware and can't be replicated, even by the same manufacturer.
-Used for device authentication/identity — proving a specific device is really that device, without needing to store a secret key that could be stolen.
-Relevant to power grid security for authenticating sensors, meters, or embedded controllers.
-[Wikipedia](https://en.wikipedia.org/wiki/Types_of_physical_unclonable_function)
-* Side Channels 
-Side channels = unintended information leaks from a physical system while it operates — things like power consumption, timing, electromagnetic emissions, or sound.
-Side-channel attacks exploit these leaks to extract secrets (like encryption keys) without breaking the actual cryptographic algorithm.
-On the defense side, this subteam likely studies how to detect/prevent such leaks; on the attack side, how such leaks could be exploited on grid hardware.
-[Wikipedia](https://en.wikipedia.org/wiki/Side-channel_attack)
-* FPGA (Field-Programmable Gate Array)
-A type of reconfigurable hardware chip — unlike a normal processor, you can "rewire" its logic circuits for a custom task.
-Often used in embedded/industrial control systems (like those in power grids) for speed and customization.
-This subteam probably focuses on implementing and testing security mechanisms (encryption, PUFs, etc.) directly on FPGA hardware, and/or studying FPGA-specific vulnerabilities.
-[Wikipedia](https://en.wikipedia.org/wiki/Field-programmable_gate_array)
-* Disk Encryption
-Protecting data stored on physical drives/storage media so it's unreadable without the correct key.
-In a power grid context, likely relevant to securing data logs, firmware, or control system storage from tampering or theft.
-[Wikipedia](https://en.wikipedia.org/wiki/Disk_encryption)
-
+ 
+### Entry 1: Choosing a security subteam
+ 
+I am interested in the security side, so I compared the four subteam topics.
+ 
+* **PUFs (Physical Unclonable Functions).** Hardware "fingerprints": tiny manufacturing variations make each chip unique, and they cannot be copied, even by the manufacturer. They are used for device identity and authentication without storing a secret key that could be stolen. In a power grid they could authenticate sensors, meters or embedded controllers. [Wikipedia](https://en.wikipedia.org/wiki/Types_of_physical_unclonable_function)
+* **Side channels.** Unintended information leaks from a running system, such as power use, timing, electromagnetic emissions or sound. Side-channel attacks use these leaks to extract secrets (for example encryption keys) without breaking the algorithm itself. The defensive side studies how to detect and prevent the leaks. [Wikipedia](https://en.wikipedia.org/wiki/Side-channel_attack)
+* **FPGA (Field-Programmable Gate Array).** A reconfigurable chip whose logic can be rewired for a custom task. FPGAs are common in industrial control systems, including power grids, because they are fast and customizable. This subteam likely implements and tests security mechanisms (encryption, PUFs) on FPGA hardware, or studies FPGA-specific vulnerabilities. [Wikipedia](https://en.wikipedia.org/wiki/Field-programmable_gate_array)
+* **Disk encryption.** Protecting stored data so it is unreadable without the key. In a grid it could secure data logs, firmware or control-system storage against tampering or theft. [Wikipedia](https://en.wikipedia.org/wiki/Disk_encryption)
+ 
+**Next:** read more about PUFs.
+ 
+---
+ 
 ## Week 3
-### Entry 1
-Read more into PUFs and reviewed previous semester's members. Read this [white paper](https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf ) referenced by the old members. This paper described how an SRAM PUF is reliable in nature by each chip's cells are unique making the chip irreproducible, the cells on the device are consistent as they have a preferred start up state and the key is only extractable once powered on, making it secure. While consistent there is a small degree of noise and to correct this, we implement error correction. This is achieved through an _enrollment_ and _reconstruction phase_. The _enrollment phase_ is a one time phase in which the First response is mapped to a codeword and this mapping is stored as the _activation code_ also known as the _helper data_. The AC does not reveal the key and only valid for key reconstruction of the specific chip. When authenticating the device, a new instantiation of the PUF runs and then the actual PUF key without noise is extracted from the AC. This is known as the _reconstruction phase_. 
-<img width="675" height="195" alt="image" src="https://github.com/user-attachments/assets/812e484d-d8a5-4a3c-a5b0-860ed362968b" />
-
-### Entry 2
-Worked on the slides to accurately depict what a PUF does to those with 0 prior knowledge and the short and long terms goals of the PUF subteam.
-
+ 
+### Entry 1: Reading about SRAM PUFs
+ 
+I read more about PUFs and reviewed the previous semester's members' work. I read the [white paper](https://data.embeddedcomputing.com/uploads/articles/whitepapers/14491.pdf) they referenced, which describes an SRAM PUF.
+ 
+Key points:
+* **Unique:** every chip's SRAM cells settle differently at power-up, so no two chips behave the same.
+* **Consistent:** each cell has a preferred start-up state, so the pattern is mostly repeatable.
+* **Secure:** the key can only be extracted while the chip is powered on.
+* **Noisy:** a small fraction of cells still change from boot to boot, so error correction is needed. This is done in two phases:
+  * *Enrollment* (one time): the first response is mapped to a codeword, and the mapping is stored as the *activation code* (also called *helper data*). It does not reveal the key and is only valid for that chip.
+  * *Reconstruction*: when the device authenticates, the PUF runs again and the noise-free key is recovered using the activation code.
+ 
+<img width="675" height="195" alt="SRAM PUF enrollment and reconstruction" src="https://github.com/user-attachments/assets/812e484d-d8a5-4a3c-a5b0-860ed362968b" />
+ 
+### Entry 2: Introductory slides
+ 
+I worked on slides that explain what a PUF does to an audience with no prior knowledge, and that lay out the PUF subteam's short- and long-term goals.
+ 
+---
+ 
 ## Week 4
-### Entry 1
-The previous team attempted to extract the SRAM initial values by modifying a configuration file (memory.x) to carve out a memory region the rest of the program wasn't allowed to use, so it stayed "blank" until they read it.
-<img width="1474" height="913" alt="image" src="https://github.com/user-attachments/assets/3e43f3de-7ec4-413d-a35a-ebc60c9dfdd9" />
-...
-
-They wrote code in Rust to dump half of one SRAM bank (65,536 bits) and stream it to a laptop over a debug cable. They hit two issues: the first ~130 memory addresses were getting corrupted because the debugger interfered with startup, fixed by adding a small delay; and trying to log without the debugger attached produced garbage output, so they had to always use the debug probe. Then they repeated this 40 times per board, on two separate boards, so they'd have enough data to see patterns rather than one lucky (or unlucky) sample.
-
-they then wrote Python scripts to find the bit stability: for each individual bit position, across all 40 boot-ups, did it usually come back the same value? That gives a "stability score" per bit. Averaged across the whole chip, was ~4%,  meaning about 4 bits out of every 100 flip when you reboot.
-
-They then built the fuzzy extractor:
-* In a controlled setting, they read the chip many times and took the "majority vote" per bit to get a clean reference pattern.
-* They generate a secret key, mathematically combine it with that reference pattern using an error-correcting code (they chose a type called BCH), and save the result as "helper data." This helper data is safe to make public asit reveals nothing.
-* Later, on any given boot, the chip's noisy new reading gets combined with the helper data. The BCH code's whole job is to detect and fix the small number of bit errors, spitting out the exact same secret key every time. Even though the raw SRAM reading was never identical twice.
-
-They built and tested this pipeline in Python and it worked, partially: with their chosen settings, one board correctly regenerated the key 22 out of 40 times, the other 32 out of 40. Not reliable enough , the failure rate they predicted mathematically beforehand matched what they actually measured, which is why they're confident the underlying approach is sound and just needs better tuning (correcting more errors, or throwing out the least reliable bits before generating the key).
-
+ 
+### Entry 1: Analysis of the previous team's SRAM PUF
+ 
+I studied how the previous team extracted and used SRAM start-up values.
+ 
+**Extracting the data**
+* They edited a configuration file (`memory.x`) to reserve a memory region the program was not allowed to use, so it stayed "blank" until they read it.
+* They wrote Rust code that dumps half of one SRAM bank (65,536 bits) and streams it to a laptop over a debug cable.
+* Two problems came up. The first ~130 addresses were corrupted because the debugger interfered with start-up, which a small delay fixed. Logging without the debugger attached produced garbage, so the debug probe must always be connected.
+* They repeated the read 40 times per board on two boards, so there would be enough data to see patterns.
+ 
+<img width="1474" height="913" alt="Previous team's SRAM extraction setup" src="https://github.com/user-attachments/assets/3e43f3de-7ec4-413d-a35a-ebc60c9dfdd9" />
+ 
+**Measuring stability**
+* Python scripts check each bit position across all 40 boots and give it a stability score.
+* Averaged over the chip, about 4% of bits flip between boots (about 4 in every 100).
+ 
+**Fuzzy extractor (key generation)**
+* *Enrollment:* read the chip many times and take a per-bit majority vote to get a clean reference pattern. Generate a secret key and combine it with the reference using a BCH error-correcting code. The result is the helper data, which is safe to publish because it reveals nothing about the key.
+* *Reconstruction:* on a later boot, the new noisy reading is combined with the helper data. BCH corrects the few bit errors and outputs the same key.
+ 
+**Result:** the pipeline worked only partly. One board regenerated the key 22 of 40 times and the other 32 of 40. The failure rate matched what they had predicted mathematically, so the approach looks sound but needs tuning (correct more errors, or discard the least reliable bits before building the key).
+ 
+---
+ 
 ## Week 5
-### Entry 1
-I cloned the repo [cps-vip/pufs/tree/main](https://github.com/cps-vip/pufs/tree/main/puf_memory_analyzer) and ran it myself.
-
-Correction 1: Last week I described their pipeline but hadn't confirmed it actually worked. I ran it end to end: parse the raw SRAM dumps into bits, calculate bit stability, find BCH parameters, test the key recovery. Everything matched their numbers exactly. Board 1724 got 4.00% average bit instability and 22/40 keys recovered. Board 5223 got 4.12% instability and 32/40 keys recovered. The pipeline works as described.
-
-Correction 2: Last week I assumed nobody checked if the two boards were actually unique from each other, but their code already does this comparison, I just didn't see it. I ran it: 50.35% of bits differ between board 1724 and board 5223's majority patterns. That's close to the ideal 50%, which is a good sign the boards really are unique.
-This only compares the two boards' averaged patterns, not every individual reading against every other. A more thorough check would compare all 40 readings from board 1724 against all 40 from board 5223. I haven't done that yet.
-
-New issue I found: the way they test the 22/40 and 32/40 result is biased in its own favor. They build the reference pattern from all 40 readings (majority vote), then test that same reference against those same 40 readings. That's testing on the data used to build the answer key. A fairer test would build the reference from some trials and test only on trials it hasn't seen. I expect the real success rate is lower than 22/40 and 32/40 once this is fixed.
-
-Sanity check: I counted zeros vs. ones in one reading and got 49.7% ones. Close to 50/50, which means the SRAM region isn't contaminated by leftover program data.
-
-Next steps
-Run the proper comparison: every board 1724 reading against every board 5223 reading.
-Rebuild the key recovery test with a held-out set, so the reference and the test data don't overlap.
-Use the per-bit stability scores they already calculated to drop the least stable bits before building keys.
-
+ 
+### Entry 1: Re-running the SRAM analysis and checking it
+ 
+I cloned the previous team's repo ([cps-vip/pufs](https://github.com/cps-vip/pufs/tree/main/puf_memory_analyzer)) and ran the whole pipeline myself: parse the raw SRAM dumps into bits, compute bit stability, find BCH parameters, and test key recovery.
+ 
+**Correction 1: the pipeline works as described.** Last week I had described it without confirming it. Everything reproduced their numbers:
+ 
+| Board | Average bit instability | Keys recovered |
+|---|---|---|
+| 1724 | 4.00% | 22 / 40 |
+| 5223 | 4.12% | 32 / 40 |
+ 
+**Correction 2: uniqueness was already checked.** I had assumed nobody compared the two boards, but their code does. 50.35% of bits differ between the majority patterns of boards 1724 and 5223, close to the ideal 50%. This only compares averaged patterns. A stricter check would compare all 40 readings of one board against all 40 of the other. I have not done that yet.
+ 
+**New issue: the recovery test is biased.** They build the reference from all 40 readings, then test that same reference on the same 40 readings, which is testing on the data used to build the answer key. I expect the real success rate is lower than 22/40 and 32/40 once the test is fair (build the reference from some trials, test on unseen ones).
+ 
+**Sanity check:** one reading is 49.7% ones, so the SRAM region is not contaminated by leftover program data.
+ 
+**Next steps**
+1. Compare every board 1724 reading against every board 5223 reading.
+2. Rebuild the recovery test with a held-out set.
+3. Use the per-bit stability scores to drop the least stable bits before building keys.
+ 
+---
+ 
 ## Week 6
-### Entry 1
-We are shifting from SRAM pufs to FPGA (AMD PYNQ-Z2) based puff. FGPA's are high versatile and high performance kind of integrated circuit compared to your CPU or GPU's which are application specific integrated circuits. This reconfigurable versatility is achieved through an array of fixed programmable logic blocks (PLBs) and flexible interconnects that can be configured to perform either complex operations or to serve as simple logic gates. Source: [fgpas](https://www.ibm.com/think/topics/field-programmable-gate-arrays)
-
-### Entry 2
-Verilog is a Hardware description language (HDL) used for designing integrated circuits. Without it we start from state machines -> truth tables with state transitions -> K-maps -> optimized circuits but with Verilog we can go from state machines -> Verilog -> optimized circuits. 
-**Module** - the equivalent of functions with returns. This is a reserved word in Verilog in which we refer to these "black boxes" as such (things regarding inputs and outputs with its own internal logic working).
-E.g. [Arbiter](https://www.asic-world.com/verilog/verilog_one_day1.html#Introduction)
-<img width="319" height="153" alt="image" src="https://github.com/user-attachments/assets/63d8d99b-6b82-43d2-b71d-10fdceeab5c8" />
-<img width="434" height="355" alt="image" src="https://github.com/user-attachments/assets/3ec2d7f3-4153-4914-a318-a0d233175661" />
-_Direction of port can be denoted alongside ports in Verilog 2001._
-
-Another important port type not shown is bidirectional ports. Labeled as: inout [endianness] "name of port".
-
-**Driver** - is a datatype which can either store a value (register) or one that can transition electrons through (wire).
-
-Operators are the same as C. While control statements follow the same logic as C too (if, else, repeat, while, for, case) it is important to be careful that the logic itself is feasible or outputs properly in hardware. 
-
-If-else statements can result in a latch (a memory element) when we want to have combinational logic. Therefore it is important for the output to be defined for every possible input so that the output does not depend solely on current inputs. Same for Case statements.
-e.g.\
-` always @(*) begin`\
-   `if (enable == 1'b1) begin`\
-     `data = 10;`\
-   `end`\
-   `// no else!`\
- `end`\
-_data is not defined when enable is 0_
-
-"
-In digital there are two types of elements, combinational and sequential. Of course we know this. But the question is "How do we model this in Verilog ?". Well Verilog provides two ways to model the combinational logic and only one way to model sequential logic.
-  
-  * Combinational elements can be modeled using assign and always statements.
-  * Sequential elements can be modeled using only always statement.
-  * There is a third block, which is used in test benches only: it is called Initial statement.
-
-" Source:[Variable assignment](https://www.asic-world.com/verilog/verilog_one_day2.html)
-
-**Initial Blocks** - executed once at start of simulation. Used in writing test benches, if there are multiple of these blocks all are executed parallelly at the beginning.
-
-###Entry 3
-> Verilog Learning part 2
-
-**Always blocks** as implied by the name always execute and it should have a delay associated with it also known as **Sensitive list** - tells the always block when to execute the code. THe @ symbol is reserved for this block and will be triggered at the condition in the following parathesis. the <= operator is sequential and  = is combinational. Where = updates immediately and <= reads the value before the edge condition and updates the left variables in parallel.
-e.g \
-`always @(posedge clk) begin \
-  q1 <= d; \
-  q2 <= q1; \
-  q3 <= q2; \
-end \`
-
-All three end up equal to value of the previous variable before the clock edge.
-
-<img width="430" height="180" alt="image" src="https://github.com/user-attachments/assets/6af20194-413e-4aa0-b666-bcea789b97f5" />
-
-
-An **assign statement** is used for modeling only combinational logic and it is executed continuously.
-
-
-**Low impedance** - the output actively pushes the wire to 0 or 1. Current can flow easily, so it controls the wire.
-**High impedance** - huge resistance, so almost no current flows. The output has no influence on the wire, as if you cut it off with a switch.
-
-**Functions and tasks** are equivalent to functions in other programming languages. They both have the same syntax, but tasks can have delays whereas functions are used for combinational logic. Additionally functions can return a value while tasks can not.
-
-**Test Benches**
-testing the code. '$finish' terminates and '$monitor' monitors the changes in the signal list and print s them in format we want.
-
+ 
+### Entry 1: Switching to FPGA PUFs
+ 
+The team is moving from SRAM PUFs to PUFs on an FPGA (AMD PYNQ-Z2).
+ 
+An FPGA is reconfigurable hardware. Unlike a CPU or GPU, whose circuits are fixed at manufacture, an FPGA is built from an array of programmable logic blocks joined by flexible interconnect, which can be configured to act as anything from simple gates to complex operations. Source: [IBM, FPGAs](https://www.ibm.com/think/topics/field-programmable-gate-arrays)
+ 
+### Entry 2: Verilog basics, part 1
+ 
+Verilog is a hardware description language (HDL). Without it, a design goes state machine → truth table with state transitions → K-map → optimized circuit. With Verilog it goes state machine → Verilog → optimized circuit.
+ 
+**Module.** The basic building block, like a function: a "black box" with inputs, outputs and its own internal logic. Example: [Arbiter](https://www.asic-world.com/verilog/verilog_one_day1.html#Introduction).
+ 
+<img width="319" height="153" alt="Verilog module example" src="https://github.com/user-attachments/assets/63d8d99b-6b82-43d2-b71d-10fdceeab5c8" />
+<img width="434" height="355" alt="Verilog port declarations" src="https://github.com/user-attachments/assets/3ec2d7f3-4153-4914-a318-a0d233175661" />
+ 
+Port direction can be written alongside the port in Verilog-2001. A third port type is bidirectional: `inout [msb:lsb] name`.
+ 
+**Data types.** A `reg` stores a value. A `wire` only carries a signal between elements.
+ 
+**Operators and control flow** match C (`if`, `else`, `repeat`, `while`, `for`, `case`). The difference is that the code must describe hardware that can actually exist.
+ 
+**Unintended latches.** An `if` without an `else` (or a `case` without a default) leaves the output undefined for some inputs, so the synthesizer inserts a latch (a memory element) where combinational logic was intended. Every output must be defined for every input.
+ 
+```verilog
+always @(*) begin
+    if (enable == 1'b1) begin
+        data = 10;
+    end
+    // no else: data is not defined when enable is 0, so a latch is created
+end
+```
+ 
+**Modeling styles** (from [asic-world](https://www.asic-world.com/verilog/verilog_one_day2.html)):
+* Combinational logic can be written with `assign` or `always`.
+* Sequential logic can only be written with `always`.
+* `initial` blocks are used only in test benches.
+ 
+**Initial blocks** run once at the start of a simulation. If there are several, they all start in parallel at time zero.
+ 
+### Entry 3: Verilog basics, part 2
+ 
+**Always blocks.** An `always` block runs whenever its *sensitivity list* triggers, for example `always @(posedge clk)` runs on each rising clock edge.
+ 
+**Blocking vs non-blocking assignment.** `=` (blocking) updates immediately and is used for combinational logic. `<=` (non-blocking) reads all right-hand values before the clock edge and updates the left-hand variables in parallel, and is used for sequential logic. In the example below, `q1`, `q2` and `q3` each end up with the previous stage's value from before the edge, forming a 3-stage shift register.
+ 
+```verilog
+always @(posedge clk) begin
+    q1 <= d;
+    q2 <= q1;
+    q3 <= q2;
+end
+```
+ 
+<img width="430" height="180" alt="Shift register timing" src="https://github.com/user-attachments/assets/6af20194-413e-4aa0-b666-bcea789b97f5" />
+ 
+**Assign statements** model combinational logic only and execute continuously.
+ 
+**Impedance.** *Low impedance:* the output actively drives the wire to 0 or 1, so current flows easily and it controls the wire. *High impedance:* resistance is so high that almost no current flows, so the output has no influence on the wire, as if it were disconnected.
+ 
+**Functions and tasks.** Both are like functions in other languages and have similar syntax. Functions are for combinational logic and can return a value. Tasks can contain delays but cannot return a value.
+ 
+**Test benches** are used to test code. `$finish` ends the simulation. `$monitor` watches a list of signals and prints them in a chosen format when they change.
+ 
+---
+ 
 ## Week 7
-### Entry 1
-Our goal is to ? get an oscillator running and read the output? I need to read more on the paper provided.
-I got to ssh into the server on my linux VM to work by following the [guide](https://github.com/cps-vip/cps-cosimulation-env/wiki/Linux-Server-Tutorial).
-
-> I ran into the issue of the Display not being set up. This is because the VIP server is a headless server so setting up GUI was  not possible. X11 is a > client/server system in which Vivado is the X client and sends requests to draw on the server screen. To fix this we need to add the flag -X or -Y in 
-> front of the server. Where -X is untrusted forwarding and -Y is trusted forwarding. This flag tells the client to connect to a small fake server on the > host machine.
-
-I am now testing Vivado by following this provided [guide](https://digilent.com/reference/vivado/getting_started/start). On pause until I figure out what board I can access in the server
-
+ 
+### Entry 1: Getting access to the server and Vivado
+ 
+At this point I understood the goal as getting a ring oscillator running on an FPGA and reading its output. I still needed to read the paper more closely.
+ 
+I connected to the server from my Linux VM following the [Linux Server Tutorial](https://github.com/cps-vip/cps-cosimulation-env/wiki/Linux-Server-Tutorial).
+ 
+**Problem: no display.** Vivado would not open a window because the VIP server is headless and has no display of its own. X11 is a client/server system: Vivado is the X client and sends drawing requests to an X server. Adding `-X` or `-Y` to the `ssh` command forwards those requests to the display on my own machine (`-X` is untrusted forwarding, `-Y` is trusted forwarding).
+ 
+```bash
+ssh -X <user>@<server>
+```
+ 
+I then started testing Vivado with Digilent's [Getting Started guide](https://digilent.com/reference/vivado/getting_started/start). I paused there until I could find out which board I can access on the server.
+ 
+---
+ 
 ## Week 8
-### Entry 1
-Me and Prisha met up and are using one of the boards. We attempted to create a project but with extreme lag when accessing the Vivado server we decided to postpone the project.
-### Entry 2
-Worked on slide for midterm report and will be presenting it. Read a bit more into the paper [FGPA_PUF]( https://ece-research.unm.edu/jimp/HOST/papers/Devadas_DAC07_PUF.pdf)
-
+ 
+### Entry 1: First attempt at a Vivado project
+ 
+Prisha and I met and used one of the server's boards. We tried to create a project, but Vivado on the server lagged badly, so we postponed it.
+ 
+### Entry 2: Midterm report and paper reading
+ 
+I made the slides for the midterm report, which I will present. I also read more of the [Suh & Devadas FPGA PUF paper](https://ece-research.unm.edu/jimp/HOST/papers/Devadas_DAC07_PUF.pdf).
+ 
+---
+ 
 ## Week 9
-### Entry 1
-Wrote a mini introduction to FGPA Pufs to consolidate my learning. 
-<img width="2880" height="8502" alt="index" src="https://github.com/user-attachments/assets/0aadb815-7eed-45af-ab83-6c4660ec4ec8" />
-
+ 
+### Entry 1: Introduction to FPGA PUFs
+ 
+To consolidate my learning, I wrote a short introduction to FPGA PUFs.
+ 
+<img width="2880" height="8502" alt="Introduction to FPGA PUFs" src="https://github.com/user-attachments/assets/0aadb815-7eed-45af-ab83-6c4660ec4ec8" />
+ 
+---
+ 
 ## Week 10
-### Entry 1
-Met up with Prisha to work on our puf implementation. We generated our RO simulation which does all of what are goals are to do, simply as a test run and a mock case. We plan to work from scratch with limited AI usage for a real implementation\
-`RO PUF – Vivado Setup Guide (PYNQ-Z1)
-Oct 15, 2026 · @Apple
-Overview
-Today's goal: run the RO PUF simulation in Vivado and, if time allows, build it (synthesis → implementation → bitstream) for the PYNQ-Z1's Zynq-7020 chip. No board is needed for any of this.
-• Board: PYNQ-Z1, chip Zynq-7020, Vivado part number xc7z020clg400-1.
-• RO design: 1 AND + 3 inverters = 4 LUTs = one slice, so every RO has identical routing.
-• Ready now: the PUF core (ro.v, ro_counter.v, puf_core.v, puf_sweep.v), the testbenches, the placement script, and ro_only.xdc for a board-free build test.
-• Not ready yet: a PYNQ-Z1 top level (pins, LEDs, reading results through the ARM processor). top_basys3.v, uart_tx.v and puf.xdc are for a different board — don't use them for PYNQ builds.
-Part 1 — Get the files
-1. Send the latest ro_puf.zip to whoever runs Vivado (your partner, or upload it to the server once you have an account).
-2. Unzip it into a folder with no spaces in the path, e.g. C:\fpga\ro_puf (Windows) or ~/fpga/ro_puf (Linux server). Vivado can break on paths with spaces.
-3. Delete or rename any older ro_puf folder so nobody builds the old version.
-4. Check the folder contains:
-    ◦ rtl/ — the circuit (ro.v, ro_counter.v, puf_core.v, puf_sweep.v, plus Basys 3 files you won't use yet)
-    ◦ sim/ — tb_puf.v, tb_top.v
-    ◦ constraints/ — ro_only.xdc, ro_placement.tcl (and puf.xdc, Basys 3 only)
-    ◦ scripts/puf_analyze.py, run_sim.sh, README.md
-Part 2 — Install Vivado (skip if using the server)
-On the instructor's server Vivado is already installed — skip to Part 3. On a personal Windows/Linux PC, budget 1–2 hours. Vivado does not run natively on Macs.
-1. Create a free AMD account at amd.com.
-2. On AMD's downloads page, open Vivado → latest version → download the Self Extracting Web Installer for Windows or Linux.
-3. Run it and sign in with the AMD account.
-4. Choose:
-    ◦ Product: Vivado
-    ◦ Edition: Vivado ML Standard (free; covers the Zynq-7020)
-    ◦ Devices: tick SoCs → Zynq-7000 only; untick everything else to save tens of GB
-    ◦ Install folder: keep the default
-5. Finish the install and open Vivado. No license is needed for the Zynq-7020 in the Standard edition.
-Menu names below can differ slightly between Vivado versions.
-Part 3 — Create the Vivado project
-1. Vivado → Create Project → Next.
-2. Name ro_puf_hw; location any folder without spaces → Next.
-3. Type: RTL Project → Next.
-4. Add Sources → Add Files → select these four from rtl/:
-    ◦ ro.v, ro_counter.v, puf_core.v, puf_sweep.v
-    ◦ Do not add top_basys3.v or uart_tx.v (Basys 3 only), and nothing from sim/ here.
-    ◦ Leave "Copy sources into project" unticked so edits to the original files are picked up.
-5. Add Constraints → add constraints/ro_only.xdc only. Not puf.xdc, not the .tcl.
-6. Default Part → search xc7z020clg400-1 → select it → Next → Finish.
-7. In the Sources panel, right-click puf_sweep → Set as Top (it shows in bold).
-8. Hook up the placement script: Settings (gear, left panel) → Implementation → Place Design → tcl.pre → "…" → pick constraints/ro_placement.tcl → OK.
-Part 4 — Behavioral simulation (today)
-This repeats the Mac simulation inside Vivado, plus waveforms. Expected result: board=1 … response=e3e7, same as on the Mac.
-Setup (once)
-1. Add Sources → "Add or create simulation sources" → add sim/tb_puf.v.
-2. Sources panel → Simulation Sources → right-click tb_puf → Set as Top.
-3. Settings → Simulation → Compilation tab → xsim.compile.xvlog.more_options → type -d SIM. This switches on the fake-chip RO model; without it the counts stay at 0 or X.
-4. Same window → Simulation tab → xsim.simulate.runtime → all → OK.
-Run
-1. Left panel → Run Simulation → Run Behavioral Simulation.
-2. Read the Tcl Console at the bottom: 10 lines of board=1 run=N response=e3e7.
-3. If it stopped early, type run all in the Tcl Console.
-Waveforms
-1. Scope panel → expand tb_puf → dut → u_core.
-2. Drag into the wave window: state, pair_en, ch, response; then expand g_ro[0] and g_ro[1] and add u_ro/out and u_cnt/count.
-3. Click Restart (⏮), then type run all so the new signals are recorded.
-4. Zoom in during a race: two RO outputs toggling, two counts climbing at slightly different speeds.
-5. Zoom out: state cycling clear → run → settle → done, response updating.
-Other fake boards
-1. Settings → Simulation → Simulation tab → xsim.simulate.xsim.more_options → -testplusarg board=2.
-2. Close and relaunch the simulation.
-board
-expected response
-1
-e3e7
-2
-a797
-3
-9e5c
-Optional: set tb_top as top to see the UART characters decoded. It needs top_basys3.v and uart_tx.v added as sources, and takes about 3 ms of simulated time.
-Part 5 — Synthesis and checking the ROs survived
-Synthesis turns the Verilog into real FPGA parts. The biggest risk is Vivado optimizing the RO loops away, so check the schematic.
-1. Make sure puf_sweep is the top under Design Sources (Part 3 step 7).
-2. Left panel → Run Synthesis → OK. A few minutes.
-3. When done → Open Synthesized Design.
-4. Left panel → Schematic. Expand u_core → g_ro[0] → u_ro.
-    ◦ Good: 4 LUTs in a loop — u_and (LUT2) and u_inv1, u_inv2, u_inv3 (LUT1).
-    ◦ Bad: the loop is missing or merged into one LUT → stop and send the screenshot and messages.
-5. Spot-check a few more, e.g. g_ro[15] and g_ro[31].
-6. Messages tab: screenshot anything red (error) or orange (critical warning).
-Part 6 — Implementation and the placement check
-Implementation decides where everything sits on the chip. ro_placement.tcl locks each RO into one slice, LUTs in the same A/B/C/D order every time.
-1. Left panel → Run Implementation → OK.
-2. In the Tcl Console (or the place_design log), look for the script's lines:
-    ◦ Want: ro_placement.tcl: placed 32 ROs, slice type = SLICEL (or SLICEM — either is fine if it's the same for all).
-    ◦ Problem: any ERROR: could not find exactly one cell… (the script didn't match the RO names) or WARNING: RO n … is SLICEM but RO 0 is SLICEL (change X0 or XSTEP in the script).
-3. Open Implemented Design → Device view.
-    ◦ Want: 32 small, evenly spaced blocks in a grid of 4 columns × 8 rows, each RO filling one slice.
-    ◦ Zoom into one RO to see its 4 LUTs together in one slice.
-4. Reports:
-    ◦ Report Utilization → small, a few percent of the chip.
-    ◦ Report Timing Summary → sys_clk paths should pass. Warnings about RO "clocks" are expected.
-    ◦ Report DRC → screenshot anything that isn't the loop or unplaced-pin warnings.
-Part 7 — Generate the bitstream
-A .bit file coming out means the design fully builds for the Zynq-7020. This test version has no pins assigned, so it is not for loading onto a real board — that needs the PYNQ-Z1 top level.
-1. Left panel → Generate Bitstream → OK.
-2. Output: ro_puf_hw/ro_puf_hw.runs/impl_1/puf_sweep.bit.
-3. Expect warnings about unplaced I/O (NSTD-1, UCIO-1) and the combinational loop (LUTLP-1). ro_only.xdc turns these into warnings on purpose so the test build finishes.
-4. Save a copy of the .bit and the reports as proof the build works.`
-
-### Entry 2
-We got to step 4 but we were unable to fully run it on time. A possible paper to simulate is
-[Improved Ring Oscillator PUF: An FPGA-friendly Secure Primitive](https://doi.org/10.1007/s00145-010-9088-4)
-It analyzes RO PUFs on FPGAs and it also covers how systematic process variation hurts uniqueness, and how to reduce noise in the responses. Those are the reliability and uniqueness points your simulation checks. The full [text](https://link.springer.com/content/pdf/10.1007/s00145-010-9088-4.pdf
-).
-
-
+ 
+### Entry 1: RO PUF simulation and Vivado setup guide
+ 
+Prisha and I met to work on our PUF implementation. We generated an RO PUF simulation that covers everything our goals involve, as a test run and mock case. For the real implementation we plan to write the design from scratch with limited AI use.
+ 
+Below is the setup guide we wrote for running it in Vivado (board: PYNQ-Z1, chip Zynq-7020, part `xc7z020clg400-1`). No physical board is needed for any of it.
+ 
+**The design**
+* Each ring oscillator (RO) is 1 AND + 3 inverters = 4 LUTs = one slice, so every RO has identical routing. The design has 32 ROs.
+* Ready: the PUF core (`ro.v`, `ro_counter.v`, `puf_core.v`, `puf_sweep.v`), testbenches, a placement script, and `ro_only.xdc` for a board-free build test.
+* Not ready: a PYNQ-Z1 top level (pins, LEDs, reading results through the ARM processor). `top_basys3.v`, `uart_tx.v` and `puf.xdc` are for a different board (Basys 3) and must not be used for PYNQ builds.
+ 
+**Part 1: files.** Unzip `ro_puf.zip` into a folder with no spaces in the path (Vivado can break on spaces), and remove any older copy. It contains:
+* `rtl/`: the circuit files above, plus Basys 3 files that are not used yet
+* `sim/`: `tb_puf.v`, `tb_top.v`
+* `constraints/`: `ro_only.xdc`, `ro_placement.tcl` (and `puf.xdc`, Basys 3 only)
+* `scripts/`: `puf_analyze.py`, `run_sim.sh`, `README.md`
+ 
+**Part 2: Vivado.** The server already has it. On a personal Windows or Linux PC (not Mac), install Vivado ML Standard (free; covers the Zynq-7020) with only the Zynq-7000 device family, which takes 1-2 hours.
+ 
+**Part 3: create the project**
+1. Create Project → RTL Project, named `ro_puf_hw`, in a folder without spaces.
+2. Add sources `ro.v`, `ro_counter.v`, `puf_core.v`, `puf_sweep.v` (leave "Copy sources into project" unticked). Do not add the Basys 3 files.
+3. Add constraints: only `constraints/ro_only.xdc`.
+4. Part: `xc7z020clg400-1`.
+5. Set `puf_sweep` as the top module.
+6. Settings → Implementation → Place Design → `tcl.pre` → select `constraints/ro_placement.tcl`.
+ 
+**Part 4: behavioral simulation**
+1. Add `sim/tb_puf.v` as a simulation source and set `tb_puf` as the simulation top.
+2. Settings → Simulation → Compilation → `xsim.compile.xvlog.more_options` = `-d SIM`. This switches on the fake-chip RO model. Without it the counts stay 0 or X.
+3. Simulation tab → `xsim.simulate.runtime` = `all`.
+4. Run Behavioral Simulation. The Tcl console should print 10 lines of `board=1 run=N response=e3e7`.
+5. To emulate other chips, set `xsim.simulate.xsim.more_options` = `-testplusarg board=2` (or 3), then relaunch.
+ 
+| board | expected response |
+|---|---|
+| 1 | e3e7 |
+| 2 | a797 |
+| 3 | 9e5c |
+ 
+6. For waveforms, add `state`, `pair_en`, `ch` and `response` from `tb_puf/dut/u_core`, plus `u_ro/out` and `u_cnt/count` for `g_ro[0]` and `g_ro[1]`. Restart, run all, and zoom in on a race: two RO outputs toggling and two counts climbing at slightly different speeds.
+ 
+**Part 5: synthesis.** Run Synthesis, open the Synthesized Design, and look at the schematic under `u_core → g_ro[0] → u_ro`. Good: 4 LUTs in a loop (`u_and` as LUT2, `u_inv1/2/3` as LUT1). Bad: the loop is missing or merged into one LUT, which means Vivado optimized the oscillator away. Spot-check other ROs (for example `g_ro[15]` and `g_ro[31]`).
+ 
+**Part 6: implementation and placement check.** Run Implementation. `ro_placement.tcl` locks each RO into one slice, with LUTs in the same A/B/C/D order. In the log, look for `ro_placement.tcl: placed 32 ROs, slice type = SLICEL` (or SLICEM; either is fine if it is the same for all). Problems look like `ERROR: could not find exactly one cell…` (the RO names did not match) or `WARNING: RO n … is SLICEM but RO 0 is SLICEL`. In the Device view there should be 32 evenly spaced blocks in a 4-column by 8-row grid. Check utilization (a few percent of the chip), timing (warnings about RO "clocks" are expected) and DRC.
+ 
+**Part 7: bitstream.** Generate Bitstream. The output is `ro_puf_hw/ro_puf_hw.runs/impl_1/puf_sweep.bit`. Warnings about unplaced I/O (`NSTD-1`, `UCIO-1`) and the combinational loop (`LUTLP-1`) are expected: `ro_only.xdc` downgrades them so the build finishes. This build has no pins assigned, so it proves the design builds but cannot be loaded onto a board.
+ 
+### Entry 2: Where we stopped, and a paper to follow
+ 
+We got as far as Part 4 (behavioral simulation) and ran out of time before completing it.
+ 
+A candidate paper to base our simulation on: [Improved Ring Oscillator PUF: An FPGA-friendly Secure Primitive](https://doi.org/10.1007/s00145-010-9088-4) ([full text](https://link.springer.com/content/pdf/10.1007/s00145-010-9088-4.pdf)). It analyzes RO PUFs on FPGAs, including how systematic process variation hurts uniqueness and how to reduce noise in the responses. Those are the reliability and uniqueness properties our simulation checks.
+ 
+---
+ 
 ## Week 11
-
-### Entry 1
-
-**Goal:** Get a working ring-oscillator (RO) PUF onto the Zynq ZC702 board and read oscillator counts back, following Suh & Devadas, "Physical Unclonable Functions for Device Authentication and Secret Key Generation," DAC 2007 ([PDF](https://www.csl.cornell.edu/~suh/papers/dac07.pdf)).
-
-**Background.** An RO PUF uses manufacturing variation: identical ring oscillators run at slightly different speeds on each chip. Count each oscillator's cycles in a fixed time window, compare pairs, and the faster one of each pair gives a bit. Comparing pairs (instead of thresholding one oscillator) helps because heat and voltage changes slow both oscillators together, so their ordering is far more stable than either absolute speed. The paper reports about 46% inter-chip and 0.48% intra-chip variation on Virtex-4 FPGAs. Those are the paper's results, not ours.
-
-**Setup.**
-- Board: Zynq-7000 ZC702 (`xc7z020clg484-1`), on a remote server I reach over SSH. I do not have physical access to it.
-- Tool: Vivado 2025.2 on that server.
-  ```bash
-  source /tools/Xilinx/2025.2/Vivado/settings64.sh
-  ```
-- Work folder: `~/ropuf` with `ro.v`, `ro_puf.v`, `top.v`, `pins.xdc`, `build.tcl`.
-
-**Design (simplified from the paper's Figure 2).**
-- 16 ring oscillators, each = 1 NAND (enable) + 4 inverters, built from LUT primitives.
-- A 16-to-1 mux picks one oscillator. A stopwatch on the 200 MHz board clock opens a window of about 5 ms. A counter, clocked by the selected oscillator divided by 8, counts cycles. Faster oscillator = bigger count.
-- Readout is through a VIO (Virtual Input/Output) debug core, so no ARM software is needed. Bits are compared offline.
-- Simplifications: 16 oscillators instead of 1024, and placement was left to Vivado (not locked, see Week 12).
-
-`ro.v`:
+ 
+### Entry 1: Building the RO PUF on the ZC702
+ 
+**Goal:** put a working ring-oscillator PUF on the Zynq ZC702 board and read oscillator counts back, following Suh & Devadas, "Physical Unclonable Functions for Device Authentication and Secret Key Generation," DAC 2007 ([PDF](https://www.csl.cornell.edu/~suh/papers/dac07.pdf)).
+ 
+**Background.** Identical ring oscillators run at slightly different speeds on each chip because of manufacturing variation. Count each oscillator's cycles in a fixed time window, compare pairs, and the faster of each pair gives one bit. Comparing pairs, instead of thresholding one oscillator, helps because heat and voltage changes slow both oscillators together, so their ordering is far more stable than either absolute speed. The paper reports about 46% inter-chip and 0.48% intra-chip variation on Virtex-4 FPGAs. Those are the paper's results, not ours.
+ 
+**Setup**
+* Board: Zynq-7000 ZC702 (`xc7z020clg484-1`), on a remote server I reach over SSH. I do not have physical access to it.
+* Tool: Vivado 2025.2 on that server.
+* Work folder `~/ropuf`, containing `ro.v`, `ro_puf.v`, `top.v`, `pins.xdc`, `build.tcl`.
+ 
+```bash
+source /tools/Xilinx/2025.2/Vivado/settings64.sh
+mkdir -p ~/ropuf/ip && cd ~/ropuf
+```
+ 
+**Design (simplified from the paper's Figure 2)**
+* 16 ring oscillators, each 1 NAND (enable) + 4 inverters, written as LUT primitives.
+* A 16-to-1 mux selects one oscillator. A stopwatch on the 200 MHz board clock opens a window of about 5 ms. A counter clocked by the selected oscillator, divided by 8, counts cycles. A faster oscillator gives a bigger count.
+* Readout is through a VIO (Virtual Input/Output) debug core, so no ARM software is needed. Bits are compared offline.
+* Simplifications: 16 oscillators instead of 1024, and placement was left to Vivado. The locked-placement design from Week 10 was not used in this build.
+ 
+`ro.v` (`DONT_TOUCH` stops Vivado from deleting the loop as useless logic):
 ```verilog
 module ro (input en, output out);
     (* DONT_TOUCH = "TRUE", ALLOW_COMBINATORIAL_LOOPS = "TRUE" *) wire [4:0] n;
@@ -471,9 +473,60 @@ module ro (input en, output out);
     assign out = n[4];
 endmodule
 ```
-`DONT_TOUCH` stops Vivado from deleting the loop as "useless logic."
-
-`top.v`:
+ 
+`ro_puf.v` (control: `ctrl[0]` = start, `ctrl[5:1]` = which oscillator, `ctrl[6]` = oscillators on; status: `status[31]` = done, `status[23:0]` = count). This module has never been verified on hardware.
+```verilog
+module ro_puf #(parameter NUM_RO = 32) (
+    input         clk,        // trusted 200 MHz clock
+    input  [6:0]  ctrl,
+    output [31:0] status
+);
+    wire start = ctrl[0];
+    wire [4:0] sel = ctrl[5:1];
+    wire ro_en = ctrl[6];
+ 
+    // the oscillators
+    wire [NUM_RO-1:0] ro_out;
+    genvar i;
+    generate
+        for (i = 0; i < NUM_RO; i = i + 1) begin : g
+            ro u (.en(ro_en), .out(ro_out[i]));
+        end
+    endgenerate
+    wire ro_sel = ro_out[sel];
+ 
+    // stopwatch in the trusted clock domain
+    reg [20:0] win = 0;
+    reg active = 0, done = 0, start_q = 0;
+    always @(posedge clk) begin
+        start_q <= start;
+        if (start & ~start_q) begin win <= 0; active <= 1; done <= 0; end
+        else if (active) begin
+            win <= win + 1;
+            if (win[20] & win[4]) begin active <= 0; done <= 1; end  // window + settle time
+        end
+    end
+    wire clr  = active & (win < 4);                // reset counters at the start
+    wire gate = active & ~win[20] & (|win[19:3]);  // counting allowed
+ 
+    // counting in the oscillator's clock domain
+    reg g1 = 0, g2 = 0;
+    always @(posedge ro_sel or posedge clr)
+        if (clr) begin g1 <= 0; g2 <= 0; end
+        else     begin g1 <= gate; g2 <= g1; end
+ 
+    reg t0 = 0, t1 = 0, t2 = 0;
+    reg [23:0] cnt = 0;
+    always @(posedge ro_sel or posedge clr) if (clr) t0 <= 0; else if (g2) t0 <= ~t0;
+    always @(posedge t0     or posedge clr) if (clr) t1 <= 0; else t1 <= ~t1;
+    always @(posedge t1     or posedge clr) if (clr) t2 <= 0; else t2 <= ~t2;
+    always @(posedge t2     or posedge clr) if (clr) cnt <= 0; else cnt <= cnt + 1;
+ 
+    assign status = {done, 7'b0, cnt};
+endmodule
+```
+ 
+`top.v` (`vio_0` is generated by the build script, there is no Verilog file for it):
 ```verilog
 module top (input sysclk_p, input sysclk_n);
     wire clk;
@@ -484,50 +537,78 @@ module top (input sysclk_p, input sysclk_n);
     ro_puf #(.NUM_RO(16)) p (.clk(clk), .ctrl(ctrl), .status(status));
 endmodule
 ```
-
-`ro_puf.v` interface: `ctrl[0]` = start, `ctrl[5:1]` = which oscillator, `ctrl[6]` = oscillators on. `status[31]` = done, `status[23:0]` = count. The module holds the 16 `ro` instances, the 16-to-1 mux, the window timer on `clk`, and the divide-by-8 counter on the selected oscillator. Its full source is in `~/ropuf/ro_puf.v` `[confirm: copy this file into the repo and link it here]`. This module has never been verified on hardware.
-
-`pins.xdc` (clock pins checked against the official board file, see Entry 2):
+ 
+`pins.xdc` (clock pins checked against the official board file in Entry 2). The last line downgrades Vivado's "combinational loop" error to a warning. Without it the build refuses to finish, because ring oscillators are exactly what that check forbids.
 ```tcl
 set_property -dict {PACKAGE_PIN D18 IOSTANDARD LVDS_25} [get_ports sysclk_p]
 set_property -dict {PACKAGE_PIN C19 IOSTANDARD LVDS_25} [get_ports sysclk_n]
 create_clock -period 5.000 [get_ports sysclk_p]
 set_property SEVERITY {Warning} [get_drc_checks LUTLP-1]
 ```
-The last line downgrades Vivado's "combinational loop" error to a warning. Without it, the build refuses to finish, because ring oscillators are exactly what that check forbids.
-
-**Build.** One batch script makes the VIO core, synthesizes, places, routes and writes the bitstream:
+ 
+**Build.** One batch script creates the VIO, synthesizes, places, routes and writes the bitstream. `create_ip` fails if the `ip` folder does not exist, which was my first error, so the script creates it.
+```tcl
+set part xc7z020clg484-1
+create_project -in_memory -part $part
+set_property target_language Verilog [current_project]
+read_verilog {ro.v ro_puf.v top.v}
+read_xdc pins.xdc
+ 
+file mkdir ip
+create_ip -name vio -vendor xilinx.com -library ip -module_name vio_0 -dir ./ip
+set_property -dict [list \
+    CONFIG.C_NUM_PROBE_IN  {1}  CONFIG.C_PROBE_IN0_WIDTH  {32} \
+    CONFIG.C_NUM_PROBE_OUT {1}  CONFIG.C_PROBE_OUT0_WIDTH {7}] [get_ips vio_0]
+generate_target all [get_ips vio_0]
+synth_ip [get_ips vio_0]
+ 
+synth_design -top top -part $part
+report_utilization -file util_synth.rpt
+write_checkpoint -force post_synth.dcp
+ 
+opt_design
+# explicit debug-hub settings, added while debugging Entry 2
+set_property C_CLK_INPUT_FREQ_HZ 200000000 [get_debug_cores dbg_hub]
+set_property C_ENABLE_CLK_DIVIDER false    [get_debug_cores dbg_hub]
+set_property C_USER_SCAN_CHAIN 1           [get_debug_cores dbg_hub]
+connect_debug_port dbg_hub/clk [get_nets clk]
+place_design
+route_design
+report_drc -file drc.rpt
+report_timing_summary -file timing.rpt
+ 
+write_bitstream -force top.bit
+write_debug_probes -force top.ltx
+puts "BUILD DONE"
+```
 ```bash
-cd ~/ropuf
-mkdir -p ip        # create_ip fails if this folder doesn't exist (my first error)
 vivado -mode batch -source build.tcl -log build.log -journal build.jou
 ```
-Key steps in `build.tcl`: `create_ip` (VIO, 1 input probe of 32 bits, 1 output probe of 7 bits) → `synth_design -top top` → `opt_design` → `place_design` → `route_design` → `write_bitstream top.bit` → `write_debug_probes top.ltx`. The `.ltx` file is needed so the Hardware Manager knows the probe names.
-
-**Results (supporting evidence).**
-
+The `.ltx` file is needed so the Hardware Manager knows the probe names.
+ 
+**Results**
+ 
 | Check | Result |
 |---|---|
 | Slice LUTs after synthesis | 303 of 53,200 (0.57%) |
-| LUT1 / LUT2 | 70 / 22 (expected: 16×4 = 64 inverters and 16 NANDs, plus control logic) |
+| LUT1 / LUT2 | 70 / 22 (expected: 16 × 4 = 64 inverters and 16 NANDs, plus control logic) |
 | Loops after routing | `LUTLP-2 ... Combinatorial Loop Allowed: 16` in `drc.rpt` |
 | Bitstream load | "End of startup status: HIGH" |
-
+ 
 ```bash
 grep -i "LUT1\|LUT2\|Slice LUTs" util_synth.rpt
 grep -i "LUTLP" drc.rpt | head -5
 ```
-Interpretation: the `LUTLP-2` count of 16 matches the 16 oscillators (the `grep -c` count of 17 also counts the table header line). So the loops survived synthesis and routing, and the design loaded onto the real board. No oscillator frequency has been measured yet.
-
-**Meeting/notes:** [fill in any in-class or out-of-class meeting notes for this week, or delete this line].
-
-**Next:** Read the counters through the VIO (Entry 2).
-
-### Entry 2
-
-**Goal:** Read oscillator counts from the programmed board through the VIO.
-
-**Procedure.** In `vivado -mode tcl`:
+ 
+The `LUTLP-2` count of 16 matches the 16 oscillators (a `grep -c` returns 17 because it also counts the table header line). So the loops survived synthesis and routing, and the design loaded on the real board. No oscillator frequency has been measured yet.
+ 
+**Next:** read the counters through the VIO (Entry 2).
+ 
+### Entry 2: Readout debugging: VIO "debug hub not detected"
+ 
+**Goal:** read oscillator counts from the programmed board through the VIO.
+ 
+**Procedure** (in `vivado -mode tcl`):
 ```tcl
 open_hw_manager
 connect_hw_server
@@ -541,34 +622,63 @@ program_hw_devices $dev
 refresh_hw_device $dev
 get_hw_vios
 ```
-The plan was to write `ctrl` (hex `40` = oscillators on, `41` = start oscillator 0, `42`/`43` = oscillator 1, and so on), wait, then read `status` and take the low 24 bits as the count.
-
-**Problem.** Programming succeeds ("End of startup status: HIGH"), but:
+ 
+Planned readout: write `ctrl` (hex `40` = oscillators on, `41` = start oscillator 0, `42` then `43` = oscillator 1, and so on), wait, read `status`, and take the low 24 bits as the count. This loop is written but has never run, because of the problem below:
+```tcl
+set vio  [lindex [get_hw_vios] 0]
+set pin  [get_hw_probes *status*]    ;# adjust to the probe names get_hw_probes prints
+set pout [get_hw_probes *ctrl*]
+set_property INPUT_VALUE_RADIX  HEX $pin
+set_property OUTPUT_VALUE_RADIX HEX $pout
+ 
+proc read_ro {n} {
+    global vio pin pout
+    set base [expr {64 + 2*$n}]
+    set_property OUTPUT_VALUE [format %02X $base] $pout
+    commit_hw_vio $vio
+    set_property OUTPUT_VALUE [format %02X [expr {$base + 1}]] $pout
+    commit_hw_vio $vio
+    after 20
+    refresh_hw_vio $vio
+    scan [get_property INPUT_VALUE $pin] %x val
+    if {$val & 0x80000000} { return [expr {$val & 0xFFFFFF}] } else { return -1 }
+}
+ 
+set f [open counts.csv w]
+for {set r 0} {$r < 50} {incr r} {
+    set row {}
+    for {set n 0} {$n < 16} {incr n} { lappend row [read_ro $n] }
+    puts $f [join $row ,]
+}
+close $f
+```
+ 
+**Problem.** Programming succeeds, but the VIO never appears:
 ```
 INFO: [Labtools 27-1434] Device xc7z020 ... is programmed with a design that has no supported soft debug core(s) in it.
 WARNING: [Labtools 27-3361] The debug hub core was not detected.
 WARNING: [Labtoolstcl 44-169] No matching hw_vios were found.
 ```
 `get_hw_probes` lists `status` and `ctrl` (from the `.ltx` file), but the device does not respond. The build log confirms a debug hub was generated (`Generating Script for core instance : dbg_hub`).
-
-**What I tried, in order.**
-
+ 
+**What I tried, in order**
+ 
 | Test | Result |
 |---|---|
-| Clock pins vs the official board file | Match (see below) |
+| Clock pins vs the official board file | Match |
 | All four `BSCAN_SWITCH_USER_MASK` settings (0001, 0010, 0100, 1000) | VIOs found: 0 each time |
 | Slower JTAG clock (`PARAMETERS.FREQUENCY 3000000`), reprogram, refresh | Still 0 |
-| Explicit debug-hub settings added to `build.tcl` after `opt_design` | Added `[confirm: whether the rebuilt bitstream was tested]` |
-| **Minimal design:** only clock + free-running counter + VIO (no oscillators) | **Same failure** |
-
+| Explicit debug-hub settings added to `build.tcl` after `opt_design` | Added (see the build script in Entry 1) |
+| **Minimal design:** only a clock, a free-running counter and the VIO, no oscillators | **Same failure** |
+ 
 Clock-pin check against the board file:
 ```bash
 find /tools/Xilinx/2025.2 -ipath "*zc702*" -name part0_pins.xml
 grep -i -B2 -A6 "sys_clk" /tools/Xilinx/2025.2/data/xhub/boards/XilinxBoardStore/boards/Xilinx/zc702/1.4/part0_pins.xml
 ```
 Output: `sys_clk_n  LVDS_25  C19` and `sys_clk_p  LVDS_25  D18`, which matches `pins.xdc`.
-
-Scan-chain loop used:
+ 
+Scan-chain loop:
 ```tcl
 foreach m {0001 0010 0100 1000} {
     set_property BSCAN_SWITCH_USER_MASK $m [current_hw_device]
@@ -578,52 +688,76 @@ foreach m {0001 0010 0100 1000} {
     puts "mask $m -> VIOs found: [llength [get_hw_vios]]"
 }
 ```
-
-**Conclusion.** The minimal design fails the same way, so the fault is not in the PUF logic. The cause is not yet found. Untested hypotheses: the debug hub's clock isn't running, or the JTAG/debug link or board setup is at fault (for example boot-mode switches or the FMC VADJ voltage the LVDS clock bank depends on).
-
-**To pick this up:**
+ 
+Minimal design used to separate the PUF logic from the debug link (`top_min.v`, built with a script like `build.tcl` that reads `./ip/vio_0/vio_0.xci`):
+```verilog
+module top_min (input sysclk_p, input sysclk_n);
+    wire clk_ibuf, clk;
+    IBUFDS ibuf (.I(sysclk_p), .IB(sysclk_n), .O(clk_ibuf));
+    BUFG   bg   (.I(clk_ibuf), .O(clk));
+    wire [6:0]  ctrl;
+    reg  [31:0] cnt = 0;
+    always @(posedge clk) cnt <= cnt + 1;
+    vio_0 v (.clk(clk), .probe_in0(cnt), .probe_out0(ctrl));
+endmodule
+```
+ 
+**Conclusion.** The minimal design fails the same way, so the fault is not in the PUF logic. The cause is not yet found. Untested hypotheses: the debug hub's clock is not running, or the JTAG/debug link or board setup is at fault (for example the boot-mode switches, or the FMC VADJ voltage that the LVDS clock bank depends on).
+ 
+**To pick this up**
 1. Ask the server admin to run a known-good Xilinx VIO/ILA example on this exact board. If it fails too, the problem is the board or server setup, not our code.
 2. Ask whether the boot-mode switches are set for JTAG and whether another user or session holds the hardware server.
-3. Test whether the clock is alive without the debug core (needs someone at the board, since I can't see its LEDs, or a design that reports through the ARM debug port).
-4. Once a VIO is detected, run the counter reads and then the repeat-read loop.
-
-**Meeting/notes:** [fill in, e.g. any message to the server admin and their answer].
-
+3. Test whether the clock is alive without the debug core. This needs someone at the board (I cannot see its LEDs), or a design that reports through the ARM debug port.
+4. Once a VIO is detected, run the counter reads and then the repeat-read loop above.
+ 
+---
+ 
 ## Week 12
-
-### Entry 1
-
-Wrote presentation on work done over past semester + goals + results
-
-Slides:
-1. *How a Ring-Oscillator PUF Works*: process variation, racing two identical rings, why comparing pairs is stable (Suh & Devadas, DAC 2007).
-2. *Two Implementations*: hardware build on the ZC702 (16 × NAND + 4 inverters, 16-to-1 mux, about 5 ms window on the 200 MHz clock, VIO readout, placement left to Vivado) vs. the placement-locked design (32 × AND + 3 inverters, 16 fixed pairs compared on chip, 10,000 cycles at 100 MHz, locked 4×8 grid), which exists only in simulation so far.
-3. *Results*: the hardware evidence (16 loops kept through routing, 0.6% of LUTs, 70/22 LUTs, startup status HIGH) and the Vivado XSim output.
-4. *Locking Placement*: why unequal wiring could decide the fingerprint instead of chip variation, and the fix (one ring = 4 LUTs = one slice, same LUT order, pinned by a Tcl script).
-5. *Readout Debug: What We Know*: the error, the table of tests, and three planned tests.
-6. *Next Steps*: find the fault, build a fallback readout, merge the two designs, then measure.
-
-**Rule for every slide:** separate what was *measured on hardware*, what was *simulated*, and what is *planned*. Stated on the slides: simulated chip differences are modeled (±3% per ring), not measured; the placement script is written but not yet run through implementation; the debug-core cause is a hypothesis, not tested.
-
-**Evidence collected for the slides:**
+ 
+### Entry 1: Presentation slides
+ 
+I wrote the presentation covering the semester's work, results and goals.
+ 
+**Slides**
+1. *How a Ring-Oscillator PUF Works:* process variation, racing two identical rings, and why comparing pairs is stable (Suh & Devadas, DAC 2007).
+2. *Two Implementations:* the hardware build on the ZC702 (16 × NAND + 4 inverters, 16-to-1 mux, about 5 ms window on the 200 MHz clock, VIO readout, placement left to Vivado) versus the placement-locked design (32 × AND + 3 inverters, 16 fixed pairs compared on chip, 10,000 cycles at 100 MHz, locked 4×8 grid), which exists only in simulation so far.
+3. *Results:* the hardware evidence (16 loops kept through routing, 0.6% of LUTs, 70/22 LUTs, startup status HIGH) and the Vivado XSim output.
+4. *Locking Placement:* why unequal wiring could decide the fingerprint instead of chip variation, and the fix (one ring = 4 LUTs = one slice, same LUT order, pinned by a Tcl script).
+5. *Readout Debug: What We Know:* the error, the table of tests, and three planned tests.
+6. *Next Steps:* find the fault, build a fallback readout, merge the two designs, then measure.
+ 
+**Rule for every slide:** separate what was *measured on hardware*, what was *simulated*, and what is *planned*. The slides state that simulated chip differences are modeled (±3% per ring) and not measured, that the placement script is written but not yet run through implementation, and that the debug-core cause is a hypothesis that has not been tested.
+ 
+**Evidence collected for the slides**
 ```bash
 cd ~/ropuf
 grep -i "LUT1\|LUT2\|Slice LUTs" util_synth.rpt
 grep -c "LUTLP" drc.rpt
 grep -i "LUTLP" drc.rpt | head -5
 ```
-Simulation results quoted on the slides: the same response, 0xE3E7, on 10 of 10 runs; three emulated chips gave e3e7, a797 and 9e5c. The slides cite the XSim log from the testbench `tb_puf.v` `[confirm: path/commit of the testbench and the placement Tcl script, and link them here]`.
-
-
-### Entry 2
-
-**Review checklist I ran against the drafts:**
-- Each hardware claim traces to a command output above. 
-- Anything not run on hardware is labeled as simulated or planned. 
-- Problems found and fixes needed before presenting:
-
+ 
+Simulation results quoted on the slides, from the XSim log of testbench `tb_puf.v`: the same response, `0xE3E7`, on 10 of 10 runs, and three emulated chips giving `e3e7`, `a797` and `9e5c`.
+ 
+### Entry 2: Reviewing the slides, and project status
+ 
+**Review.** I checked the draft slides against the evidence above. Every hardware claim traces to a command output, and anything not run on hardware is labeled as simulated or planned. Problems found, with the fix for each:
+ 
 | Issue | Fix |
 |---|---|
-| "358.7 µs simulated, matching 16 races × 10 runs" doesn't match a 100 µs window (even 10 runs would be at least 1 ms; 16 :| 
-<img width="492" height="357" alt="image" src="https://github.com/user-attachments/assets/ba029751-3d29-4ffe-b7b7-e110609cae65" />
-
+| The claim "358.7 µs simulated, matching 16 races × 10 runs" does not obviously fit a 100 µs window (10 runs of that length would take at least 1 ms) | Check the window length used in the testbench, then correct the claim |
+| "Same response on 10 of 10 runs" is expected from a noise-free simulation | Say that noise is not modeled, so it shows deterministic logic, not reliability |
+| LED-based debug tests can't be read on a remote board | Say they need someone at the board, or use the ARM debug port or the known-good-design test |
+| "Repeat 16× = fingerprint" is ambiguous: 16 rings give 8 bits if each ring is used once, and the 16-bit response comes from the 32-ring simulated design | State which design is meant |
+| "It's the board or cable" is too strong | Also possible: boot-mode switches, server setup |
+| "The two designs can be merged" skips the differences between boards (200 MHz vs 100 MHz clock, different pin files) | Say merging needs some rework |
+ 
+<img width="492" height="357" alt="Slide screenshot" src="https://github.com/user-attachments/assets/ba029751-3d29-4ffe-b7b7-e110609cae65" />
+ 
+I recorded my voice over the slides because I was ill.
+ 
+**Where the project stands (for the next student)**
+* The ZC702 design builds and loads, and all 16 oscillator loops survive routing.
+* No oscillator counts have been read from hardware, because the VIO debug core is not detected, even in a minimal design.
+* Resolve that first (Week 11, Entry 2, "To pick this up"). Then run the count-reading loop and the analysis from the original plan: 100+ repeat reads, bit error rate, masking of unstable pairs, and optionally error correction.
+* The simulation and the locked-placement script (Week 10) are the starting point for merging a placement-locked design onto the board.
+ 
